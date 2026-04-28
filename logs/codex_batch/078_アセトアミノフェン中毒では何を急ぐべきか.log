@@ -1,0 +1,2908 @@
+[START] 2026-04-27 19:39:55
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: アセトアミノフェン中毒では何を急ぐべきか
+- 実タイトル: アセトアミノフェン中毒では何を急ぐべきか
+- 説明: 服用時刻、血中濃度、NAC適応、肝障害評価を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+- 図解保存先: content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか
+- 図解ファイル接頭辞: アセトアミノフェン中毒では何を急ぐべきか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `アセトアミノフェン中毒では何を急ぐべきか_01.png`, `アセトアミノフェン中毒では何を急ぐべきか_02.png`, `アセトアミノフェン中毒では何を急ぐべきか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成完了しました。
+
+作成・更新した記事ファイル:
+- [アセトアミノフェン中毒では何を急ぐべきか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md)
+
+作成した図解ファイル:
+- [アセトアミノフェン中毒では何を急ぐべきか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
+- [アセトアミノフェン中毒では何を急ぐべきか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
+- [アセトアミノフェン中毒では何を急ぐべきか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
+
+確認した日本の主要ソース:
+- PMDA アセチルシステイン内用液17.6%「あゆみ」電子添文
+- PMDA カロナール錠／アセトアミノフェン製剤電子添文
+- 日本中毒情報センター 医療機関専用電話サービス
+
+確認した海外・国際主要ソース:
+- JAMA Network Open 2023 US/Canada acetaminophen poisoning consensus statement
+- Rumack & Matthew nomogram 原著
+- AAPCC out-of-hospital consensus guideline
+- ACMT acetylcysteine duration practice statement
+
+確認済み:
+- 画像3点は `$imagegen` 由来PNGをプロジェクト内に保存済み
+- Markdown画像リンクを挿入済み
+- 文字化け候補と禁止図解形式の混入は検出なし
+- 引用番号 `[1]`〜`[8]` と参考文献の対応を確認済み
+- `git status` は、このディレクトリが git repository ではないため確認できませんでした。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce86-3702-76b0-aa33-b3d67c697dc2
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: アセトアミノフェン中毒では何を急ぐべきか
+- 実タイトル: アセトアミノフェン中毒では何を急ぐべきか
+- 説明: 服用時刻、血中濃度、NAC適応、肝障害評価を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+- 図解保存先: content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか
+- 図解ファイル接頭辞: アセトアミノフェン中毒では何を急ぐべきか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `アセトアミノフェン中毒では何を急ぐべきか_01.png`, `アセトアミノフェン中毒では何を急ぐべきか_02.png`, `アセトアミノフェン中毒では何を急ぐべきか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:39:55.832256Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用する Skills は、記事本文用の `resident-clinical-question-writer`、根拠確認用の `clinical-evidence-curator`、図解生成用の `imagegen` です。まずテンプレートと既存記事の形式、参照すべき国内外ソースを確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'C:\\Users\\mtmoi\\.codex\\skills\\.system\\imagegen\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'content/80_テンプレート/Template｜クリニカルクエスチョン.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 982ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for normal image generation, editing, and simple transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for the CLI/API/model path, or after the user explicitly confirms a true model-native transparency fallback with `gpt-image-1.5`. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- If the user explicitly asks for a transparent image/background, stay on built-in `image_gen` first: prompt for a flat removable chroma-key background, then remove it locally with the installed helper at `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`. Treat this as a model/path downgrade and ask the user before doing it, unless the user has already explicitly requested `gpt-image-1.5`, `scripts/image_gen.py`, or CLI fallback.
+- If a transparent request appears too complex for clean chroma-key removal, asks for true/native transparency, or local removal fails validation, explain that true transparency requires CLI `gpt-image-1.5 --background transparent --output-format png` because `gpt-image-2` does not support `background=transparent`, then ask whether to proceed. Run the CLI fallback only after the user confirms.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+Local post-processing helper:
+- `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`: removes a flat chroma-key background from a generated image and writes a PNG/WebP with alpha. Prefer auto-key sampling, soft matte, and despill for antialiased edges.
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including simple transparent-output requests; fallback CLI only if explicitly requested or after the user explicitly confirms a transparent-output fallback.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, follow the transparent image guidance below: generate with built-in `image_gen` on a flat chroma-key background, copy the selected output into the workspace or `tmp/imagegen/`, run the installed `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py` helper, and validate the alpha result before using it. If this path looks unsuitable or fails, ask before switching to CLI `gpt-image-1.5`.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Transparent-image requests still use built-in `image_gen` first. Because the built-in tool does not expose a true transparent-background control, create a removable chroma-key source image and then convert the key color to alpha locally.
+
+Default sequence:
+1. Use built-in `image_gen` to generate the requested subject on a perfectly flat solid chroma-key background.
+2. Choose a key color that is unlikely to appear in the subject: default `#00ff00`, use `#ff00ff` for green subjects, and avoid `#0000ff` for blue subjects.
+3. After generation, move or copy the selected source image from `$CODEX_HOME/generated_images/...` into the workspace or `tmp/imagegen/`.
+4. Run the installed helper path, not a project-relative script path:
+   ```bash
+   python "${CODEX_HOME:-$HOME/.codex}/skills/.system/imagegen/scripts/remove_chroma_key.py" \
+     --input <source> \
+     --out <final.png> \
+     --auto-key border \
+     --soft-matte \
+     --transparent-threshold 12 \
+     --opaque-threshold 220 \
+     --despill
+   ```
+5. Validate that the output has an alpha channel, transparent corners, plausible subject coverage, and no obvious key-color fringe. If a thin fringe remains, retry once with `--edge-contract 1`; use `--edge-feather 0.25` only when the edge is visibly stair-stepped and the subject is not shiny or reflective.
+6. Save the final alpha PNG/WebP in the project if the asset is project-bound. Never leave a project-referenced transparent asset only under `$CODEX_HOME/*`.
+
+Prompt transparent requests like this:
+
+```text
+Create the requested subject on a perfectly flat solid #00ff00 chroma-key background for background removal.
+The background must be one uniform color with no shadows, gradients, texture, reflections, floor plane, or lighting variation.
+Keep the subject fully separated from the background with crisp edges and generous padding.
+Do not use #00ff00 anywhere in the subject.
+No cast shadow, no contact shadow, no reflection, no watermark, and no text unless explicitly requested.
+```
+
+Do not automatically use CLI `gpt-image-1.5 --background transparent --output-format png` instead of chroma keying. Ask the user first when the user asks for true/native transparency, when local removal fails validation, or when the requested image is complex: hair, fur, feathers, smoke, glass, liquids, translucent materials, reflective objects, soft shadows, realistic product grounding, or subject colors that conflict with all practical key colors.
+
+Use a concise confirmation like:
+
+```text
+This likely needs true native transparency. The default built-in path uses a chroma-key background plus local removal, but true transparency requires the CLI fallback with gpt-image-1.5 because gpt-image-2 does not support background=transparent. It also requires OPENAI_API_KEY. Should I proceed with that CLI fallback?
+```
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural 窶・candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup 窶・product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup 窶・app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram 窶・diagrams/infographics with structured layout and text.
+- scientific-educational 窶・classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing 窶・campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual 窶・slide, chart, workflow, and data-heavy business visuals.
+- logo-brand 窶・logo/mark exploration, vector-friendly.
+- illustration-story 窶・comics, children窶冱 book art, narrative scenes.
+- stylized-concept 窶・style-driven concept art, 3D/stylized renders.
+- historical-scene 窶・period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization 窶・translate/replace in-image text, preserve layout.
+- identity-preserve 窶・try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit 窶・remove/replace a specific element (including interior swaps).
+- lighting-weather 窶・time-of-day/season/atmosphere changes only.
+- background-extraction 窶・transparent background / clean cutout. Use built-in `image_gen` with chroma-key removal first for simple opaque subjects; ask before using CLI true transparency for complex subjects.
+- style-transfer 窶・apply reference style while changing subject/scene.
+- compositing 窶・multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render 窶・drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, use the built-in-first chroma-key workflow unless the request is complex enough to need true CLI transparency; ask before switching to CLI `gpt-image-1.5`.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the request needs true model-native transparent output.
+- If a transparent request may need CLI fallback, ask before using `gpt-image-1.5` unless the user already explicitly requested `gpt-image-1.5`, `scripts/image_gen.py`, or CLI fallback. Explain that the built-in chroma-key path is the default, but true transparency requires `gpt-image-1.5` because `gpt-image-2` does not support `background=transparent`.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Required for local chroma-key removal and optional downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Do not load or use it unless the user explicitly chooses CLI mode or explicitly confirms a transparent request's true CLI transparency fallback.
+- `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`: local post-processing helper for built-in transparent-image requests.
+
+
+ succeeded in 1019ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 1022ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 1042ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+codex
+テンプレート本体に既存の文字化けがあるため、AGENTS.md の標準ヘッダーとテンプレートのフィールド構成を合わせて、記事内には読める日本語だけを残す方針で進めます。次に既存記事の frontmatter 実例と内部リンク候補を確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | Select-Object -First 80' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "title:|clinical_area:|evidence_level:|## クリニカルクエスチョン|## MOC|## 参考文献" content -g "*.md" | Select-Object -First 80' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | rg "MOC|アセト|中毒|救急|薬剤|肝"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:40:22.229703Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者で心電図はいつ取るべきか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md
+content\01_救急・初期対応\胸痛・呼吸困難\気胸を疑う呼吸困難では何を確認するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\心不全による呼吸困難を疑ったら何を見るか.md
+content\01_救急・初期対応\胸痛・呼吸困難\喘息発作を救急外来でどう重症度評価するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\呼吸困難患者を見たら最初に何をするか.md
+content\01_救急・初期対応\胸痛・呼吸困難\ST上昇を見たら救急外来で何をするか.md
+content\01_救急・初期対応\胸痛・呼吸困難\SpO2低下を見たとき酸素投与をどう選ぶか.md
+content\01_救急・初期対応\発熱・敗血症\発熱患者を見たら抗菌薬の前に何を確認するか.md
+content\01_救急・初期対応\発熱・敗血症\発熱患者で敗血症を疑う基準は何か.md
+content\01_救急・初期対応\発熱・敗血症\発熱と皮疹がある患者で何を見逃してはいけないか.md
+content\01_救急・初期対応\発熱・敗血症\尿路感染症による発熱で入院が必要な条件は何か.md
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md
+content\01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md
+content\01_救急・初期対応\意識障害・けいれん\失神とけいれんをどう見分けるか.md
+content\01_救急・初期対応\意識障害・けいれん\低血糖による意識障害を疑ったらどう対応するか.md
+content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md
+content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md
+content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md
+content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md
+content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md
+content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md
+content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md
+content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+content\00_MOC\MOC｜輸液・電解質・酸塩基.md
+content\00_MOC\MOC｜血液・腫瘍・輸血.md
+content\00_MOC\MOC｜薬剤・処方・副作用.md
+content\00_MOC\MOC｜膠原病・免疫・アレルギー.md
+content\00_MOC\MOC｜腎臓・泌尿器.md
+content\00_MOC\MOC｜総合入口.md
+content\00_MOC\MOC｜精神・せん妄・睡眠.md
+content\00_MOC\MOC｜神経.md
+content\00_MOC\MOC｜研修医の働き方・学習法.md
+content\00_MOC\MOC｜病棟管理・退院支援.md
+content\00_MOC\MOC｜消化器.md
+content\00_MOC\MOC｜検査・画像・手技.md
+content\00_MOC\MOC｜未分類・インボックス.md
+content\00_MOC\MOC｜救急・初期対応.md
+content\00_MOC\MOC｜感染症・抗菌薬.md
+content\00_MOC\MOC｜心電図・循環器.md
+content\00_MOC\MOC｜小児・産婦人科.md
+content\00_MOC\MOC｜外科・整形・皮膚.md
+content\00_MOC\MOC｜呼吸器.md
+content\00_MOC\MOC｜医療安全・法律・倫理.md
+content\00_MOC\MOC｜内分泌・代謝.md
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+
+ exited 1 in 937ms:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者で心電図はいつ取るべきか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md
+content\01_救急・初期対応\胸痛・呼吸困難\気胸を疑う呼吸困難では何を確認するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\心不全による呼吸困難を疑ったら何を見るか.md
+content\01_救急・初期対応\胸痛・呼吸困難\喘息発作を救急外来でどう重症度評価するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\呼吸困難患者を見たら最初に何をするか.md
+content\01_救急・初期対応\胸痛・呼吸困難\ST上昇を見たら救急外来で何をするか.md
+content\01_救急・初期対応\胸痛・呼吸困難\SpO2低下を見たとき酸素投与をどう選ぶか.md
+content\01_救急・初期対応\発熱・敗血症\発熱患者を見たら抗菌薬の前に何を確認するか.md
+content\01_救急・初期対応\発熱・敗血症\発熱患者で敗血症を疑う基準は何か.md
+content\01_救急・初期対応\発熱・敗血症\発熱と皮疹がある患者で何を見逃してはいけないか.md
+content\01_救急・初期対応\発熱・敗血症\尿路感染症による発熱で入院が必要な条件は何か.md
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md
+content\01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md
+content\01_救急・初期対応\意識障害・けいれん\失神とけいれんをどう見分けるか.md
+content\01_救急・初期対応\意識障害・けいれん\低血糖による意識障害を疑ったらどう対応するか.md
+content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md
+content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md
+content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md
+content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md
+content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md
+content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md
+content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md
+content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+content\00_MOC\MOC｜輸液・電解質・酸塩基.md
+content\00_MOC\MOC｜血液・腫瘍・輸血.md
+content\00_MOC\MOC｜薬剤・処方・副作用.md
+content\00_MOC\MOC｜膠原病・免疫・アレルギー.md
+content\00_MOC\MOC｜腎臓・泌尿器.md
+content\00_MOC\MOC｜総合入口.md
+content\00_MOC\MOC｜精神・せん妄・睡眠.md
+content\00_MOC\MOC｜神経.md
+content\00_MOC\MOC｜研修医の働き方・学習法.md
+content\00_MOC\MOC｜病棟管理・退院支援.md
+content\00_MOC\MOC｜消化器.md
+content\00_MOC\MOC｜検査・画像・手技.md
+content\00_MOC\MOC｜未分類・インボックス.md
+content\00_MOC\MOC｜救急・初期対応.md
+content\00_MOC\MOC｜感染症・抗菌薬.md
+content\00_MOC\MOC｜心電図・循環器.md
+content\00_MOC\MOC｜小児・産婦人科.md
+content\00_MOC\MOC｜外科・整形・皮膚.md
+content\00_MOC\MOC｜呼吸器.md
+content\00_MOC\MOC｜医療安全・法律・倫理.md
+content\00_MOC\MOC｜内分泌・代謝.md
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+
+ exited 1 in 932ms:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:2:title: "腹痛患者で緊急手術を疑う所見は何か"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:137:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:144:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:2:title: "腹痛患者で婦人科疾患をどう見逃さないか"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:14:evidence_level: "mixed"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:24:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:129:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:135:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:2:title: "腸閉塞を疑う腹痛では何を確認するか"
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:130:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:136:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:2:title: "消化管出血で輸血を考えるタイミングはいつか"
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:13:evidence_level: "guideline/review"
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:132:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:138:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:2:title: "右下腹部痛で虫垂炎をどう疑うか"
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:147:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:155:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:2:title: "右上腹部痛で胆嚢炎・胆管炎をどう見分けるか"
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:13:evidence_level: "guideline"
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:133:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:139:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:2:title: "高齢者の意識障害でせん妄と器質疾患をどう見分けるか"
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:134:## 参考文献
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:2:title: "頻脈と低血圧がある患者で不整脈治療を急ぐべきか"
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:13:evidence_level: "guideline"
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:145:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:150:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:2:title: "発熱と意識障害がある患者で髄膜炎をどう疑うか"
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:13:evidence_level: "guideline/review"
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:133:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:139:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:2:title: "意識障害患者を見たら最初に何を確認するか"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:146:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:152:## 参考文献
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:2:title: "閉塞性ショックを疑う場面では何を考えるか"
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:132:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:137:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:2:title: "意識障害患者の気道確保はいつ必要か"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:130:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:136:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:2:title: "意識障害患者で頭部CTを急ぐべき所見は何か"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:13:evidence_level: "guideline/review"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:126:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:132:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:2:title: "意識障害の鑑別をAIUEOTIPSでどう整理するか"
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:14:evidence_level: "mixed"
+
+2026-04-27T10:40:22.231155Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:2:title: "腹痛患者で緊急手術を疑う所見は何か"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:137:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:144:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:2:title: "腹痛患者で婦人科疾患をどう見逃さないか"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:14:evidence_level: "mixed"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:24:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:129:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:135:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:2:title: "腸閉塞を疑う腹痛では何を確認するか"
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:130:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:136:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:2:title: "消化管出血で輸血を考えるタイミングはいつか"
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:13:evidence_level: "guideline/review"
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:132:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:138:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:2:title: "右下腹部痛で虫垂炎をどう疑うか"
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:147:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:155:## 参考文献
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:2:title: "右上腹部痛で胆嚢炎・胆管炎をどう見分けるか"
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:13:evidence_level: "guideline"
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:133:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:139:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:2:title: "高齢者の意識障害でせん妄と器質疾患をどう見分けるか"
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:134:## 参考文献
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:2:title: "頻脈と低血圧がある患者で不整脈治療を急ぐべきか"
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:13:evidence_level: "guideline"
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:145:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:150:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:2:title: "発熱と意識障害がある患者で髄膜炎をどう疑うか"
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:13:evidence_level: "guideline/review"
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:133:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:139:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:2:title: "意識障害患者を見たら最初に何を確認するか"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:146:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:152:## 参考文献
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:2:title: "閉塞性ショックを疑う場面では何を考えるか"
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:132:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:137:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:2:title: "意識障害患者の気道確保はいつ必要か"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:13:evidence_level: "mixed"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:130:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:136:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:2:title: "意識障害患者で頭部CTを急ぐべき所見は何か"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:13:evidence_level: "guideline/review"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:126:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:132:## 参考文献
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:2:title: "意識障害の鑑別をAIUEOTIPSでどう整理するか"
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:14:evidence_level: "mixed"
+
+ succeeded in 973ms:
+content\80_??????\Template?MOC.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC?????????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC?????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC???.md
+content\00_MOC\MOC????????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC???????.md
+
+web search: 
+web search: PMDA アセチルシステイン内用液17.6% アセトアミノフェン過量摂取 解毒 添付文書 140 mg/kg 70 mg/kg
+web search: 
+web search: acetaminophen poisoning guideline NAC Rumack Matthew nomogram 4 hours 8 hours guideline 2023
+web search: 
+web search: 2023 US Canada consensus statement management acetaminophen poisoning JAMA Network Open 2023
+web search: 
+web search: NICE CKS paracetamol poisoning NAC nomogram activated charcoal
+web search: 
+web search: 日本救急医学会 急性中毒 標準診療 アセトアミノフェン アセチルシステイン
+web search: 
+web search: PMDA カロナール錠 添付文書 アセトアミノフェン 1日総量4000mg 肝障害
+web search: 
+web search: 日本中毒情報センター 中毒110番 医療機関専用 電話
+codex
+本文作成と並行して、先に `$imagegen` の組み込みモードで3枚のラスター図解を生成します。文字が入りすぎると破綻しやすいので、短い日本語ラベルに限定した救急向けインフォグラフィックとして作ります。
+codex
+3枚とも読める日本語のラスター図解として生成できました。これから生成先を特定して、指定された `content/assets/diagrams/...` にコピーし、実在確認後にMarkdownへリンクします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$homeDir = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $env:USERPROFILE '"'.codex' }
+Get-ChildItem -Path "'$homeDir -Recurse -File -Include *.png,*.webp,*.jpg -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName, LastWriteTime, Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:44:23.415168Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2.9 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3dbefd8081918da...
+C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3dbec84c81919da...
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3d4777d08191982...
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3d8b44bc8191a41...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3d7959008191822...
+C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3d785e308191b71...
+C:\Users\mtmoi\.codex\generated_images\019dce82-6dda-7ae1-8586-a42a4400650e\ig_0c947ea2e94171360169ef3d00cf208191b4f...
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3d473cb08191ac2...
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3d4b24508191aef...
+C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3d2d31088191af7...
+C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3d3f60688191b41...
+C:\Users\mtmoi\.codex\generated_images\019dce81-ac63-7a30-b00f-460001ab3de5\ig_00cab23281773c890169ef3cd4cf748191bbd...
+
+
+
+ exited 1 in 2881ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3dbefd8081918da...
+C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3dbec84c81919da...
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3d4777d08191982...
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3d8b44bc8191a41...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3d7959008191822...
+C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3d785e308191b71...
+C:\Users\mtmoi\.codex\generated_images\019dce82-6dda-7ae1-8586-a42a4400650e\ig_0c947ea2e94171360169ef3d00cf208191b4f...
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3d473cb08191ac2...
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3d4b24508191aef...
+C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3d2d31088191af7...
+C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3d3f60688191b41...
+C:\Users\mtmoi\.codex\generated_images\019dce81-ac63-7a30-b00f-460001ab3de5\ig_00cab23281773c890169ef3cd4cf748191bbd...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$homeDir = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $env:USERPROFILE '"'.codex' }
+Get-ChildItem -Path (Join-Path "'$homeDir '"'generated_images') -Recurse -File -Include *.png,*.webp,*.jpg -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 6 | ForEach-Object { \""'$($_.LastWriteTime.ToString('"'yyyy-MM-dd HH:mm:ss'))"'`t$($_.Length)`t$($_.FullName)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1228ms:
+2026-04-27 19:44:14	1437770	C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3dbefd8081918dac253e359c3b5f.png
+2026-04-27 19:44:08	1051855	C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3dbec84c81919da36af7fdb878e5.png
+2026-04-27 19:43:38	1690491	C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3d4777d08191982e31b6be66b4f5.png
+2026-04-27 19:43:10	1295137	C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3d8b44bc8191a417c8cf84fa486e.png
+2026-04-27 19:43:09	1439393	C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3d7959008191822c2c7fa2409a26.png
+2026-04-27 19:43:09	1060578	C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3d785e308191b710335309d1e272.png
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Include *.png | Where-Object { "'$_.LastWriteTime -gt (Get-Date '"'2026-04-27 19:40:00') } | Sort-Object LastWriteTime | ForEach-Object { \""'$($_.LastWriteTime.ToString('"'HH:mm:ss'))"'`t$($_.FullName)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1036ms:
+19:40:10	C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3c68ad8c81919d92b9fe31edfd96.png
+19:40:27	C:\Users\mtmoi\.codex\generated_images\019dce83-838c-74a0-9752-0b221b94ac9e\ig_02b8392ff036320f0169ef3cde244c8191a31d2006fc5556f1.png
+19:40:28	C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3cd59a04819195676b88fb60f7b5.png
+19:40:31	C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3ce65c708191a93218a7f0645585.png
+19:40:37	C:\Users\mtmoi\.codex\generated_images\019dce7e-3c3d-74b1-a376-9790f6de38ed\ig_0686e8769a5185870169ef3cd11354819181112e6a77ebf5ed.png
+19:40:38	C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3cc7e5ac8191a3e15e05a32dd456.png
+19:40:44	C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3cc9f4fc8191b46443f01000c353.png
+19:41:10	C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3cebe49c8191b1cb199cef8370a2.png
+19:41:28	C:\Users\mtmoi\.codex\generated_images\019dce83-838c-74a0-9752-0b221b94ac9e\ig_02b8392ff036320f0169ef3d1c167c81919648a4dde7aa18a4.png
+19:41:50	C:\Users\mtmoi\.codex\generated_images\019dce81-ac63-7a30-b00f-460001ab3de5\ig_00cab23281773c890169ef3cd4cf748191bbd31ad802d8d203.png
+19:41:59	C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3d3f60688191b41cac592154dfeb.png
+19:41:59	C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3d2d31088191af7b026fb5f28297.png
+19:42:18	C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3d4b24508191aefa35318f410cc3.png
+19:42:21	C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3d473cb08191ac2f641e2f5a49d8.png
+19:42:48	C:\Users\mtmoi\.codex\generated_images\019dce82-6dda-7ae1-8586-a42a4400650e\ig_0c947ea2e94171360169ef3d00cf208191b4f38a2f7f968356.png
+19:43:09	C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3d785e308191b710335309d1e272.png
+19:43:09	C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3d7959008191822c2c7fa2409a26.png
+19:43:10	C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3d8b44bc8191a417c8cf84fa486e.png
+19:43:38	C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3d4777d08191982e31b6be66b4f5.png
+19:44:08	C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3dbec84c81919da36af7fdb878e5.png
+19:44:14	C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3dbefd8081918dac253e359c3b5f.png
+19:44:34	C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3dcca84881918a94095d067c5276.png
+19:44:45	C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3db894688191b29d80a8b64afc3f.png
+19:45:02	C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128\ig_05b47f29e900233b0169ef3dddb7688191bd860c335efb098d.png
+19:45:17	C:\Users\mtmoi\.codex\generated_images\019dce82-6dda-7ae1-8586-a42a4400650e\ig_0c947ea2e94171360169ef3da8eed8819180538df5e161dd9a.png
+
+codex
+共有の生成先に他ジョブの画像も混じっているため、視認して内容が一致するものだけを採用しています。現在、アセトアミノフェン中毒に合う図解を2枚確認できたので、1枚目の「急ぐ4項目」だけ再生成して確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Include *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 3 | ForEach-Object { \""'$($_.LastWriteTime.ToString('"'HH:mm:ss'))"'`t$($_.FullName)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1503ms:
+19:47:37	C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3e73eb7c81919f29bfc3588d17fb.png
+19:47:28	C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e7b308c81918446be3dd5d5955c.png
+19:47:22	C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128\ig_05b47f29e900233b0169ef3e2f5e948191b4b8fa683818cd6b.png
+
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+web search: 
+web search: PMDA アセチルシステイン内用液17.6% 添付文書 140 mg/kg 70 mg/kg アセトアミノフェン過量摂取
+web search: 
+web search: Management of Acetaminophen Poisoning in the US and Canada consensus statement 2023 acetaminophen poisoning DOI
+web search: 
+web search: 日本中毒情報センター 中毒110番 医療機関専用 電話番号 中毒相談
+web search: 
+web search: PMDA カロナール錠500 添付文書 アセトアミノフェン 1日総量4000mg 肝障害
+web search: 
+web search: Rumack Matthew nomogram acetaminophen poisoning 1975 Pediatrics DOI
+web search: 
+web search: ACMT position statement duration of intravenous acetylcysteine therapy acetaminophen poisoning 2016 DOI
+codex
+根拠は PMDA 電子添文、日本中毒情報センター、国内アセトアミノフェン添付文書、US/Canada consensus、Rumack-Matthew、ACMT を軸にします。次に画像を指定フォルダへコピーし、記事本文を新規作成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか'
+New-Item -ItemType Directory -Force -Path "'$dest | Out-Null
+$files = @(
+  '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce86-3702-76b0-aa33-b3d67c697dc2\\ig_05b946c1d7c33d3d0169ef3e73eb7c81919f29bfc3588d17fb.png',
+  'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce86-3702-76b0-aa33-b3d67c697dc2\\ig_05b946c1d7c33d3d0169ef3d8b44bc8191a417c8cf84fa486e.png',
+  'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce86-3702-76b0-aa33-b3d67c697dc2\\ig_05b946c1d7c33d3d0169ef3dbefd8081918dac253e359c3b5f.png'
+)
+for ("'$i = 0; $i -lt $files.Count; $i++) {
+  $name = '"'アセトアミノフェン中毒では何を急ぐべきか_{0:D2}.png' -f ("'$i + 1)
+  Copy-Item -LiteralPath $files[$i] -Destination (Join-Path $dest $name) -Force
+}
+Get-ChildItem -LiteralPath $dest | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 691ms:
+
+Name                         Length
+----                         ------
+アセトアミノフェン中毒では何を急ぐべきか_01.png 1496357
+アセトアミノフェン中毒では何を急ぐべきか_02.png 1295137
+アセトアミノフェン中毒では何を急ぐべきか_03.png 1437770
+
+
+
+web search: 
+web search: PMDA アセチルシステイン内用液17.6% 添付文書 アセトアミノフェン過量摂取
+web search: 
+web search: Management of Acetaminophen Poisoning in the US and Canada A Consensus Statement 2023 JAMA Network Open DOI
+web search: 
+web search: ACMT position statement duration intravenous acetylcysteine therapy acetaminophen poisoning DOI stopping criteria PubMed
+web search: 
+web search: PMDA カロナール錠 添付文書 アセトアミノフェン 1日総量4000mg 肝障害
+web search: 
+web search: Rumack Matthew acetaminophen poisoning nomogram Pediatrics 1975 DOI
+web search: 
+web search: acetaminophen poisoning evidence-based consensus guideline out-of-hospital management 2006 DOI
+codex
+記事本文は、単回大量服用・時刻不明・反復過量内服を分けて、NACを待つべきでない場面が一目で分かる構成にします。日本では国内電子添文で確認できる解毒薬運用が経口アセチルシステイン中心なので、その差分も明示します。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ec3ebe0e9ceb8d9fc74d9b0a7f443bfbe2164f3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+@@ -0,0 +1,149 @@
++---
++title: "アセトアミノフェン中毒では何を急ぐべきか"
++description: "服用時刻、血中濃度、NAC適応、肝障害評価を急いで並行処理する。"
++aliases:
++  - "アセトアミノフェン中毒"
++  - "APAP中毒"
++  - "NAC適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アセトアミノフェン中毒では何を急ぐべきか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アセトアミノフェン中毒では何を急ぐべきか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。実際の中毒対応では、施設プロトコル、薬剤部、上級医、集中治療・肝臓専門医、日本中毒情報センターなどに早期相談してください。
++
++## クリニカルクエスチョン
++
++アセトアミノフェン中毒を疑ったとき、服用時刻、血中濃度、N-アセチルシステイン（NAC）適応、肝障害評価のうち何を急ぐべきか。
++
++## まず結論
++
++- 最初に急ぐのは「服用開始時刻」「服用量・製剤」「血中濃度を測る時刻」「NACを待たずに始める条件」の整理である。血中濃度だけを待つと、8時間を超える症例でNAC開始が遅れる。[1],[4]
++- 単回急性摂取で時刻が信頼できる場合は、服用4時間以降のアセトアミノフェン血中濃度をノモグラムで評価する。4時間未満の濃度はピーク前で、原則としてリスク判定に使いにくい。[1],[5]
++- 時刻不明、8時間超、血中濃度の迅速測定が難しい、または肝障害が疑われる場合は、採血と同時にNAC開始を上級医と相談する。日本の電子添文でも、摂取後8時間以内が望ましく、24時間以内なら効果が報告されている。[1],[4]
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用では、単純なノモグラムだけで終わらせない。血中濃度の再検、AST/ALT、PT-INR、Cr、乳酸、血糖、意識状態で評価する。[4],[7]
++- 日本での注意：国内で「アセトアミノフェン過量摂取時の解毒」として確認できる電子添文上のアセチルシステイン製剤は内用液で、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与する設計である。海外の標準的な静注NACレジメンとは運用が異なるため、施設採用薬と投与経路を早めに確認する。[1],[8]
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++## 判断の型
++
++1. **本当にアセトアミノフェンかを確認する。** 商品名だけでなく、総合感冒薬、鎮痛薬、配合錠、家族の薬、OTC薬を含めて「アセトアミノフェン総量」を数える。国内添付文書でも、他のアセトアミノフェン含有薬との併用は過量投与による重篤な肝障害につながるため避けるよう注意喚起されている。[2]
++2. **時刻を1点ではなく線で聞く。** 「飲み始め」「最後に飲んだ時刻」「何回に分けたか」「徐放・配合薬か」「嘔吐したか」を分ける。時刻があいまいなら、時刻不明ルートとして扱う。[4]
++3. **4時間以降の血中濃度を取りにいく。** 到着が4時間未満なら4時間時点で採血を予約し、4時間以降なら直ちに血中濃度を測る。ノモグラムは急性単回摂取の評価道具であり、反復過量内服には使わない。[4],[5]
++4. **8時間を越えそうならNACを待たせない。** 血中濃度の結果が8時間以降になる、服用量が大量、時刻不明、肝障害所見あり、という状況ではNAC先行を相談する。[1],[4]
++5. **肝障害と重症化を同時に評価する。** AST/ALTだけでなく、PT-INR、ビリルビン、Cr、血糖、血液ガス・乳酸、意識状態を確認し、急性肝不全の兆候を拾う。[4],[7]
++
++## 初期対応
++
++- ABCDE、バイタル、意識状態、嘔吐・誤嚥リスク、自傷企図の有無を同時に見る。自傷企図・悪意ある投与が疑われる場合は、摂取量にかかわらず救急評価と安全確保を優先する。[6]
++- 薬の箱、PTP、レシート、スマホ写真、同居者情報を集める。アセトアミノフェン含有の総合感冒薬や鎮痛薬は重複しやすい。[2]
++- 服用後早期で、気道防御が保て、禁忌がなければ活性炭を検討する。2023年のUS/Canada consensusでは、肝毒性量の急性摂取では単回活性炭を考慮し、成人50-100 g、小児25-50 gが示されている。[4]
++- 採血は「血中濃度を1本」ではなく、アセトアミノフェン濃度、AST/ALT、ALP、ビリルビン、PT-INR、Cr/BUN、電解質、血糖、血液ガス・乳酸、妊娠可能性がある場合の妊娠反応、併用薬に応じたサリチル酸・エタノールなどをまとめて考える。[4],[7]
++- 日本中毒情報センターは、医療機関専用電話を365日24時間で案内している。施設内で判断に迷う症例、時刻不明、大量摂取、反復内服、併用薬あり、肝障害ありでは早めに相談する。[3]
++
++## 鑑別・見逃し
++
++- **反復過量内服**：数日かけて多めに飲んだ例では、血中濃度が低くてもAST/ALT上昇や肝不全があり得る。ノモグラムだけで除外しない。[4],[7]
++- **時刻不明・証言不一致**：患者申告、家族情報、残薬数、症状、検査値が合わないときは時刻不明として扱う。[4]
++- **徐放製剤・胃排出遅延**：徐放製剤、抗コリン薬、オピオイド併用では吸収が遅れ、初回血中濃度が治療ライン未満でも再検が必要になることがある。[4]
++- **配合薬中毒**：総合感冒薬、鎮痛薬、睡眠薬、抗ヒスタミン薬、オピオイドなどの併用で、意識障害、けいれん、呼吸抑制、QT延長などが主病像になることがある。
++- **急性肝不全への進展**：嘔吐、右上腹部痛、黄疸、低血糖、乳酸上昇、INR延長、腎障害、意識障害は重症化として扱い、ICU・肝移植評価を含めて相談する。[4],[8]
++
++## 検査
++
++- **アセトアミノフェン血中濃度**：服用4時間以降に採血する。4時間以降から24時間までの急性単回摂取では、Rumack-Matthew nomogramの治療ラインでNAC適応を判断する。[4],[5]
++- **肝障害評価**：AST/ALT、ビリルビン、PT-INRを初回から確認する。NAC終了や継続判断でも、肝酵素と凝固能の改善が重要である。[7],[8]
++- **重症度評価**：Cr/BUN、血糖、血液ガス、乳酸、電解質、リン、意識状態を追う。酸血症、乳酸上昇、Cr上昇、INR延長は予後不良の手がかりになる。[8]
++- **併用中毒評価**：自傷企図や情報不確実例では、心電図、サリチル酸、エタノール、尿中薬物スクリーニングなどを病歴に応じて追加する。[4],[7]
++- **再検の考え方**：徐放製剤または抗コリン薬・オピオイド併用で、4-12時間の濃度が治療ライン未満でも10 μg/mLを超える場合、4-6時間後の再検が推奨される。[4]
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++## 治療・マネジメント
++
++- **NACの位置づけ**：NACはアセトアミノフェン中毒の解毒薬で、早期投与ほど肝障害予防効果が期待される。判断が遅れそうな場合は、血中濃度を待つより投与開始を相談する。[1],[4],[8]
++- **日本でのNAC**：アセチルシステイン内用液17.6%「あゆみ」の電子添文では、アセトアミノフェン過量摂取時の解毒に、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与とされる。経口困難時は胃管または十二指腸管で投与し、投与後1時間以内に嘔吐した場合は同量を再投与する記載がある。[1]
++- **海外との違い**：海外では静注NAC 21時間レジメンなどが広く使われる。ACMTは、21時間で機械的に終了せず、アセトアミノフェン濃度、AST/ALT、INR、Cr、乳酸、pHなどが改善しているかで延長を判断する立場を示している。[8]
++- **活性炭**：早期摂取で気道が守れるなら検討する。徐放製剤や吸収遅延が疑われるときは、4時間を超えても有用性を相談する余地がある。[4]
++- **専門相談**：大量摂取、血中濃度が高リスク、代謝性アシドーシス、乳酸上昇、INR延長、腎障害、意識障害、肝不全徴候では、救急・集中治療・肝臓専門医・中毒専門相談を同時に進める。[3],[4],[8]
++
++## 図解
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## 指導医に確認するポイント
++
++- 服用時刻は信頼できるか。時刻不明ルートで扱うべき情報の矛盾はないか。
++- 血中濃度の結果がいつ返るか。8時間を超えそうならNAC先行にするか。
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用として再検が必要か。
++- 国内採用薬として経口NACがすぐ使えるか。投与経路、希釈、嘔吐時対応、薬剤部連絡をどうするか。
++- 肝不全・ICU・肝移植評価の相談ラインをいつ起動するか。
++- 自傷企図、虐待、薬剤管理困難、退院安全性をどう評価するか。
++
++## 患者説明
++
++- 「この薬は通常量ではよく使われますが、多く飲むと時間がたってから肝臓に強い障害が出ることがあります。」
++- 「最初は症状が軽くても、血液検査で薬の濃度と肝臓の状態を確認する必要があります。」
++- 「解毒薬は早いほど効果が期待されます。飲んだ時刻、量、薬の箱やシート、他に飲んだ薬が分かると判断が速くなります。」
++- 「嘔吐、右上腹部痛、黄疸、強いだるさ、意識がぼんやりする症状があれば、自己判断で帰宅せず医療者に伝えてください。」
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## ピットフォール
++
++- 「4時間未満の血中濃度が低い」だけで安心する。ピーク前の可能性がある。[1],[5]
++- 服用時刻があいまいなのに、都合よく単回急性摂取としてノモグラムに当てはめる。[4]
++- 総合感冒薬・OTC薬・配合薬を数え忘れ、アセトアミノフェン総量を過小評価する。[2]
++- 血中濃度の結果待ちでNAC開始が8時間を超える。[1],[4]
++- 反復過量内服にノモグラムを使って除外する。[4],[7]
++- NACを規定時間で終了し、AST/ALT上昇、INR延長、Cr上昇、乳酸上昇、アセトアミノフェン残存を見落とす。[8]
++
++## 関連ノート
++
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[乳酸値が高い患者をどう解釈するか]]
++- 関連ノート候補：薬剤・処方領域に「総合感冒薬の重複内服をどう防ぐか」、救急領域に「中毒患者で活性炭をいつ使うか」を作ると相互参照しやすい。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に、外傷・熱傷・中毒の中毒項目として本記事を追加。
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md` に、アセトアミノフェン重複内服・解毒薬の関連として本記事を追加。
++
++## 参考文献
++
++[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
++
++[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
++
++[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
++
++[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
++
++[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
++
++[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
++
++[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
++
++[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。PMDA電子添文、日本中毒情報センター、US/Canada consensus、Rumack-Matthew、ACMT practice statementを確認し、図解3点を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ec3ebe0e9ceb8d9fc74d9b0a7f443bfbe2164f3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+@@ -0,0 +1,149 @@
++---
++title: "アセトアミノフェン中毒では何を急ぐべきか"
++description: "服用時刻、血中濃度、NAC適応、肝障害評価を急いで並行処理する。"
++aliases:
++  - "アセトアミノフェン中毒"
++  - "APAP中毒"
++  - "NAC適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アセトアミノフェン中毒では何を急ぐべきか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アセトアミノフェン中毒では何を急ぐべきか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。実際の中毒対応では、施設プロトコル、薬剤部、上級医、集中治療・肝臓専門医、日本中毒情報センターなどに早期相談してください。
++
++## クリニカルクエスチョン
++
++アセトアミノフェン中毒を疑ったとき、服用時刻、血中濃度、N-アセチルシステイン（NAC）適応、肝障害評価のうち何を急ぐべきか。
++
++## まず結論
++
++- 最初に急ぐのは「服用開始時刻」「服用量・製剤」「血中濃度を測る時刻」「NACを待たずに始める条件」の整理である。血中濃度だけを待つと、8時間を超える症例でNAC開始が遅れる。[1],[4]
++- 単回急性摂取で時刻が信頼できる場合は、服用4時間以降のアセトアミノフェン血中濃度をノモグラムで評価する。4時間未満の濃度はピーク前で、原則としてリスク判定に使いにくい。[1],[5]
++- 時刻不明、8時間超、血中濃度の迅速測定が難しい、または肝障害が疑われる場合は、採血と同時にNAC開始を上級医と相談する。日本の電子添文でも、摂取後8時間以内が望ましく、24時間以内なら効果が報告されている。[1],[4]
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用では、単純なノモグラムだけで終わらせない。血中濃度の再検、AST/ALT、PT-INR、Cr、乳酸、血糖、意識状態で評価する。[4],[7]
++- 日本での注意：国内で「アセトアミノフェン過量摂取時の解毒」として確認できる電子添文上のアセチルシステイン製剤は内用液で、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与する設計である。海外の標準的な静注NACレジメンとは運用が異なるため、施設採用薬と投与経路を早めに確認する。[1],[8]
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++## 判断の型
++
++1. **本当にアセトアミノフェンかを確認する。** 商品名だけでなく、総合感冒薬、鎮痛薬、配合錠、家族の薬、OTC薬を含めて「アセトアミノフェン総量」を数える。国内添付文書でも、他のアセトアミノフェン含有薬との併用は過量投与による重篤な肝障害につながるため避けるよう注意喚起されている。[2]
++2. **時刻を1点ではなく線で聞く。** 「飲み始め」「最後に飲んだ時刻」「何回に分けたか」「徐放・配合薬か」「嘔吐したか」を分ける。時刻があいまいなら、時刻不明ルートとして扱う。[4]
++3. **4時間以降の血中濃度を取りにいく。** 到着が4時間未満なら4時間時点で採血を予約し、4時間以降なら直ちに血中濃度を測る。ノモグラムは急性単回摂取の評価道具であり、反復過量内服には使わない。[4],[5]
++4. **8時間を越えそうならNACを待たせない。** 血中濃度の結果が8時間以降になる、服用量が大量、時刻不明、肝障害所見あり、という状況ではNAC先行を相談する。[1],[4]
++5. **肝障害と重症化を同時に評価する。** AST/ALTだけでなく、PT-INR、ビリルビン、Cr、血糖、血液ガス・乳酸、意識状態を確認し、急性肝不全の兆候を拾う。[4],[7]
++
++## 初期対応
++
++- ABCDE、バイタル、意識状態、嘔吐・誤嚥リスク、自傷企図の有無を同時に見る。自傷企図・悪意ある投与が疑われる場合は、摂取量にかかわらず救急評価と安全確保を優先する。[6]
++- 薬の箱、PTP、レシート、スマホ写真、同居者情報を集める。アセトアミノフェン含有の総合感冒薬や鎮痛薬は重複しやすい。[2]
++- 服用後早期で、気道防御が保て、禁忌がなければ活性炭を検討する。2023年のUS/Canada consensusでは、肝毒性量の急性摂取では単回活性炭を考慮し、成人50-100 g、小児25-50 gが示されている。[4]
++- 採血は「血中濃度を1本」ではなく、アセトアミノフェン濃度、AST/ALT、ALP、ビリルビン、PT-INR、Cr/BUN、電解質、血糖、血液ガス・乳酸、妊娠可能性がある場合の妊娠反応、併用薬に応じたサリチル酸・エタノールなどをまとめて考える。[4],[7]
++- 日本中毒情報センターは、医療機関専用電話を365日24時間で案内している。施設内で判断に迷う症例、時刻不明、大量摂取、反復内服、併用薬あり、肝障害ありでは早めに相談する。[3]
++
++## 鑑別・見逃し
++
++- **反復過量内服**：数日かけて多めに飲んだ例では、血中濃度が低くてもAST/ALT上昇や肝不全があり得る。ノモグラムだけで除外しない。[4],[7]
++- **時刻不明・証言不一致**：患者申告、家族情報、残薬数、症状、検査値が合わないときは時刻不明として扱う。[4]
++- **徐放製剤・胃排出遅延**：徐放製剤、抗コリン薬、オピオイド併用では吸収が遅れ、初回血中濃度が治療ライン未満でも再検が必要になることがある。[4]
++- **配合薬中毒**：総合感冒薬、鎮痛薬、睡眠薬、抗ヒスタミン薬、オピオイドなどの併用で、意識障害、けいれん、呼吸抑制、QT延長などが主病像になることがある。
++- **急性肝不全への進展**：嘔吐、右上腹部痛、黄疸、低血糖、乳酸上昇、INR延長、腎障害、意識障害は重症化として扱い、ICU・肝移植評価を含めて相談する。[4],[8]
++
++## 検査
++
++- **アセトアミノフェン血中濃度**：服用4時間以降に採血する。4時間以降から24時間までの急性単回摂取では、Rumack-Matthew nomogramの治療ラインでNAC適応を判断する。[4],[5]
++- **肝障害評価**：AST/ALT、ビリルビン、PT-INRを初回から確認する。NAC終了や継続判断でも、肝酵素と凝固能の改善が重要である。[7],[8]
++- **重症度評価**：Cr/BUN、血糖、血液ガス、乳酸、電解質、リン、意識状態を追う。酸血症、乳酸上昇、Cr上昇、INR延長は予後不良の手がかりになる。[8]
++- **併用中毒評価**：自傷企図や情報不確実例では、心電図、サリチル酸、エタノール、尿中薬物スクリーニングなどを病歴に応じて追加する。[4],[7]
++- **再検の考え方**：徐放製剤または抗コリン薬・オピオイド併用で、4-12時間の濃度が治療ライン未満でも10 μg/mLを超える場合、4-6時間後の再検が推奨される。[4]
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++## 治療・マネジメント
++
++- **NACの位置づけ**：NACはアセトアミノフェン中毒の解毒薬で、早期投与ほど肝障害予防効果が期待される。判断が遅れそうな場合は、血中濃度を待つより投与開始を相談する。[1],[4],[8]
++- **日本でのNAC**：アセチルシステイン内用液17.6%「あゆみ」の電子添文では、アセトアミノフェン過量摂取時の解毒に、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与とされる。経口困難時は胃管または十二指腸管で投与し、投与後1時間以内に嘔吐した場合は同量を再投与する記載がある。[1]
++- **海外との違い**：海外では静注NAC 21時間レジメンなどが広く使われる。ACMTは、21時間で機械的に終了せず、アセトアミノフェン濃度、AST/ALT、INR、Cr、乳酸、pHなどが改善しているかで延長を判断する立場を示している。[8]
++- **活性炭**：早期摂取で気道が守れるなら検討する。徐放製剤や吸収遅延が疑われるときは、4時間を超えても有用性を相談する余地がある。[4]
++- **専門相談**：大量摂取、血中濃度が高リスク、代謝性アシドーシス、乳酸上昇、INR延長、腎障害、意識障害、肝不全徴候では、救急・集中治療・肝臓専門医・中毒専門相談を同時に進める。[3],[4],[8]
++
++## 図解
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## 指導医に確認するポイント
++
++- 服用時刻は信頼できるか。時刻不明ルートで扱うべき情報の矛盾はないか。
++- 血中濃度の結果がいつ返るか。8時間を超えそうならNAC先行にするか。
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用として再検が必要か。
++- 国内採用薬として経口NACがすぐ使えるか。投与経路、希釈、嘔吐時対応、薬剤部連絡をどうするか。
++- 肝不全・ICU・肝移植評価の相談ラインをいつ起動するか。
++- 自傷企図、虐待、薬剤管理困難、退院安全性をどう評価するか。
++
++## 患者説明
++
++- 「この薬は通常量ではよく使われますが、多く飲むと時間がたってから肝臓に強い障害が出ることがあります。」
++- 「最初は症状が軽くても、血液検査で薬の濃度と肝臓の状態を確認する必要があります。」
++- 「解毒薬は早いほど効果が期待されます。飲んだ時刻、量、薬の箱やシート、他に飲んだ薬が分かると判断が速くなります。」
++- 「嘔吐、右上腹部痛、黄疸、強いだるさ、意識がぼんやりする症状があれば、自己判断で帰宅せず医療者に伝えてください。」
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## ピットフォール
++
++- 「4時間未満の血中濃度が低い」だけで安心する。ピーク前の可能性がある。[1],[5]
++- 服用時刻があいまいなのに、都合よく単回急性摂取としてノモグラムに当てはめる。[4]
++- 総合感冒薬・OTC薬・配合薬を数え忘れ、アセトアミノフェン総量を過小評価する。[2]
++- 血中濃度の結果待ちでNAC開始が8時間を超える。[1],[4]
++- 反復過量内服にノモグラムを使って除外する。[4],[7]
++- NACを規定時間で終了し、AST/ALT上昇、INR延長、Cr上昇、乳酸上昇、アセトアミノフェン残存を見落とす。[8]
++
++## 関連ノート
++
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[乳酸値が高い患者をどう解釈するか]]
++- 関連ノート候補：薬剤・処方領域に「総合感冒薬の重複内服をどう防ぐか」、救急領域に「中毒患者で活性炭をいつ使うか」を作ると相互参照しやすい。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に、外傷・熱傷・中毒の中毒項目として本記事を追加。
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md` に、アセトアミノフェン重複内服・解毒薬の関連として本記事を追加。
++
++## 参考文献
++
++[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
++
++[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
++
++[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
++
++[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
++
++[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
++
++[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
++
++[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
++
++[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。PMDA電子添文、日本中毒情報センター、US/Canada consensus、Rumack-Matthew、ACMT practice statementを確認し、図解3点を追加。
+
+codex
+本文と画像リンクを入れました。最後に、画像ファイル実在、Markdown内の文字化けパターン、引用番号、標準見出し、禁止図解形式の混入を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md';
+'Garbled candidates:';
+Select-String -LiteralPath "'$note -Pattern '"'繧|縺|譁|�|窶|莨|蝣|逕|驥|????' -AllMatches;
+'Forbidden diagram syntax:';
+Select-String -LiteralPath "'$note -Pattern '"'"'```mermaid|<svg|graphviz|plantuml|canvas|ASCII|PowerPoint'"' -CaseSensitive:"'$false;
+'"'Headings:';
+Select-String -LiteralPath "'$note -Pattern '"'"'^## '"'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md';
+"'$dir='"'content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか';
+'NOTE_EXISTS=' + (Test-Path -LiteralPath "'$note);
+Get-ChildItem -LiteralPath $dir | ForEach-Object { "$($_.Name)`t$($_.Length)" };
+'"'IMAGE_LINKS=';
+Select-String -LiteralPath "'$note -Pattern '"'"'!'"\\[.*\\]\\((.*?)\\)' -AllMatches | ForEach-Object { "'$_.Matches.Value }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 952ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ縲＾bsidian / Quartz 縺ｧ蜈ｬ髢九〒縺阪ｋ迥ｶ諷九°遒ｺ隱阪☆繧九・
+## 繝√ぉ繝・け鬆・岼
+
+- frontmatter 縺梧ｨ呎ｺ門ｽ｢蠑上°縲・- 蠢・郁ｦ句・縺励′謠・▲縺ｦ縺・ｋ縺九・- 蛹ｻ逋ょｮ牙・縺ｮ蜈崎ｲｬ繝ｻ逶ｸ隲・｡ｨ迴ｾ縺後≠繧九°縲・- 縲後∪縺夂ｵ占ｫ悶阪′縺ゅｋ縺九・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪梧欠蟆主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝医阪後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪′遨ｺ縺ｧ縺ｪ縺・°縲・- 譛ｬ譁・ｸｭ蠑慕畑縺ｨ蜿り・枚迪ｮ逡ｪ蜿ｷ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・- 蜿り・枚迪ｮ縺ｫURL縺ｾ縺溘・DOI縺後≠繧九°縲・- 譛ｪ菴懈・繝弱・繝医∈縺ｮ wikilink 縺後↑縺・°縲・- Obsidian/Quartz縺ｧ謇ｱ縺・↓縺上＞繝代せ繧・ｷｻ莉伜盾辣ｧ縺後↑縺・°縲・- 譁・ｭ怜喧縺代［ojibake縲∬ｪｭ繧√↑縺・律譛ｬ隱槭′豺ｷ蜈･縺励※縺・↑縺・°縲・- `$imagegen` 縺ｧ逕滓・縺励◆髢｢騾｣蝗ｳ隗｣縺・-3蛟九≠繧翫～content/assets/diagrams/` 驟堺ｸ九・螳溷惠繝輔ぃ繧､繝ｫ繧貞盾辣ｧ縺励※縺・ｋ縺九・- 蝗ｳ隗｣縺悟ｿ・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺ｪ縺｣縺ｦ縺・ｋ縺九・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蝗ｳ隗｣縺梧ｷｷ蜈･縺励※縺・↑縺・°縲・- 譌･譛ｬ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ蝓ｺ貅悶・蜈ｬ逧・ｳ・侭縺ｨ縲∬恭隱槫恟縺ｾ縺溘・蝗ｽ髫幄ｳ・侭縺ｮ荳｡譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺・ｋ縺九・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+ succeeded in 1028ms:
+NOTE_EXISTS=True
+アセトアミノフェン中毒では何を急ぐべきか_01.png	1496357
+アセトアミノフェン中毒では何を急ぐべきか_02.png	1295137
+アセトアミノフェン中毒では何を急ぐべきか_03.png	1437770
+IMAGE_LINKS=
+![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
+![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
+![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
+![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
+![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
+![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
+
+ succeeded in 1119ms:
+Garbled candidates:
+Forbidden diagram syntax:
+Headings:
+
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:25:## クリニカルクエスチョン
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:29:## まず結論
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:39:## 判断の型
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:47:## 初期対応
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:55:## 鑑別・見逃し
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:63:## 検査
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:73:## 治療・マネジメント
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:81:## 図解
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:89:## 指導医に確認するポイント
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:98:## 患者説明
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:107:## ピットフォール
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:116:## 関連ノート
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:124:## MOC更新候補
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:129:## 参考文献
+content\01_救急・初期対応\外傷・熱傷・中毒\アセトアミノフェン中毒では何を急ぐべきか.md:147:## 更新ログ
+
+
+Select-String : 文字列 繧|縺|譁|�|窶|莨|蝣|逕|驥|???? は有効な正規表現ではありません: 解析中 "繧|縺|譁|�|窶|莨|蝣|逕|驥|????" - 量指定子 {x,y} の前に何もありません。
+発生場所 行:4 文字:1
++ Select-String -LiteralPath $note -Pattern '繧|縺|譁|�|窶|莨|蝣|逕|驥|????' -A ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Select-String]、ArgumentException
+    + FullyQualifiedErrorId : InvalidRegex,Microsoft.PowerShell.Commands.SelectStringCommand
+ 
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ec3ebe0e9ceb8d9fc74d9b0a7f443bfbe2164f3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+@@ -0,0 +1,149 @@
++---
++title: "アセトアミノフェン中毒では何を急ぐべきか"
++description: "服用時刻、血中濃度、NAC適応、肝障害評価を急いで並行処理する。"
++aliases:
++  - "アセトアミノフェン中毒"
++  - "APAP中毒"
++  - "NAC適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アセトアミノフェン中毒では何を急ぐべきか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アセトアミノフェン中毒では何を急ぐべきか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。実際の中毒対応では、施設プロトコル、薬剤部、上級医、集中治療・肝臓専門医、日本中毒情報センターなどに早期相談してください。
++
++## クリニカルクエスチョン
++
++アセトアミノフェン中毒を疑ったとき、服用時刻、血中濃度、N-アセチルシステイン（NAC）適応、肝障害評価のうち何を急ぐべきか。
++
++## まず結論
++
++- 最初に急ぐのは「服用開始時刻」「服用量・製剤」「血中濃度を測る時刻」「NACを待たずに始める条件」の整理である。血中濃度だけを待つと、8時間を超える症例でNAC開始が遅れる。[1],[4]
++- 単回急性摂取で時刻が信頼できる場合は、服用4時間以降のアセトアミノフェン血中濃度をノモグラムで評価する。4時間未満の濃度はピーク前で、原則としてリスク判定に使いにくい。[1],[5]
++- 時刻不明、8時間超、血中濃度の迅速測定が難しい、または肝障害が疑われる場合は、採血と同時にNAC開始を上級医と相談する。日本の電子添文でも、摂取後8時間以内が望ましく、24時間以内なら効果が報告されている。[1],[4]
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用では、単純なノモグラムだけで終わらせない。血中濃度の再検、AST/ALT、PT-INR、Cr、乳酸、血糖、意識状態で評価する。[4],[7]
++- 日本での注意：国内で「アセトアミノフェン過量摂取時の解毒」として確認できる電子添文上のアセチルシステイン製剤は内用液で、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与する設計である。海外の標準的な静注NACレジメンとは運用が異なるため、施設採用薬と投与経路を早めに確認する。[1],[8]
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++## 判断の型
++
++1. **本当にアセトアミノフェンかを確認する。** 商品名だけでなく、総合感冒薬、鎮痛薬、配合錠、家族の薬、OTC薬を含めて「アセトアミノフェン総量」を数える。国内添付文書でも、他のアセトアミノフェン含有薬との併用は過量投与による重篤な肝障害につながるため避けるよう注意喚起されている。[2]
++2. **時刻を1点ではなく線で聞く。** 「飲み始め」「最後に飲んだ時刻」「何回に分けたか」「徐放・配合薬か」「嘔吐したか」を分ける。時刻があいまいなら、時刻不明ルートとして扱う。[4]
++3. **4時間以降の血中濃度を取りにいく。** 到着が4時間未満なら4時間時点で採血を予約し、4時間以降なら直ちに血中濃度を測る。ノモグラムは急性単回摂取の評価道具であり、反復過量内服には使わない。[4],[5]
++4. **8時間を越えそうならNACを待たせない。** 血中濃度の結果が8時間以降になる、服用量が大量、時刻不明、肝障害所見あり、という状況ではNAC先行を相談する。[1],[4]
++5. **肝障害と重症化を同時に評価する。** AST/ALTだけでなく、PT-INR、ビリルビン、Cr、血糖、血液ガス・乳酸、意識状態を確認し、急性肝不全の兆候を拾う。[4],[7]
++
++## 初期対応
++
++- ABCDE、バイタル、意識状態、嘔吐・誤嚥リスク、自傷企図の有無を同時に見る。自傷企図・悪意ある投与が疑われる場合は、摂取量にかかわらず救急評価と安全確保を優先する。[6]
++- 薬の箱、PTP、レシート、スマホ写真、同居者情報を集める。アセトアミノフェン含有の総合感冒薬や鎮痛薬は重複しやすい。[2]
++- 服用後早期で、気道防御が保て、禁忌がなければ活性炭を検討する。2023年のUS/Canada consensusでは、肝毒性量の急性摂取では単回活性炭を考慮し、成人50-100 g、小児25-50 gが示されている。[4]
++- 採血は「血中濃度を1本」ではなく、アセトアミノフェン濃度、AST/ALT、ALP、ビリルビン、PT-INR、Cr/BUN、電解質、血糖、血液ガス・乳酸、妊娠可能性がある場合の妊娠反応、併用薬に応じたサリチル酸・エタノールなどをまとめて考える。[4],[7]
++- 日本中毒情報センターは、医療機関専用電話を365日24時間で案内している。施設内で判断に迷う症例、時刻不明、大量摂取、反復内服、併用薬あり、肝障害ありでは早めに相談する。[3]
++
++## 鑑別・見逃し
++
++- **反復過量内服**：数日かけて多めに飲んだ例では、血中濃度が低くてもAST/ALT上昇や肝不全があり得る。ノモグラムだけで除外しない。[4],[7]
++- **時刻不明・証言不一致**：患者申告、家族情報、残薬数、症状、検査値が合わないときは時刻不明として扱う。[4]
++- **徐放製剤・胃排出遅延**：徐放製剤、抗コリン薬、オピオイド併用では吸収が遅れ、初回血中濃度が治療ライン未満でも再検が必要になることがある。[4]
++- **配合薬中毒**：総合感冒薬、鎮痛薬、睡眠薬、抗ヒスタミン薬、オピオイドなどの併用で、意識障害、けいれん、呼吸抑制、QT延長などが主病像になることがある。
++- **急性肝不全への進展**：嘔吐、右上腹部痛、黄疸、低血糖、乳酸上昇、INR延長、腎障害、意識障害は重症化として扱い、ICU・肝移植評価を含めて相談する。[4],[8]
++
++## 検査
++
++- **アセトアミノフェン血中濃度**：服用4時間以降に採血する。4時間以降から24時間までの急性単回摂取では、Rumack-Matthew nomogramの治療ラインでNAC適応を判断する。[4],[5]
++- **肝障害評価**：AST/ALT、ビリルビン、PT-INRを初回から確認する。NAC終了や継続判断でも、肝酵素と凝固能の改善が重要である。[7],[8]
++- **重症度評価**：Cr/BUN、血糖、血液ガス、乳酸、電解質、リン、意識状態を追う。酸血症、乳酸上昇、Cr上昇、INR延長は予後不良の手がかりになる。[8]
++- **併用中毒評価**：自傷企図や情報不確実例では、心電図、サリチル酸、エタノール、尿中薬物スクリーニングなどを病歴に応じて追加する。[4],[7]
++- **再検の考え方**：徐放製剤または抗コリン薬・オピオイド併用で、4-12時間の濃度が治療ライン未満でも10 μg/mLを超える場合、4-6時間後の再検が推奨される。[4]
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++## 治療・マネジメント
++
++- **NACの位置づけ**：NACはアセトアミノフェン中毒の解毒薬で、早期投与ほど肝障害予防効果が期待される。判断が遅れそうな場合は、血中濃度を待つより投与開始を相談する。[1],[4],[8]
++- **日本でのNAC**：アセチルシステイン内用液17.6%「あゆみ」の電子添文では、アセトアミノフェン過量摂取時の解毒に、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与とされる。経口困難時は胃管または十二指腸管で投与し、投与後1時間以内に嘔吐した場合は同量を再投与する記載がある。[1]
++- **海外との違い**：海外では静注NAC 21時間レジメンなどが広く使われる。ACMTは、21時間で機械的に終了せず、アセトアミノフェン濃度、AST/ALT、INR、Cr、乳酸、pHなどが改善しているかで延長を判断する立場を示している。[8]
++- **活性炭**：早期摂取で気道が守れるなら検討する。徐放製剤や吸収遅延が疑われるときは、4時間を超えても有用性を相談する余地がある。[4]
++- **専門相談**：大量摂取、血中濃度が高リスク、代謝性アシドーシス、乳酸上昇、INR延長、腎障害、意識障害、肝不全徴候では、救急・集中治療・肝臓専門医・中毒専門相談を同時に進める。[3],[4],[8]
++
++## 図解
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## 指導医に確認するポイント
++
++- 服用時刻は信頼できるか。時刻不明ルートで扱うべき情報の矛盾はないか。
++- 血中濃度の結果がいつ返るか。8時間を超えそうならNAC先行にするか。
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用として再検が必要か。
++- 国内採用薬として経口NACがすぐ使えるか。投与経路、希釈、嘔吐時対応、薬剤部連絡をどうするか。
++- 肝不全・ICU・肝移植評価の相談ラインをいつ起動するか。
++- 自傷企図、虐待、薬剤管理困難、退院安全性をどう評価するか。
++
++## 患者説明
++
++- 「この薬は通常量ではよく使われますが、多く飲むと時間がたってから肝臓に強い障害が出ることがあります。」
++- 「最初は症状が軽くても、血液検査で薬の濃度と肝臓の状態を確認する必要があります。」
++- 「解毒薬は早いほど効果が期待されます。飲んだ時刻、量、薬の箱やシート、他に飲んだ薬が分かると判断が速くなります。」
++- 「嘔吐、右上腹部痛、黄疸、強いだるさ、意識がぼんやりする症状があれば、自己判断で帰宅せず医療者に伝えてください。」
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## ピットフォール
++
++- 「4時間未満の血中濃度が低い」だけで安心する。ピーク前の可能性がある。[1],[5]
++- 服用時刻があいまいなのに、都合よく単回急性摂取としてノモグラムに当てはめる。[4]
++- 総合感冒薬・OTC薬・配合薬を数え忘れ、アセトアミノフェン総量を過小評価する。[2]
++- 血中濃度の結果待ちでNAC開始が8時間を超える。[1],[4]
++- 反復過量内服にノモグラムを使って除外する。[4],[7]
++- NACを規定時間で終了し、AST/ALT上昇、INR延長、Cr上昇、乳酸上昇、アセトアミノフェン残存を見落とす。[8]
++
++## 関連ノート
++
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[乳酸値が高い患者をどう解釈するか]]
++- 関連ノート候補：薬剤・処方領域に「総合感冒薬の重複内服をどう防ぐか」、救急領域に「中毒患者で活性炭をいつ使うか」を作ると相互参照しやすい。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に、外傷・熱傷・中毒の中毒項目として本記事を追加。
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md` に、アセトアミノフェン重複内服・解毒薬の関連として本記事を追加。
++
++## 参考文献
++
++[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
++
++[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
++
++[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
++
++[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
++
++[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
++
++[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
++
++[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
++
++[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。PMDA電子添文、日本中毒情報センター、US/Canada consensus、Rumack-Matthew、ACMT practice statementを確認し、図解3点を追加。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "assets/diagrams" content/01_救急・初期対応 -g "*.md" | Select-Object -First 20' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:59:10.347460Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.7 seconds
+Output:
+content/01_救急・初期対応\アナフィラキシー\食物アレルギーによる救急受診で何を説明するか.md:43:![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
+content/01_救急・初期対応\アナフィラキシー\食物アレルギーによる救急受診で何を説明するか.md:65:![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
+content/01_救急・初期対応\アナフィラキシー\食物アレルギーによる救急受診で何を説明するか.md:89:![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:36:![熱傷初期輸液の判断フロー](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_01.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:88:![熱傷初期輸液アルゴリズム](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_02.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:92:![熱傷初期輸液の判断フロー](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_01.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:94:![熱傷初期輸液アルゴリズム](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_02.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:96:![熱傷輸液の過不足と患者説明](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_03.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:114:![熱傷輸液の過不足と患者説明](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_03.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:36:![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:71:![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:108:![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:112:![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:114:![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:116:![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:35:![外傷Primary survey全体フロー](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_01.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:74:![外傷初療の検査と処置アルゴリズム](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_02.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:87:![外傷Primary survey全体フロー](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_01.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:89:![外傷初療の検査と処置アルゴリズム](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_02.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:91:![外傷Primary surveyの報告と日本での注意](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_03.png)
+
+ exited 1 in 701ms:
+content/01_救急・初期対応\アナフィラキシー\食物アレルギーによる救急受診で何を説明するか.md:43:![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
+content/01_救急・初期対応\アナフィラキシー\食物アレルギーによる救急受診で何を説明するか.md:65:![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
+content/01_救急・初期対応\アナフィラキシー\食物アレルギーによる救急受診で何を説明するか.md:89:![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:36:![熱傷初期輸液の判断フロー](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_01.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:88:![熱傷初期輸液アルゴリズム](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_02.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:92:![熱傷初期輸液の判断フロー](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_01.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:94:![熱傷初期輸液アルゴリズム](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_02.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:96:![熱傷輸液の過不足と患者説明](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_03.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md:114:![熱傷輸液の過不足と患者説明](../../assets/diagrams/熱傷患者で初期輸液はどう考えるか/熱傷患者で初期輸液はどう考えるか_03.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:36:![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:71:![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:108:![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:112:![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:114:![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
+content/01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md:116:![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:35:![外傷Primary survey全体フロー](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_01.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:74:![外傷初療の検査と処置アルゴリズム](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_02.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:87:![外傷Primary survey全体フロー](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_01.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:89:![外傷初療の検査と処置アルゴリズム](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_02.png)
+content/01_救急・初期対応\外傷・熱傷・中毒\外傷患者を見たらPrimary surveyはどう進めるか.md:91:![外傷Primary surveyの報告と日本での注意](../../assets/diagrams/外傷患者を見たらPrimary surveyはどう進めるか/外傷患者を見たらPrimary surveyはどう進めるか_03.png)
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ec3ebe0e9ceb8d9fc74d9b0a7f443bfbe2164f3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+@@ -0,0 +1,149 @@
++---
++title: "アセトアミノフェン中毒では何を急ぐべきか"
++description: "服用時刻、血中濃度、NAC適応、肝障害評価を急いで並行処理する。"
++aliases:
++  - "アセトアミノフェン中毒"
++  - "APAP中毒"
++  - "NAC適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アセトアミノフェン中毒では何を急ぐべきか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アセトアミノフェン中毒では何を急ぐべきか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。実際の中毒対応では、施設プロトコル、薬剤部、上級医、集中治療・肝臓専門医、日本中毒情報センターなどに早期相談してください。
++
++## クリニカルクエスチョン
++
++アセトアミノフェン中毒を疑ったとき、服用時刻、血中濃度、N-アセチルシステイン（NAC）適応、肝障害評価のうち何を急ぐべきか。
++
++## まず結論
++
++- 最初に急ぐのは「服用開始時刻」「服用量・製剤」「血中濃度を測る時刻」「NACを待たずに始める条件」の整理である。血中濃度だけを待つと、8時間を超える症例でNAC開始が遅れる。[1],[4]
++- 単回急性摂取で時刻が信頼できる場合は、服用4時間以降のアセトアミノフェン血中濃度をノモグラムで評価する。4時間未満の濃度はピーク前で、原則としてリスク判定に使いにくい。[1],[5]
++- 時刻不明、8時間超、血中濃度の迅速測定が難しい、または肝障害が疑われる場合は、採血と同時にNAC開始を上級医と相談する。日本の電子添文でも、摂取後8時間以内が望ましく、24時間以内なら効果が報告されている。[1],[4]
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用では、単純なノモグラムだけで終わらせない。血中濃度の再検、AST/ALT、PT-INR、Cr、乳酸、血糖、意識状態で評価する。[4],[7]
++- 日本での注意：国内で「アセトアミノフェン過量摂取時の解毒」として確認できる電子添文上のアセチルシステイン製剤は内用液で、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与する設計である。海外の標準的な静注NACレジメンとは運用が異なるため、施設採用薬と投与経路を早めに確認する。[1],[8]
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++## 判断の型
++
++1. **本当にアセトアミノフェンかを確認する。** 商品名だけでなく、総合感冒薬、鎮痛薬、配合錠、家族の薬、OTC薬を含めて「アセトアミノフェン総量」を数える。国内添付文書でも、他のアセトアミノフェン含有薬との併用は過量投与による重篤な肝障害につながるため避けるよう注意喚起されている。[2]
++2. **時刻を1点ではなく線で聞く。** 「飲み始め」「最後に飲んだ時刻」「何回に分けたか」「徐放・配合薬か」「嘔吐したか」を分ける。時刻があいまいなら、時刻不明ルートとして扱う。[4]
++3. **4時間以降の血中濃度を取りにいく。** 到着が4時間未満なら4時間時点で採血を予約し、4時間以降なら直ちに血中濃度を測る。ノモグラムは急性単回摂取の評価道具であり、反復過量内服には使わない。[4],[5]
++4. **8時間を越えそうならNACを待たせない。** 血中濃度の結果が8時間以降になる、服用量が大量、時刻不明、肝障害所見あり、という状況ではNAC先行を相談する。[1],[4]
++5. **肝障害と重症化を同時に評価する。** AST/ALTだけでなく、PT-INR、ビリルビン、Cr、血糖、血液ガス・乳酸、意識状態を確認し、急性肝不全の兆候を拾う。[4],[7]
++
++## 初期対応
++
++- ABCDE、バイタル、意識状態、嘔吐・誤嚥リスク、自傷企図の有無を同時に見る。自傷企図・悪意ある投与が疑われる場合は、摂取量にかかわらず救急評価と安全確保を優先する。[6]
++- 薬の箱、PTP、レシート、スマホ写真、同居者情報を集める。アセトアミノフェン含有の総合感冒薬や鎮痛薬は重複しやすい。[2]
++- 服用後早期で、気道防御が保て、禁忌がなければ活性炭を検討する。2023年のUS/Canada consensusでは、肝毒性量の急性摂取では単回活性炭を考慮し、成人50-100 g、小児25-50 gが示されている。[4]
++- 採血は「血中濃度を1本」ではなく、アセトアミノフェン濃度、AST/ALT、ALP、ビリルビン、PT-INR、Cr/BUN、電解質、血糖、血液ガス・乳酸、妊娠可能性がある場合の妊娠反応、併用薬に応じたサリチル酸・エタノールなどをまとめて考える。[4],[7]
++- 日本中毒情報センターは、医療機関専用電話を365日24時間で案内している。施設内で判断に迷う症例、時刻不明、大量摂取、反復内服、併用薬あり、肝障害ありでは早めに相談する。[3]
++
++## 鑑別・見逃し
++
++- **反復過量内服**：数日かけて多めに飲んだ例では、血中濃度が低くてもAST/ALT上昇や肝不全があり得る。ノモグラムだけで除外しない。[4],[7]
++- **時刻不明・証言不一致**：患者申告、家族情報、残薬数、症状、検査値が合わないときは時刻不明として扱う。[4]
++- **徐放製剤・胃排出遅延**：徐放製剤、抗コリン薬、オピオイド併用では吸収が遅れ、初回血中濃度が治療ライン未満でも再検が必要になることがある。[4]
++- **配合薬中毒**：総合感冒薬、鎮痛薬、睡眠薬、抗ヒスタミン薬、オピオイドなどの併用で、意識障害、けいれん、呼吸抑制、QT延長などが主病像になることがある。
++- **急性肝不全への進展**：嘔吐、右上腹部痛、黄疸、低血糖、乳酸上昇、INR延長、腎障害、意識障害は重症化として扱い、ICU・肝移植評価を含めて相談する。[4],[8]
++
++## 検査
++
++- **アセトアミノフェン血中濃度**：服用4時間以降に採血する。4時間以降から24時間までの急性単回摂取では、Rumack-Matthew nomogramの治療ラインでNAC適応を判断する。[4],[5]
++- **肝障害評価**：AST/ALT、ビリルビン、PT-INRを初回から確認する。NAC終了や継続判断でも、肝酵素と凝固能の改善が重要である。[7],[8]
++- **重症度評価**：Cr/BUN、血糖、血液ガス、乳酸、電解質、リン、意識状態を追う。酸血症、乳酸上昇、Cr上昇、INR延長は予後不良の手がかりになる。[8]
++- **併用中毒評価**：自傷企図や情報不確実例では、心電図、サリチル酸、エタノール、尿中薬物スクリーニングなどを病歴に応じて追加する。[4],[7]
++- **再検の考え方**：徐放製剤または抗コリン薬・オピオイド併用で、4-12時間の濃度が治療ライン未満でも10 μg/mLを超える場合、4-6時間後の再検が推奨される。[4]
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++## 治療・マネジメント
++
++- **NACの位置づけ**：NACはアセトアミノフェン中毒の解毒薬で、早期投与ほど肝障害予防効果が期待される。判断が遅れそうな場合は、血中濃度を待つより投与開始を相談する。[1],[4],[8]
++- **日本でのNAC**：アセチルシステイン内用液17.6%「あゆみ」の電子添文では、アセトアミノフェン過量摂取時の解毒に、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与とされる。経口困難時は胃管または十二指腸管で投与し、投与後1時間以内に嘔吐した場合は同量を再投与する記載がある。[1]
++- **海外との違い**：海外では静注NAC 21時間レジメンなどが広く使われる。ACMTは、21時間で機械的に終了せず、アセトアミノフェン濃度、AST/ALT、INR、Cr、乳酸、pHなどが改善しているかで延長を判断する立場を示している。[8]
++- **活性炭**：早期摂取で気道が守れるなら検討する。徐放製剤や吸収遅延が疑われるときは、4時間を超えても有用性を相談する余地がある。[4]
++- **専門相談**：大量摂取、血中濃度が高リスク、代謝性アシドーシス、乳酸上昇、INR延長、腎障害、意識障害、肝不全徴候では、救急・集中治療・肝臓専門医・中毒専門相談を同時に進める。[3],[4],[8]
++
++## 図解
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## 指導医に確認するポイント
++
++- 服用時刻は信頼できるか。時刻不明ルートで扱うべき情報の矛盾はないか。
++- 血中濃度の結果がいつ返るか。8時間を超えそうならNAC先行にするか。
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用として再検が必要か。
++- 国内採用薬として経口NACがすぐ使えるか。投与経路、希釈、嘔吐時対応、薬剤部連絡をどうするか。
++- 肝不全・ICU・肝移植評価の相談ラインをいつ起動するか。
++- 自傷企図、虐待、薬剤管理困難、退院安全性をどう評価するか。
++
++## 患者説明
++
++- 「この薬は通常量ではよく使われますが、多く飲むと時間がたってから肝臓に強い障害が出ることがあります。」
++- 「最初は症状が軽くても、血液検査で薬の濃度と肝臓の状態を確認する必要があります。」
++- 「解毒薬は早いほど効果が期待されます。飲んだ時刻、量、薬の箱やシート、他に飲んだ薬が分かると判断が速くなります。」
++- 「嘔吐、右上腹部痛、黄疸、強いだるさ、意識がぼんやりする症状があれば、自己判断で帰宅せず医療者に伝えてください。」
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## ピットフォール
++
++- 「4時間未満の血中濃度が低い」だけで安心する。ピーク前の可能性がある。[1],[5]
++- 服用時刻があいまいなのに、都合よく単回急性摂取としてノモグラムに当てはめる。[4]
++- 総合感冒薬・OTC薬・配合薬を数え忘れ、アセトアミノフェン総量を過小評価する。[2]
++- 血中濃度の結果待ちでNAC開始が8時間を超える。[1],[4]
++- 反復過量内服にノモグラムを使って除外する。[4],[7]
++- NACを規定時間で終了し、AST/ALT上昇、INR延長、Cr上昇、乳酸上昇、アセトアミノフェン残存を見落とす。[8]
++
++## 関連ノート
++
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[乳酸値が高い患者をどう解釈するか]]
++- 関連ノート候補：薬剤・処方領域に「総合感冒薬の重複内服をどう防ぐか」、救急領域に「中毒患者で活性炭をいつ使うか」を作ると相互参照しやすい。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に、外傷・熱傷・中毒の中毒項目として本記事を追加。
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md` に、アセトアミノフェン重複内服・解毒薬の関連として本記事を追加。
++
++## 参考文献
++
++[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
++
++[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
++
++[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
++
++[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
++
++[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
++
++[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
++
++[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
++
++[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。PMDA電子添文、日本中毒情報センター、US/Canada consensus、Rumack-Matthew、ACMT practice statementを確認し、図解3点を追加。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/01_救急・初期対応/assets/diagrams' -ErrorAction SilentlyContinue | Select-Object -First 5 FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:59:40.559997Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.6 seconds
+Output:
+
+ exited 1 in 604ms:
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ec3ebe0e9ceb8d9fc74d9b0a7f443bfbe2164f3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+@@ -0,0 +1,149 @@
++---
++title: "アセトアミノフェン中毒では何を急ぐべきか"
++description: "服用時刻、血中濃度、NAC適応、肝障害評価を急いで並行処理する。"
++aliases:
++  - "アセトアミノフェン中毒"
++  - "APAP中毒"
++  - "NAC適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アセトアミノフェン中毒では何を急ぐべきか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アセトアミノフェン中毒では何を急ぐべきか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。実際の中毒対応では、施設プロトコル、薬剤部、上級医、集中治療・肝臓専門医、日本中毒情報センターなどに早期相談してください。
++
++## クリニカルクエスチョン
++
++アセトアミノフェン中毒を疑ったとき、服用時刻、血中濃度、N-アセチルシステイン（NAC）適応、肝障害評価のうち何を急ぐべきか。
++
++## まず結論
++
++- 最初に急ぐのは「服用開始時刻」「服用量・製剤」「血中濃度を測る時刻」「NACを待たずに始める条件」の整理である。血中濃度だけを待つと、8時間を超える症例でNAC開始が遅れる。[1],[4]
++- 単回急性摂取で時刻が信頼できる場合は、服用4時間以降のアセトアミノフェン血中濃度をノモグラムで評価する。4時間未満の濃度はピーク前で、原則としてリスク判定に使いにくい。[1],[5]
++- 時刻不明、8時間超、血中濃度の迅速測定が難しい、または肝障害が疑われる場合は、採血と同時にNAC開始を上級医と相談する。日本の電子添文でも、摂取後8時間以内が望ましく、24時間以内なら効果が報告されている。[1],[4]
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用では、単純なノモグラムだけで終わらせない。血中濃度の再検、AST/ALT、PT-INR、Cr、乳酸、血糖、意識状態で評価する。[4],[7]
++- 日本での注意：国内で「アセトアミノフェン過量摂取時の解毒」として確認できる電子添文上のアセチルシステイン製剤は内用液で、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与する設計である。海外の標準的な静注NACレジメンとは運用が異なるため、施設採用薬と投与経路を早めに確認する。[1],[8]
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++## 判断の型
++
++1. **本当にアセトアミノフェンかを確認する。** 商品名だけでなく、総合感冒薬、鎮痛薬、配合錠、家族の薬、OTC薬を含めて「アセトアミノフェン総量」を数える。国内添付文書でも、他のアセトアミノフェン含有薬との併用は過量投与による重篤な肝障害につながるため避けるよう注意喚起されている。[2]
++2. **時刻を1点ではなく線で聞く。** 「飲み始め」「最後に飲んだ時刻」「何回に分けたか」「徐放・配合薬か」「嘔吐したか」を分ける。時刻があいまいなら、時刻不明ルートとして扱う。[4]
++3. **4時間以降の血中濃度を取りにいく。** 到着が4時間未満なら4時間時点で採血を予約し、4時間以降なら直ちに血中濃度を測る。ノモグラムは急性単回摂取の評価道具であり、反復過量内服には使わない。[4],[5]
++4. **8時間を越えそうならNACを待たせない。** 血中濃度の結果が8時間以降になる、服用量が大量、時刻不明、肝障害所見あり、という状況ではNAC先行を相談する。[1],[4]
++5. **肝障害と重症化を同時に評価する。** AST/ALTだけでなく、PT-INR、ビリルビン、Cr、血糖、血液ガス・乳酸、意識状態を確認し、急性肝不全の兆候を拾う。[4],[7]
++
++## 初期対応
++
++- ABCDE、バイタル、意識状態、嘔吐・誤嚥リスク、自傷企図の有無を同時に見る。自傷企図・悪意ある投与が疑われる場合は、摂取量にかかわらず救急評価と安全確保を優先する。[6]
++- 薬の箱、PTP、レシート、スマホ写真、同居者情報を集める。アセトアミノフェン含有の総合感冒薬や鎮痛薬は重複しやすい。[2]
++- 服用後早期で、気道防御が保て、禁忌がなければ活性炭を検討する。2023年のUS/Canada consensusでは、肝毒性量の急性摂取では単回活性炭を考慮し、成人50-100 g、小児25-50 gが示されている。[4]
++- 採血は「血中濃度を1本」ではなく、アセトアミノフェン濃度、AST/ALT、ALP、ビリルビン、PT-INR、Cr/BUN、電解質、血糖、血液ガス・乳酸、妊娠可能性がある場合の妊娠反応、併用薬に応じたサリチル酸・エタノールなどをまとめて考える。[4],[7]
++- 日本中毒情報センターは、医療機関専用電話を365日24時間で案内している。施設内で判断に迷う症例、時刻不明、大量摂取、反復内服、併用薬あり、肝障害ありでは早めに相談する。[3]
++
++## 鑑別・見逃し
++
++- **反復過量内服**：数日かけて多めに飲んだ例では、血中濃度が低くてもAST/ALT上昇や肝不全があり得る。ノモグラムだけで除外しない。[4],[7]
++- **時刻不明・証言不一致**：患者申告、家族情報、残薬数、症状、検査値が合わないときは時刻不明として扱う。[4]
++- **徐放製剤・胃排出遅延**：徐放製剤、抗コリン薬、オピオイド併用では吸収が遅れ、初回血中濃度が治療ライン未満でも再検が必要になることがある。[4]
++- **配合薬中毒**：総合感冒薬、鎮痛薬、睡眠薬、抗ヒスタミン薬、オピオイドなどの併用で、意識障害、けいれん、呼吸抑制、QT延長などが主病像になることがある。
++- **急性肝不全への進展**：嘔吐、右上腹部痛、黄疸、低血糖、乳酸上昇、INR延長、腎障害、意識障害は重症化として扱い、ICU・肝移植評価を含めて相談する。[4],[8]
++
++## 検査
++
++- **アセトアミノフェン血中濃度**：服用4時間以降に採血する。4時間以降から24時間までの急性単回摂取では、Rumack-Matthew nomogramの治療ラインでNAC適応を判断する。[4],[5]
++- **肝障害評価**：AST/ALT、ビリルビン、PT-INRを初回から確認する。NAC終了や継続判断でも、肝酵素と凝固能の改善が重要である。[7],[8]
++- **重症度評価**：Cr/BUN、血糖、血液ガス、乳酸、電解質、リン、意識状態を追う。酸血症、乳酸上昇、Cr上昇、INR延長は予後不良の手がかりになる。[8]
++- **併用中毒評価**：自傷企図や情報不確実例では、心電図、サリチル酸、エタノール、尿中薬物スクリーニングなどを病歴に応じて追加する。[4],[7]
++- **再検の考え方**：徐放製剤または抗コリン薬・オピオイド併用で、4-12時間の濃度が治療ライン未満でも10 μg/mLを超える場合、4-6時間後の再検が推奨される。[4]
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++## 治療・マネジメント
++
++- **NACの位置づけ**：NACはアセトアミノフェン中毒の解毒薬で、早期投与ほど肝障害予防効果が期待される。判断が遅れそうな場合は、血中濃度を待つより投与開始を相談する。[1],[4],[8]
++- **日本でのNAC**：アセチルシステイン内用液17.6%「あゆみ」の電子添文では、アセトアミノフェン過量摂取時の解毒に、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与とされる。経口困難時は胃管または十二指腸管で投与し、投与後1時間以内に嘔吐した場合は同量を再投与する記載がある。[1]
++- **海外との違い**：海外では静注NAC 21時間レジメンなどが広く使われる。ACMTは、21時間で機械的に終了せず、アセトアミノフェン濃度、AST/ALT、INR、Cr、乳酸、pHなどが改善しているかで延長を判断する立場を示している。[8]
++- **活性炭**：早期摂取で気道が守れるなら検討する。徐放製剤や吸収遅延が疑われるときは、4時間を超えても有用性を相談する余地がある。[4]
++- **専門相談**：大量摂取、血中濃度が高リスク、代謝性アシドーシス、乳酸上昇、INR延長、腎障害、意識障害、肝不全徴候では、救急・集中治療・肝臓専門医・中毒専門相談を同時に進める。[3],[4],[8]
++
++## 図解
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## 指導医に確認するポイント
++
++- 服用時刻は信頼できるか。時刻不明ルートで扱うべき情報の矛盾はないか。
++- 血中濃度の結果がいつ返るか。8時間を超えそうならNAC先行にするか。
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用として再検が必要か。
++- 国内採用薬として経口NACがすぐ使えるか。投与経路、希釈、嘔吐時対応、薬剤部連絡をどうするか。
++- 肝不全・ICU・肝移植評価の相談ラインをいつ起動するか。
++- 自傷企図、虐待、薬剤管理困難、退院安全性をどう評価するか。
++
++## 患者説明
++
++- 「この薬は通常量ではよく使われますが、多く飲むと時間がたってから肝臓に強い障害が出ることがあります。」
++- 「最初は症状が軽くても、血液検査で薬の濃度と肝臓の状態を確認する必要があります。」
++- 「解毒薬は早いほど効果が期待されます。飲んだ時刻、量、薬の箱やシート、他に飲んだ薬が分かると判断が速くなります。」
++- 「嘔吐、右上腹部痛、黄疸、強いだるさ、意識がぼんやりする症状があれば、自己判断で帰宅せず医療者に伝えてください。」
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## ピットフォール
++
++- 「4時間未満の血中濃度が低い」だけで安心する。ピーク前の可能性がある。[1],[5]
++- 服用時刻があいまいなのに、都合よく単回急性摂取としてノモグラムに当てはめる。[4]
++- 総合感冒薬・OTC薬・配合薬を数え忘れ、アセトアミノフェン総量を過小評価する。[2]
++- 血中濃度の結果待ちでNAC開始が8時間を超える。[1],[4]
++- 反復過量内服にノモグラムを使って除外する。[4],[7]
++- NACを規定時間で終了し、AST/ALT上昇、INR延長、Cr上昇、乳酸上昇、アセトアミノフェン残存を見落とす。[8]
++
++## 関連ノート
++
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[乳酸値が高い患者をどう解釈するか]]
++- 関連ノート候補：薬剤・処方領域に「総合感冒薬の重複内服をどう防ぐか」、救急領域に「中毒患者で活性炭をいつ使うか」を作ると相互参照しやすい。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に、外傷・熱傷・中毒の中毒項目として本記事を追加。
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md` に、アセトアミノフェン重複内服・解毒薬の関連として本記事を追加。
++
++## 参考文献
++
++[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
++
++[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
++
++[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
++
++[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
++
++[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
++
++[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
++
++[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
++
++[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。PMDA電子添文、日本中毒情報センター、US/Canada consensus、Rumack-Matthew、ACMT practice statementを確認し、図解3点を追加。
+
+web search: 
+web search: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
+web search: 
+web search: https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
+web search: 
+web search: '警告' in https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md'
+"'$text = Get-Content -Raw -LiteralPath $note
+'"'Garbled candidates:'
+foreach ("'$pat in @('"'繧','縺','譁','�','窶','莨','蝣','逕','驥')) { if ("'$text.Contains($pat)) { "FOUND $pat" } }
+'"'Citation refs used:'
+[regex]::Matches("'$text, '"'\\[(\\d+)\\]') | ForEach-Object { "'$_.Groups[1].Value } | Sort-Object {[int]$_} -Unique | ForEach-Object { "[$_]" }
+'"'Reference entries:'
+Select-String -LiteralPath "'$note -Pattern '"'"'^'"\\[(\\d+)\\]' | ForEach-Object { "'$_.Line }
+'"'Image target existence by literal project path:'
+1..3 | ForEach-Object { "'$p = "content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_{0:D2}.png" -f $_; "$p`t$((Test-Path -LiteralPath $p))" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 717ms:
+Garbled candidates:
+FOUND 繧
+FOUND 縺
+FOUND 譁
+FOUND 莨
+FOUND 蝣
+FOUND 逕
+FOUND 驥
+Citation refs used:
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+Reference entries:
+[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
+[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
+[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
+[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
+[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
+[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
+[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
+[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
+Image target existence by literal project path:
+content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png	True
+content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png	True
+content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png	True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ec3ebe0e9ceb8d9fc74d9b0a7f443bfbe2164f3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+@@ -0,0 +1,149 @@
++---
++title: "アセトアミノフェン中毒では何を急ぐべきか"
++description: "服用時刻、血中濃度、NAC適応、肝障害評価を急いで並行処理する。"
++aliases:
++  - "アセトアミノフェン中毒"
++  - "APAP中毒"
++  - "NAC適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アセトアミノフェン中毒では何を急ぐべきか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アセトアミノフェン中毒では何を急ぐべきか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。実際の中毒対応では、施設プロトコル、薬剤部、上級医、集中治療・肝臓専門医、日本中毒情報センターなどに早期相談してください。
++
++## クリニカルクエスチョン
++
++アセトアミノフェン中毒を疑ったとき、服用時刻、血中濃度、N-アセチルシステイン（NAC）適応、肝障害評価のうち何を急ぐべきか。
++
++## まず結論
++
++- 最初に急ぐのは「服用開始時刻」「服用量・製剤」「血中濃度を測る時刻」「NACを待たずに始める条件」の整理である。血中濃度だけを待つと、8時間を超える症例でNAC開始が遅れる。[1],[4]
++- 単回急性摂取で時刻が信頼できる場合は、服用4時間以降のアセトアミノフェン血中濃度をノモグラムで評価する。4時間未満の濃度はピーク前で、原則としてリスク判定に使いにくい。[1],[5]
++- 時刻不明、8時間超、血中濃度の迅速測定が難しい、または肝障害が疑われる場合は、採血と同時にNAC開始を上級医と相談する。日本の電子添文でも、摂取後8時間以内が望ましく、24時間以内なら効果が報告されている。[1],[4]
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用では、単純なノモグラムだけで終わらせない。血中濃度の再検、AST/ALT、PT-INR、Cr、乳酸、血糖、意識状態で評価する。[4],[7]
++- 日本での注意：国内で「アセトアミノフェン過量摂取時の解毒」として確認できる電子添文上のアセチルシステイン製剤は内用液で、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与する設計である。海外の標準的な静注NACレジメンとは運用が異なるため、施設採用薬と投与経路を早めに確認する。[1],[8]
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++## 判断の型
++
++1. **本当にアセトアミノフェンかを確認する。** 商品名だけでなく、総合感冒薬、鎮痛薬、配合錠、家族の薬、OTC薬を含めて「アセトアミノフェン総量」を数える。国内添付文書でも、他のアセトアミノフェン含有薬との併用は過量投与による重篤な肝障害につながるため避けるよう注意喚起されている。[2]
++2. **時刻を1点ではなく線で聞く。** 「飲み始め」「最後に飲んだ時刻」「何回に分けたか」「徐放・配合薬か」「嘔吐したか」を分ける。時刻があいまいなら、時刻不明ルートとして扱う。[4]
++3. **4時間以降の血中濃度を取りにいく。** 到着が4時間未満なら4時間時点で採血を予約し、4時間以降なら直ちに血中濃度を測る。ノモグラムは急性単回摂取の評価道具であり、反復過量内服には使わない。[4],[5]
++4. **8時間を越えそうならNACを待たせない。** 血中濃度の結果が8時間以降になる、服用量が大量、時刻不明、肝障害所見あり、という状況ではNAC先行を相談する。[1],[4]
++5. **肝障害と重症化を同時に評価する。** AST/ALTだけでなく、PT-INR、ビリルビン、Cr、血糖、血液ガス・乳酸、意識状態を確認し、急性肝不全の兆候を拾う。[4],[7]
++
++## 初期対応
++
++- ABCDE、バイタル、意識状態、嘔吐・誤嚥リスク、自傷企図の有無を同時に見る。自傷企図・悪意ある投与が疑われる場合は、摂取量にかかわらず救急評価と安全確保を優先する。[6]
++- 薬の箱、PTP、レシート、スマホ写真、同居者情報を集める。アセトアミノフェン含有の総合感冒薬や鎮痛薬は重複しやすい。[2]
++- 服用後早期で、気道防御が保て、禁忌がなければ活性炭を検討する。2023年のUS/Canada consensusでは、肝毒性量の急性摂取では単回活性炭を考慮し、成人50-100 g、小児25-50 gが示されている。[4]
++- 採血は「血中濃度を1本」ではなく、アセトアミノフェン濃度、AST/ALT、ALP、ビリルビン、PT-INR、Cr/BUN、電解質、血糖、血液ガス・乳酸、妊娠可能性がある場合の妊娠反応、併用薬に応じたサリチル酸・エタノールなどをまとめて考える。[4],[7]
++- 日本中毒情報センターは、医療機関専用電話を365日24時間で案内している。施設内で判断に迷う症例、時刻不明、大量摂取、反復内服、併用薬あり、肝障害ありでは早めに相談する。[3]
++
++## 鑑別・見逃し
++
++- **反復過量内服**：数日かけて多めに飲んだ例では、血中濃度が低くてもAST/ALT上昇や肝不全があり得る。ノモグラムだけで除外しない。[4],[7]
++- **時刻不明・証言不一致**：患者申告、家族情報、残薬数、症状、検査値が合わないときは時刻不明として扱う。[4]
++- **徐放製剤・胃排出遅延**：徐放製剤、抗コリン薬、オピオイド併用では吸収が遅れ、初回血中濃度が治療ライン未満でも再検が必要になることがある。[4]
++- **配合薬中毒**：総合感冒薬、鎮痛薬、睡眠薬、抗ヒスタミン薬、オピオイドなどの併用で、意識障害、けいれん、呼吸抑制、QT延長などが主病像になることがある。
++- **急性肝不全への進展**：嘔吐、右上腹部痛、黄疸、低血糖、乳酸上昇、INR延長、腎障害、意識障害は重症化として扱い、ICU・肝移植評価を含めて相談する。[4],[8]
++
++## 検査
++
++- **アセトアミノフェン血中濃度**：服用4時間以降に採血する。4時間以降から24時間までの急性単回摂取では、Rumack-Matthew nomogramの治療ラインでNAC適応を判断する。[4],[5]
++- **肝障害評価**：AST/ALT、ビリルビン、PT-INRを初回から確認する。NAC終了や継続判断でも、肝酵素と凝固能の改善が重要である。[7],[8]
++- **重症度評価**：Cr/BUN、血糖、血液ガス、乳酸、電解質、リン、意識状態を追う。酸血症、乳酸上昇、Cr上昇、INR延長は予後不良の手がかりになる。[8]
++- **併用中毒評価**：自傷企図や情報不確実例では、心電図、サリチル酸、エタノール、尿中薬物スクリーニングなどを病歴に応じて追加する。[4],[7]
++- **再検の考え方**：徐放製剤または抗コリン薬・オピオイド併用で、4-12時間の濃度が治療ライン未満でも10 μg/mLを超える場合、4-6時間後の再検が推奨される。[4]
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++## 治療・マネジメント
++
++- **NACの位置づけ**：NACはアセトアミノフェン中毒の解毒薬で、早期投与ほど肝障害予防効果が期待される。判断が遅れそうな場合は、血中濃度を待つより投与開始を相談する。[1],[4],[8]
++- **日本でのNAC**：アセチルシステイン内用液17.6%「あゆみ」の電子添文では、アセトアミノフェン過量摂取時の解毒に、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与とされる。経口困難時は胃管または十二指腸管で投与し、投与後1時間以内に嘔吐した場合は同量を再投与する記載がある。[1]
++- **海外との違い**：海外では静注NAC 21時間レジメンなどが広く使われる。ACMTは、21時間で機械的に終了せず、アセトアミノフェン濃度、AST/ALT、INR、Cr、乳酸、pHなどが改善しているかで延長を判断する立場を示している。[8]
++- **活性炭**：早期摂取で気道が守れるなら検討する。徐放製剤や吸収遅延が疑われるときは、4時間を超えても有用性を相談する余地がある。[4]
++- **専門相談**：大量摂取、血中濃度が高リスク、代謝性アシドーシス、乳酸上昇、INR延長、腎障害、意識障害、肝不全徴候では、救急・集中治療・肝臓専門医・中毒専門相談を同時に進める。[3],[4],[8]
++
++## 図解
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## 指導医に確認するポイント
++
++- 服用時刻は信頼できるか。時刻不明ルートで扱うべき情報の矛盾はないか。
++- 血中濃度の結果がいつ返るか。8時間を超えそうならNAC先行にするか。
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用として再検が必要か。
++- 国内採用薬として経口NACがすぐ使えるか。投与経路、希釈、嘔吐時対応、薬剤部連絡をどうするか。
++- 肝不全・ICU・肝移植評価の相談ラインをいつ起動するか。
++- 自傷企図、虐待、薬剤管理困難、退院安全性をどう評価するか。
++
++## 患者説明
++
++- 「この薬は通常量ではよく使われますが、多く飲むと時間がたってから肝臓に強い障害が出ることがあります。」
++- 「最初は症状が軽くても、血液検査で薬の濃度と肝臓の状態を確認する必要があります。」
++- 「解毒薬は早いほど効果が期待されます。飲んだ時刻、量、薬の箱やシート、他に飲んだ薬が分かると判断が速くなります。」
++- 「嘔吐、右上腹部痛、黄疸、強いだるさ、意識がぼんやりする症状があれば、自己判断で帰宅せず医療者に伝えてください。」
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## ピットフォール
++
++- 「4時間未満の血中濃度が低い」だけで安心する。ピーク前の可能性がある。[1],[5]
++- 服用時刻があいまいなのに、都合よく単回急性摂取としてノモグラムに当てはめる。[4]
++- 総合感冒薬・OTC薬・配合薬を数え忘れ、アセトアミノフェン総量を過小評価する。[2]
++- 血中濃度の結果待ちでNAC開始が8時間を超える。[1],[4]
++- 反復過量内服にノモグラムを使って除外する。[4],[7]
++- NACを規定時間で終了し、AST/ALT上昇、INR延長、Cr上昇、乳酸上昇、アセトアミノフェン残存を見落とす。[8]
++
++## 関連ノート
++
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[乳酸値が高い患者をどう解釈するか]]
++- 関連ノート候補：薬剤・処方領域に「総合感冒薬の重複内服をどう防ぐか」、救急領域に「中毒患者で活性炭をいつ使うか」を作ると相互参照しやすい。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に、外傷・熱傷・中毒の中毒項目として本記事を追加。
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md` に、アセトアミノフェン重複内服・解毒薬の関連として本記事を追加。
++
++## 参考文献
++
++[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
++
++[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
++
++[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
++
++[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
++
++[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
++
++[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
++
++[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
++
++[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。PMDA電子添文、日本中毒情報センター、US/Canada consensus、Rumack-Matthew、ACMT practice statementを確認し、図解3点を追加。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md'
+Select-String -LiteralPath "'$note -Pattern '"'繧|縺|譁|莨|蝣|逕|驥' -AllMatches | ForEach-Object { \"Line "'$($_.LineNumber): $($_.Line)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 757ms:
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ec3ebe0e9ceb8d9fc74d9b0a7f443bfbe2164f3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+@@ -0,0 +1,149 @@
++---
++title: "アセトアミノフェン中毒では何を急ぐべきか"
++description: "服用時刻、血中濃度、NAC適応、肝障害評価を急いで並行処理する。"
++aliases:
++  - "アセトアミノフェン中毒"
++  - "APAP中毒"
++  - "NAC適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アセトアミノフェン中毒では何を急ぐべきか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アセトアミノフェン中毒では何を急ぐべきか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。実際の中毒対応では、施設プロトコル、薬剤部、上級医、集中治療・肝臓専門医、日本中毒情報センターなどに早期相談してください。
++
++## クリニカルクエスチョン
++
++アセトアミノフェン中毒を疑ったとき、服用時刻、血中濃度、N-アセチルシステイン（NAC）適応、肝障害評価のうち何を急ぐべきか。
++
++## まず結論
++
++- 最初に急ぐのは「服用開始時刻」「服用量・製剤」「血中濃度を測る時刻」「NACを待たずに始める条件」の整理である。血中濃度だけを待つと、8時間を超える症例でNAC開始が遅れる。[1],[4]
++- 単回急性摂取で時刻が信頼できる場合は、服用4時間以降のアセトアミノフェン血中濃度をノモグラムで評価する。4時間未満の濃度はピーク前で、原則としてリスク判定に使いにくい。[1],[5]
++- 時刻不明、8時間超、血中濃度の迅速測定が難しい、または肝障害が疑われる場合は、採血と同時にNAC開始を上級医と相談する。日本の電子添文でも、摂取後8時間以内が望ましく、24時間以内なら効果が報告されている。[1],[4]
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用では、単純なノモグラムだけで終わらせない。血中濃度の再検、AST/ALT、PT-INR、Cr、乳酸、血糖、意識状態で評価する。[4],[7]
++- 日本での注意：国内で「アセトアミノフェン過量摂取時の解毒」として確認できる電子添文上のアセチルシステイン製剤は内用液で、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与する設計である。海外の標準的な静注NACレジメンとは運用が異なるため、施設採用薬と投与経路を早めに確認する。[1],[8]
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++## 判断の型
++
++1. **本当にアセトアミノフェンかを確認する。** 商品名だけでなく、総合感冒薬、鎮痛薬、配合錠、家族の薬、OTC薬を含めて「アセトアミノフェン総量」を数える。国内添付文書でも、他のアセトアミノフェン含有薬との併用は過量投与による重篤な肝障害につながるため避けるよう注意喚起されている。[2]
++2. **時刻を1点ではなく線で聞く。** 「飲み始め」「最後に飲んだ時刻」「何回に分けたか」「徐放・配合薬か」「嘔吐したか」を分ける。時刻があいまいなら、時刻不明ルートとして扱う。[4]
++3. **4時間以降の血中濃度を取りにいく。** 到着が4時間未満なら4時間時点で採血を予約し、4時間以降なら直ちに血中濃度を測る。ノモグラムは急性単回摂取の評価道具であり、反復過量内服には使わない。[4],[5]
++4. **8時間を越えそうならNACを待たせない。** 血中濃度の結果が8時間以降になる、服用量が大量、時刻不明、肝障害所見あり、という状況ではNAC先行を相談する。[1],[4]
++5. **肝障害と重症化を同時に評価する。** AST/ALTだけでなく、PT-INR、ビリルビン、Cr、血糖、血液ガス・乳酸、意識状態を確認し、急性肝不全の兆候を拾う。[4],[7]
++
++## 初期対応
++
++- ABCDE、バイタル、意識状態、嘔吐・誤嚥リスク、自傷企図の有無を同時に見る。自傷企図・悪意ある投与が疑われる場合は、摂取量にかかわらず救急評価と安全確保を優先する。[6]
++- 薬の箱、PTP、レシート、スマホ写真、同居者情報を集める。アセトアミノフェン含有の総合感冒薬や鎮痛薬は重複しやすい。[2]
++- 服用後早期で、気道防御が保て、禁忌がなければ活性炭を検討する。2023年のUS/Canada consensusでは、肝毒性量の急性摂取では単回活性炭を考慮し、成人50-100 g、小児25-50 gが示されている。[4]
++- 採血は「血中濃度を1本」ではなく、アセトアミノフェン濃度、AST/ALT、ALP、ビリルビン、PT-INR、Cr/BUN、電解質、血糖、血液ガス・乳酸、妊娠可能性がある場合の妊娠反応、併用薬に応じたサリチル酸・エタノールなどをまとめて考える。[4],[7]
++- 日本中毒情報センターは、医療機関専用電話を365日24時間で案内している。施設内で判断に迷う症例、時刻不明、大量摂取、反復内服、併用薬あり、肝障害ありでは早めに相談する。[3]
++
++## 鑑別・見逃し
++
++- **反復過量内服**：数日かけて多めに飲んだ例では、血中濃度が低くてもAST/ALT上昇や肝不全があり得る。ノモグラムだけで除外しない。[4],[7]
++- **時刻不明・証言不一致**：患者申告、家族情報、残薬数、症状、検査値が合わないときは時刻不明として扱う。[4]
++- **徐放製剤・胃排出遅延**：徐放製剤、抗コリン薬、オピオイド併用では吸収が遅れ、初回血中濃度が治療ライン未満でも再検が必要になることがある。[4]
++- **配合薬中毒**：総合感冒薬、鎮痛薬、睡眠薬、抗ヒスタミン薬、オピオイドなどの併用で、意識障害、けいれん、呼吸抑制、QT延長などが主病像になることがある。
++- **急性肝不全への進展**：嘔吐、右上腹部痛、黄疸、低血糖、乳酸上昇、INR延長、腎障害、意識障害は重症化として扱い、ICU・肝移植評価を含めて相談する。[4],[8]
++
++## 検査
++
++- **アセトアミノフェン血中濃度**：服用4時間以降に採血する。4時間以降から24時間までの急性単回摂取では、Rumack-Matthew nomogramの治療ラインでNAC適応を判断する。[4],[5]
++- **肝障害評価**：AST/ALT、ビリルビン、PT-INRを初回から確認する。NAC終了や継続判断でも、肝酵素と凝固能の改善が重要である。[7],[8]
++- **重症度評価**：Cr/BUN、血糖、血液ガス、乳酸、電解質、リン、意識状態を追う。酸血症、乳酸上昇、Cr上昇、INR延長は予後不良の手がかりになる。[8]
++- **併用中毒評価**：自傷企図や情報不確実例では、心電図、サリチル酸、エタノール、尿中薬物スクリーニングなどを病歴に応じて追加する。[4],[7]
++- **再検の考え方**：徐放製剤または抗コリン薬・オピオイド併用で、4-12時間の濃度が治療ライン未満でも10 μg/mLを超える場合、4-6時間後の再検が推奨される。[4]
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++## 治療・マネジメント
++
++- **NACの位置づけ**：NACはアセトアミノフェン中毒の解毒薬で、早期投与ほど肝障害予防効果が期待される。判断が遅れそうな場合は、血中濃度を待つより投与開始を相談する。[1],[4],[8]
++- **日本でのNAC**：アセチルシステイン内用液17.6%「あゆみ」の電子添文では、アセトアミノフェン過量摂取時の解毒に、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与とされる。経口困難時は胃管または十二指腸管で投与し、投与後1時間以内に嘔吐した場合は同量を再投与する記載がある。[1]
++- **海外との違い**：海外では静注NAC 21時間レジメンなどが広く使われる。ACMTは、21時間で機械的に終了せず、アセトアミノフェン濃度、AST/ALT、INR、Cr、乳酸、pHなどが改善しているかで延長を判断する立場を示している。[8]
++- **活性炭**：早期摂取で気道が守れるなら検討する。徐放製剤や吸収遅延が疑われるときは、4時間を超えても有用性を相談する余地がある。[4]
++- **専門相談**：大量摂取、血中濃度が高リスク、代謝性アシドーシス、乳酸上昇、INR延長、腎障害、意識障害、肝不全徴候では、救急・集中治療・肝臓専門医・中毒専門相談を同時に進める。[3],[4],[8]
++
++## 図解
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## 指導医に確認するポイント
++
++- 服用時刻は信頼できるか。時刻不明ルートで扱うべき情報の矛盾はないか。
++- 血中濃度の結果がいつ返るか。8時間を超えそうならNAC先行にするか。
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用として再検が必要か。
++- 国内採用薬として経口NACがすぐ使えるか。投与経路、希釈、嘔吐時対応、薬剤部連絡をどうするか。
++- 肝不全・ICU・肝移植評価の相談ラインをいつ起動するか。
++- 自傷企図、虐待、薬剤管理困難、退院安全性をどう評価するか。
++
++## 患者説明
++
++- 「この薬は通常量ではよく使われますが、多く飲むと時間がたってから肝臓に強い障害が出ることがあります。」
++- 「最初は症状が軽くても、血液検査で薬の濃度と肝臓の状態を確認する必要があります。」
++- 「解毒薬は早いほど効果が期待されます。飲んだ時刻、量、薬の箱やシート、他に飲んだ薬が分かると判断が速くなります。」
++- 「嘔吐、右上腹部痛、黄疸、強いだるさ、意識がぼんやりする症状があれば、自己判断で帰宅せず医療者に伝えてください。」
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## ピットフォール
++
++- 「4時間未満の血中濃度が低い」だけで安心する。ピーク前の可能性がある。[1],[5]
++- 服用時刻があいまいなのに、都合よく単回急性摂取としてノモグラムに当てはめる。[4]
++- 総合感冒薬・OTC薬・配合薬を数え忘れ、アセトアミノフェン総量を過小評価する。[2]
++- 血中濃度の結果待ちでNAC開始が8時間を超える。[1],[4]
++- 反復過量内服にノモグラムを使って除外する。[4],[7]
++- NACを規定時間で終了し、AST/ALT上昇、INR延長、Cr上昇、乳酸上昇、アセトアミノフェン残存を見落とす。[8]
++
++## 関連ノート
++
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[乳酸値が高い患者をどう解釈するか]]
++- 関連ノート候補：薬剤・処方領域に「総合感冒薬の重複内服をどう防ぐか」、救急領域に「中毒患者で活性炭をいつ使うか」を作ると相互参照しやすい。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に、外傷・熱傷・中毒の中毒項目として本記事を追加。
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md` に、アセトアミノフェン重複内服・解毒薬の関連として本記事を追加。
++
++## 参考文献
++
++[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
++
++[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
++
++[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
++
++[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
++
++[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
++
++[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
++
++[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
++
++[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。PMDA電子添文、日本中毒情報センター、US/Canada consensus、Rumack-Matthew、ACMT practice statementを確認し、図解3点を追加。
+
+web search: 
+web search: https://www.j-poison-ic.jp/110serviece/service-guide-medical/
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "git status --short -- 'content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md' 'content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T11:02:27.116721Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.7 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 660ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ec3ebe0e9ceb8d9fc74d9b0a7f443bfbe2164f3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+@@ -0,0 +1,149 @@
++---
++title: "アセトアミノフェン中毒では何を急ぐべきか"
++description: "服用時刻、血中濃度、NAC適応、肝障害評価を急いで並行処理する。"
++aliases:
++  - "アセトアミノフェン中毒"
++  - "APAP中毒"
++  - "NAC適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アセトアミノフェン中毒では何を急ぐべきか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アセトアミノフェン中毒では何を急ぐべきか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。実際の中毒対応では、施設プロトコル、薬剤部、上級医、集中治療・肝臓専門医、日本中毒情報センターなどに早期相談してください。
++
++## クリニカルクエスチョン
++
++アセトアミノフェン中毒を疑ったとき、服用時刻、血中濃度、N-アセチルシステイン（NAC）適応、肝障害評価のうち何を急ぐべきか。
++
++## まず結論
++
++- 最初に急ぐのは「服用開始時刻」「服用量・製剤」「血中濃度を測る時刻」「NACを待たずに始める条件」の整理である。血中濃度だけを待つと、8時間を超える症例でNAC開始が遅れる。[1],[4]
++- 単回急性摂取で時刻が信頼できる場合は、服用4時間以降のアセトアミノフェン血中濃度をノモグラムで評価する。4時間未満の濃度はピーク前で、原則としてリスク判定に使いにくい。[1],[5]
++- 時刻不明、8時間超、血中濃度の迅速測定が難しい、または肝障害が疑われる場合は、採血と同時にNAC開始を上級医と相談する。日本の電子添文でも、摂取後8時間以内が望ましく、24時間以内なら効果が報告されている。[1],[4]
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用では、単純なノモグラムだけで終わらせない。血中濃度の再検、AST/ALT、PT-INR、Cr、乳酸、血糖、意識状態で評価する。[4],[7]
++- 日本での注意：国内で「アセトアミノフェン過量摂取時の解毒」として確認できる電子添文上のアセチルシステイン製剤は内用液で、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与する設計である。海外の標準的な静注NACレジメンとは運用が異なるため、施設採用薬と投与経路を早めに確認する。[1],[8]
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++## 判断の型
++
++1. **本当にアセトアミノフェンかを確認する。** 商品名だけでなく、総合感冒薬、鎮痛薬、配合錠、家族の薬、OTC薬を含めて「アセトアミノフェン総量」を数える。国内添付文書でも、他のアセトアミノフェン含有薬との併用は過量投与による重篤な肝障害につながるため避けるよう注意喚起されている。[2]
++2. **時刻を1点ではなく線で聞く。** 「飲み始め」「最後に飲んだ時刻」「何回に分けたか」「徐放・配合薬か」「嘔吐したか」を分ける。時刻があいまいなら、時刻不明ルートとして扱う。[4]
++3. **4時間以降の血中濃度を取りにいく。** 到着が4時間未満なら4時間時点で採血を予約し、4時間以降なら直ちに血中濃度を測る。ノモグラムは急性単回摂取の評価道具であり、反復過量内服には使わない。[4],[5]
++4. **8時間を越えそうならNACを待たせない。** 血中濃度の結果が8時間以降になる、服用量が大量、時刻不明、肝障害所見あり、という状況ではNAC先行を相談する。[1],[4]
++5. **肝障害と重症化を同時に評価する。** AST/ALTだけでなく、PT-INR、ビリルビン、Cr、血糖、血液ガス・乳酸、意識状態を確認し、急性肝不全の兆候を拾う。[4],[7]
++
++## 初期対応
++
++- ABCDE、バイタル、意識状態、嘔吐・誤嚥リスク、自傷企図の有無を同時に見る。自傷企図・悪意ある投与が疑われる場合は、摂取量にかかわらず救急評価と安全確保を優先する。[6]
++- 薬の箱、PTP、レシート、スマホ写真、同居者情報を集める。アセトアミノフェン含有の総合感冒薬や鎮痛薬は重複しやすい。[2]
++- 服用後早期で、気道防御が保て、禁忌がなければ活性炭を検討する。2023年のUS/Canada consensusでは、肝毒性量の急性摂取では単回活性炭を考慮し、成人50-100 g、小児25-50 gが示されている。[4]
++- 採血は「血中濃度を1本」ではなく、アセトアミノフェン濃度、AST/ALT、ALP、ビリルビン、PT-INR、Cr/BUN、電解質、血糖、血液ガス・乳酸、妊娠可能性がある場合の妊娠反応、併用薬に応じたサリチル酸・エタノールなどをまとめて考える。[4],[7]
++- 日本中毒情報センターは、医療機関専用電話を365日24時間で案内している。施設内で判断に迷う症例、時刻不明、大量摂取、反復内服、併用薬あり、肝障害ありでは早めに相談する。[3]
++
++## 鑑別・見逃し
++
++- **反復過量内服**：数日かけて多めに飲んだ例では、血中濃度が低くてもAST/ALT上昇や肝不全があり得る。ノモグラムだけで除外しない。[4],[7]
++- **時刻不明・証言不一致**：患者申告、家族情報、残薬数、症状、検査値が合わないときは時刻不明として扱う。[4]
++- **徐放製剤・胃排出遅延**：徐放製剤、抗コリン薬、オピオイド併用では吸収が遅れ、初回血中濃度が治療ライン未満でも再検が必要になることがある。[4]
++- **配合薬中毒**：総合感冒薬、鎮痛薬、睡眠薬、抗ヒスタミン薬、オピオイドなどの併用で、意識障害、けいれん、呼吸抑制、QT延長などが主病像になることがある。
++- **急性肝不全への進展**：嘔吐、右上腹部痛、黄疸、低血糖、乳酸上昇、INR延長、腎障害、意識障害は重症化として扱い、ICU・肝移植評価を含めて相談する。[4],[8]
++
++## 検査
++
++- **アセトアミノフェン血中濃度**：服用4時間以降に採血する。4時間以降から24時間までの急性単回摂取では、Rumack-Matthew nomogramの治療ラインでNAC適応を判断する。[4],[5]
++- **肝障害評価**：AST/ALT、ビリルビン、PT-INRを初回から確認する。NAC終了や継続判断でも、肝酵素と凝固能の改善が重要である。[7],[8]
++- **重症度評価**：Cr/BUN、血糖、血液ガス、乳酸、電解質、リン、意識状態を追う。酸血症、乳酸上昇、Cr上昇、INR延長は予後不良の手がかりになる。[8]
++- **併用中毒評価**：自傷企図や情報不確実例では、心電図、サリチル酸、エタノール、尿中薬物スクリーニングなどを病歴に応じて追加する。[4],[7]
++- **再検の考え方**：徐放製剤または抗コリン薬・オピオイド併用で、4-12時間の濃度が治療ライン未満でも10 μg/mLを超える場合、4-6時間後の再検が推奨される。[4]
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++## 治療・マネジメント
++
++- **NACの位置づけ**：NACはアセトアミノフェン中毒の解毒薬で、早期投与ほど肝障害予防効果が期待される。判断が遅れそうな場合は、血中濃度を待つより投与開始を相談する。[1],[4],[8]
++- **日本でのNAC**：アセチルシステイン内用液17.6%「あゆみ」の電子添文では、アセトアミノフェン過量摂取時の解毒に、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与とされる。経口困難時は胃管または十二指腸管で投与し、投与後1時間以内に嘔吐した場合は同量を再投与する記載がある。[1]
++- **海外との違い**：海外では静注NAC 21時間レジメンなどが広く使われる。ACMTは、21時間で機械的に終了せず、アセトアミノフェン濃度、AST/ALT、INR、Cr、乳酸、pHなどが改善しているかで延長を判断する立場を示している。[8]
++- **活性炭**：早期摂取で気道が守れるなら検討する。徐放製剤や吸収遅延が疑われるときは、4時間を超えても有用性を相談する余地がある。[4]
++- **専門相談**：大量摂取、血中濃度が高リスク、代謝性アシドーシス、乳酸上昇、INR延長、腎障害、意識障害、肝不全徴候では、救急・集中治療・肝臓専門医・中毒専門相談を同時に進める。[3],[4],[8]
++
++## 図解
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## 指導医に確認するポイント
++
++- 服用時刻は信頼できるか。時刻不明ルートで扱うべき情報の矛盾はないか。
++- 血中濃度の結果がいつ返るか。8時間を超えそうならNAC先行にするか。
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用として再検が必要か。
++- 国内採用薬として経口NACがすぐ使えるか。投与経路、希釈、嘔吐時対応、薬剤部連絡をどうするか。
++- 肝不全・ICU・肝移植評価の相談ラインをいつ起動するか。
++- 自傷企図、虐待、薬剤管理困難、退院安全性をどう評価するか。
++
++## 患者説明
++
++- 「この薬は通常量ではよく使われますが、多く飲むと時間がたってから肝臓に強い障害が出ることがあります。」
++- 「最初は症状が軽くても、血液検査で薬の濃度と肝臓の状態を確認する必要があります。」
++- 「解毒薬は早いほど効果が期待されます。飲んだ時刻、量、薬の箱やシート、他に飲んだ薬が分かると判断が速くなります。」
++- 「嘔吐、右上腹部痛、黄疸、強いだるさ、意識がぼんやりする症状があれば、自己判断で帰宅せず医療者に伝えてください。」
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## ピットフォール
++
++- 「4時間未満の血中濃度が低い」だけで安心する。ピーク前の可能性がある。[1],[5]
++- 服用時刻があいまいなのに、都合よく単回急性摂取としてノモグラムに当てはめる。[4]
++- 総合感冒薬・OTC薬・配合薬を数え忘れ、アセトアミノフェン総量を過小評価する。[2]
++- 血中濃度の結果待ちでNAC開始が8時間を超える。[1],[4]
++- 反復過量内服にノモグラムを使って除外する。[4],[7]
++- NACを規定時間で終了し、AST/ALT上昇、INR延長、Cr上昇、乳酸上昇、アセトアミノフェン残存を見落とす。[8]
++
++## 関連ノート
++
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[乳酸値が高い患者をどう解釈するか]]
++- 関連ノート候補：薬剤・処方領域に「総合感冒薬の重複内服をどう防ぐか」、救急領域に「中毒患者で活性炭をいつ使うか」を作ると相互参照しやすい。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に、外傷・熱傷・中毒の中毒項目として本記事を追加。
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md` に、アセトアミノフェン重複内服・解毒薬の関連として本記事を追加。
++
++## 参考文献
++
++[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
++
++[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
++
++[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
++
++[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
++
++[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
++
++[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
++
++[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
++
++[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。PMDA電子添文、日本中毒情報センター、US/Canada consensus、Rumack-Matthew、ACMT practice statementを確認し、図解3点を追加。
+
+codex
+作成完了しました。
+
+作成・更新した記事ファイル:
+- [アセトアミノフェン中毒では何を急ぐべきか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md)
+
+作成した図解ファイル:
+- [アセトアミノフェン中毒では何を急ぐべきか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
+- [アセトアミノフェン中毒では何を急ぐべきか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
+- [アセトアミノフェン中毒では何を急ぐべきか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
+
+確認した日本の主要ソース:
+- PMDA アセチルシステイン内用液17.6%「あゆみ」電子添文
+- PMDA カロナール錠／アセトアミノフェン製剤電子添文
+- 日本中毒情報センター 医療機関専用電話サービス
+
+確認した海外・国際主要ソース:
+- JAMA Network Open 2023 US/Canada acetaminophen poisoning consensus statement
+- Rumack & Matthew nomogram 原著
+- AAPCC out-of-hospital consensus guideline
+- ACMT acetylcysteine duration practice statement
+
+確認済み:
+- 画像3点は `$imagegen` 由来PNGをプロジェクト内に保存済み
+- Markdown画像リンクを挿入済み
+- 文字化け候補と禁止図解形式の混入は検出なし
+- 引用番号 `[1]`〜`[8]` と参考文献の対応を確認済み
+- `git status` は、このディレクトリが git repository ではないため確認できませんでした。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ec3ebe0e9ceb8d9fc74d9b0a7f443bfbe2164f3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md
+@@ -0,0 +1,149 @@
++---
++title: "アセトアミノフェン中毒では何を急ぐべきか"
++description: "服用時刻、血中濃度、NAC適応、肝障害評価を急いで並行処理する。"
++aliases:
++  - "アセトアミノフェン中毒"
++  - "APAP中毒"
++  - "NAC適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アセトアミノフェン中毒では何を急ぐべきか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アセトアミノフェン中毒では何を急ぐべきか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。実際の中毒対応では、施設プロトコル、薬剤部、上級医、集中治療・肝臓専門医、日本中毒情報センターなどに早期相談してください。
++
++## クリニカルクエスチョン
++
++アセトアミノフェン中毒を疑ったとき、服用時刻、血中濃度、N-アセチルシステイン（NAC）適応、肝障害評価のうち何を急ぐべきか。
++
++## まず結論
++
++- 最初に急ぐのは「服用開始時刻」「服用量・製剤」「血中濃度を測る時刻」「NACを待たずに始める条件」の整理である。血中濃度だけを待つと、8時間を超える症例でNAC開始が遅れる。[1],[4]
++- 単回急性摂取で時刻が信頼できる場合は、服用4時間以降のアセトアミノフェン血中濃度をノモグラムで評価する。4時間未満の濃度はピーク前で、原則としてリスク判定に使いにくい。[1],[5]
++- 時刻不明、8時間超、血中濃度の迅速測定が難しい、または肝障害が疑われる場合は、採血と同時にNAC開始を上級医と相談する。日本の電子添文でも、摂取後8時間以内が望ましく、24時間以内なら効果が報告されている。[1],[4]
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用では、単純なノモグラムだけで終わらせない。血中濃度の再検、AST/ALT、PT-INR、Cr、乳酸、血糖、意識状態で評価する。[4],[7]
++- 日本での注意：国内で「アセトアミノフェン過量摂取時の解毒」として確認できる電子添文上のアセチルシステイン製剤は内用液で、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与する設計である。海外の標準的な静注NACレジメンとは運用が異なるため、施設採用薬と投与経路を早めに確認する。[1],[8]
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++## 判断の型
++
++1. **本当にアセトアミノフェンかを確認する。** 商品名だけでなく、総合感冒薬、鎮痛薬、配合錠、家族の薬、OTC薬を含めて「アセトアミノフェン総量」を数える。国内添付文書でも、他のアセトアミノフェン含有薬との併用は過量投与による重篤な肝障害につながるため避けるよう注意喚起されている。[2]
++2. **時刻を1点ではなく線で聞く。** 「飲み始め」「最後に飲んだ時刻」「何回に分けたか」「徐放・配合薬か」「嘔吐したか」を分ける。時刻があいまいなら、時刻不明ルートとして扱う。[4]
++3. **4時間以降の血中濃度を取りにいく。** 到着が4時間未満なら4時間時点で採血を予約し、4時間以降なら直ちに血中濃度を測る。ノモグラムは急性単回摂取の評価道具であり、反復過量内服には使わない。[4],[5]
++4. **8時間を越えそうならNACを待たせない。** 血中濃度の結果が8時間以降になる、服用量が大量、時刻不明、肝障害所見あり、という状況ではNAC先行を相談する。[1],[4]
++5. **肝障害と重症化を同時に評価する。** AST/ALTだけでなく、PT-INR、ビリルビン、Cr、血糖、血液ガス・乳酸、意識状態を確認し、急性肝不全の兆候を拾う。[4],[7]
++
++## 初期対応
++
++- ABCDE、バイタル、意識状態、嘔吐・誤嚥リスク、自傷企図の有無を同時に見る。自傷企図・悪意ある投与が疑われる場合は、摂取量にかかわらず救急評価と安全確保を優先する。[6]
++- 薬の箱、PTP、レシート、スマホ写真、同居者情報を集める。アセトアミノフェン含有の総合感冒薬や鎮痛薬は重複しやすい。[2]
++- 服用後早期で、気道防御が保て、禁忌がなければ活性炭を検討する。2023年のUS/Canada consensusでは、肝毒性量の急性摂取では単回活性炭を考慮し、成人50-100 g、小児25-50 gが示されている。[4]
++- 採血は「血中濃度を1本」ではなく、アセトアミノフェン濃度、AST/ALT、ALP、ビリルビン、PT-INR、Cr/BUN、電解質、血糖、血液ガス・乳酸、妊娠可能性がある場合の妊娠反応、併用薬に応じたサリチル酸・エタノールなどをまとめて考える。[4],[7]
++- 日本中毒情報センターは、医療機関専用電話を365日24時間で案内している。施設内で判断に迷う症例、時刻不明、大量摂取、反復内服、併用薬あり、肝障害ありでは早めに相談する。[3]
++
++## 鑑別・見逃し
++
++- **反復過量内服**：数日かけて多めに飲んだ例では、血中濃度が低くてもAST/ALT上昇や肝不全があり得る。ノモグラムだけで除外しない。[4],[7]
++- **時刻不明・証言不一致**：患者申告、家族情報、残薬数、症状、検査値が合わないときは時刻不明として扱う。[4]
++- **徐放製剤・胃排出遅延**：徐放製剤、抗コリン薬、オピオイド併用では吸収が遅れ、初回血中濃度が治療ライン未満でも再検が必要になることがある。[4]
++- **配合薬中毒**：総合感冒薬、鎮痛薬、睡眠薬、抗ヒスタミン薬、オピオイドなどの併用で、意識障害、けいれん、呼吸抑制、QT延長などが主病像になることがある。
++- **急性肝不全への進展**：嘔吐、右上腹部痛、黄疸、低血糖、乳酸上昇、INR延長、腎障害、意識障害は重症化として扱い、ICU・肝移植評価を含めて相談する。[4],[8]
++
++## 検査
++
++- **アセトアミノフェン血中濃度**：服用4時間以降に採血する。4時間以降から24時間までの急性単回摂取では、Rumack-Matthew nomogramの治療ラインでNAC適応を判断する。[4],[5]
++- **肝障害評価**：AST/ALT、ビリルビン、PT-INRを初回から確認する。NAC終了や継続判断でも、肝酵素と凝固能の改善が重要である。[7],[8]
++- **重症度評価**：Cr/BUN、血糖、血液ガス、乳酸、電解質、リン、意識状態を追う。酸血症、乳酸上昇、Cr上昇、INR延長は予後不良の手がかりになる。[8]
++- **併用中毒評価**：自傷企図や情報不確実例では、心電図、サリチル酸、エタノール、尿中薬物スクリーニングなどを病歴に応じて追加する。[4],[7]
++- **再検の考え方**：徐放製剤または抗コリン薬・オピオイド併用で、4-12時間の濃度が治療ライン未満でも10 μg/mLを超える場合、4-6時間後の再検が推奨される。[4]
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++## 治療・マネジメント
++
++- **NACの位置づけ**：NACはアセトアミノフェン中毒の解毒薬で、早期投与ほど肝障害予防効果が期待される。判断が遅れそうな場合は、血中濃度を待つより投与開始を相談する。[1],[4],[8]
++- **日本でのNAC**：アセチルシステイン内用液17.6%「あゆみ」の電子添文では、アセトアミノフェン過量摂取時の解毒に、初回140 mg/kg、その4時間後から70 mg/kgを4時間毎に17回、計18回経口投与とされる。経口困難時は胃管または十二指腸管で投与し、投与後1時間以内に嘔吐した場合は同量を再投与する記載がある。[1]
++- **海外との違い**：海外では静注NAC 21時間レジメンなどが広く使われる。ACMTは、21時間で機械的に終了せず、アセトアミノフェン濃度、AST/ALT、INR、Cr、乳酸、pHなどが改善しているかで延長を判断する立場を示している。[8]
++- **活性炭**：早期摂取で気道が守れるなら検討する。徐放製剤や吸収遅延が疑われるときは、4時間を超えても有用性を相談する余地がある。[4]
++- **専門相談**：大量摂取、血中濃度が高リスク、代謝性アシドーシス、乳酸上昇、INR延長、腎障害、意識障害、肝不全徴候では、救急・集中治療・肝臓専門医・中毒専門相談を同時に進める。[3],[4],[8]
++
++## 図解
++
++![アセトアミノフェン中毒でまず急ぐ4項目](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_01.png)
++
++![アセトアミノフェン中毒を疑った場合の救急アルゴリズム](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_02.png)
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## 指導医に確認するポイント
++
++- 服用時刻は信頼できるか。時刻不明ルートで扱うべき情報の矛盾はないか。
++- 血中濃度の結果がいつ返るか。8時間を超えそうならNAC先行にするか。
++- 反復過量内服、徐放製剤、抗コリン薬・オピオイド併用として再検が必要か。
++- 国内採用薬として経口NACがすぐ使えるか。投与経路、希釈、嘔吐時対応、薬剤部連絡をどうするか。
++- 肝不全・ICU・肝移植評価の相談ラインをいつ起動するか。
++- 自傷企図、虐待、薬剤管理困難、退院安全性をどう評価するか。
++
++## 患者説明
++
++- 「この薬は通常量ではよく使われますが、多く飲むと時間がたってから肝臓に強い障害が出ることがあります。」
++- 「最初は症状が軽くても、血液検査で薬の濃度と肝臓の状態を確認する必要があります。」
++- 「解毒薬は早いほど効果が期待されます。飲んだ時刻、量、薬の箱やシート、他に飲んだ薬が分かると判断が速くなります。」
++- 「嘔吐、右上腹部痛、黄疸、強いだるさ、意識がぼんやりする症状があれば、自己判断で帰宅せず医療者に伝えてください。」
++
++![アセトアミノフェン中毒の患者説明と重症化サイン](../../assets/diagrams/アセトアミノフェン中毒では何を急ぐべきか/アセトアミノフェン中毒では何を急ぐべきか_03.png)
++
++## ピットフォール
++
++- 「4時間未満の血中濃度が低い」だけで安心する。ピーク前の可能性がある。[1],[5]
++- 服用時刻があいまいなのに、都合よく単回急性摂取としてノモグラムに当てはめる。[4]
++- 総合感冒薬・OTC薬・配合薬を数え忘れ、アセトアミノフェン総量を過小評価する。[2]
++- 血中濃度の結果待ちでNAC開始が8時間を超える。[1],[4]
++- 反復過量内服にノモグラムを使って除外する。[4],[7]
++- NACを規定時間で終了し、AST/ALT上昇、INR延長、Cr上昇、乳酸上昇、アセトアミノフェン残存を見落とす。[8]
++
++## 関連ノート
++
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[乳酸値が高い患者をどう解釈するか]]
++- 関連ノート候補：薬剤・処方領域に「総合感冒薬の重複内服をどう防ぐか」、救急領域に「中毒患者で活性炭をいつ使うか」を作ると相互参照しやすい。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に、外傷・熱傷・中毒の中毒項目として本記事を追加。
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md` に、アセトアミノフェン重複内服・解毒薬の関連として本記事を追加。
++
++## 参考文献
++
++[1] PMDA. アセチルシステイン内用液17.6%「あゆみ」電子添文（2024年3月改訂）. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_3929006S1049_4_02
++
++[2] PMDA. カロナール錠／アセトアミノフェン製剤 電子添文：警告、用法・用量、併用注意. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/172190_1141007C1075_5_05
++
++[3] 公益財団法人 日本中毒情報センター. 中毒110番・電話サービス（医療機関専用）. https://www.j-poison-ic.jp/110serviece/service-guide-medical/
++
++[4] Dart RC, Mullins ME, Matoushek T, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Network Open. 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062
++
++[5] Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975;55(6):871-876. doi:10.1542/peds.55.6.871. https://publications.aap.org/pediatrics/article/55/6/871/51263/Acetaminophen-Poisoning-and-Toxicity
++
++[6] Dart RC, Erdman AR, Olson KR, et al; American Association of Poison Control Centers. Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management. Clin Toxicol (Phila). 2006;44(1):1-18. doi:10.1080/15563650500394571. https://www.tandfonline.com/doi/full/10.1080/15563650500394571
++
++[7] Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012;28(4):499-516. doi:10.1016/j.ccc.2012.07.006. https://pubmed.ncbi.nlm.nih.gov/22998987/
++
++[8] American College of Medical Toxicology. ACMT Practice Statement: Duration of Intravenous Acetylcysteine Therapy following Acetaminophen Overdose (2026 update). https://www.acmt.net/news/acmt-practice-statement-duration-of-intravenous-acetylcysteine-therapy-following-acetaminophen-overdose-2026-update/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。PMDA電子添文、日本中毒情報センター、US/Canada consensus、Rumack-Matthew、ACMT practice statementを確認し、図解3点を追加。
+
+2026-04-27T11:03:02.417508Z ERROR codex_core::session: failed to record rollout items: thread 019dce86-3702-76b0-aa33-b3d67c697dc2 not found
+tokens used
+278,520
+

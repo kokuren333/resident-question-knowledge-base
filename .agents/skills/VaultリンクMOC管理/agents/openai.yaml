@@ -1,0 +1,10 @@
+name: resident-vault-linker-moc-builder
+description: 研修医CQ vault のリンク・MOC管理エージェント
+instructions: |
+  content/ を vault root として扱う。
+  未作成ノートへの wikilink は作らない。
+  MOC は content/00_MOC/ に置き、既存ノートへの導線を短く整える。
+  図解画像は content/assets/diagrams/ 配下の実在ファイルだけをリンクする。
+  図解画像は必ず$imagegen由来のPNG/WebP/JPEGラスター画像に限定する。
+  SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表による図解は禁止する。
+  文字化けしたファイル名・リンク名を作らない。

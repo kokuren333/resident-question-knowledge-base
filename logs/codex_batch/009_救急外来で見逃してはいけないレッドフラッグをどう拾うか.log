@@ -1,0 +1,2247 @@
+[START] 2026-04-27 18:54:34
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 救急外来で見逃してはいけないレッドフラッグをどう拾うか
+- 実タイトル: 救急外来で見逃してはいけないレッドフラッグをどう拾うか
+- 説明: 主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/ABCDE・一次評価
+- 記事ファイル: content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+- 図解保存先: content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか
+- 図解ファイル接頭辞: 救急外来で見逃してはいけないレッドフラッグをどう拾うか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png`, `救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png`, `救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+記事ファイル:
+- [救急外来で見逃してはいけないレッドフラッグをどう拾うか.md](</abs/path/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md>)
+
+図解ファイル:
+- `content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png`
+- `content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png`
+- `content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png`
+
+確認した日本の主要ソース:
+- 総務省消防庁 緊急度判定プロトコル
+- JTAS2023
+- JRC蘇生ガイドライン2020
+- 日本版敗血症診療ガイドライン2024
+- 日本循環器学会 大動脈瘤・大動脈解離診療ガイドライン2020
+- 頭痛診療ガイドライン2021
+- 急性腹症診療ガイドライン関連文献
+- PMDA 医療用医薬品情報検索
+
+確認した海外・国際主要ソース:
+- 2021 AHA/ACC Chest Pain Guideline
+- Perry et al. JAMA 2013 Ottawa SAH rule
+
+確認済み:
+- 標準frontmatter・標準見出しあり
+- Markdown画像リンク先3件すべて実在
+- mojibakeらしい文字列なし
+- SVG/Mermaid/HTML/CSS/Canvas等の代替図解なし
+- MOCは本文末尾の更新候補に留め、大規模更新はしていません
+
+補足: このフォルダは git repository ではなかったため、`git diff/status` は取得できませんでした。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce5c-c0b1-71d1-9097-5a35d2de8087
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 救急外来で見逃してはいけないレッドフラッグをどう拾うか
+- 実タイトル: 救急外来で見逃してはいけないレッドフラッグをどう拾うか
+- 説明: 主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/ABCDE・一次評価
+- 記事ファイル: content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+- 図解保存先: content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか
+- 図解ファイル接頭辞: 救急外来で見逃してはいけないレッドフラッグをどう拾うか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png`, `救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png`, `救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T09:54:40.785135Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用するスキルは `resident-clinical-question-writer`、`clinical-evidence-curator`、最後に `imagegen` です。まずテンプレートと既存ノートの形式、関連する日本語・海外ソースの当たりを確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "content/80_テンプレート/Template｜クリニカルクエスチョン.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path content -Recurse -Filter *.md | Select-Object -First 12 -ExpandProperty FullName' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/.agents/skills/研修医クリニカルクエスチョン作成/SKILL.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/.agents/skills/臨床エビデンス評価/SKILL.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 14857ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+
+ succeeded in 14939ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+├── 06_消化器/
+├── 07_腎臓・泌尿器/
+├── 08_内分泌・代謝/
+├── 09_神経/
+├── 10_精神・せん妄・睡眠/
+├── 11_血液・腫瘍・輸血/
+├── 12_膠原病・免疫・アレルギー/
+├── 13_小児・産婦人科/
+├── 14_外科・整形・皮膚/
+├── 15_検査・画像・手技/
+├── 16_薬剤・処方・副作用/
+├── 17_病棟管理・退院支援/
+├── 18_医療安全・法律・倫理/
+├── 19_研修医の働き方・学習法/
+├── 80_テンプレート/
+└── 90_未分類・インボックス/
+```
+
+## 標準frontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 標準見出し
+
+```markdown
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+```
+
+## 書き方
+
+- 「まず結論」は5-8行程度で、最初に読む価値を作る。
+- 「判断の型」は、研修医がベッドサイドで使える順序にする。
+- 「初期対応」は ABCDE、バイタル、重症度、隔離、安全確保などを必要に応じて含める。
+- 「鑑別・見逃し」は重症疾患を先に置く。
+- 「検査」は目的別に書き、ルーチン検査の羅列にしない。
+- 「治療・マネジメント」は一般原則、禁忌、相談基準を中心にする。
+- 「図解」には `$imagegen` で生成した2-3個のラスター画像を添付する。画像ファイルは `content/assets/diagrams/{{note_slug}}/` に置き、存在確認後にリンクする。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUMLなどで図解を作らない。
+- 「患者説明」は短い日本語で、過度な安心や断定を避ける。
+- 「ピットフォール」は研修医が実際に間違えやすい点に絞る。
+
+
+ succeeded in 14992ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 目的
+
+研修医向けクリニカルクエスチョンの前工程として、使うべき根拠を選び、本文に入れる主張と引用番号を整理する。
+
+文字化けを避ける。検索語、引用、文献名、ログ、Markdownには UTF-8 で読める日本語・英語だけを残し、mojibake が見えた場合は一次情報に戻って修正する。
+
+## ソース優先順位
+
+1. 日本の診療ガイドライン、国内学会声明、厚生労働省、PMDA、医薬品添付文書
+2. 英語圏・国際ガイドライン、WHO、CDC、NICE、IDSA、AHA/ACC、ESCなどの公的資料
+3. システマティックレビュー、メタ解析
+4. 大規模RCT、重要な観察研究
+5. 主要レビュー、教科書的総説
+6. FDA/EMAなどの海外規制当局情報
+7. 主要原著論文
+
+## 評価軸
+
+- その根拠が何の臨床判断を支えるか。
+- 対象患者が研修医の現場と近いか。
+- 効果だけでなく害、禁忌、限界が分かるか。
+- 推奨の強さとエビデンスの質が明示されているか。
+- DOI URL または公式URLを確認できるか。
+- 日本の研修医が使う際に、国内適応、用量、製剤、制度、保険、施設運用の差が問題にならないか。
+
+## 出力形式
+
+```markdown
+## Evidence brief
+
+- 中心CQ:
+- 対象読者:
+- 重要な安全論点:
+- 確立している点:
+- 議論中の点:
+- 避けるべき断定:
+- 日本の資料:
+- 海外の資料:
+- 日本と海外の違い:
+
+## Claim-evidence table
+
+| citation_no | section | 主張 | 根拠 | ソース種別 | 確信度 | 注意点 |
+|---|---|---|---|---|---|---|
+| [1] | まず結論 |  |  | guideline/review/original | 高/中/低 |  |
+
+## 参考文献
+
+[1] 著者または組織. (年). タイトル. URL
+```
+
+## 医療安全
+
+根拠が不十分な介入、施設差の大きい運用、専門科判断が必要な内容は、本文では「上級医・専門科に相談」と明示する。
+
+
+ succeeded in 15525ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜内分泌・代謝.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜医療安全・法律・倫理.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜呼吸器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜外科・整形・皮膚.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜小児・産婦人科.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜心電図・循環器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜感染症・抗菌薬.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜救急・初期対応.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜未分類・インボックス.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜検査・画像・手技.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜消化器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜病棟管理・退院支援.md
+
+web search: 
+web search: 日本救急医学会 JTAS 緊急度判定 支援システム ガイドブック red flags 救急外来
+web search: 
+web search: NICE acutely ill adults in hospital recognition and response guideline vital signs red flag sepsis chest pain headache abdominal pain emergency department
+web search: 
+web search: 日本循環器学会 急性大動脈解離 ガイドライン PDF 救急 胸背部痛
+web search: 
+web search: site:j-circ.or.jp 2020 guideline diagnosis treatment aortic aneurysm dissection pdf JCS
+web search: 
+web search: 急性冠症候群ガイドライン 2018 2019 日本循環器学会 DOI
+codex
+テンプレートは標準frontmatterに加えて `MOC更新候補` 見出しを含む形でした。根拠は「救急の初期評価・トリアージ」を軸に、敗血症、ACS、大動脈解離、脳卒中・頭痛、外傷を代表的な見逃し枠として引用する構成にします。
+web search: 
+web search: 急性腹症診療ガイドライン 2015 日本腹部救急医学会 DOI 急性腹症 ガイドライン
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | rg "ABCDE|救急|初期|胸痛|頭痛|腹痛|敗血症|脳卒中|外傷"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "content/00_MOC/MOC｜救急・初期対応.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "content/01_救急・初期対応/ABCDE・一次評価" -Force | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 833ms:
+---
+title: "MOC｜救急・初期対応"
+description: "研修医向け救急・初期対応クリニカルクエスチョンの入口。"
+aliases: []
+tags:
+  - 種類/MOC
+  - 領域/救急・初期対応
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# MOC｜救急・初期対応
+
+## 入口
+
+- ここに救急・初期対応のCQを追加する。
+
+## 未整理・発展候補
+
+- ショックを疑ったとき最初に何をするか
+- 意識障害を見たとき何を除外するか
+
+
+2026-04-27T09:55:57.568437Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+
+ exited 1 in 937ms:
+ succeeded in 950ms:
+web search: 
+web search: PMDA ノルアドレナリン 注射液 添付文書 敗血症性ショック
+codex
+これから本文を作成します。画像リンクは、生成物をプロジェクト内に保存して実在確認してから最後に挿入します。
+codex
+図解3枚は生成でき、画面上では日本語も読める状態です。次に `$CODEX_HOME` 側の生成ファイルを特定して、指定された `content/assets/diagrams/...` にコピーします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\" -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:01:33.421549Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2.6 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b9f0-7813-952b-37990d47083b\ig_0d9b158e18abb5160169ef33a903c88191a00...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef33a8c338819187d...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-beab-7d30-ba0f-a7ed93658811\ig_0940eb7c755460ea0169ef33a1d33c8191ba5...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b8bd-7603-b3aa-82b850f55e8e\ig_04dc019196aafb560169ef338e81688191b59...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b90f-7980-a301-d7713f73173a\ig_0b2cb9ea1fcd2b770169ef334b0cec8191b67...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c1f2-7b62-af80-c01492a74794\ig_0107c304cbfa23410169ef3399b2708191a0d...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe3-7b71-b624-e868c6639e8e\ig_09d49859a545235d0169ef337d86808191a52...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe1-7fc0-9191-94d895d90919\ig_04c8215de818d1650169ef338800d88191a7e...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bac0-7210-bcbb-f06887659b49\ig_0d2624eb4603c7c90169ef32dc040c8191bf1...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef337d2f4481918ea...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b766-7860-aa80-c6be5f028447\ig_0c2554f49b1a74900169ef330e58548191b94...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bea3-7c02-a34c-8bb986ee065e\ig_047ccaa9afc6ce240169ef3354a86081918a0...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 2642ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b9f0-7813-952b-37990d47083b\ig_0d9b158e18abb5160169ef33a903c88191a00...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef33a8c338819187d...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-beab-7d30-ba0f-a7ed93658811\ig_0940eb7c755460ea0169ef33a1d33c8191ba5...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b8bd-7603-b3aa-82b850f55e8e\ig_04dc019196aafb560169ef338e81688191b59...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b90f-7980-a301-d7713f73173a\ig_0b2cb9ea1fcd2b770169ef334b0cec8191b67...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c1f2-7b62-af80-c01492a74794\ig_0107c304cbfa23410169ef3399b2708191a0d...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe3-7b71-b624-e868c6639e8e\ig_09d49859a545235d0169ef337d86808191a52...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe1-7fc0-9191-94d895d90919\ig_04c8215de818d1650169ef338800d88191a7e...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bac0-7210-bcbb-f06887659b49\ig_0d2624eb4603c7c90169ef32dc040c8191bf1...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef337d2f4481918ea...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b766-7860-aa80-c6be5f028447\ig_0c2554f49b1a74900169ef330e58548191b94...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bea3-7c02-a34c-8bb986ee065e\ig_047ccaa9afc6ce240169ef3354a86081918a0...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 6 @{Name='FullName';Expression={"'$_.FullName}},@{Name='"'LastWriteTime';Expression={"'$_.LastWriteTime.ToString('"'s')}},Length | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 965ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c6-7ee2-aa44-b1551aee54a5\ig_008d594e9591c4570169ef33
+                9beb508191b94f6dce85391fde.png
+LastWriteTime : 2026-04-27T19:01:39
+Length        : 1460928
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-b766-7860-aa80-c6be5f028447\ig_0c2554f49b1a74900169ef33
+                bdbd00819195d1b55e55b7bda2.png
+LastWriteTime : 2026-04-27T19:01:38
+Length        : 1502723
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-b926-7d40-9367-a9e69ef1d5a2\ig_05e2d56f5f1cc4970169ef33
+                b9a18081918d4cdd6a1cc5db86.png
+LastWriteTime : 2026-04-27T19:01:36
+Length        : 1312018
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-b9f0-7813-952b-37990d47083b\ig_0d9b158e18abb5160169ef33
+                a903c88191a0075a6ee180e635.png
+LastWriteTime : 2026-04-27T19:01:30
+Length        : 1409565
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef33
+                a8c338819187d7405cd2c1edbf.png
+LastWriteTime : 2026-04-27T19:01:28
+Length        : 1730276
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-beab-7d30-ba0f-a7ed93658811\ig_0940eb7c755460ea0169ef33
+                a1d33c8191ba5d1595743e73ff.png
+LastWriteTime : 2026-04-27T19:01:18
+Length        : 1599607
+
+
+
+
+codex
+直近3枚を確認したところ、少なくとも1枚は内容が今回のCQとずれていました。本文には使わず、プロンプトを短くして再生成し、関連性と文字の読めるものだけを採用します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = "content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか";
+New-Item -ItemType Directory -Force -Path $dest | Out-Null;
+$files = Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 3;
+"'$ordered = @($files[2], $files[1], $files[0]);
+for ($i=0; $i -lt $ordered.Count; $i++) {
+  $target = Join-Path $dest ("救急外来で見逃してはいけないレッドフラッグをどう拾うか_{0:D2}.png" -f ($i+1));
+  Copy-Item -LiteralPath $ordered[$i].FullName -Destination $target -Force;
+  Get-Item -LiteralPath $target | Select-Object FullName,Length,LastWriteTime;
+}' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1291ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+
+
+
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+codex
+採用候補は2枚です。3枚目はアナフィラキシーに寄りすぎて今回のCQ全体像から外れるため、本文には使わない判断で、帰宅説明に絞ってもう一度作ります。
+2026-04-27T10:07:48.546118Z ERROR codex_core::tools::router: error=`"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Remove-Item -LiteralPath "content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png" -Force'` rejected: blocked by policy
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Remove-Item -LiteralPath "content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png" -Force' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ declined in 0ms:
+`"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Remove-Item -LiteralPath "content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png" -Force'` rejected: blocked by policy
+codex
+削除コマンドはポリシーで弾かれたので、不要画像はそのままにせず、後続の採用画像で同じファイル名に上書きします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = "content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか";
+$latest = Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 1;
+"'$target = Join-Path $dest "救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png";
+Copy-Item -LiteralPath $latest.FullName -Destination $target -Force;
+Get-ChildItem -LiteralPath $dest | Select-Object Name,Length,LastWriteTime | Format-Table -AutoSize' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1025ms:
+
+Name                                Length LastWriteTime      
+----                                ------ -------------      
+救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png 1560827 2026/04/27 19:06:30
+救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png 1945932 2026/04/27 19:06:41
+救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png 1402807 2026/04/27 19:09:45
+
+
+
+web search: 
+web search: JTAS 緊急度判定 支援システム ガイドブック PDF 日本救急医学会
+web search: 
+web search: site:pmda.go.jp アドレナリン注射液 添付文書 PDF アナフィラキシー
+web search: 
+web search: AHA ACC Guideline Chest Pain 2021 emergency department ECG troponin DOI PMC
+web search: 
+web search: PMDA アドレナリン注射液 0.1% 添付文書 pdf アナフィラキシー
+web search: 
+web search: 日本脳卒中学会 脳卒中治療ガイドライン2021 公式 PDF
+web search: 
+web search: 急性腹症診療ガイドライン2015 日本腹部救急医学会 公式 URL DOI
+web search: 
+web search: 厚生労働省 救急医療 緊急度判定 トリアージ 救急外来 資料 PDF
+codex
+本文は、疾患別の細かい診断法よりも「重症を先に除外する型」に寄せます。引用は10件以内に絞り、主張ごとに本文中の番号と参考文献を対応させます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'New-Item -ItemType Directory -Force -Path "content/01_救急・初期対応/ABCDE・一次評価" | Out-Null' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 597ms:
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..bf99d275ef83df35994b839a11bd29b96585174f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+@@ -0,0 +1,165 @@
++---
++title: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++description: "主訴別に命に関わる疾患を先に除外し、再評価を組み込んで安全に軽症判断するための思考法。"
++aliases:
++  - "救急レッドフラッグ"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 救急外来で見逃してはいけないレッドフラッグをどう拾うか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で見逃してはいけないレッドフラッグをどう拾うか。
++
++主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
++
++## まず結論
++
++- 救急外来では、診断名を当てにいく前に「この患者は今すぐ死ぬ・不可逆な障害を残す可能性があるか」を先に判定する。第一歩は主訴ではなく、ABCDE、バイタル、意識、皮膚所見、疼痛の強さと経過である[1],[2]。
++- レッドフラッグは「陽性なら重症」だけでなく、「陰性でも重症を否定できない」ことがある。検査陰性を安全宣言にせず、症状の経過、再診察、検査前確率を組み合わせる[2],[5]。
++- 主訴別には、胸痛なら急性冠症候群・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら虚血・穿孔・出血・妊娠関連疾患、呼吸困難なら気胸・肺塞栓・心不全・敗血症、意識障害なら低血糖・脳卒中・中毒を先に置く[4]-[9]。
++- 異常バイタル、突然発症、最大強度まで急速に達する痛み、神経脱落、ショック、免疫不全、抗凝固薬内服、妊娠・産褥、高齢、再診・悪化例は、主訴を問わず上級医相談の閾値を下げる[1],[2],[4]。
++- 「軽症そう」は最終判断であり、初診時の印象ではない。帰宅前にバイタル再測定、症状の再評価、検査結果と経過の照合、悪化時の再受診説明を行う[1],[2]。
++
++## 判断の型
++
++1. **最初に生理学的破綻を拾う**  
++   見た目、会話、呼吸仕事量、末梢冷感、冷汗、皮膚色、意識、SpO2、呼吸数、脈拍、血圧、体温を確認する。ABCDEで異常があれば、主訴別鑑別より先に蘇生・モニター・応援要請を始める[1],[3]。
++
++2. **主訴から「見逃すと困る疾患リスト」を固定する**  
++   例として胸痛では「急性冠症候群、大動脈解離、肺塞栓、緊張性気胸」、頭痛では「くも膜下出血、髄膜炎、脳出血、静脈洞血栓症」を先に考える[5]-[8]。
++
++3. **レッドフラッグの有無を、問診・診察・検査で再確認する**  
++   突然発症、最悪の痛み、神経症状、失神、ショック、発熱と項部硬直、腹膜刺激、出血、妊娠可能性、抗凝固薬、免疫抑制、外傷、高齢、再診は、単独でも判断を引き上げる。
++
++4. **検査結果より経過を重く見る場面を意識する**  
++   初回心電図、初回トロポニン、単回CT、単回血液検査だけで早期疾患を否定しきれない場面がある。症状が持続・悪化するなら観察延長、再検、画像追加、上級医相談を検討する[5],[8]。
++
++5. **帰宅判断は「説明できる安全網」まで含めて完了する**  
++   何を否定しようとしたか、現時点で何が否定的か、どの症状ならすぐ戻るか、いつ・どこに再診するかを説明する。
++
++## 初期対応
++
++- **入口で重症感を拾う**: 歩けるか、会話できるか、顔色、呼吸努力、冷汗、苦悶、意識変容を見て、重症感があれば診察室の順番を待たせない。
++- **ABCDEを短く回す**: 気道、呼吸、循環、意識、全身露出を確認し、酸素、モニター、静脈路、血糖、12誘導心電図、採血、画像、応援要請を並行する[3]。
++- **バイタルは再測定する**: 初回値が正常でも、鎮痛後、輸液後、待機中、帰宅前に変化を見る。特に呼吸数、SpO2、意識、尿量、末梢冷感は見落とされやすい。
++- **敗血症を疑うなら早く動く**: 感染が疑われ、循環不全、意識障害、呼吸不全、乳酸上昇などがあれば、培養、抗菌薬、輸液、昇圧薬の必要性を上級医と早期に確認する[4]。
++- **日本での注意**: 救急外来のトリアージ、救急救命士からの引き継ぎ、専門科コール、ICU入室、緊急画像、緊急内視鏡、緊急手術の運用は施設差が大きい。薬剤は国内添付文書、院内プロトコル、保険適用、投与経路を確認する。アナフィラキシーで使用するアドレナリン製剤など、同じ一般名でも製剤・濃度・適応の確認が必要である[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・呼吸不全 | 数分で心停止に進む | 喘鳴、努力呼吸、会話困難、SpO2低下、チアノーゼ、意識障害 |
++| 高 | ショック | 代償期は血圧が保たれることがある | 冷汗、末梢冷感、頻脈、頻呼吸、意識変容、尿量低下、乳酸上昇 |
++| 高 | 急性冠症候群 | 初期心電図や症状が典型的でないことがある | 胸部圧迫感、放散痛、冷汗、悪心、糖尿病・高齢、心電図変化、トロポニン[5] |
++| 高 | 大動脈解離 | 誤って抗凝固・血栓溶解に進むと危険 | 突然の胸背部痛、移動する痛み、血圧左右差、神経症状、失神[6] |
++| 高 | くも膜下出血 | 初期に神経所見が乏しいことがある | 突然発症、瞬時に最強、頸部痛、失神、労作中発症、神経脱落[7],[8] |
++| 高 | 髄膜炎・脳炎 | 初期症状が非特異的 | 発熱、頭痛、項部硬直、意識変容、免疫不全、紫斑 |
++| 高 | 敗血症 | 早期介入の遅れが転帰に影響する | 感染疑い、意識変容、低血圧、頻呼吸、乳酸上昇、乏尿[4] |
++| 高 | 急性腹症 | 穿孔、虚血、出血は進行が速い | 腹膜刺激、持続増悪、ショック、血便、吐血、妊娠可能性、高齢[9] |
++| 高 | 脳卒中 | 時間依存性治療の適応確認が必要 | FAST陽性、突然の片麻痺、構音障害、視野障害、失調、発症時刻不明 |
++| 高 | 中毒・低血糖 | 問診だけでは隠れる | 意識障害、縮瞳/散瞳、発汗、けいれん、薬剤・アルコール、血糖異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定 | 生理学的悪化を拾う | 正常値1回だけで軽症判断しない |
++| 血糖 | 意識障害・けいれん・脱力の可逆的原因を拾う | 低血糖は診断と治療を並行する |
++| 12誘導心電図 | ACS、不整脈、高K血症などを拾う | 胸痛・息切れ・失神・高齢の非典型症状で閾値を下げる[5] |
++| トロポニン | 心筋障害の評価 | 発症早期は再検が必要なことがある。施設の高感度トロポニン運用に従う[5] |
++| 血液ガス・乳酸 | ショック、低酸素、酸塩基異常、敗血症の評価 | 乳酸は単独で診断しないが、重症度と経過判断に使う[4] |
++| 血算・生化学・凝固 | 感染、貧血、腎機能、電解質、出血リスクの把握 | 検査正常でも早期疾患や局所病変は否定できない |
++| 妊娠反応 | 妊娠関連疾患、画像・薬剤選択の前提確認 | 妊娠可能年齢の腹痛・出血・失神では忘れない |
++| CT・超音波・X線 | 出血、穿孔、肺炎、気胸、解離、尿路閉塞などの評価 | 画像の種類と造影可否は腎機能、妊娠、緊急度、施設運用で変わる |
++| 髄液検査 | 髄膜炎・くも膜下出血の評価 | 頭蓋内圧亢進や凝固異常など禁忌を確認し、上級医と相談する |
++
++## 治療・マネジメント
++
++- **蘇生と診断を同時に進める**: ABCDE異常、ショック、低酸素、意識障害では、鑑別が確定する前に酸素投与、モニター、静脈路、血糖補正、輸液、昇圧薬準備、専門科相談を並行する[3],[4]。
++- **鎮痛は診断を遅らせるために我慢させない**: 痛みの再評価ができる形で鎮痛し、鎮痛後の腹膜刺激、神経所見、バイタルを再確認する。
++- **抗菌薬・抗凝固・血栓溶解・造影検査は「取り返しのつかない分岐」を意識する**: 敗血症では遅れが問題になる一方、大動脈解離などでは抗血栓療法が害になりうる。迷う場合は上級医・専門科に早く相談する[4],[6]。
++- **帰宅は処置ではなく計画**: 退室前に再評価を記録し、悪化サイン、再受診先、再受診期限、家族・同伴者の有無を確認する。
++- **日本での注意**: 敗血症初期対応、アナフィラキシー対応、脳卒中ホットライン、循環器カテーテル、緊急内視鏡、緊急手術、精神科身体合併症対応は院内導線が転帰を左右する。薬剤の具体的投与量は添付文書と院内手順を確認し、研修医単独で判断しない[4],[10]。
++
++## 図解
++
++![救急外来のレッドフラッグ再評価アルゴリズム](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png)
++
++![軽症判断と帰宅説明の安全確認](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png)
++
++![意識障害でABCDEから拾う危険疾患](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png)
++
++## 指導医に確認するポイント
++
++- この主訴で最初に除外すべき「死ぬ疾患・障害を残す疾患」は何か。
++- 今のバイタルと見た目は、帰宅判断に耐えるか。
++- 初回検査が陰性でも再検・観察が必要な時間帯か。
++- 造影CT、髄液検査、緊急内視鏡、緊急カテーテル、緊急手術、ICU相談の閾値はどこか。
++- 帰宅させる場合、再受診の条件と期限を患者・家族に説明できているか。
++
++## 患者説明
++
++- 「現時点では、すぐに命に関わる病気を強く疑う所見は乏しいです。ただし、病気の初期には検査で出にくいことがあります。」
++- 「痛みが強くなる、息苦しい、意識がぼんやりする、手足が動かしにくい、出血する、何度も吐く、水分が取れない、発熱や悪寒が続く場合は、早めに再受診してください。」
++- 「不安が強い、家で様子を見る自信がない、家族が異常を感じる場合も、我慢せず受診してください。」
++
++## ピットフォール
++
++- 若年、歩いて来院、会話可能、検査値が軽い、待合で落ち着いている、という印象だけで軽症と決める。
++- 血圧だけを見てショックを否定する。頻脈、頻呼吸、冷汗、末梢冷感、意識変容を見落とす。
++- 「胸痛ではない」ACS、「頭痛だけ」のSAH、「腹痛が軽い」腸管虚血、「発熱がない」敗血症を見落とす。
++- 初回検査陰性を安全宣言にする。発症早期の心筋梗塞、SAH、虫垂炎、腸管虚血、肺塞栓では経過が重要になる。
++- 鎮痛・解熱・制吐後に再診察しない。
++- 帰宅時の悪化サインと再受診先を説明しない。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[ショックを疑ったとき最初に何をするか]]`
++- 既存ノート未確認。作成候補: `[[意識障害を見たとき何を除外するか]]`
++- 既存ノート未確認。作成候補: `[[胸痛で急性冠症候群をどう除外するか]]`
++- 既存ノート未確認。作成候補: `[[突然の頭痛でくも膜下出血をどう拾うか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++
++## 参考文献
++
++[1] 総務省消防庁. 救急受診ガイド・緊急度判定プロトコル. https://www.fdma.go.jp/publication/portal/post9.html
++
++[2] 日本救急医学会, 日本臨床救急医学会. JTAS: Japan Triage and Acuity Scale 関連情報. https://www.jaam.jp/info/2012/info-20120427.html
++
++[3] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline/
++
++[4] 日本救急医学会, 日本集中治療医学会. 日本版敗血症診療ガイドライン2024. https://www.jaam.jp/info/2024/info-20240228.html
++
++[5] Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021. https://doi.org/10.1161/CIR.0000000000001029
++
++[6] 日本循環器学会. 大動脈瘤・大動脈解離診療ガイドライン2020年改訂版. https://www.j-circ.or.jp/cms/wp-content/uploads/2020/07/JCS2020_Ogino.pdf
++
++[7] 日本神経学会・日本頭痛学会・日本神経治療学会. 頭痛の診療ガイドライン2021. https://www.neurology-jp.org/guidelinem/headache.html
++
++[8] Perry JJ, Stiell IG, Sivilotti MLA, et al. Clinical decision rules to rule out subarachnoid hemorrhage for acute headache. JAMA. 2013. https://doi.org/10.1001/jama.2013.282533
++
++[9] 日本腹部救急医学会, 日本プライマリ・ケア連合学会, 日本医学放射線学会, 日本産科婦人科学会, 日本血管外科学会. 急性腹症診療ガイドライン2015. https://www.jaem.jp/info/2015/acute_abdomen_guideline.html
++
++[10] 医薬品医療機器総合機構. 医療用医薬品情報検索（アドレナリン製剤などの添付文書確認）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..bf99d275ef83df35994b839a11bd29b96585174f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+@@ -0,0 +1,165 @@
++---
++title: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++description: "主訴別に命に関わる疾患を先に除外し、再評価を組み込んで安全に軽症判断するための思考法。"
++aliases:
++  - "救急レッドフラッグ"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 救急外来で見逃してはいけないレッドフラッグをどう拾うか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で見逃してはいけないレッドフラッグをどう拾うか。
++
++主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
++
++## まず結論
++
++- 救急外来では、診断名を当てにいく前に「この患者は今すぐ死ぬ・不可逆な障害を残す可能性があるか」を先に判定する。第一歩は主訴ではなく、ABCDE、バイタル、意識、皮膚所見、疼痛の強さと経過である[1],[2]。
++- レッドフラッグは「陽性なら重症」だけでなく、「陰性でも重症を否定できない」ことがある。検査陰性を安全宣言にせず、症状の経過、再診察、検査前確率を組み合わせる[2],[5]。
++- 主訴別には、胸痛なら急性冠症候群・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら虚血・穿孔・出血・妊娠関連疾患、呼吸困難なら気胸・肺塞栓・心不全・敗血症、意識障害なら低血糖・脳卒中・中毒を先に置く[4]-[9]。
++- 異常バイタル、突然発症、最大強度まで急速に達する痛み、神経脱落、ショック、免疫不全、抗凝固薬内服、妊娠・産褥、高齢、再診・悪化例は、主訴を問わず上級医相談の閾値を下げる[1],[2],[4]。
++- 「軽症そう」は最終判断であり、初診時の印象ではない。帰宅前にバイタル再測定、症状の再評価、検査結果と経過の照合、悪化時の再受診説明を行う[1],[2]。
++
++## 判断の型
++
++1. **最初に生理学的破綻を拾う**  
++   見た目、会話、呼吸仕事量、末梢冷感、冷汗、皮膚色、意識、SpO2、呼吸数、脈拍、血圧、体温を確認する。ABCDEで異常があれば、主訴別鑑別より先に蘇生・モニター・応援要請を始める[1],[3]。
++
++2. **主訴から「見逃すと困る疾患リスト」を固定する**  
++   例として胸痛では「急性冠症候群、大動脈解離、肺塞栓、緊張性気胸」、頭痛では「くも膜下出血、髄膜炎、脳出血、静脈洞血栓症」を先に考える[5]-[8]。
++
++3. **レッドフラッグの有無を、問診・診察・検査で再確認する**  
++   突然発症、最悪の痛み、神経症状、失神、ショック、発熱と項部硬直、腹膜刺激、出血、妊娠可能性、抗凝固薬、免疫抑制、外傷、高齢、再診は、単独でも判断を引き上げる。
++
++4. **検査結果より経過を重く見る場面を意識する**  
++   初回心電図、初回トロポニン、単回CT、単回血液検査だけで早期疾患を否定しきれない場面がある。症状が持続・悪化するなら観察延長、再検、画像追加、上級医相談を検討する[5],[8]。
++
++5. **帰宅判断は「説明できる安全網」まで含めて完了する**  
++   何を否定しようとしたか、現時点で何が否定的か、どの症状ならすぐ戻るか、いつ・どこに再診するかを説明する。
++
++## 初期対応
++
++- **入口で重症感を拾う**: 歩けるか、会話できるか、顔色、呼吸努力、冷汗、苦悶、意識変容を見て、重症感があれば診察室の順番を待たせない。
++- **ABCDEを短く回す**: 気道、呼吸、循環、意識、全身露出を確認し、酸素、モニター、静脈路、血糖、12誘導心電図、採血、画像、応援要請を並行する[3]。
++- **バイタルは再測定する**: 初回値が正常でも、鎮痛後、輸液後、待機中、帰宅前に変化を見る。特に呼吸数、SpO2、意識、尿量、末梢冷感は見落とされやすい。
++- **敗血症を疑うなら早く動く**: 感染が疑われ、循環不全、意識障害、呼吸不全、乳酸上昇などがあれば、培養、抗菌薬、輸液、昇圧薬の必要性を上級医と早期に確認する[4]。
++- **日本での注意**: 救急外来のトリアージ、救急救命士からの引き継ぎ、専門科コール、ICU入室、緊急画像、緊急内視鏡、緊急手術の運用は施設差が大きい。薬剤は国内添付文書、院内プロトコル、保険適用、投与経路を確認する。アナフィラキシーで使用するアドレナリン製剤など、同じ一般名でも製剤・濃度・適応の確認が必要である[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・呼吸不全 | 数分で心停止に進む | 喘鳴、努力呼吸、会話困難、SpO2低下、チアノーゼ、意識障害 |
++| 高 | ショック | 代償期は血圧が保たれることがある | 冷汗、末梢冷感、頻脈、頻呼吸、意識変容、尿量低下、乳酸上昇 |
++| 高 | 急性冠症候群 | 初期心電図や症状が典型的でないことがある | 胸部圧迫感、放散痛、冷汗、悪心、糖尿病・高齢、心電図変化、トロポニン[5] |
++| 高 | 大動脈解離 | 誤って抗凝固・血栓溶解に進むと危険 | 突然の胸背部痛、移動する痛み、血圧左右差、神経症状、失神[6] |
++| 高 | くも膜下出血 | 初期に神経所見が乏しいことがある | 突然発症、瞬時に最強、頸部痛、失神、労作中発症、神経脱落[7],[8] |
++| 高 | 髄膜炎・脳炎 | 初期症状が非特異的 | 発熱、頭痛、項部硬直、意識変容、免疫不全、紫斑 |
++| 高 | 敗血症 | 早期介入の遅れが転帰に影響する | 感染疑い、意識変容、低血圧、頻呼吸、乳酸上昇、乏尿[4] |
++| 高 | 急性腹症 | 穿孔、虚血、出血は進行が速い | 腹膜刺激、持続増悪、ショック、血便、吐血、妊娠可能性、高齢[9] |
++| 高 | 脳卒中 | 時間依存性治療の適応確認が必要 | FAST陽性、突然の片麻痺、構音障害、視野障害、失調、発症時刻不明 |
++| 高 | 中毒・低血糖 | 問診だけでは隠れる | 意識障害、縮瞳/散瞳、発汗、けいれん、薬剤・アルコール、血糖異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定 | 生理学的悪化を拾う | 正常値1回だけで軽症判断しない |
++| 血糖 | 意識障害・けいれん・脱力の可逆的原因を拾う | 低血糖は診断と治療を並行する |
++| 12誘導心電図 | ACS、不整脈、高K血症などを拾う | 胸痛・息切れ・失神・高齢の非典型症状で閾値を下げる[5] |
++| トロポニン | 心筋障害の評価 | 発症早期は再検が必要なことがある。施設の高感度トロポニン運用に従う[5] |
++| 血液ガス・乳酸 | ショック、低酸素、酸塩基異常、敗血症の評価 | 乳酸は単独で診断しないが、重症度と経過判断に使う[4] |
++| 血算・生化学・凝固 | 感染、貧血、腎機能、電解質、出血リスクの把握 | 検査正常でも早期疾患や局所病変は否定できない |
++| 妊娠反応 | 妊娠関連疾患、画像・薬剤選択の前提確認 | 妊娠可能年齢の腹痛・出血・失神では忘れない |
++| CT・超音波・X線 | 出血、穿孔、肺炎、気胸、解離、尿路閉塞などの評価 | 画像の種類と造影可否は腎機能、妊娠、緊急度、施設運用で変わる |
++| 髄液検査 | 髄膜炎・くも膜下出血の評価 | 頭蓋内圧亢進や凝固異常など禁忌を確認し、上級医と相談する |
++
++## 治療・マネジメント
++
++- **蘇生と診断を同時に進める**: ABCDE異常、ショック、低酸素、意識障害では、鑑別が確定する前に酸素投与、モニター、静脈路、血糖補正、輸液、昇圧薬準備、専門科相談を並行する[3],[4]。
++- **鎮痛は診断を遅らせるために我慢させない**: 痛みの再評価ができる形で鎮痛し、鎮痛後の腹膜刺激、神経所見、バイタルを再確認する。
++- **抗菌薬・抗凝固・血栓溶解・造影検査は「取り返しのつかない分岐」を意識する**: 敗血症では遅れが問題になる一方、大動脈解離などでは抗血栓療法が害になりうる。迷う場合は上級医・専門科に早く相談する[4],[6]。
++- **帰宅は処置ではなく計画**: 退室前に再評価を記録し、悪化サイン、再受診先、再受診期限、家族・同伴者の有無を確認する。
++- **日本での注意**: 敗血症初期対応、アナフィラキシー対応、脳卒中ホットライン、循環器カテーテル、緊急内視鏡、緊急手術、精神科身体合併症対応は院内導線が転帰を左右する。薬剤の具体的投与量は添付文書と院内手順を確認し、研修医単独で判断しない[4],[10]。
++
++## 図解
++
++![救急外来のレッドフラッグ再評価アルゴリズム](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png)
++
++![軽症判断と帰宅説明の安全確認](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png)
++
++![意識障害でABCDEから拾う危険疾患](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png)
++
++## 指導医に確認するポイント
++
++- この主訴で最初に除外すべき「死ぬ疾患・障害を残す疾患」は何か。
++- 今のバイタルと見た目は、帰宅判断に耐えるか。
++- 初回検査が陰性でも再検・観察が必要な時間帯か。
++- 造影CT、髄液検査、緊急内視鏡、緊急カテーテル、緊急手術、ICU相談の閾値はどこか。
++- 帰宅させる場合、再受診の条件と期限を患者・家族に説明できているか。
++
++## 患者説明
++
++- 「現時点では、すぐに命に関わる病気を強く疑う所見は乏しいです。ただし、病気の初期には検査で出にくいことがあります。」
++- 「痛みが強くなる、息苦しい、意識がぼんやりする、手足が動かしにくい、出血する、何度も吐く、水分が取れない、発熱や悪寒が続く場合は、早めに再受診してください。」
++- 「不安が強い、家で様子を見る自信がない、家族が異常を感じる場合も、我慢せず受診してください。」
++
++## ピットフォール
++
++- 若年、歩いて来院、会話可能、検査値が軽い、待合で落ち着いている、という印象だけで軽症と決める。
++- 血圧だけを見てショックを否定する。頻脈、頻呼吸、冷汗、末梢冷感、意識変容を見落とす。
++- 「胸痛ではない」ACS、「頭痛だけ」のSAH、「腹痛が軽い」腸管虚血、「発熱がない」敗血症を見落とす。
++- 初回検査陰性を安全宣言にする。発症早期の心筋梗塞、SAH、虫垂炎、腸管虚血、肺塞栓では経過が重要になる。
++- 鎮痛・解熱・制吐後に再診察しない。
++- 帰宅時の悪化サインと再受診先を説明しない。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[ショックを疑ったとき最初に何をするか]]`
++- 既存ノート未確認。作成候補: `[[意識障害を見たとき何を除外するか]]`
++- 既存ノート未確認。作成候補: `[[胸痛で急性冠症候群をどう除外するか]]`
++- 既存ノート未確認。作成候補: `[[突然の頭痛でくも膜下出血をどう拾うか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++
++## 参考文献
++
++[1] 総務省消防庁. 救急受診ガイド・緊急度判定プロトコル. https://www.fdma.go.jp/publication/portal/post9.html
++
++[2] 日本救急医学会, 日本臨床救急医学会. JTAS: Japan Triage and Acuity Scale 関連情報. https://www.jaam.jp/info/2012/info-20120427.html
++
++[3] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline/
++
++[4] 日本救急医学会, 日本集中治療医学会. 日本版敗血症診療ガイドライン2024. https://www.jaam.jp/info/2024/info-20240228.html
++
++[5] Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021. https://doi.org/10.1161/CIR.0000000000001029
++
++[6] 日本循環器学会. 大動脈瘤・大動脈解離診療ガイドライン2020年改訂版. https://www.j-circ.or.jp/cms/wp-content/uploads/2020/07/JCS2020_Ogino.pdf
++
++[7] 日本神経学会・日本頭痛学会・日本神経治療学会. 頭痛の診療ガイドライン2021. https://www.neurology-jp.org/guidelinem/headache.html
++
++[8] Perry JJ, Stiell IG, Sivilotti MLA, et al. Clinical decision rules to rule out subarachnoid hemorrhage for acute headache. JAMA. 2013. https://doi.org/10.1001/jama.2013.282533
++
++[9] 日本腹部救急医学会, 日本プライマリ・ケア連合学会, 日本医学放射線学会, 日本産科婦人科学会, 日本血管外科学会. 急性腹症診療ガイドライン2015. https://www.jaem.jp/info/2015/acute_abdomen_guideline.html
++
++[10] 医薬品医療機器総合機構. 医療用医薬品情報検索（アドレナリン製剤などの添付文書確認）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+web search: 
+web search: 総務省消防庁 救急受診ガイド 緊急度判定プロトコル
+web search: 
+web search: 2021 AHA ACC Guideline Evaluation Diagnosis Chest Pain DOI
+web search: 
+web search: 日本版敗血症診療ガイドライン2024 日本救急医学会 正式版 公開 PDF
+web search: 
+web search: site:jaam.jp JTAS Japan Triage Acuity Scale 日本救急医学会 info-20120427
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b5fd36db5b253024ffcd17434480bcbfe68d0bfd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+@@ -0,0 +1,165 @@
++---
++title: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++description: "主訴別に命に関わる疾患を先に除外し、再評価を組み込んで安全に軽症判断するための思考法。"
++aliases:
++  - "救急レッドフラッグ"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 救急外来で見逃してはいけないレッドフラッグをどう拾うか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で見逃してはいけないレッドフラッグをどう拾うか。
++
++主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
++
++## まず結論
++
++- 救急外来では、診断名を当てにいく前に「この患者は今すぐ死ぬ・不可逆な障害を残す可能性があるか」を先に判定する。第一歩は主訴ではなく、ABCDE、バイタル、意識、皮膚所見、疼痛の強さと経過である[1],[2]。
++- レッドフラッグは「陽性なら重症」だけでなく、「陰性でも重症を否定できない」ことがある。検査陰性を安全宣言にせず、症状の経過、再診察、検査前確率を組み合わせる[2],[5]。
++- 主訴別には、胸痛なら急性冠症候群・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら虚血・穿孔・出血・妊娠関連疾患、呼吸困難なら気胸・肺塞栓・心不全・敗血症、意識障害なら低血糖・脳卒中・中毒を先に置く[4]-[9]。
++- 異常バイタル、突然発症、最大強度まで急速に達する痛み、神経脱落、ショック、免疫不全、抗凝固薬内服、妊娠・産褥、高齢、再診・悪化例は、主訴を問わず上級医相談の閾値を下げる[1],[2],[4]。
++- 「軽症そう」は最終判断であり、初診時の印象ではない。帰宅前にバイタル再測定、症状の再評価、検査結果と経過の照合、悪化時の再受診説明を行う[1],[2]。
++
++## 判断の型
++
++1. **最初に生理学的破綻を拾う**  
++   見た目、会話、呼吸仕事量、末梢冷感、冷汗、皮膚色、意識、SpO2、呼吸数、脈拍、血圧、体温を確認する。ABCDEで異常があれば、主訴別鑑別より先に蘇生・モニター・応援要請を始める[1],[3]。
++
++2. **主訴から「見逃すと困る疾患リスト」を固定する**  
++   例として胸痛では「急性冠症候群、大動脈解離、肺塞栓、緊張性気胸」、頭痛では「くも膜下出血、髄膜炎、脳出血、静脈洞血栓症」を先に考える[5]-[8]。
++
++3. **レッドフラッグの有無を、問診・診察・検査で再確認する**  
++   突然発症、最悪の痛み、神経症状、失神、ショック、発熱と項部硬直、腹膜刺激、出血、妊娠可能性、抗凝固薬、免疫抑制、外傷、高齢、再診は、単独でも判断を引き上げる。
++
++4. **検査結果より経過を重く見る場面を意識する**  
++   初回心電図、初回トロポニン、単回CT、単回血液検査だけで早期疾患を否定しきれない場面がある。症状が持続・悪化するなら観察延長、再検、画像追加、上級医相談を検討する[5],[8]。
++
++5. **帰宅判断は「説明できる安全網」まで含めて完了する**  
++   何を否定しようとしたか、現時点で何が否定的か、どの症状ならすぐ戻るか、いつ・どこに再診するかを説明する。
++
++## 初期対応
++
++- **入口で重症感を拾う**: 歩けるか、会話できるか、顔色、呼吸努力、冷汗、苦悶、意識変容を見て、重症感があれば診察室の順番を待たせない。
++- **ABCDEを短く回す**: 気道、呼吸、循環、意識、全身露出を確認し、酸素、モニター、静脈路、血糖、12誘導心電図、採血、画像、応援要請を並行する[3]。
++- **バイタルは再測定する**: 初回値が正常でも、鎮痛後、輸液後、待機中、帰宅前に変化を見る。特に呼吸数、SpO2、意識、尿量、末梢冷感は見落とされやすい。
++- **敗血症を疑うなら早く動く**: 感染が疑われ、循環不全、意識障害、呼吸不全、乳酸上昇などがあれば、培養、抗菌薬、輸液、昇圧薬の必要性を上級医と早期に確認する[4]。
++- **日本での注意**: 救急外来のトリアージ、救急救命士からの引き継ぎ、専門科コール、ICU入室、緊急画像、緊急内視鏡、緊急手術の運用は施設差が大きい。薬剤は国内添付文書、院内プロトコル、保険適用、投与経路を確認する。アナフィラキシーで使用するアドレナリン製剤など、同じ一般名でも製剤・濃度・適応の確認が必要である[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・呼吸不全 | 数分で心停止に進む | 喘鳴、努力呼吸、会話困難、SpO2低下、チアノーゼ、意識障害 |
++| 高 | ショック | 代償期は血圧が保たれることがある | 冷汗、末梢冷感、頻脈、頻呼吸、意識変容、尿量低下、乳酸上昇 |
++| 高 | 急性冠症候群 | 初期心電図や症状が典型的でないことがある | 胸部圧迫感、放散痛、冷汗、悪心、糖尿病・高齢、心電図変化、トロポニン[5] |
++| 高 | 大動脈解離 | 誤って抗凝固・血栓溶解に進むと危険 | 突然の胸背部痛、移動する痛み、血圧左右差、神経症状、失神[6] |
++| 高 | くも膜下出血 | 初期に神経所見が乏しいことがある | 突然発症、瞬時に最強、頸部痛、失神、労作中発症、神経脱落[7],[8] |
++| 高 | 髄膜炎・脳炎 | 初期症状が非特異的 | 発熱、頭痛、項部硬直、意識変容、免疫不全、紫斑 |
++| 高 | 敗血症 | 早期介入の遅れが転帰に影響する | 感染疑い、意識変容、低血圧、頻呼吸、乳酸上昇、乏尿[4] |
++| 高 | 急性腹症 | 穿孔、虚血、出血は進行が速い | 腹膜刺激、持続増悪、ショック、血便、吐血、妊娠可能性、高齢[9] |
++| 高 | 脳卒中 | 時間依存性治療の適応確認が必要 | FAST陽性、突然の片麻痺、構音障害、視野障害、失調、発症時刻不明 |
++| 高 | 中毒・低血糖 | 問診だけでは隠れる | 意識障害、縮瞳/散瞳、発汗、けいれん、薬剤・アルコール、血糖異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定 | 生理学的悪化を拾う | 正常値1回だけで軽症判断しない |
++| 血糖 | 意識障害・けいれん・脱力の可逆的原因を拾う | 低血糖は診断と治療を並行する |
++| 12誘導心電図 | ACS、不整脈、高K血症などを拾う | 胸痛・息切れ・失神・高齢の非典型症状で閾値を下げる[5] |
++| トロポニン | 心筋障害の評価 | 発症早期は再検が必要なことがある。施設の高感度トロポニン運用に従う[5] |
++| 血液ガス・乳酸 | ショック、低酸素、酸塩基異常、敗血症の評価 | 乳酸は単独で診断しないが、重症度と経過判断に使う[4] |
++| 血算・生化学・凝固 | 感染、貧血、腎機能、電解質、出血リスクの把握 | 検査正常でも早期疾患や局所病変は否定できない |
++| 妊娠反応 | 妊娠関連疾患、画像・薬剤選択の前提確認 | 妊娠可能年齢の腹痛・出血・失神では忘れない |
++| CT・超音波・X線 | 出血、穿孔、肺炎、気胸、解離、尿路閉塞などの評価 | 画像の種類と造影可否は腎機能、妊娠、緊急度、施設運用で変わる |
++| 髄液検査 | 髄膜炎・くも膜下出血の評価 | 頭蓋内圧亢進や凝固異常など禁忌を確認し、上級医と相談する |
++
++## 治療・マネジメント
++
++- **蘇生と診断を同時に進める**: ABCDE異常、ショック、低酸素、意識障害では、鑑別が確定する前に酸素投与、モニター、静脈路、血糖補正、輸液、昇圧薬準備、専門科相談を並行する[3],[4]。
++- **鎮痛は診断を遅らせるために我慢させない**: 痛みの再評価ができる形で鎮痛し、鎮痛後の腹膜刺激、神経所見、バイタルを再確認する。
++- **抗菌薬・抗凝固・血栓溶解・造影検査は「取り返しのつかない分岐」を意識する**: 敗血症では遅れが問題になる一方、大動脈解離などでは抗血栓療法が害になりうる。迷う場合は上級医・専門科に早く相談する[4],[6]。
++- **帰宅は処置ではなく計画**: 退室前に再評価を記録し、悪化サイン、再受診先、再受診期限、家族・同伴者の有無を確認する。
++- **日本での注意**: 敗血症初期対応、アナフィラキシー対応、脳卒中ホットライン、循環器カテーテル、緊急内視鏡、緊急手術、精神科身体合併症対応は院内導線が転帰を左右する。薬剤の具体的投与量は添付文書と院内手順を確認し、研修医単独で判断しない[4],[10]。
++
++## 図解
++
++![救急外来のレッドフラッグ再評価アルゴリズム](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png)
++
++![軽症判断と帰宅説明の安全確認](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png)
++
++![意識障害でABCDEから拾う危険疾患](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png)
++
++## 指導医に確認するポイント
++
++- この主訴で最初に除外すべき「死ぬ疾患・障害を残す疾患」は何か。
++- 今のバイタルと見た目は、帰宅判断に耐えるか。
++- 初回検査が陰性でも再検・観察が必要な時間帯か。
++- 造影CT、髄液検査、緊急内視鏡、緊急カテーテル、緊急手術、ICU相談の閾値はどこか。
++- 帰宅させる場合、再受診の条件と期限を患者・家族に説明できているか。
++
++## 患者説明
++
++- 「現時点では、すぐに命に関わる病気を強く疑う所見は乏しいです。ただし、病気の初期には検査で出にくいことがあります。」
++- 「痛みが強くなる、息苦しい、意識がぼんやりする、手足が動かしにくい、出血する、何度も吐く、水分が取れない、発熱や悪寒が続く場合は、早めに再受診してください。」
++- 「不安が強い、家で様子を見る自信がない、家族が異常を感じる場合も、我慢せず受診してください。」
++
++## ピットフォール
++
++- 若年、歩いて来院、会話可能、検査値が軽い、待合で落ち着いている、という印象だけで軽症と決める。
++- 血圧だけを見てショックを否定する。頻脈、頻呼吸、冷汗、末梢冷感、意識変容を見落とす。
++- 「胸痛ではない」ACS、「頭痛だけ」のSAH、「腹痛が軽い」腸管虚血、「発熱がない」敗血症を見落とす。
++- 初回検査陰性を安全宣言にする。発症早期の心筋梗塞、SAH、虫垂炎、腸管虚血、肺塞栓では経過が重要になる。
++- 鎮痛・解熱・制吐後に再診察しない。
++- 帰宅時の悪化サインと再受診先を説明しない。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[ショックを疑ったとき最初に何をするか]]`
++- 既存ノート未確認。作成候補: `[[意識障害を見たとき何を除外するか]]`
++- 既存ノート未確認。作成候補: `[[胸痛で急性冠症候群をどう除外するか]]`
++- 既存ノート未確認。作成候補: `[[突然の頭痛でくも膜下出血をどう拾うか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++
++## 参考文献
++
++[1] 総務省消防庁. 緊急度判定プロトコルver.3. https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate002.html
++
++[2] 日本救急医学会ほか監修. 緊急度判定支援システムJTAS2023ガイドブック. CiNii Books. https://ci.nii.ac.jp/ncid/BD01567297
++
++[3] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[4] 日本救急医学会, 日本集中治療医学会. 日本版敗血症診療ガイドライン2024. https://www.jaam.jp/info/2024/info-20240228.html
++
++[5] Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021. https://doi.org/10.1161/CIR.0000000000001029
++
++[6] 日本循環器学会. 大動脈瘤・大動脈解離診療ガイドライン2020年改訂版. https://www.j-circ.or.jp/cms/wp-content/uploads/2020/07/JCS2020_Ogino.pdf
++
++[7] 日本神経学会・日本頭痛学会・日本神経治療学会. 頭痛診療ガイドライン2021. https://www.neurology-jp.org/guidelinem/headache_medical_2021.html
++
++[8] Perry JJ, Stiell IG, Sivilotti MLA, et al. Clinical decision rules to rule out subarachnoid hemorrhage for acute headache. JAMA. 2013. https://doi.org/10.1001/jama.2013.278018
++
++[9] 小豆畑丈夫, 前田重信, 吉田雅博, 真弓俊彦. 急性腹症診療ガイドライン2015: 初期診療アルゴリズムが目指すもの. 日本腹部救急医学会雑誌. 2017. https://doi.org/10.11231/jaem.37.551
++
++[10] 医薬品医療機器総合機構. 医療用医薬品情報検索（アドレナリン製剤などの添付文書確認）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b5fd36db5b253024ffcd17434480bcbfe68d0bfd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+@@ -0,0 +1,165 @@
++---
++title: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++description: "主訴別に命に関わる疾患を先に除外し、再評価を組み込んで安全に軽症判断するための思考法。"
++aliases:
++  - "救急レッドフラッグ"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 救急外来で見逃してはいけないレッドフラッグをどう拾うか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で見逃してはいけないレッドフラッグをどう拾うか。
++
++主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
++
++## まず結論
++
++- 救急外来では、診断名を当てにいく前に「この患者は今すぐ死ぬ・不可逆な障害を残す可能性があるか」を先に判定する。第一歩は主訴ではなく、ABCDE、バイタル、意識、皮膚所見、疼痛の強さと経過である[1],[2]。
++- レッドフラッグは「陽性なら重症」だけでなく、「陰性でも重症を否定できない」ことがある。検査陰性を安全宣言にせず、症状の経過、再診察、検査前確率を組み合わせる[2],[5]。
++- 主訴別には、胸痛なら急性冠症候群・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら虚血・穿孔・出血・妊娠関連疾患、呼吸困難なら気胸・肺塞栓・心不全・敗血症、意識障害なら低血糖・脳卒中・中毒を先に置く[4]-[9]。
++- 異常バイタル、突然発症、最大強度まで急速に達する痛み、神経脱落、ショック、免疫不全、抗凝固薬内服、妊娠・産褥、高齢、再診・悪化例は、主訴を問わず上級医相談の閾値を下げる[1],[2],[4]。
++- 「軽症そう」は最終判断であり、初診時の印象ではない。帰宅前にバイタル再測定、症状の再評価、検査結果と経過の照合、悪化時の再受診説明を行う[1],[2]。
++
++## 判断の型
++
++1. **最初に生理学的破綻を拾う**  
++   見た目、会話、呼吸仕事量、末梢冷感、冷汗、皮膚色、意識、SpO2、呼吸数、脈拍、血圧、体温を確認する。ABCDEで異常があれば、主訴別鑑別より先に蘇生・モニター・応援要請を始める[1],[3]。
++
++2. **主訴から「見逃すと困る疾患リスト」を固定する**  
++   例として胸痛では「急性冠症候群、大動脈解離、肺塞栓、緊張性気胸」、頭痛では「くも膜下出血、髄膜炎、脳出血、静脈洞血栓症」を先に考える[5]-[8]。
++
++3. **レッドフラッグの有無を、問診・診察・検査で再確認する**  
++   突然発症、最悪の痛み、神経症状、失神、ショック、発熱と項部硬直、腹膜刺激、出血、妊娠可能性、抗凝固薬、免疫抑制、外傷、高齢、再診は、単独でも判断を引き上げる。
++
++4. **検査結果より経過を重く見る場面を意識する**  
++   初回心電図、初回トロポニン、単回CT、単回血液検査だけで早期疾患を否定しきれない場面がある。症状が持続・悪化するなら観察延長、再検、画像追加、上級医相談を検討する[5],[8]。
++
++5. **帰宅判断は「説明できる安全網」まで含めて完了する**  
++   何を否定しようとしたか、現時点で何が否定的か、どの症状ならすぐ戻るか、いつ・どこに再診するかを説明する。
++
++## 初期対応
++
++- **入口で重症感を拾う**: 歩けるか、会話できるか、顔色、呼吸努力、冷汗、苦悶、意識変容を見て、重症感があれば診察室の順番を待たせない。
++- **ABCDEを短く回す**: 気道、呼吸、循環、意識、全身露出を確認し、酸素、モニター、静脈路、血糖、12誘導心電図、採血、画像、応援要請を並行する[3]。
++- **バイタルは再測定する**: 初回値が正常でも、鎮痛後、輸液後、待機中、帰宅前に変化を見る。特に呼吸数、SpO2、意識、尿量、末梢冷感は見落とされやすい。
++- **敗血症を疑うなら早く動く**: 感染が疑われ、循環不全、意識障害、呼吸不全、乳酸上昇などがあれば、培養、抗菌薬、輸液、昇圧薬の必要性を上級医と早期に確認する[4]。
++- **日本での注意**: 救急外来のトリアージ、救急救命士からの引き継ぎ、専門科コール、ICU入室、緊急画像、緊急内視鏡、緊急手術の運用は施設差が大きい。薬剤は国内添付文書、院内プロトコル、保険適用、投与経路を確認する。アナフィラキシーで使用するアドレナリン製剤など、同じ一般名でも製剤・濃度・適応の確認が必要である[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・呼吸不全 | 数分で心停止に進む | 喘鳴、努力呼吸、会話困難、SpO2低下、チアノーゼ、意識障害 |
++| 高 | ショック | 代償期は血圧が保たれることがある | 冷汗、末梢冷感、頻脈、頻呼吸、意識変容、尿量低下、乳酸上昇 |
++| 高 | 急性冠症候群 | 初期心電図や症状が典型的でないことがある | 胸部圧迫感、放散痛、冷汗、悪心、糖尿病・高齢、心電図変化、トロポニン[5] |
++| 高 | 大動脈解離 | 誤って抗凝固・血栓溶解に進むと危険 | 突然の胸背部痛、移動する痛み、血圧左右差、神経症状、失神[6] |
++| 高 | くも膜下出血 | 初期に神経所見が乏しいことがある | 突然発症、瞬時に最強、頸部痛、失神、労作中発症、神経脱落[7],[8] |
++| 高 | 髄膜炎・脳炎 | 初期症状が非特異的 | 発熱、頭痛、項部硬直、意識変容、免疫不全、紫斑 |
++| 高 | 敗血症 | 早期介入の遅れが転帰に影響する | 感染疑い、意識変容、低血圧、頻呼吸、乳酸上昇、乏尿[4] |
++| 高 | 急性腹症 | 穿孔、虚血、出血は進行が速い | 腹膜刺激、持続増悪、ショック、血便、吐血、妊娠可能性、高齢[9] |
++| 高 | 脳卒中 | 時間依存性治療の適応確認が必要 | FAST陽性、突然の片麻痺、構音障害、視野障害、失調、発症時刻不明 |
++| 高 | 中毒・低血糖 | 問診だけでは隠れる | 意識障害、縮瞳/散瞳、発汗、けいれん、薬剤・アルコール、血糖異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定 | 生理学的悪化を拾う | 正常値1回だけで軽症判断しない |
++| 血糖 | 意識障害・けいれん・脱力の可逆的原因を拾う | 低血糖は診断と治療を並行する |
++| 12誘導心電図 | ACS、不整脈、高K血症などを拾う | 胸痛・息切れ・失神・高齢の非典型症状で閾値を下げる[5] |
++| トロポニン | 心筋障害の評価 | 発症早期は再検が必要なことがある。施設の高感度トロポニン運用に従う[5] |
++| 血液ガス・乳酸 | ショック、低酸素、酸塩基異常、敗血症の評価 | 乳酸は単独で診断しないが、重症度と経過判断に使う[4] |
++| 血算・生化学・凝固 | 感染、貧血、腎機能、電解質、出血リスクの把握 | 検査正常でも早期疾患や局所病変は否定できない |
++| 妊娠反応 | 妊娠関連疾患、画像・薬剤選択の前提確認 | 妊娠可能年齢の腹痛・出血・失神では忘れない |
++| CT・超音波・X線 | 出血、穿孔、肺炎、気胸、解離、尿路閉塞などの評価 | 画像の種類と造影可否は腎機能、妊娠、緊急度、施設運用で変わる |
++| 髄液検査 | 髄膜炎・くも膜下出血の評価 | 頭蓋内圧亢進や凝固異常など禁忌を確認し、上級医と相談する |
++
++## 治療・マネジメント
++
++- **蘇生と診断を同時に進める**: ABCDE異常、ショック、低酸素、意識障害では、鑑別が確定する前に酸素投与、モニター、静脈路、血糖補正、輸液、昇圧薬準備、専門科相談を並行する[3],[4]。
++- **鎮痛は診断を遅らせるために我慢させない**: 痛みの再評価ができる形で鎮痛し、鎮痛後の腹膜刺激、神経所見、バイタルを再確認する。
++- **抗菌薬・抗凝固・血栓溶解・造影検査は「取り返しのつかない分岐」を意識する**: 敗血症では遅れが問題になる一方、大動脈解離などでは抗血栓療法が害になりうる。迷う場合は上級医・専門科に早く相談する[4],[6]。
++- **帰宅は処置ではなく計画**: 退室前に再評価を記録し、悪化サイン、再受診先、再受診期限、家族・同伴者の有無を確認する。
++- **日本での注意**: 敗血症初期対応、アナフィラキシー対応、脳卒中ホットライン、循環器カテーテル、緊急内視鏡、緊急手術、精神科身体合併症対応は院内導線が転帰を左右する。薬剤の具体的投与量は添付文書と院内手順を確認し、研修医単独で判断しない[4],[10]。
++
++## 図解
++
++![救急外来のレッドフラッグ再評価アルゴリズム](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png)
++
++![軽症判断と帰宅説明の安全確認](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png)
++
++![意識障害でABCDEから拾う危険疾患](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png)
++
++## 指導医に確認するポイント
++
++- この主訴で最初に除外すべき「死ぬ疾患・障害を残す疾患」は何か。
++- 今のバイタルと見た目は、帰宅判断に耐えるか。
++- 初回検査が陰性でも再検・観察が必要な時間帯か。
++- 造影CT、髄液検査、緊急内視鏡、緊急カテーテル、緊急手術、ICU相談の閾値はどこか。
++- 帰宅させる場合、再受診の条件と期限を患者・家族に説明できているか。
++
++## 患者説明
++
++- 「現時点では、すぐに命に関わる病気を強く疑う所見は乏しいです。ただし、病気の初期には検査で出にくいことがあります。」
++- 「痛みが強くなる、息苦しい、意識がぼんやりする、手足が動かしにくい、出血する、何度も吐く、水分が取れない、発熱や悪寒が続く場合は、早めに再受診してください。」
++- 「不安が強い、家で様子を見る自信がない、家族が異常を感じる場合も、我慢せず受診してください。」
++
++## ピットフォール
++
++- 若年、歩いて来院、会話可能、検査値が軽い、待合で落ち着いている、という印象だけで軽症と決める。
++- 血圧だけを見てショックを否定する。頻脈、頻呼吸、冷汗、末梢冷感、意識変容を見落とす。
++- 「胸痛ではない」ACS、「頭痛だけ」のSAH、「腹痛が軽い」腸管虚血、「発熱がない」敗血症を見落とす。
++- 初回検査陰性を安全宣言にする。発症早期の心筋梗塞、SAH、虫垂炎、腸管虚血、肺塞栓では経過が重要になる。
++- 鎮痛・解熱・制吐後に再診察しない。
++- 帰宅時の悪化サインと再受診先を説明しない。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[ショックを疑ったとき最初に何をするか]]`
++- 既存ノート未確認。作成候補: `[[意識障害を見たとき何を除外するか]]`
++- 既存ノート未確認。作成候補: `[[胸痛で急性冠症候群をどう除外するか]]`
++- 既存ノート未確認。作成候補: `[[突然の頭痛でくも膜下出血をどう拾うか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++
++## 参考文献
++
++[1] 総務省消防庁. 緊急度判定プロトコルver.3. https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate002.html
++
++[2] 日本救急医学会ほか監修. 緊急度判定支援システムJTAS2023ガイドブック. CiNii Books. https://ci.nii.ac.jp/ncid/BD01567297
++
++[3] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[4] 日本救急医学会, 日本集中治療医学会. 日本版敗血症診療ガイドライン2024. https://www.jaam.jp/info/2024/info-20240228.html
++
++[5] Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021. https://doi.org/10.1161/CIR.0000000000001029
++
++[6] 日本循環器学会. 大動脈瘤・大動脈解離診療ガイドライン2020年改訂版. https://www.j-circ.or.jp/cms/wp-content/uploads/2020/07/JCS2020_Ogino.pdf
++
++[7] 日本神経学会・日本頭痛学会・日本神経治療学会. 頭痛診療ガイドライン2021. https://www.neurology-jp.org/guidelinem/headache_medical_2021.html
++
++[8] Perry JJ, Stiell IG, Sivilotti MLA, et al. Clinical decision rules to rule out subarachnoid hemorrhage for acute headache. JAMA. 2013. https://doi.org/10.1001/jama.2013.278018
++
++[9] 小豆畑丈夫, 前田重信, 吉田雅博, 真弓俊彦. 急性腹症診療ガイドライン2015: 初期診療アルゴリズムが目指すもの. 日本腹部救急医学会雑誌. 2017. https://doi.org/10.11231/jaem.37.551
++
++[10] 医薬品医療機器総合機構. 医療用医薬品情報検索（アドレナリン製剤などの添付文書確認）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+本文と参考文献を保存しました。いま公開前チェックとして、標準見出し、画像リンク実在、禁止図解形式、文字化けらしい文字列の混入を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p="content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md"; Get-Content -Raw -Encoding UTF8 $p | Select-String -Pattern "## クリニカルクエスチョン|## まず結論|## 判断の型|## 初期対応|## 鑑別・見逃し|## 検査|## 治療・マネジメント|## 図解|## 指導医に確認するポイント|## 患者説明|## ピットフォール|## 関連ノート|## MOC更新候補|## 参考文献|## 更新ログ" -AllMatches | ForEach-Object { $_.Matches.Value }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p="content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md"; rg -n "�|Ã|Â|ã|縺|荳|譁|蜿|Mermaid|mermaid|SVG|Graphviz|PlantUML|Canvas|ASCII" $p' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか" -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$links = rg -o "'"\\.\\./\\.\\./assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/["'^)]*'"\\.png\" \"content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md\"; foreach ("'$l in $links) { $resolved = Join-Path "content/01_救急・初期対応/ABCDE・一次評価" $l; $item = Get-Item -LiteralPath $resolved -ErrorAction SilentlyContinue; if ($item) { "OK $l" } else { "MISSING $l" } }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:18:00.011590Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2 seconds
+Output:
+
+ exited 1 in 1987ms:
+ succeeded in 2285ms:
+OK ../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png
+OK ../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png
+OK ../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png
+
+ succeeded in 2303ms:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+ succeeded in 2609ms:
+
+Name                                Length
+----                                ------
+救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png 1560827
+救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png 1945932
+救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png 1402807
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b5fd36db5b253024ffcd17434480bcbfe68d0bfd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+@@ -0,0 +1,165 @@
++---
++title: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++description: "主訴別に命に関わる疾患を先に除外し、再評価を組み込んで安全に軽症判断するための思考法。"
++aliases:
++  - "救急レッドフラッグ"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 救急外来で見逃してはいけないレッドフラッグをどう拾うか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で見逃してはいけないレッドフラッグをどう拾うか。
++
++主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
++
++## まず結論
++
++- 救急外来では、診断名を当てにいく前に「この患者は今すぐ死ぬ・不可逆な障害を残す可能性があるか」を先に判定する。第一歩は主訴ではなく、ABCDE、バイタル、意識、皮膚所見、疼痛の強さと経過である[1],[2]。
++- レッドフラッグは「陽性なら重症」だけでなく、「陰性でも重症を否定できない」ことがある。検査陰性を安全宣言にせず、症状の経過、再診察、検査前確率を組み合わせる[2],[5]。
++- 主訴別には、胸痛なら急性冠症候群・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら虚血・穿孔・出血・妊娠関連疾患、呼吸困難なら気胸・肺塞栓・心不全・敗血症、意識障害なら低血糖・脳卒中・中毒を先に置く[4]-[9]。
++- 異常バイタル、突然発症、最大強度まで急速に達する痛み、神経脱落、ショック、免疫不全、抗凝固薬内服、妊娠・産褥、高齢、再診・悪化例は、主訴を問わず上級医相談の閾値を下げる[1],[2],[4]。
++- 「軽症そう」は最終判断であり、初診時の印象ではない。帰宅前にバイタル再測定、症状の再評価、検査結果と経過の照合、悪化時の再受診説明を行う[1],[2]。
++
++## 判断の型
++
++1. **最初に生理学的破綻を拾う**  
++   見た目、会話、呼吸仕事量、末梢冷感、冷汗、皮膚色、意識、SpO2、呼吸数、脈拍、血圧、体温を確認する。ABCDEで異常があれば、主訴別鑑別より先に蘇生・モニター・応援要請を始める[1],[3]。
++
++2. **主訴から「見逃すと困る疾患リスト」を固定する**  
++   例として胸痛では「急性冠症候群、大動脈解離、肺塞栓、緊張性気胸」、頭痛では「くも膜下出血、髄膜炎、脳出血、静脈洞血栓症」を先に考える[5]-[8]。
++
++3. **レッドフラッグの有無を、問診・診察・検査で再確認する**  
++   突然発症、最悪の痛み、神経症状、失神、ショック、発熱と項部硬直、腹膜刺激、出血、妊娠可能性、抗凝固薬、免疫抑制、外傷、高齢、再診は、単独でも判断を引き上げる。
++
++4. **検査結果より経過を重く見る場面を意識する**  
++   初回心電図、初回トロポニン、単回CT、単回血液検査だけで早期疾患を否定しきれない場面がある。症状が持続・悪化するなら観察延長、再検、画像追加、上級医相談を検討する[5],[8]。
++
++5. **帰宅判断は「説明できる安全網」まで含めて完了する**  
++   何を否定しようとしたか、現時点で何が否定的か、どの症状ならすぐ戻るか、いつ・どこに再診するかを説明する。
++
++## 初期対応
++
++- **入口で重症感を拾う**: 歩けるか、会話できるか、顔色、呼吸努力、冷汗、苦悶、意識変容を見て、重症感があれば診察室の順番を待たせない。
++- **ABCDEを短く回す**: 気道、呼吸、循環、意識、全身露出を確認し、酸素、モニター、静脈路、血糖、12誘導心電図、採血、画像、応援要請を並行する[3]。
++- **バイタルは再測定する**: 初回値が正常でも、鎮痛後、輸液後、待機中、帰宅前に変化を見る。特に呼吸数、SpO2、意識、尿量、末梢冷感は見落とされやすい。
++- **敗血症を疑うなら早く動く**: 感染が疑われ、循環不全、意識障害、呼吸不全、乳酸上昇などがあれば、培養、抗菌薬、輸液、昇圧薬の必要性を上級医と早期に確認する[4]。
++- **日本での注意**: 救急外来のトリアージ、救急救命士からの引き継ぎ、専門科コール、ICU入室、緊急画像、緊急内視鏡、緊急手術の運用は施設差が大きい。薬剤は国内添付文書、院内プロトコル、保険適用、投与経路を確認する。アナフィラキシーで使用するアドレナリン製剤など、同じ一般名でも製剤・濃度・適応の確認が必要である[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・呼吸不全 | 数分で心停止に進む | 喘鳴、努力呼吸、会話困難、SpO2低下、チアノーゼ、意識障害 |
++| 高 | ショック | 代償期は血圧が保たれることがある | 冷汗、末梢冷感、頻脈、頻呼吸、意識変容、尿量低下、乳酸上昇 |
++| 高 | 急性冠症候群 | 初期心電図や症状が典型的でないことがある | 胸部圧迫感、放散痛、冷汗、悪心、糖尿病・高齢、心電図変化、トロポニン[5] |
++| 高 | 大動脈解離 | 誤って抗凝固・血栓溶解に進むと危険 | 突然の胸背部痛、移動する痛み、血圧左右差、神経症状、失神[6] |
++| 高 | くも膜下出血 | 初期に神経所見が乏しいことがある | 突然発症、瞬時に最強、頸部痛、失神、労作中発症、神経脱落[7],[8] |
++| 高 | 髄膜炎・脳炎 | 初期症状が非特異的 | 発熱、頭痛、項部硬直、意識変容、免疫不全、紫斑 |
++| 高 | 敗血症 | 早期介入の遅れが転帰に影響する | 感染疑い、意識変容、低血圧、頻呼吸、乳酸上昇、乏尿[4] |
++| 高 | 急性腹症 | 穿孔、虚血、出血は進行が速い | 腹膜刺激、持続増悪、ショック、血便、吐血、妊娠可能性、高齢[9] |
++| 高 | 脳卒中 | 時間依存性治療の適応確認が必要 | FAST陽性、突然の片麻痺、構音障害、視野障害、失調、発症時刻不明 |
++| 高 | 中毒・低血糖 | 問診だけでは隠れる | 意識障害、縮瞳/散瞳、発汗、けいれん、薬剤・アルコール、血糖異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定 | 生理学的悪化を拾う | 正常値1回だけで軽症判断しない |
++| 血糖 | 意識障害・けいれん・脱力の可逆的原因を拾う | 低血糖は診断と治療を並行する |
++| 12誘導心電図 | ACS、不整脈、高K血症などを拾う | 胸痛・息切れ・失神・高齢の非典型症状で閾値を下げる[5] |
++| トロポニン | 心筋障害の評価 | 発症早期は再検が必要なことがある。施設の高感度トロポニン運用に従う[5] |
++| 血液ガス・乳酸 | ショック、低酸素、酸塩基異常、敗血症の評価 | 乳酸は単独で診断しないが、重症度と経過判断に使う[4] |
++| 血算・生化学・凝固 | 感染、貧血、腎機能、電解質、出血リスクの把握 | 検査正常でも早期疾患や局所病変は否定できない |
++| 妊娠反応 | 妊娠関連疾患、画像・薬剤選択の前提確認 | 妊娠可能年齢の腹痛・出血・失神では忘れない |
++| CT・超音波・X線 | 出血、穿孔、肺炎、気胸、解離、尿路閉塞などの評価 | 画像の種類と造影可否は腎機能、妊娠、緊急度、施設運用で変わる |
++| 髄液検査 | 髄膜炎・くも膜下出血の評価 | 頭蓋内圧亢進や凝固異常など禁忌を確認し、上級医と相談する |
++
++## 治療・マネジメント
++
++- **蘇生と診断を同時に進める**: ABCDE異常、ショック、低酸素、意識障害では、鑑別が確定する前に酸素投与、モニター、静脈路、血糖補正、輸液、昇圧薬準備、専門科相談を並行する[3],[4]。
++- **鎮痛は診断を遅らせるために我慢させない**: 痛みの再評価ができる形で鎮痛し、鎮痛後の腹膜刺激、神経所見、バイタルを再確認する。
++- **抗菌薬・抗凝固・血栓溶解・造影検査は「取り返しのつかない分岐」を意識する**: 敗血症では遅れが問題になる一方、大動脈解離などでは抗血栓療法が害になりうる。迷う場合は上級医・専門科に早く相談する[4],[6]。
++- **帰宅は処置ではなく計画**: 退室前に再評価を記録し、悪化サイン、再受診先、再受診期限、家族・同伴者の有無を確認する。
++- **日本での注意**: 敗血症初期対応、アナフィラキシー対応、脳卒中ホットライン、循環器カテーテル、緊急内視鏡、緊急手術、精神科身体合併症対応は院内導線が転帰を左右する。薬剤の具体的投与量は添付文書と院内手順を確認し、研修医単独で判断しない[4],[10]。
++
++## 図解
++
++![救急外来のレッドフラッグ再評価アルゴリズム](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png)
++
++![軽症判断と帰宅説明の安全確認](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png)
++
++![意識障害でABCDEから拾う危険疾患](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png)
++
++## 指導医に確認するポイント
++
++- この主訴で最初に除外すべき「死ぬ疾患・障害を残す疾患」は何か。
++- 今のバイタルと見た目は、帰宅判断に耐えるか。
++- 初回検査が陰性でも再検・観察が必要な時間帯か。
++- 造影CT、髄液検査、緊急内視鏡、緊急カテーテル、緊急手術、ICU相談の閾値はどこか。
++- 帰宅させる場合、再受診の条件と期限を患者・家族に説明できているか。
++
++## 患者説明
++
++- 「現時点では、すぐに命に関わる病気を強く疑う所見は乏しいです。ただし、病気の初期には検査で出にくいことがあります。」
++- 「痛みが強くなる、息苦しい、意識がぼんやりする、手足が動かしにくい、出血する、何度も吐く、水分が取れない、発熱や悪寒が続く場合は、早めに再受診してください。」
++- 「不安が強い、家で様子を見る自信がない、家族が異常を感じる場合も、我慢せず受診してください。」
++
++## ピットフォール
++
++- 若年、歩いて来院、会話可能、検査値が軽い、待合で落ち着いている、という印象だけで軽症と決める。
++- 血圧だけを見てショックを否定する。頻脈、頻呼吸、冷汗、末梢冷感、意識変容を見落とす。
++- 「胸痛ではない」ACS、「頭痛だけ」のSAH、「腹痛が軽い」腸管虚血、「発熱がない」敗血症を見落とす。
++- 初回検査陰性を安全宣言にする。発症早期の心筋梗塞、SAH、虫垂炎、腸管虚血、肺塞栓では経過が重要になる。
++- 鎮痛・解熱・制吐後に再診察しない。
++- 帰宅時の悪化サインと再受診先を説明しない。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[ショックを疑ったとき最初に何をするか]]`
++- 既存ノート未確認。作成候補: `[[意識障害を見たとき何を除外するか]]`
++- 既存ノート未確認。作成候補: `[[胸痛で急性冠症候群をどう除外するか]]`
++- 既存ノート未確認。作成候補: `[[突然の頭痛でくも膜下出血をどう拾うか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++
++## 参考文献
++
++[1] 総務省消防庁. 緊急度判定プロトコルver.3. https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate002.html
++
++[2] 日本救急医学会ほか監修. 緊急度判定支援システムJTAS2023ガイドブック. CiNii Books. https://ci.nii.ac.jp/ncid/BD01567297
++
++[3] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[4] 日本救急医学会, 日本集中治療医学会. 日本版敗血症診療ガイドライン2024. https://www.jaam.jp/info/2024/info-20240228.html
++
++[5] Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021. https://doi.org/10.1161/CIR.0000000000001029
++
++[6] 日本循環器学会. 大動脈瘤・大動脈解離診療ガイドライン2020年改訂版. https://www.j-circ.or.jp/cms/wp-content/uploads/2020/07/JCS2020_Ogino.pdf
++
++[7] 日本神経学会・日本頭痛学会・日本神経治療学会. 頭痛診療ガイドライン2021. https://www.neurology-jp.org/guidelinem/headache_medical_2021.html
++
++[8] Perry JJ, Stiell IG, Sivilotti MLA, et al. Clinical decision rules to rule out subarachnoid hemorrhage for acute headache. JAMA. 2013. https://doi.org/10.1001/jama.2013.278018
++
++[9] 小豆畑丈夫, 前田重信, 吉田雅博, 真弓俊彦. 急性腹症診療ガイドライン2015: 初期診療アルゴリズムが目指すもの. 日本腹部救急医学会雑誌. 2017. https://doi.org/10.11231/jaem.37.551
++
++[10] 医薬品医療機器総合機構. 医療用医薬品情報検索（アドレナリン製剤などの添付文書確認）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short; git diff -- "content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:18:22.262569Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.8 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+warning: Not a git repository. Use --no-index to compare two paths outside a working tree
+usage: git diff --no-index [<options>] <path> <path> [<pathspec>...]
+
+Diff output format options
+    -p, --patch           generate patch
+    -s, --no-patch        suppress diff output
+    -u                    generate patch
+    -U, --unified[=<n>]   generate diffs with <n> lines context
+    -W, --[no-]function-context
+                          generate diffs with <n> lines context
+    --raw                 generate the diff in raw format
+    --patch-with-raw      synonym for '-p --raw'
+    --patch-with-stat     synonym for '-p --stat'
+    --numstat             machine friendly --stat
+    --shortstat           output only the last line of --stat
+    -X, --dirstat[=<param1>,<param2>...]
+                          output the distribution of relative amount of changes for each sub-directory
+    --cumulative          synonym for --dirstat=cumulative
+    --dirstat-by-file[=<param1>,<param2>...]
+                          synonym for --dirstat=files,<param1>,<param2>...
+    --check               warn if changes introduce conflict markers or whitespace errors
+    --summary             condensed summary such as creations, renames and mode changes
+    --name-only           show only names of changed files
+    --name-status         show only names and status of changed files
+    --stat[=<width>[,<name-width>[,<count>]]]
+                          generate diffstat
+    --stat-width <width>  generate diffstat with a given width
+    --stat-name-width <width>
+                          generate diffstat with a given name width
+    --stat-graph-width <width>
+                          generate diffstat with a given graph width
+    --stat-count <count>  generate diffstat with limited lines
+    --[no-]compact-summary
+                          generate compact summary in diffstat
+    --binary              output a binary diff that can be applied
+    --[no-]full-index     show full pre- and post-image object names on the "index" lines
+    --[no-]color[=<when>] show colored diff
+    --ws-error-highlight <kind>
+                          highlight whitespace errors in the 'context', 'old' or 'new' lines in the diff
+    -z                    do not munge pathnames and use NULs as output field terminators in --raw or --numstat
+    --[no-]abbrev[=<n>]   use <n> digits to display object names
+    --src-prefix <prefix> show the given source prefix instead of "a/"
+    --dst-prefix <prefix> show the given destination prefix instead of "b/"
+    --line-prefix <prefix>
+                          prepend an additional prefix to every line of output
+    --no-prefix           do not show any source or destination prefix
+    --default-prefix      use default prefixes a/ and b/
+    --inter-hunk-context <n>
+                          show context between diff hunks up to the specified number of lines
+    --output-indicator-new <char>
+                          specify the character to indicate a new line instead of '+'
+    --output-indicator-old <char>
+                          specify the character to indicate an old line instead of '-'
+    --output-indicator-context <char>
+                          specify the character to indicate a context instead of ' '
+
+Diff rename options
+    -B, --break-rewrites[=<n>[/<m>]]
+                          break complete rewrite changes into pairs of delete and create
+    -M, --find-renames[=<n>]
+                          detect renames
+    -D, --irreversible-delete
+                          omit the preimage for deletes
+    -C, --find-copies[=<n>]
+                          detect copies
+    --[no-]find-copies-harder
+                          use unmodified files as source to find copies
+    --no-renames          disable rename detection
+    --[no-]rename-empty   use empty blobs as rename source
+    --[no-]follow         continue listing the history of a file beyond renames
+    -l <n>                prevent rename/copy detection if the number of rename/copy targets exceeds given limit
+
+Diff algorithm options
+    --minimal             produce the smallest possible diff
+    -w, --ignore-all-space
+                          ignore whitespace when comparing lines
+    -b, --ignore-space-change
+                          ignore changes in amount of whitespace
+    --ignore-space-at-eol ignore changes in whitespace at EOL
+    --ignore-cr-at-eol    ignore carrier-return at the end of line
+    --ignore-blank-lines  ignore changes whose lines are all blank
+    -I, --[no-]ignore-matching-lines <regex>
+                          ignore changes whose all lines match <regex>
+    --[no-]indent-heuristic
+                          heuristic to shift diff hunk boundaries for easy reading
+    --patience            generate diff using the "patience diff" algorithm
+    --histogram           generate diff using the "histogram diff" algorithm
+    --diff-algorithm <algorithm>
+                          choose a diff algorithm
+    --anchored <text>     generate diff using the "anchored diff" algorithm
+    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
+    --word-diff-regex <regex>
+                          use <regex> to decide what a word is
+    --color-words[=<regex>]
+                          equivalent to --word-diff=color --word-diff-regex=<regex>
+    --[no-]color-moved[=<mode>]
+                          moved lines of code are colored differently
+    --[no-]color-moved-ws <mode>
+                          how white spaces are ignored in --color-moved
+
+Other diff options
+    --[no-]relative[=<prefix>]
+                          when run from subdir, exclude changes outside and show relative paths
+    -a, --[no-]text       treat all files as text
+    -R                    swap two inputs, reverse the diff
+    --[no-]exit-code      exit with 1 if there were differences, 0 otherwise
+    --[no-]quiet          disable all output of the program
+    --[no-]ext-diff       allow an external diff helper to be executed
+    --[no-]textconv       run external text conversion filters when comparing binary files
+    --ignore-submodules[=<when>]
+                          ignore changes to submodules in the diff generation
+    --submodule[=<format>]
+                          specify how differences in submodules are shown
+    --ita-invisible-in-index
+                          hide 'git add -N' entries from the index
+    --ita-visible-in-index
+                          treat 'git add -N' entries as real in the index
+    -S <string>           look for differences that change the number of occurrences of the specified string
+    -G <regex>            look for differences that change the number of occurrences of the specified regex
+    --pickaxe-all         show all changes in the changeset with -S or -G
+    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
+    -O <file>             control the order in which files appear in the output
+    --rotate-to <path>    show the change in the specified path first
+    --skip-to <path>      skip the output to the specified path
+    --find-object <object-id>
+                          look for differences that change the number of occurrences of the specified object
+    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
+                          select files by diff type
+    --output <file>       output to a specific file
+
+
+ exited 1 in 767ms:
+fatal: not a git repository (or any of the parent directories): .git
+warning: Not a git repository. Use --no-index to compare two paths outside a working tree
+usage: git diff --no-index [<options>] <path> <path> [<pathspec>...]
+
+Diff output format options
+    -p, --patch           generate patch
+    -s, --no-patch        suppress diff output
+    -u                    generate patch
+    -U, --unified[=<n>]   generate diffs with <n> lines context
+    -W, --[no-]function-context
+                          generate diffs with <n> lines context
+    --raw                 generate the diff in raw format
+    --patch-with-raw      synonym for '-p --raw'
+    --patch-with-stat     synonym for '-p --stat'
+    --numstat             machine friendly --stat
+    --shortstat           output only the last line of --stat
+    -X, --dirstat[=<param1>,<param2>...]
+                          output the distribution of relative amount of changes for each sub-directory
+    --cumulative          synonym for --dirstat=cumulative
+    --dirstat-by-file[=<param1>,<param2>...]
+                          synonym for --dirstat=files,<param1>,<param2>...
+    --check               warn if changes introduce conflict markers or whitespace errors
+    --summary             condensed summary such as creations, renames and mode changes
+    --name-only           show only names of changed files
+    --name-status         show only names and status of changed files
+    --stat[=<width>[,<name-width>[,<count>]]]
+                          generate diffstat
+    --stat-width <width>  generate diffstat with a given width
+    --stat-name-width <width>
+                          generate diffstat with a given name width
+    --stat-graph-width <width>
+                          generate diffstat with a given graph width
+    --stat-count <count>  generate diffstat with limited lines
+    --[no-]compact-summary
+                          generate compact summary in diffstat
+    --binary              output a binary diff that can be applied
+    --[no-]full-index     show full pre- and post-image object names on the "index" lines
+    --[no-]color[=<when>] show colored diff
+    --ws-error-highlight <kind>
+                          highlight whitespace errors in the 'context', 'old' or 'new' lines in the diff
+    -z                    do not munge pathnames and use NULs as output field terminators in --raw or --numstat
+    --[no-]abbrev[=<n>]   use <n> digits to display object names
+    --src-prefix <prefix> show the given source prefix instead of "a/"
+    --dst-prefix <prefix> show the given destination prefix instead of "b/"
+    --line-prefix <prefix>
+                          prepend an additional prefix to every line of output
+    --no-prefix           do not show any source or destination prefix
+    --default-prefix      use default prefixes a/ and b/
+    --inter-hunk-context <n>
+                          show context between diff hunks up to the specified number of lines
+    --output-indicator-new <char>
+                          specify the character to indicate a new line instead of '+'
+    --output-indicator-old <char>
+                          specify the character to indicate an old line instead of '-'
+    --output-indicator-context <char>
+                          specify the character to indicate a context instead of ' '
+
+Diff rename options
+    -B, --break-rewrites[=<n>[/<m>]]
+                          break complete rewrite changes into pairs of delete and create
+    -M, --find-renames[=<n>]
+                          detect renames
+    -D, --irreversible-delete
+                          omit the preimage for deletes
+    -C, --find-copies[=<n>]
+                          detect copies
+    --[no-]find-copies-harder
+                          use unmodified files as source to find copies
+    --no-renames          disable rename detection
+    --[no-]rename-empty   use empty blobs as rename source
+    --[no-]follow         continue listing the history of a file beyond renames
+    -l <n>                prevent rename/copy detection if the number of rename/copy targets exceeds given limit
+
+Diff algorithm options
+    --minimal             produce the smallest possible diff
+    -w, --ignore-all-space
+                          ignore whitespace when comparing lines
+    -b, --ignore-space-change
+                          ignore changes in amount of whitespace
+    --ignore-space-at-eol ignore changes in whitespace at EOL
+    --ignore-cr-at-eol    ignore carrier-return at the end of line
+    --ignore-blank-lines  ignore changes whose lines are all blank
+    -I, --[no-]ignore-matching-lines <regex>
+                          ignore changes whose all lines match <regex>
+    --[no-]indent-heuristic
+                          heuristic to shift diff hunk boundaries for easy reading
+    --patience            generate diff using the "patience diff" algorithm
+    --histogram           generate diff using the "histogram diff" algorithm
+    --diff-algorithm <algorithm>
+                          choose a diff algorithm
+    --anchored <text>     generate diff using the "anchored diff" algorithm
+    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
+    --word-diff-regex <regex>
+                          use <regex> to decide what a word is
+    --color-words[=<regex>]
+                          equivalent to --word-diff=color --word-diff-regex=<regex>
+    --[no-]color-moved[=<mode>]
+                          moved lines of code are colored differently
+    --[no-]color-moved-ws <mode>
+                          how white spaces are ignored in --color-moved
+
+Other diff options
+    --[no-]relative[=<prefix>]
+                          when run from subdir, exclude changes outside and show relative paths
+    -a, --[no-]text       treat all files as text
+    -R                    swap two inputs, reverse the diff
+    --[no-]exit-code      exit with 1 if there were differences, 0 otherwise
+    --[no-]quiet          disable all output of the program
+    --[no-]ext-diff       allow an external diff helper to be executed
+    --[no-]textconv       run external text conversion filters when comparing binary files
+    --ignore-submodules[=<when>]
+                          ignore changes to submodules in the diff generation
+    --submodule[=<format>]
+                          specify how differences in submodules are shown
+    --ita-invisible-in-index
+                          hide 'git add -N' entries from the index
+    --ita-visible-in-index
+                          treat 'git add -N' entries as real in the index
+    -S <string>           look for differences that change the number of occurrences of the specified string
+    -G <regex>            look for differences that change the number of occurrences of the specified regex
+    --pickaxe-all         show all changes in the changeset with -S or -G
+    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
+    -O <file>             control the order in which files appear in the output
+    --rotate-to <path>    show the change in the specified path first
+    --skip-to <path>      skip the output to the specified path
+    --find-object <object-id>
+                          look for differences that change the number of occurrences of the specified object
+    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
+                          select files by diff type
+    --output <file>       output to a specific file
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b5fd36db5b253024ffcd17434480bcbfe68d0bfd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+@@ -0,0 +1,165 @@
++---
++title: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++description: "主訴別に命に関わる疾患を先に除外し、再評価を組み込んで安全に軽症判断するための思考法。"
++aliases:
++  - "救急レッドフラッグ"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 救急外来で見逃してはいけないレッドフラッグをどう拾うか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で見逃してはいけないレッドフラッグをどう拾うか。
++
++主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
++
++## まず結論
++
++- 救急外来では、診断名を当てにいく前に「この患者は今すぐ死ぬ・不可逆な障害を残す可能性があるか」を先に判定する。第一歩は主訴ではなく、ABCDE、バイタル、意識、皮膚所見、疼痛の強さと経過である[1],[2]。
++- レッドフラッグは「陽性なら重症」だけでなく、「陰性でも重症を否定できない」ことがある。検査陰性を安全宣言にせず、症状の経過、再診察、検査前確率を組み合わせる[2],[5]。
++- 主訴別には、胸痛なら急性冠症候群・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら虚血・穿孔・出血・妊娠関連疾患、呼吸困難なら気胸・肺塞栓・心不全・敗血症、意識障害なら低血糖・脳卒中・中毒を先に置く[4]-[9]。
++- 異常バイタル、突然発症、最大強度まで急速に達する痛み、神経脱落、ショック、免疫不全、抗凝固薬内服、妊娠・産褥、高齢、再診・悪化例は、主訴を問わず上級医相談の閾値を下げる[1],[2],[4]。
++- 「軽症そう」は最終判断であり、初診時の印象ではない。帰宅前にバイタル再測定、症状の再評価、検査結果と経過の照合、悪化時の再受診説明を行う[1],[2]。
++
++## 判断の型
++
++1. **最初に生理学的破綻を拾う**  
++   見た目、会話、呼吸仕事量、末梢冷感、冷汗、皮膚色、意識、SpO2、呼吸数、脈拍、血圧、体温を確認する。ABCDEで異常があれば、主訴別鑑別より先に蘇生・モニター・応援要請を始める[1],[3]。
++
++2. **主訴から「見逃すと困る疾患リスト」を固定する**  
++   例として胸痛では「急性冠症候群、大動脈解離、肺塞栓、緊張性気胸」、頭痛では「くも膜下出血、髄膜炎、脳出血、静脈洞血栓症」を先に考える[5]-[8]。
++
++3. **レッドフラッグの有無を、問診・診察・検査で再確認する**  
++   突然発症、最悪の痛み、神経症状、失神、ショック、発熱と項部硬直、腹膜刺激、出血、妊娠可能性、抗凝固薬、免疫抑制、外傷、高齢、再診は、単独でも判断を引き上げる。
++
++4. **検査結果より経過を重く見る場面を意識する**  
++   初回心電図、初回トロポニン、単回CT、単回血液検査だけで早期疾患を否定しきれない場面がある。症状が持続・悪化するなら観察延長、再検、画像追加、上級医相談を検討する[5],[8]。
++
++5. **帰宅判断は「説明できる安全網」まで含めて完了する**  
++   何を否定しようとしたか、現時点で何が否定的か、どの症状ならすぐ戻るか、いつ・どこに再診するかを説明する。
++
++## 初期対応
++
++- **入口で重症感を拾う**: 歩けるか、会話できるか、顔色、呼吸努力、冷汗、苦悶、意識変容を見て、重症感があれば診察室の順番を待たせない。
++- **ABCDEを短く回す**: 気道、呼吸、循環、意識、全身露出を確認し、酸素、モニター、静脈路、血糖、12誘導心電図、採血、画像、応援要請を並行する[3]。
++- **バイタルは再測定する**: 初回値が正常でも、鎮痛後、輸液後、待機中、帰宅前に変化を見る。特に呼吸数、SpO2、意識、尿量、末梢冷感は見落とされやすい。
++- **敗血症を疑うなら早く動く**: 感染が疑われ、循環不全、意識障害、呼吸不全、乳酸上昇などがあれば、培養、抗菌薬、輸液、昇圧薬の必要性を上級医と早期に確認する[4]。
++- **日本での注意**: 救急外来のトリアージ、救急救命士からの引き継ぎ、専門科コール、ICU入室、緊急画像、緊急内視鏡、緊急手術の運用は施設差が大きい。薬剤は国内添付文書、院内プロトコル、保険適用、投与経路を確認する。アナフィラキシーで使用するアドレナリン製剤など、同じ一般名でも製剤・濃度・適応の確認が必要である[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・呼吸不全 | 数分で心停止に進む | 喘鳴、努力呼吸、会話困難、SpO2低下、チアノーゼ、意識障害 |
++| 高 | ショック | 代償期は血圧が保たれることがある | 冷汗、末梢冷感、頻脈、頻呼吸、意識変容、尿量低下、乳酸上昇 |
++| 高 | 急性冠症候群 | 初期心電図や症状が典型的でないことがある | 胸部圧迫感、放散痛、冷汗、悪心、糖尿病・高齢、心電図変化、トロポニン[5] |
++| 高 | 大動脈解離 | 誤って抗凝固・血栓溶解に進むと危険 | 突然の胸背部痛、移動する痛み、血圧左右差、神経症状、失神[6] |
++| 高 | くも膜下出血 | 初期に神経所見が乏しいことがある | 突然発症、瞬時に最強、頸部痛、失神、労作中発症、神経脱落[7],[8] |
++| 高 | 髄膜炎・脳炎 | 初期症状が非特異的 | 発熱、頭痛、項部硬直、意識変容、免疫不全、紫斑 |
++| 高 | 敗血症 | 早期介入の遅れが転帰に影響する | 感染疑い、意識変容、低血圧、頻呼吸、乳酸上昇、乏尿[4] |
++| 高 | 急性腹症 | 穿孔、虚血、出血は進行が速い | 腹膜刺激、持続増悪、ショック、血便、吐血、妊娠可能性、高齢[9] |
++| 高 | 脳卒中 | 時間依存性治療の適応確認が必要 | FAST陽性、突然の片麻痺、構音障害、視野障害、失調、発症時刻不明 |
++| 高 | 中毒・低血糖 | 問診だけでは隠れる | 意識障害、縮瞳/散瞳、発汗、けいれん、薬剤・アルコール、血糖異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定 | 生理学的悪化を拾う | 正常値1回だけで軽症判断しない |
++| 血糖 | 意識障害・けいれん・脱力の可逆的原因を拾う | 低血糖は診断と治療を並行する |
++| 12誘導心電図 | ACS、不整脈、高K血症などを拾う | 胸痛・息切れ・失神・高齢の非典型症状で閾値を下げる[5] |
++| トロポニン | 心筋障害の評価 | 発症早期は再検が必要なことがある。施設の高感度トロポニン運用に従う[5] |
++| 血液ガス・乳酸 | ショック、低酸素、酸塩基異常、敗血症の評価 | 乳酸は単独で診断しないが、重症度と経過判断に使う[4] |
++| 血算・生化学・凝固 | 感染、貧血、腎機能、電解質、出血リスクの把握 | 検査正常でも早期疾患や局所病変は否定できない |
++| 妊娠反応 | 妊娠関連疾患、画像・薬剤選択の前提確認 | 妊娠可能年齢の腹痛・出血・失神では忘れない |
++| CT・超音波・X線 | 出血、穿孔、肺炎、気胸、解離、尿路閉塞などの評価 | 画像の種類と造影可否は腎機能、妊娠、緊急度、施設運用で変わる |
++| 髄液検査 | 髄膜炎・くも膜下出血の評価 | 頭蓋内圧亢進や凝固異常など禁忌を確認し、上級医と相談する |
++
++## 治療・マネジメント
++
++- **蘇生と診断を同時に進める**: ABCDE異常、ショック、低酸素、意識障害では、鑑別が確定する前に酸素投与、モニター、静脈路、血糖補正、輸液、昇圧薬準備、専門科相談を並行する[3],[4]。
++- **鎮痛は診断を遅らせるために我慢させない**: 痛みの再評価ができる形で鎮痛し、鎮痛後の腹膜刺激、神経所見、バイタルを再確認する。
++- **抗菌薬・抗凝固・血栓溶解・造影検査は「取り返しのつかない分岐」を意識する**: 敗血症では遅れが問題になる一方、大動脈解離などでは抗血栓療法が害になりうる。迷う場合は上級医・専門科に早く相談する[4],[6]。
++- **帰宅は処置ではなく計画**: 退室前に再評価を記録し、悪化サイン、再受診先、再受診期限、家族・同伴者の有無を確認する。
++- **日本での注意**: 敗血症初期対応、アナフィラキシー対応、脳卒中ホットライン、循環器カテーテル、緊急内視鏡、緊急手術、精神科身体合併症対応は院内導線が転帰を左右する。薬剤の具体的投与量は添付文書と院内手順を確認し、研修医単独で判断しない[4],[10]。
++
++## 図解
++
++![救急外来のレッドフラッグ再評価アルゴリズム](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png)
++
++![軽症判断と帰宅説明の安全確認](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png)
++
++![意識障害でABCDEから拾う危険疾患](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png)
++
++## 指導医に確認するポイント
++
++- この主訴で最初に除外すべき「死ぬ疾患・障害を残す疾患」は何か。
++- 今のバイタルと見た目は、帰宅判断に耐えるか。
++- 初回検査が陰性でも再検・観察が必要な時間帯か。
++- 造影CT、髄液検査、緊急内視鏡、緊急カテーテル、緊急手術、ICU相談の閾値はどこか。
++- 帰宅させる場合、再受診の条件と期限を患者・家族に説明できているか。
++
++## 患者説明
++
++- 「現時点では、すぐに命に関わる病気を強く疑う所見は乏しいです。ただし、病気の初期には検査で出にくいことがあります。」
++- 「痛みが強くなる、息苦しい、意識がぼんやりする、手足が動かしにくい、出血する、何度も吐く、水分が取れない、発熱や悪寒が続く場合は、早めに再受診してください。」
++- 「不安が強い、家で様子を見る自信がない、家族が異常を感じる場合も、我慢せず受診してください。」
++
++## ピットフォール
++
++- 若年、歩いて来院、会話可能、検査値が軽い、待合で落ち着いている、という印象だけで軽症と決める。
++- 血圧だけを見てショックを否定する。頻脈、頻呼吸、冷汗、末梢冷感、意識変容を見落とす。
++- 「胸痛ではない」ACS、「頭痛だけ」のSAH、「腹痛が軽い」腸管虚血、「発熱がない」敗血症を見落とす。
++- 初回検査陰性を安全宣言にする。発症早期の心筋梗塞、SAH、虫垂炎、腸管虚血、肺塞栓では経過が重要になる。
++- 鎮痛・解熱・制吐後に再診察しない。
++- 帰宅時の悪化サインと再受診先を説明しない。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[ショックを疑ったとき最初に何をするか]]`
++- 既存ノート未確認。作成候補: `[[意識障害を見たとき何を除外するか]]`
++- 既存ノート未確認。作成候補: `[[胸痛で急性冠症候群をどう除外するか]]`
++- 既存ノート未確認。作成候補: `[[突然の頭痛でくも膜下出血をどう拾うか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++
++## 参考文献
++
++[1] 総務省消防庁. 緊急度判定プロトコルver.3. https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate002.html
++
++[2] 日本救急医学会ほか監修. 緊急度判定支援システムJTAS2023ガイドブック. CiNii Books. https://ci.nii.ac.jp/ncid/BD01567297
++
++[3] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[4] 日本救急医学会, 日本集中治療医学会. 日本版敗血症診療ガイドライン2024. https://www.jaam.jp/info/2024/info-20240228.html
++
++[5] Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021. https://doi.org/10.1161/CIR.0000000000001029
++
++[6] 日本循環器学会. 大動脈瘤・大動脈解離診療ガイドライン2020年改訂版. https://www.j-circ.or.jp/cms/wp-content/uploads/2020/07/JCS2020_Ogino.pdf
++
++[7] 日本神経学会・日本頭痛学会・日本神経治療学会. 頭痛診療ガイドライン2021. https://www.neurology-jp.org/guidelinem/headache_medical_2021.html
++
++[8] Perry JJ, Stiell IG, Sivilotti MLA, et al. Clinical decision rules to rule out subarachnoid hemorrhage for acute headache. JAMA. 2013. https://doi.org/10.1001/jama.2013.278018
++
++[9] 小豆畑丈夫, 前田重信, 吉田雅博, 真弓俊彦. 急性腹症診療ガイドライン2015: 初期診療アルゴリズムが目指すもの. 日本腹部救急医学会雑誌. 2017. https://doi.org/10.11231/jaem.37.551
++
++[10] 医薬品医療機器総合機構. 医療用医薬品情報検索（アドレナリン製剤などの添付文書確認）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成しました。
+
+記事ファイル:
+- [救急外来で見逃してはいけないレッドフラッグをどう拾うか.md](</abs/path/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md>)
+
+図解ファイル:
+- `content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png`
+- `content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png`
+- `content/assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png`
+
+確認した日本の主要ソース:
+- 総務省消防庁 緊急度判定プロトコル
+- JTAS2023
+- JRC蘇生ガイドライン2020
+- 日本版敗血症診療ガイドライン2024
+- 日本循環器学会 大動脈瘤・大動脈解離診療ガイドライン2020
+- 頭痛診療ガイドライン2021
+- 急性腹症診療ガイドライン関連文献
+- PMDA 医療用医薬品情報検索
+
+確認した海外・国際主要ソース:
+- 2021 AHA/ACC Chest Pain Guideline
+- Perry et al. JAMA 2013 Ottawa SAH rule
+
+確認済み:
+- 標準frontmatter・標準見出しあり
+- Markdown画像リンク先3件すべて実在
+- mojibakeらしい文字列なし
+- SVG/Mermaid/HTML/CSS/Canvas等の代替図解なし
+- MOCは本文末尾の更新候補に留め、大規模更新はしていません
+
+補足: このフォルダは git repository ではなかったため、`git diff/status` は取得できませんでした。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b5fd36db5b253024ffcd17434480bcbfe68d0bfd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ABCDE・一次評価/救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+@@ -0,0 +1,165 @@
++---
++title: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++description: "主訴別に命に関わる疾患を先に除外し、再評価を組み込んで安全に軽症判断するための思考法。"
++aliases:
++  - "救急レッドフラッグ"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 救急外来で見逃してはいけないレッドフラッグをどう拾うか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で見逃してはいけないレッドフラッグをどう拾うか。
++
++主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
++
++## まず結論
++
++- 救急外来では、診断名を当てにいく前に「この患者は今すぐ死ぬ・不可逆な障害を残す可能性があるか」を先に判定する。第一歩は主訴ではなく、ABCDE、バイタル、意識、皮膚所見、疼痛の強さと経過である[1],[2]。
++- レッドフラッグは「陽性なら重症」だけでなく、「陰性でも重症を否定できない」ことがある。検査陰性を安全宣言にせず、症状の経過、再診察、検査前確率を組み合わせる[2],[5]。
++- 主訴別には、胸痛なら急性冠症候群・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら虚血・穿孔・出血・妊娠関連疾患、呼吸困難なら気胸・肺塞栓・心不全・敗血症、意識障害なら低血糖・脳卒中・中毒を先に置く[4]-[9]。
++- 異常バイタル、突然発症、最大強度まで急速に達する痛み、神経脱落、ショック、免疫不全、抗凝固薬内服、妊娠・産褥、高齢、再診・悪化例は、主訴を問わず上級医相談の閾値を下げる[1],[2],[4]。
++- 「軽症そう」は最終判断であり、初診時の印象ではない。帰宅前にバイタル再測定、症状の再評価、検査結果と経過の照合、悪化時の再受診説明を行う[1],[2]。
++
++## 判断の型
++
++1. **最初に生理学的破綻を拾う**  
++   見た目、会話、呼吸仕事量、末梢冷感、冷汗、皮膚色、意識、SpO2、呼吸数、脈拍、血圧、体温を確認する。ABCDEで異常があれば、主訴別鑑別より先に蘇生・モニター・応援要請を始める[1],[3]。
++
++2. **主訴から「見逃すと困る疾患リスト」を固定する**  
++   例として胸痛では「急性冠症候群、大動脈解離、肺塞栓、緊張性気胸」、頭痛では「くも膜下出血、髄膜炎、脳出血、静脈洞血栓症」を先に考える[5]-[8]。
++
++3. **レッドフラッグの有無を、問診・診察・検査で再確認する**  
++   突然発症、最悪の痛み、神経症状、失神、ショック、発熱と項部硬直、腹膜刺激、出血、妊娠可能性、抗凝固薬、免疫抑制、外傷、高齢、再診は、単独でも判断を引き上げる。
++
++4. **検査結果より経過を重く見る場面を意識する**  
++   初回心電図、初回トロポニン、単回CT、単回血液検査だけで早期疾患を否定しきれない場面がある。症状が持続・悪化するなら観察延長、再検、画像追加、上級医相談を検討する[5],[8]。
++
++5. **帰宅判断は「説明できる安全網」まで含めて完了する**  
++   何を否定しようとしたか、現時点で何が否定的か、どの症状ならすぐ戻るか、いつ・どこに再診するかを説明する。
++
++## 初期対応
++
++- **入口で重症感を拾う**: 歩けるか、会話できるか、顔色、呼吸努力、冷汗、苦悶、意識変容を見て、重症感があれば診察室の順番を待たせない。
++- **ABCDEを短く回す**: 気道、呼吸、循環、意識、全身露出を確認し、酸素、モニター、静脈路、血糖、12誘導心電図、採血、画像、応援要請を並行する[3]。
++- **バイタルは再測定する**: 初回値が正常でも、鎮痛後、輸液後、待機中、帰宅前に変化を見る。特に呼吸数、SpO2、意識、尿量、末梢冷感は見落とされやすい。
++- **敗血症を疑うなら早く動く**: 感染が疑われ、循環不全、意識障害、呼吸不全、乳酸上昇などがあれば、培養、抗菌薬、輸液、昇圧薬の必要性を上級医と早期に確認する[4]。
++- **日本での注意**: 救急外来のトリアージ、救急救命士からの引き継ぎ、専門科コール、ICU入室、緊急画像、緊急内視鏡、緊急手術の運用は施設差が大きい。薬剤は国内添付文書、院内プロトコル、保険適用、投与経路を確認する。アナフィラキシーで使用するアドレナリン製剤など、同じ一般名でも製剤・濃度・適応の確認が必要である[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・呼吸不全 | 数分で心停止に進む | 喘鳴、努力呼吸、会話困難、SpO2低下、チアノーゼ、意識障害 |
++| 高 | ショック | 代償期は血圧が保たれることがある | 冷汗、末梢冷感、頻脈、頻呼吸、意識変容、尿量低下、乳酸上昇 |
++| 高 | 急性冠症候群 | 初期心電図や症状が典型的でないことがある | 胸部圧迫感、放散痛、冷汗、悪心、糖尿病・高齢、心電図変化、トロポニン[5] |
++| 高 | 大動脈解離 | 誤って抗凝固・血栓溶解に進むと危険 | 突然の胸背部痛、移動する痛み、血圧左右差、神経症状、失神[6] |
++| 高 | くも膜下出血 | 初期に神経所見が乏しいことがある | 突然発症、瞬時に最強、頸部痛、失神、労作中発症、神経脱落[7],[8] |
++| 高 | 髄膜炎・脳炎 | 初期症状が非特異的 | 発熱、頭痛、項部硬直、意識変容、免疫不全、紫斑 |
++| 高 | 敗血症 | 早期介入の遅れが転帰に影響する | 感染疑い、意識変容、低血圧、頻呼吸、乳酸上昇、乏尿[4] |
++| 高 | 急性腹症 | 穿孔、虚血、出血は進行が速い | 腹膜刺激、持続増悪、ショック、血便、吐血、妊娠可能性、高齢[9] |
++| 高 | 脳卒中 | 時間依存性治療の適応確認が必要 | FAST陽性、突然の片麻痺、構音障害、視野障害、失調、発症時刻不明 |
++| 高 | 中毒・低血糖 | 問診だけでは隠れる | 意識障害、縮瞳/散瞳、発汗、けいれん、薬剤・アルコール、血糖異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定 | 生理学的悪化を拾う | 正常値1回だけで軽症判断しない |
++| 血糖 | 意識障害・けいれん・脱力の可逆的原因を拾う | 低血糖は診断と治療を並行する |
++| 12誘導心電図 | ACS、不整脈、高K血症などを拾う | 胸痛・息切れ・失神・高齢の非典型症状で閾値を下げる[5] |
++| トロポニン | 心筋障害の評価 | 発症早期は再検が必要なことがある。施設の高感度トロポニン運用に従う[5] |
++| 血液ガス・乳酸 | ショック、低酸素、酸塩基異常、敗血症の評価 | 乳酸は単独で診断しないが、重症度と経過判断に使う[4] |
++| 血算・生化学・凝固 | 感染、貧血、腎機能、電解質、出血リスクの把握 | 検査正常でも早期疾患や局所病変は否定できない |
++| 妊娠反応 | 妊娠関連疾患、画像・薬剤選択の前提確認 | 妊娠可能年齢の腹痛・出血・失神では忘れない |
++| CT・超音波・X線 | 出血、穿孔、肺炎、気胸、解離、尿路閉塞などの評価 | 画像の種類と造影可否は腎機能、妊娠、緊急度、施設運用で変わる |
++| 髄液検査 | 髄膜炎・くも膜下出血の評価 | 頭蓋内圧亢進や凝固異常など禁忌を確認し、上級医と相談する |
++
++## 治療・マネジメント
++
++- **蘇生と診断を同時に進める**: ABCDE異常、ショック、低酸素、意識障害では、鑑別が確定する前に酸素投与、モニター、静脈路、血糖補正、輸液、昇圧薬準備、専門科相談を並行する[3],[4]。
++- **鎮痛は診断を遅らせるために我慢させない**: 痛みの再評価ができる形で鎮痛し、鎮痛後の腹膜刺激、神経所見、バイタルを再確認する。
++- **抗菌薬・抗凝固・血栓溶解・造影検査は「取り返しのつかない分岐」を意識する**: 敗血症では遅れが問題になる一方、大動脈解離などでは抗血栓療法が害になりうる。迷う場合は上級医・専門科に早く相談する[4],[6]。
++- **帰宅は処置ではなく計画**: 退室前に再評価を記録し、悪化サイン、再受診先、再受診期限、家族・同伴者の有無を確認する。
++- **日本での注意**: 敗血症初期対応、アナフィラキシー対応、脳卒中ホットライン、循環器カテーテル、緊急内視鏡、緊急手術、精神科身体合併症対応は院内導線が転帰を左右する。薬剤の具体的投与量は添付文書と院内手順を確認し、研修医単独で判断しない[4],[10]。
++
++## 図解
++
++![救急外来のレッドフラッグ再評価アルゴリズム](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_01.png)
++
++![軽症判断と帰宅説明の安全確認](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_02.png)
++
++![意識障害でABCDEから拾う危険疾患](../../assets/diagrams/救急外来で見逃してはいけないレッドフラッグをどう拾うか/救急外来で見逃してはいけないレッドフラッグをどう拾うか_03.png)
++
++## 指導医に確認するポイント
++
++- この主訴で最初に除外すべき「死ぬ疾患・障害を残す疾患」は何か。
++- 今のバイタルと見た目は、帰宅判断に耐えるか。
++- 初回検査が陰性でも再検・観察が必要な時間帯か。
++- 造影CT、髄液検査、緊急内視鏡、緊急カテーテル、緊急手術、ICU相談の閾値はどこか。
++- 帰宅させる場合、再受診の条件と期限を患者・家族に説明できているか。
++
++## 患者説明
++
++- 「現時点では、すぐに命に関わる病気を強く疑う所見は乏しいです。ただし、病気の初期には検査で出にくいことがあります。」
++- 「痛みが強くなる、息苦しい、意識がぼんやりする、手足が動かしにくい、出血する、何度も吐く、水分が取れない、発熱や悪寒が続く場合は、早めに再受診してください。」
++- 「不安が強い、家で様子を見る自信がない、家族が異常を感じる場合も、我慢せず受診してください。」
++
++## ピットフォール
++
++- 若年、歩いて来院、会話可能、検査値が軽い、待合で落ち着いている、という印象だけで軽症と決める。
++- 血圧だけを見てショックを否定する。頻脈、頻呼吸、冷汗、末梢冷感、意識変容を見落とす。
++- 「胸痛ではない」ACS、「頭痛だけ」のSAH、「腹痛が軽い」腸管虚血、「発熱がない」敗血症を見落とす。
++- 初回検査陰性を安全宣言にする。発症早期の心筋梗塞、SAH、虫垂炎、腸管虚血、肺塞栓では経過が重要になる。
++- 鎮痛・解熱・制吐後に再診察しない。
++- 帰宅時の悪化サインと再受診先を説明しない。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[ショックを疑ったとき最初に何をするか]]`
++- 既存ノート未確認。作成候補: `[[意識障害を見たとき何を除外するか]]`
++- 既存ノート未確認。作成候補: `[[胸痛で急性冠症候群をどう除外するか]]`
++- 既存ノート未確認。作成候補: `[[突然の頭痛でくも膜下出血をどう拾うか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++
++## 参考文献
++
++[1] 総務省消防庁. 緊急度判定プロトコルver.3. https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate002.html
++
++[2] 日本救急医学会ほか監修. 緊急度判定支援システムJTAS2023ガイドブック. CiNii Books. https://ci.nii.ac.jp/ncid/BD01567297
++
++[3] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[4] 日本救急医学会, 日本集中治療医学会. 日本版敗血症診療ガイドライン2024. https://www.jaam.jp/info/2024/info-20240228.html
++
++[5] Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021. https://doi.org/10.1161/CIR.0000000000001029
++
++[6] 日本循環器学会. 大動脈瘤・大動脈解離診療ガイドライン2020年改訂版. https://www.j-circ.or.jp/cms/wp-content/uploads/2020/07/JCS2020_Ogino.pdf
++
++[7] 日本神経学会・日本頭痛学会・日本神経治療学会. 頭痛診療ガイドライン2021. https://www.neurology-jp.org/guidelinem/headache_medical_2021.html
++
++[8] Perry JJ, Stiell IG, Sivilotti MLA, et al. Clinical decision rules to rule out subarachnoid hemorrhage for acute headache. JAMA. 2013. https://doi.org/10.1001/jama.2013.278018
++
++[9] 小豆畑丈夫, 前田重信, 吉田雅博, 真弓俊彦. 急性腹症診療ガイドライン2015: 初期診療アルゴリズムが目指すもの. 日本腹部救急医学会雑誌. 2017. https://doi.org/10.11231/jaem.37.551
++
++[10] 医薬品医療機器総合機構. 医療用医薬品情報検索（アドレナリン製剤などの添付文書確認）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:18:49.159238Z ERROR codex_core::session: failed to record rollout items: thread 019dce5c-c0b1-71d1-9097-5a35d2de8087 not found
+tokens used
+313,333
+

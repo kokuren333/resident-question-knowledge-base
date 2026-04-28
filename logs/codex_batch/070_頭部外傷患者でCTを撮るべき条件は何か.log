@@ -1,0 +1,3164 @@
+[START] 2026-04-27 19:33:26
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 頭部外傷患者でCTを撮るべき条件は何か
+- 実タイトル: 頭部外傷患者でCTを撮るべき条件は何か
+- 説明: 意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+- 図解保存先: content/assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か
+- 図解ファイル接頭辞: 頭部外傷患者でCTを撮るべき条件は何か
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `頭部外傷患者でCTを撮るべき条件は何か_01.png`, `頭部外傷患者でCTを撮るべき条件は何か_02.png`, `頭部外傷患者でCTを撮るべき条件は何か_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。公開前チェック相当で、標準見出し、frontmatter、引用URL、wikilink実在、画像リンク実在、文字化け、禁止図解形式の混入なしを確認済みです。
+
+記事ファイル:
+[頭部外傷患者でCTを撮るべき条件は何か.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md)
+
+作成した図解ファイル:
+- `content/assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png`
+- `content/assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png`
+- `content/assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png`
+
+確認した日本の主要ソース:
+- 日本脳神経外科学会・日本脳神経外傷学会監修『頭部外傷治療・管理のガイドライン 第4版』
+- 日本外傷学会・日本救急医学会監修『外傷初期診療ガイドラインJATEC 改訂第6版』
+- PMDA 医療用医薬品情報: エリキュース、ワーファリン
+
+確認した海外・国際主要ソース:
+- NICE NG232 Head injury
+- ACEP 2023 Mild Traumatic Brain Injury Clinical Policy
+- Canadian CT Head Rule
+- NEXUS Head CT
+- CDC mild TBI/concussion danger signs and discharge guidance
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce80-48a4-76f2-a473-ce07d19e4f71
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 頭部外傷患者でCTを撮るべき条件は何か
+- 実タイトル: 頭部外傷患者でCTを撮るべき条件は何か
+- 説明: 意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+- 図解保存先: content/assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か
+- 図解ファイル接頭辞: 頭部外傷患者でCTを撮るべき条件は何か
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `頭部外傷患者でCTを撮るべき条件は何か_01.png`, `頭部外傷患者でCTを撮るべき条件は何か_02.png`, `頭部外傷患者でCTを撮るべき条件は何か_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:33:27.112164Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+作業に入ります。まずテンプレートと該当スキルの手順を確認し、既存ノートの形式に合わせて本文・引用・図解配置を組み立てます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\content\\80_テンプレート\\Template｜クリニカルクエスチョン.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1215ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+ succeeded in 1227ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 目的
+
+研修医向けクリニカルクエスチョンの前工程として、使うべき根拠を選び、本文に入れる主張と引用番号を整理する。
+
+文字化けを避ける。検索語、引用、文献名、ログ、Markdownには UTF-8 で読める日本語・英語だけを残し、mojibake が見えた場合は一次情報に戻って修正する。
+
+## ソース優先順位
+
+1. 日本の診療ガイドライン、国内学会声明、厚生労働省、PMDA、医薬品添付文書
+2. 英語圏・国際ガイドライン、WHO、CDC、NICE、IDSA、AHA/ACC、ESCなどの公的資料
+3. システマティックレビュー、メタ解析
+4. 大規模RCT、重要な観察研究
+5. 主要レビュー、教科書的総説
+6. FDA/EMAなどの海外規制当局情報
+7. 主要原著論文
+
+## 評価軸
+
+- その根拠が何の臨床判断を支えるか。
+- 対象患者が研修医の現場と近いか。
+- 効果だけでなく害、禁忌、限界が分かるか。
+- 推奨の強さとエビデンスの質が明示されているか。
+- DOI URL または公式URLを確認できるか。
+- 日本の研修医が使う際に、国内適応、用量、製剤、制度、保険、施設運用の差が問題にならないか。
+
+## 出力形式
+
+```markdown
+## Evidence brief
+
+- 中心CQ:
+- 対象読者:
+- 重要な安全論点:
+- 確立している点:
+- 議論中の点:
+- 避けるべき断定:
+- 日本の資料:
+- 海外の資料:
+- 日本と海外の違い:
+
+## Claim-evidence table
+
+| citation_no | section | 主張 | 根拠 | ソース種別 | 確信度 | 注意点 |
+|---|---|---|---|---|---|---|
+| [1] | まず結論 |  |  | guideline/review/original | 高/中/低 |  |
+
+## 参考文献
+
+[1] 著者または組織. (年). タイトル. URL
+```
+
+## 医療安全
+
+根拠が不十分な介入、施設差の大きい運用、専門科判断が必要な内容は、本文では「上級医・専門科に相談」と明示する。
+
+ succeeded in 1276ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+├── 06_消化器/
+├── 07_腎臓・泌尿器/
+├── 08_内分泌・代謝/
+├── 09_神経/
+├── 10_精神・せん妄・睡眠/
+├── 11_血液・腫瘍・輸血/
+├── 12_膠原病・免疫・アレルギー/
+├── 13_小児・産婦人科/
+├── 14_外科・整形・皮膚/
+├── 15_検査・画像・手技/
+├── 16_薬剤・処方・副作用/
+├── 17_病棟管理・退院支援/
+├── 18_医療安全・法律・倫理/
+├── 19_研修医の働き方・学習法/
+├── 80_テンプレート/
+└── 90_未分類・インボックス/
+```
+
+## 標準frontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 標準見出し
+
+```markdown
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+```
+
+## 書き方
+
+- 「まず結論」は5-8行程度で、最初に読む価値を作る。
+- 「判断の型」は、研修医がベッドサイドで使える順序にする。
+- 「初期対応」は ABCDE、バイタル、重症度、隔離、安全確保などを必要に応じて含める。
+- 「鑑別・見逃し」は重症疾患を先に置く。
+- 「検査」は目的別に書き、ルーチン検査の羅列にしない。
+- 「治療・マネジメント」は一般原則、禁忌、相談基準を中心にする。
+- 「図解」には `$imagegen` で生成した2-3個のラスター画像を添付する。画像ファイルは `content/assets/diagrams/{{note_slug}}/` に置き、存在確認後にリンクする。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUMLなどで図解を作らない。
+- 「患者説明」は短い日本語で、過度な安心や断定を避ける。
+- 「ピットフォール」は研修医が実際に間違えやすい点に絞る。
+
+web search: 
+web search: 日本 頭部外傷 CT 適応 ガイドライン 軽症 頭部外傷 抗凝固薬 高齢者 嘔吐 意識障害
+web search: 
+web search: site:jsts.umin.jp 頭部外傷 ガイドライン PDF 画像診断 高齢者 抗凝固
+web search: 
+web search: ACEP clinical policy mild traumatic brain injury anticoagulants CT 2023
+codex
+テンプレートは標準frontmatterと標準見出しを使う形式でした。根拠は日本資料として日本脳神経外科学会・日本脳神経外傷学会監修ガイドライン、PMDA添付文書・安全性情報、海外資料としてNICE NG232、ACEP 2023、CCHR/NOCを軸にします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg --files content | rg 'クリニカル|頭部|外傷|救急|MOC'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒' -Force | Select-Object -First 20 | Format-Table -AutoSize" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\assets\\diagrams' -Force -ErrorAction SilentlyContinue | Select-Object -First 20 | Format-Table -AutoSize" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 808ms:
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC?????????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC?????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC???.md
+content\00_MOC\MOC????????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC???????.md
+content\80_??????\Template?MOC.md
+
+ succeeded in 845ms:
+ succeeded in 927ms:
+
+
+    ディレクトリ: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\
+    assets\diagrams
+
+
+Mode          LastWriteTime Length Name                      
+----          ------------- ------ ----                      
+d----- 2026/04/27     19:33        COPD急性増悪で救急外来では何をするか      
+d----- 2026/04/27     18:54        DNARがある患者の急変時に何を確認するか     
+d----- 2026/04/27     19:27        SpO2低下を見たとき酸素投与をどう選ぶか     
+d----- 2026/04/27     19:24        ST上昇を見たら救急外来で何をするか        
+d----- 2026/04/27     18:54        β遮断薬内服中のアナフィラキシーでは何に注意するか 
+d----- 2026/04/27     19:14        けいれん発作を見たら最初に何をするか        
+d----- 2026/04/27     19:15        けいれん重積状態をどう判断し治療するか       
+d----- 2026/04/27     18:54        せん妄を疑ったとき研修医は何から評価するか     
+d----- 2026/04/27     18:54        アセトアミノフェン中毒では何を急ぐべきか      
+d----- 2026/04/27     18:54        アナフィラキシーでアドレナリン筋注後は何を観察するか
+d----- 2026/04/27     18:54        アナフィラキシーと血管迷走神経反射をどう見分けるか 
+d----- 2026/04/27     19:08        アナフィラキシーによるショックをどう見抜き対応するか
+d----- 2026/04/27     18:54        アナフィラキシーを疑ったらアドレナリンをいつ打つか 
+d----- 2026/04/27     18:54        アナフィラキシー患者を帰宅させてよい条件は何か   
+d----- 2026/04/27     19:15        アルコール関連の意識障害をどう評価するか      
+d----- 2026/04/27     19:16        ショックの4分類を救急外来でどう見分けるか     
+d----- 2026/04/27     19:00        ショック患者を見たら最初に何をするか        
+d----- 2026/04/27     18:54        一酸化炭素中毒を疑う場面では何を確認するか     
+d----- 2026/04/27     19:30        下血・吐血患者を見たら最初に何をするか       
+d----- 2026/04/27     19:00        乳酸値が高い患者をどう解釈するか          
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\アナフィラキシーによるショックをどう見抜き対応するか.md' -Encoding UTF8 -TotalCount 120" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:34:08.860928Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+Get-Content : パス 'content\01_救急・初期対応\外傷・熱傷・中毒\アナフィラキシーによるショックをどう見抜き対応するか.md' が存在しないため検出できません。
+発生場所 行:2 文字:1
++ Get-Content -LiteralPath 'content\01_救急・初期対応\外傷・熱傷・中毒\アナフィラキシーによるショック ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (content\01_救急・初...クをどう見抜き対応するか.md:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+ exited 1 in 907ms:
+Get-Content : パス 'content\01_救急・初期対応\外傷・熱傷・中毒\アナフィラキシーによるショックをどう見抜き対応するか.md' が存在しないため検出できません。
+発生場所 行:2 文字:1
++ Get-Content -LiteralPath 'content\01_救急・初期対応\外傷・熱傷・中毒\アナフィラキシーによるショック ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (content\01_救急・初...クをどう見抜き対応するか.md:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Recurse -File -LiteralPath 'content\\01_救急・初期対応' | Select-Object -First 30 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 808ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\低血糖による意識障害を疑ったらどう対応するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\失神とけいれんをどう見分けるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\ABCDE・一次評価\\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md' -Encoding UTF8 -TotalCount 80" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Recurse -File -LiteralPath 'content' | Where-Object { "'$_.Name -match '"'意識障害|CT|抗凝固|外傷|帰宅|高齢' } | Select-Object -First 80 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 815ms:
+---
+title: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
+description: "主訴別に命に関わる疾患を先に除外し、再評価を組み込んで安全に軽症判断するための思考法。"
+aliases:
+  - "救急レッドフラッグ"
+tags:
+  - 領域/救急・初期対応
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "救急外来で見逃してはいけないレッドフラッグをどう拾うか"
+clinical_area: "救急・初期対応"
+audience: "研修医"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 救急外来で見逃してはいけないレッドフラッグをどう拾うか
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+救急外来で見逃してはいけないレッドフラッグをどう拾うか。
+
+主訴別に命に関わる疾患を先に除外する思考法を学び、安心して軽症判断できるようにする。
+
+## まず結論
+
+- 救急外来では、診断名を当てにいく前に「この患者は今すぐ死ぬ・不可逆な障害を残す可能性があるか」を先に判定する。第一歩は主訴ではなく、ABCDE、バイタル、意識、皮膚所見、疼痛の強さと経過である[1],[2]。
+- レッドフラッグは「陽性なら重症」だけでなく、「陰性でも重症を否定できない」ことがある。検査陰性を安全宣言にせず、症状の経過、再診察、検査前確率を組み合わせる[2],[5]。
+- 主訴別には、胸痛なら急性冠症候群・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら虚血・穿孔・出血・妊娠関連疾患、呼吸困難なら気胸・肺塞栓・心不全・敗血症、意識障害なら低血糖・脳卒中・中毒を先に置く[4]-[9]。
+- 異常バイタル、突然発症、最大強度まで急速に達する痛み、神経脱落、ショック、免疫不全、抗凝固薬内服、妊娠・産褥、高齢、再診・悪化例は、主訴を問わず上級医相談の閾値を下げる[1],[2],[4]。
+- 「軽症そう」は最終判断であり、初診時の印象ではない。帰宅前にバイタル再測定、症状の再評価、検査結果と経過の照合、悪化時の再受診説明を行う[1],[2]。
+
+## 判断の型
+
+1. **最初に生理学的破綻を拾う**  
+   見た目、会話、呼吸仕事量、末梢冷感、冷汗、皮膚色、意識、SpO2、呼吸数、脈拍、血圧、体温を確認する。ABCDEで異常があれば、主訴別鑑別より先に蘇生・モニター・応援要請を始める[1],[3]。
+
+2. **主訴から「見逃すと困る疾患リスト」を固定する**  
+   例として胸痛では「急性冠症候群、大動脈解離、肺塞栓、緊張性気胸」、頭痛では「くも膜下出血、髄膜炎、脳出血、静脈洞血栓症」を先に考える[5]-[8]。
+
+3. **レッドフラッグの有無を、問診・診察・検査で再確認する**  
+   突然発症、最悪の痛み、神経症状、失神、ショック、発熱と項部硬直、腹膜刺激、出血、妊娠可能性、抗凝固薬、免疫抑制、外傷、高齢、再診は、単独でも判断を引き上げる。
+
+4. **検査結果より経過を重く見る場面を意識する**  
+   初回心電図、初回トロポニン、単回CT、単回血液検査だけで早期疾患を否定しきれない場面がある。症状が持続・悪化するなら観察延長、再検、画像追加、上級医相談を検討する[5],[8]。
+
+5. **帰宅判断は「説明できる安全網」まで含めて完了する**  
+   何を否定しようとしたか、現時点で何が否定的か、どの症状ならすぐ戻るか、いつ・どこに再診するかを説明する。
+
+## 初期対応
+
+- **入口で重症感を拾う**: 歩けるか、会話できるか、顔色、呼吸努力、冷汗、苦悶、意識変容を見て、重症感があれば診察室の順番を待たせない。
+- **ABCDEを短く回す**: 気道、呼吸、循環、意識、全身露出を確認し、酸素、モニター、静脈路、血糖、12誘導心電図、採血、画像、応援要請を並行する[3]。
+- **バイタルは再測定する**: 初回値が正常でも、鎮痛後、輸液後、待機中、帰宅前に変化を見る。特に呼吸数、SpO2、意識、尿量、末梢冷感は見落とされやすい。
+- **敗血症を疑うなら早く動く**: 感染が疑われ、循環不全、意識障害、呼吸不全、乳酸上昇などがあれば、培養、抗菌薬、輸液、昇圧薬の必要性を上級医と早期に確認する[4]。
+- **日本での注意**: 救急外来のトリアージ、救急救命士からの引き継ぎ、専門科コール、ICU入室、緊急画像、緊急内視鏡、緊急手術の運用は施設差が大きい。薬剤は国内添付文書、院内プロトコル、保険適用、投与経路を確認する。アナフィラキシーで使用するアドレナリン製剤など、同じ一般名でも製剤・濃度・適応の確認が必要である[10]。
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 | 気道閉塞・呼吸不全 | 数分で心停止に進む | 喘鳴、努力呼吸、会話困難、SpO2低下、チアノーゼ、意識障害 |
+| 高 | ショック | 代償期は血圧が保たれることがある | 冷汗、末梢冷感、頻脈、頻呼吸、意識変容、尿量低下、乳酸上昇 |
+| 高 | 急性冠症候群 | 初期心電図や症状が典型的でないことがある | 胸部圧迫感、放散痛、冷汗、悪心、糖尿病・高齢、心電図変化、トロポニン[5] |
+| 高 | 大動脈解離 | 誤って抗凝固・血栓溶解に進むと危険 | 突然の胸背部痛、移動する痛み、血圧左右差、神経症状、失神[6] |
+| 高 | くも膜下出血 | 初期に神経所見が乏しいことがある | 突然発症、瞬時に最強、頸部痛、失神、労作中発症、神経脱落[7],[8] |
+| 高 | 髄膜炎・脳炎 | 初期症状が非特異的 | 発熱、頭痛、項部硬直、意識変容、免疫不全、紫斑 |
+| 高 | 敗血症 | 早期介入の遅れが転帰に影響する | 感染疑い、意識変容、低血圧、頻呼吸、乳酸上昇、乏尿[4] |
+| 高 | 急性腹症 | 穿孔、虚血、出血は進行が速い | 腹膜刺激、持続増悪、ショック、血便、吐血、妊娠可能性、高齢[9] |
+| 高 | 脳卒中 | 時間依存性治療の適応確認が必要 | FAST陽性、突然の片麻痺、構音障害、視野障害、失調、発症時刻不明 |
+| 高 | 中毒・低血糖 | 問診だけでは隠れる | 意識障害、縮瞳/散瞳、発汗、けいれん、薬剤・アルコール、血糖異常 |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+
+ succeeded in 1025ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\低血糖による意識障害を疑ったらどう対応するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\アルコール関連の意識障害をどう評価するか\アルコール関連の意識障害をどう評価するか_01.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\アルコール関連の意識障害をどう評価するか\アルコール関連の意識障害をどう評価するか_02.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\アルコール関連の意識障害をどう評価するか\アルコール関連の意識障害をどう評価するか_03.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_01.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_02.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_03.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害の鑑別をAIUEOTIPSでどう整理するか\意識障害の鑑別をAIUEOTIPSでどう整理するか_01.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害の鑑別をAIUEOTIPSでどう整理するか\意識障害の鑑別をAIUEOTIPSでどう整理するか_02.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害患者で頭部CTを急ぐべき所見は何か\意識障害患者で頭部CTを急ぐべき所見は何か_01.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害患者で頭部CTを急ぐべき所見は何か\意識障害患者で頭部CTを急ぐべき所見は何か_02.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害患者で頭部CTを急ぐべき所見は何か\意識障害患者で頭部CTを急ぐべき所見は何か_03.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害患者の気道確保はいつ必要か\意識障害患者の気道確保はいつ必要か_01.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害患者の気道確保はいつ必要か\意識障害患者の気道確保はいつ必要か_02.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害患者の気道確保はいつ必要か\意識障害患者の気道確保はいつ必要か_03.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害患者を見たら最初に何を確認するか\意識障害患者を見たら最初に何を確認するか_01.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害患者を見たら最初に何を確認するか\意識障害患者を見たら最初に何を確認するか_02.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\意識障害患者を見たら最初に何を確認するか\意識障害患者を見たら最初に何を確認するか_03.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\救急患者の帰宅可否はどう判断するか\救急患者の帰宅可否はどう判断するか_01.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\救急患者の帰宅可否はどう判断するか\救急患者の帰宅可否はどう判断するか_02.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\救急患者の帰宅可否はどう判断するか\救急患者の帰宅可否はどう判断するか_03.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\発熱と意識障害がある患者で髄膜炎をどう疑うか\発熱と意識障害がある患者で髄膜炎をどう疑うか_01.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\発熱と意識障害がある患者で髄膜炎をどう疑うか\発熱と意識障害がある患者で髄膜炎をどう疑うか_02.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\発熱と意識障害がある患者で髄膜炎をどう疑うか\発熱と意識障害がある患者で髄膜炎をどう疑うか_03.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_01.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_02.png
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_03.png
+
+codex
+$imagegen スキルを使います。図解は記事で参照する前提なので、生成後に既定保存先からプロジェクト配下へコピーし、実在確認してからMarkdownリンクを入れます。
+codex
+図解3枚は生成できています。次にファイル実体の場所を特定して、指定ディレクトリへ固定名で保存します。本文はその後に画像リンクを含めて作成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path $env:USERPROFILE'"\\.codex -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:38:56.855592Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 3.2 seconds
+Output:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3c
+                5b8da8819195d5fe569c50ca95.png
+LastWriteTime : 2026/04/27 19:38:53
+Length        : 1880276
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-48a4-76f2-a473-ce07d19e4f71\ig_0439ca82cd0d375e0169ef3c
+                75221881918a37c38ed5b92cf6.png
+LastWriteTime : 2026/04/27 19:38:50
+Length        : 1651306
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce81-0ea9-7273-b745-2cd14472b425\ig_0a6316a09fa324520169ef3c
+                58ca8c81919acce0c024b5e597.png
+LastWriteTime : 2026/04/27 19:38:49
+Length        : 1576502
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce77-0eee-7b20-823f-105891d8bba1\ig_0a44a82ec0e68db90169ef3c
+                28cf488191b4a74350c9d715df.png
+LastWriteTime : 2026/04/27 19:38:12
+Length        : 1669208
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3c
+                44d86c8191b23301a934963786.png
+LastWriteTime : 2026/04/27 19:38:07
+Length        : 1342251
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3b
+                eec3ec81919f61b8f8531c80a3.png
+LastWriteTime : 2026/04/27 19:37:58
+Length        : 1554155
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce81-ac63-7a30-b00f-460001ab3de5\ig_00cab23281773c890169ef3c
+                2951588191abb8be5a64601926.png
+LastWriteTime : 2026/04/27 19:37:53
+Length        : 1353788
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-48a4-76f2-a473-ce07d19e4f71\ig_0439ca82cd0d375e0169ef3b
+                f3702c8191a42cf95f139bc434.png
+LastWriteTime : 2026/04/27 19:37:40
+Length        : 1307796
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7f-72bd-7693-b0ed-f3b73dac46bb\ig_07a96ae82bf3b7ce0169ef3b
+                fbc900819197c4c74adc0e5a23.png
+LastWriteTime : 2026/04/27 19:37:28
+Length        : 1493802
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3c
+                0f654c81918aefacee40401d24.png
+LastWriteTime : 2026/04/27 19:37:28
+Length        : 1442182
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3b
+                fc88b88191be1135792989671b.png
+LastWriteTime : 2026/04/27 19:37:17
+Length        : 1362356
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3c
+                2238e88191891389c466bc8cec.png
+LastWriteTime : 2026/04/27 19:37:14
+Length        : 1533795
+
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path $env:USERPROFILE\.codex -Recurse -File -Include * ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 3175ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3c
+                5b8da8819195d5fe569c50ca95.png
+LastWriteTime : 2026/04/27 19:38:53
+Length        : 1880276
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-48a4-76f2-a473-ce07d19e4f71\ig_0439ca82cd0d375e0169ef3c
+                75221881918a37c38ed5b92cf6.png
+LastWriteTime : 2026/04/27 19:38:50
+Length        : 1651306
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce81-0ea9-7273-b745-2cd14472b425\ig_0a6316a09fa324520169ef3c
+                58ca8c81919acce0c024b5e597.png
+LastWriteTime : 2026/04/27 19:38:49
+Length        : 1576502
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce77-0eee-7b20-823f-105891d8bba1\ig_0a44a82ec0e68db90169ef3c
+                28cf488191b4a74350c9d715df.png
+LastWriteTime : 2026/04/27 19:38:12
+Length        : 1669208
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3c
+                44d86c8191b23301a934963786.png
+LastWriteTime : 2026/04/27 19:38:07
+Length        : 1342251
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3b
+                eec3ec81919f61b8f8531c80a3.png
+LastWriteTime : 2026/04/27 19:37:58
+Length        : 1554155
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce81-ac63-7a30-b00f-460001ab3de5\ig_00cab23281773c890169ef3c
+                2951588191abb8be5a64601926.png
+LastWriteTime : 2026/04/27 19:37:53
+Length        : 1353788
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-48a4-76f2-a473-ce07d19e4f71\ig_0439ca82cd0d375e0169ef3b
+                f3702c8191a42cf95f139bc434.png
+LastWriteTime : 2026/04/27 19:37:40
+Length        : 1307796
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7f-72bd-7693-b0ed-f3b73dac46bb\ig_07a96ae82bf3b7ce0169ef3b
+                fbc900819197c4c74adc0e5a23.png
+LastWriteTime : 2026/04/27 19:37:28
+Length        : 1493802
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3c
+                0f654c81918aefacee40401d24.png
+LastWriteTime : 2026/04/27 19:37:28
+Length        : 1442182
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3b
+                fc88b88191be1135792989671b.png
+LastWriteTime : 2026/04/27 19:37:17
+Length        : 1362356
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3c
+                2238e88191891389c466bc8cec.png
+LastWriteTime : 2026/04/27 19:37:14
+Length        : 1533795
+
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path $env:USERPROFILE\.codex -Recurse -File -Include * ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-48a4-76f2-a473-ce07d19e4f71' -File | Sort-Object LastWriteTime | Select-Object FullName,LastWriteTime,Length | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 748ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-48a4-76f2-a473-ce07d19e4f71\ig_0439ca82cd0d375e0169ef3b
+                b1f6a48191b4d771cca58a19b6.png
+LastWriteTime : 2026/04/27 19:35:31
+Length        : 1456285
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-48a4-76f2-a473-ce07d19e4f71\ig_0439ca82cd0d375e0169ef3b
+                f3702c8191a42cf95f139bc434.png
+LastWriteTime : 2026/04/27 19:37:40
+Length        : 1307796
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-48a4-76f2-a473-ce07d19e4f71\ig_0439ca82cd0d375e0169ef3c
+                75221881918a37c38ed5b92cf6.png
+LastWriteTime : 2026/04/27 19:38:50
+Length        : 1651306
+
+
+
+
+web search: 
+web search: 
+web search: 
+web search: NICE NG232 head injury CT scan criteria adults anticoagulants vomiting age 65 dangerous mechanism
+web search: 
+web search: 頭部外傷治療・管理のガイドライン 第4版 日本脳神経外傷学会 PDF CT
+web search: 
+web search: PMDA 医療用医薬品情報検索 エリキュース 添付文書 重大な副作用 頭蓋内出血
+web search: 
+web search: 日本外傷学会 JATEC 外傷初期診療ガイドライン 頭部外傷 CT
+web search: 
+web search: CDC mild traumatic brain injury discharge instructions adults danger signs vomiting headache seizure weakness anticoagulant
+web search: 
+web search: Stiell Canadian CT Head Rule Lancet 2001 DOI 10.1016 S0140-6736 01 05904-1 PubMed
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -LiteralPath 'content\\assets\\diagrams\\頭部外傷患者でCTを撮るべき条件は何か' | Out-Null
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-48a4-76f2-a473-ce07d19e4f71\\ig_0439ca82cd0d375e0169ef3bb1f6a48191b4d771cca58a19b6.png' -Destination 'content\\assets\\diagrams\\頭部外傷患者でCTを撮るべき条件は何か\\頭部外傷患者でCTを撮るべき条件は何か_01.png' -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-48a4-76f2-a473-ce07d19e4f71\\ig_0439ca82cd0d375e0169ef3bf3702c8191a42cf95f139bc434.png' -Destination 'content\\assets\\diagrams\\頭部外傷患者でCTを撮るべき条件は何か\\頭部外傷患者でCTを撮るべき条件は何か_02.png' -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-48a4-76f2-a473-ce07d19e4f71\\ig_0439ca82cd0d375e0169ef3c75221881918a37c38ed5b92cf6.png' -Destination 'content\\assets\\diagrams\\頭部外傷患者でCTを撮るべき条件は何か\\頭部外傷患者でCTを撮るべき条件は何か_03.png' -Force
+Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\頭部外傷患者でCTを撮るべき条件は何か' -File | Select-Object Name,Length | Format-Table -AutoSize" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 918ms:
+
+Name                        Length
+----                        ------
+頭部外傷患者でCTを撮るべき条件は何か_01.png 1456285
+頭部外傷患者でCTを撮るべき条件は何か_02.png 1307796
+頭部外傷患者でCTを撮るべき条件は何か_03.png 1651306
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath 'content\assets\diag ...
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+codex
+画像は指定の `content/assets/diagrams/...` 配下に3枚保存済みで、実在確認も済みです。これから本文ファイルを作成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -Path 'content\\01_救急・初期対応\\外傷・熱傷・中毒' | Out-Null
+Test-Path -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 663ms:
+True
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\頭部外傷患者でCTを撮るべき条件は何か.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dadc1ee60fce24825b5080f7f549b9e0b8a18eed
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,161 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dadc1ee60fce24825b5080f7f549b9e0b8a18eed
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,161 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+本文を作成しました。最後に公開前チェック相当として、frontmatter・見出し・引用対応・画像リンク実在・禁止図解形式の混入を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\頭部外傷患者でCTを撮るべき条件は何か.md' -Encoding UTF8 | Select-String -Pattern '�|Ã|Â|ã|SVG|Mermaid|Graphviz|PlantUML|Canvas|<svg|"'```mermaid'"' -CaseSensitive" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath 'content\\assets\\diagrams\\頭部外傷患者でCTを撮るべき条件は何か\\頭部外傷患者でCTを撮るべき条件は何か_01.png'; Test-Path -LiteralPath 'content\\assets\\diagrams\\頭部外傷患者でCTを撮るべき条件は何か\\頭部外傷患者でCTを撮るべき条件は何か_02.png'; Test-Path -LiteralPath 'content\\assets\\diagrams\\頭部外傷患者でCTを撮るべき条件は何か\\頭部外傷患者でCTを撮るべき条件は何か_03.png'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1112ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 目的
+
+研修医向けクリニカルクエスチョンノートを、Obsidian / Quartz で公開できる状態か確認する。
+
+## チェック項目
+
+- frontmatter が標準形式か。
+- 必須見出しが揃っているか。
+- 医療安全の免責・相談表現があるか。
+- 「まず結論」があるか。
+- 「鑑別・見逃し」「指導医に確認するポイント」「ピットフォール」が空でないか。
+- 本文中引用と参考文献番号が対応しているか。
+- 参考文献にURLまたはDOIがあるか。
+- 未作成ノートへの wikilink がないか。
+- Obsidian/Quartzで扱いにくいパスや添付参照がないか。
+- 文字化け、mojibake、読めない日本語が混入していないか。
+- `$imagegen` で生成した関連図解が2-3個あり、`content/assets/diagrams/` 配下の実在ファイルを参照しているか。
+- 図解が必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像になっているか。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、その他コードネイティブ/ベクター図解が混入していないか。
+- 日本のガイドライン・基準・公的資料と、英語圏または国際資料の両方を確認しているか。
+
+## 出力形式
+
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+2026-04-27T10:43:26.577765Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.2 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1160ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1162ms:
+True
+True
+True
+
+ succeeded in 1200ms:
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dadc1ee60fce24825b5080f7f549b9e0b8a18eed
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,161 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\頭部外傷患者でCTを撮るべき条件は何か.md'
+"'$text=Get-Content -LiteralPath $p -Encoding UTF8 -Raw
+'"'Inline citations:'
+[regex]::Matches("'$text,'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object {[int]$_} -Unique
+'"'References:'
+[regex]::Matches("'$text,'"'(?m)"'^'"\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object {[int]$_} -Unique
+'"'Headings:'
+[regex]::Matches("'$text,'"'(?m)"'^## .+$'"') | ForEach-Object {"'$_.Value}' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 850ms:
+Inline citations:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+References:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Headings:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dadc1ee60fce24825b5080f7f549b9e0b8a18eed
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,161 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\頭部外傷患者でCTを撮るべき条件は何か.md'
+"'$text=Get-Content -LiteralPath $p -Encoding UTF8 -Raw
+$body=$text.Split('"'## 参考文献')[0]
+[regex]::Matches("'$body,'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object {[int]$_} -Unique' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 787ms:
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dadc1ee60fce24825b5080f7f549b9e0b8a18eed
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,161 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Select-String -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\頭部外傷患者でCTを撮るべき条件は何か.md' -Pattern '\\[6\\]' -Encoding UTF8 -Context 1,1" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 873ms:
+
+  content\01_救急・初期対応\外傷・熱傷・中毒\頭部外傷患者でCTを撮るべき条件は何か.md:150:
+> content\01_救急・初期対応\外傷・熱傷・中毒\頭部外傷患者でCTを撮るべき条件は何か.md:151:[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of t
+he sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imag
+ing of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
+  content\01_救急・初期対応\外傷・熱傷・中毒\頭部外傷患者でCTを撮るべき条件は何か.md:152:
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dadc1ee60fce24825b5080f7f549b9e0b8a18eed
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,161 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\頭部外傷患者でCTを撮るべき条件は何か.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..23640131e70b2f2f43e5e9a32a8117a71fe80924
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,162 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++   NEXUS Head CTは別の選択肢だが、ACEPはCCHRの方が特異度の面で不要なCTを減らしやすい可能性を示しているため、施設で採用しているルールを確認する[4],[6]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..23640131e70b2f2f43e5e9a32a8117a71fe80924
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,162 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++   NEXUS Head CTは別の選択肢だが、ACEPはCCHRの方が特異度の面で不要なCTを減らしやすい可能性を示しているため、施設で採用しているルールを確認する[4],[6]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\頭部外傷患者でCTを撮るべき条件は何か.md'
+"'$text=Get-Content -LiteralPath $p -Encoding UTF8 -Raw
+$required=@('"'## クリニカルクエスチョン','## まず結論','## 判断の型','## 初期対応','## 鑑別・見逃し','## 検査','## 治療・マネジメント','## 図解','## 指導医に確認するポイント','## 患者説明','## ピットフォール','## 関連ノート','## MOC更新候補','## 参考文献','## 更新ログ')
+"'$missing=$required | Where-Object { $text -notmatch [regex]::Escape($_) }
+"Missing headings: $($missing -join '"', ')\"
+\"Mojibake markers: "'$(([regex]::Matches($text,'"'�|Ã|Â|ã')).Count)\"
+\"Image links: "'$(([regex]::Matches($text,'"'"'!'"\\[["'^'"\\]]+\\]\\(["'^'"\\)]+\\)')).Count)\"
+\"Forbidden diagram code markers: "'$(([regex]::Matches($text,'"'"'```mermaid|<svg|Graphviz|PlantUML|Canvas|HTML/CSS'"')).Count)\"
+\"References with URL/DOI: "'$(([regex]::Matches($text,'"'(?m)"'^'"\\[\\d+\\].*(https?://|doi\\.org)')).Count)\"
+# wikilink existence check
+[regex]::Matches("'$text,'"'\\[\\[(["'^'"\\]]+)\\]\\]') | ForEach-Object { "'$_.Groups[1].Value } | ForEach-Object { $name=$_; $exists=Get-ChildItem -Recurse -File -LiteralPath '"'content' -Filter \""'$name.md" -ErrorAction SilentlyContinue; "$name : $([bool]$exists)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:44:37.544497Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.8 seconds
+Output:
+サブ式に終わりの ')' が存在しません。
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndParenthesisInSubexpression
+ 
+
+ exited 1 in 755ms:
+サブ式に終わりの ')' が存在しません。
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndParenthesisInSubexpression
+ 
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..23640131e70b2f2f43e5e9a32a8117a71fe80924
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,162 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++   NEXUS Head CTは別の選択肢だが、ACEPはCCHRの方が特異度の面で不要なCTを減らしやすい可能性を示しているため、施設で採用しているルールを確認する[4],[6]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\頭部外傷患者でCTを撮るべき条件は何か.md'
+"'$text=Get-Content -LiteralPath $p -Encoding UTF8 -Raw
+$required=@('"'## クリニカルクエスチョン','## まず結論','## 判断の型','## 初期対応','## 鑑別・見逃し','## 検査','## 治療・マネジメント','## 図解','## 指導医に確認するポイント','## 患者説明','## ピットフォール','## 関連ノート','## MOC更新候補','## 参考文献','## 更新ログ')
+"'$missing=$required | Where-Object { -not $text.Contains($_) }
+Write-Output ('"'Missing headings: ' + ("'$missing -join '"', '))
+Write-Output ('Mojibake markers: ' + ([regex]::Matches("'$text,'"'�|Ã|Â|ã').Count))
+Write-Output ('Image links: ' + ([regex]::Matches("'$text,'"'"'!'"\\[["'^'"\\]]+\\]\\(["'^'"\\)]+\\)').Count))
+Write-Output ('Forbidden diagram code markers: ' + ([regex]::Matches("'$text,'"'"'```mermaid|<svg|Graphviz|PlantUML|Canvas|HTML/CSS'"').Count))
+Write-Output ('References with URL/DOI: ' + ([regex]::Matches("'$text,'"'(?m)"'^'"\\[\\d+\\].*(https?://|doi\\.org)').Count))
+"'$links=[regex]::Matches($text,'"'\\[\\[(["'^'"\\]]+)\\]\\]') | ForEach-Object { "'$_.Groups[1].Value }
+foreach ($name in $links) { $exists=Get-ChildItem -Recurse -File -LiteralPath '"'content' -Filter \""'$name.md" -ErrorAction SilentlyContinue; Write-Output ($name + '"' : ' + [bool]"'$exists) }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1264ms:
+Missing headings: 
+Mojibake markers: 0
+Image links: 3
+Forbidden diagram code markers: 0
+References with URL/DOI: 9
+救急外来で見逃してはいけないレッドフラッグをどう拾うか : True
+意識障害患者で頭部CTを急ぐべき所見は何か : True
+意識障害患者を見たら最初に何を確認するか : True
+救急患者の帰宅可否はどう判断するか : True
+高齢者の意識障害でせん妄と器質疾患をどう見分けるか : True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..23640131e70b2f2f43e5e9a32a8117a71fe80924
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,162 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++   NEXUS Head CTは別の選択肢だが、ACEPはCCHRの方が特異度の面で不要なCTを減らしやすい可能性を示しているため、施設で採用しているルールを確認する[4],[6]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\頭部外傷患者でCTを撮るべき条件は何か' -File | Select-Object Name,Length,Extension | Format-Table -AutoSize
+Get-Item -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\頭部外傷患者でCTを撮るべき条件は何か.md' | Select-Object FullName,Length | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 674ms:
+
+Name                        Length Extension
+----                        ------ ---------
+頭部外傷患者でCTを撮るべき条件は何か_01.png 1456285 .png     
+頭部外傷患者でCTを撮るべき条件は何か_02.png 1307796 .png     
+頭部外傷患者でCTを撮るべき条件は何か_03.png 1651306 .png     
+
+
+
+
+FullName : C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\0
+           1_救急・初期対応\外傷・熱傷・中毒\頭部外傷患者でCTを撮るべき条件は何か.md
+Length   : 15713
+
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..23640131e70b2f2f43e5e9a32a8117a71fe80924
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,162 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++   NEXUS Head CTは別の選択肢だが、ACEPはCCHRの方が特異度の面で不要なCTを減らしやすい可能性を示しているため、施設で採用しているルールを確認する[4],[6]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成しました。公開前チェック相当で、標準見出し、frontmatter、引用URL、wikilink実在、画像リンク実在、文字化け、禁止図解形式の混入なしを確認済みです。
+
+記事ファイル:
+[頭部外傷患者でCTを撮るべき条件は何か.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md)
+
+作成した図解ファイル:
+- `content/assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png`
+- `content/assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png`
+- `content/assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png`
+
+確認した日本の主要ソース:
+- 日本脳神経外科学会・日本脳神経外傷学会監修『頭部外傷治療・管理のガイドライン 第4版』
+- 日本外傷学会・日本救急医学会監修『外傷初期診療ガイドラインJATEC 改訂第6版』
+- PMDA 医療用医薬品情報: エリキュース、ワーファリン
+
+確認した海外・国際主要ソース:
+- NICE NG232 Head injury
+- ACEP 2023 Mild Traumatic Brain Injury Clinical Policy
+- Canadian CT Head Rule
+- NEXUS Head CT
+- CDC mild TBI/concussion danger signs and discharge guidance
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..23640131e70b2f2f43e5e9a32a8117a71fe80924
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/頭部外傷患者でCTを撮るべき条件は何か.md
+@@ -0,0 +1,162 @@
++---
++title: "頭部外傷患者でCTを撮るべき条件は何か"
++description: "意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、頭部CTと観察・相談の閾値を整理する。"
++aliases:
++  - "頭部外傷CT適応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "頭部外傷患者でCTを撮るべき条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 頭部外傷患者でCTを撮るべき条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++頭部外傷患者でCTを撮るべき条件は何か。
++
++意識障害、嘔吐、抗凝固薬、高齢者、外傷機転から頭蓋内出血リスクを評価し、救急外来で「今すぐCT」「観察しながらCTを検討」「帰宅安全網」をどう分けるかを整理する。
++
++## まず結論
++
++- 頭部外傷では、まずABCDE、GCS、瞳孔、局所神経症状、頸椎保護、創部・骨折徴候を確認する。生理学的に不安定、GCS低下、神経脱落があれば、CT適応の細かいルールより先に蘇生、モニター、上級医・脳神経外科相談を並行する[1],[2]。
++- 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15に戻らない、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐は、原則として頭部CTを急ぐ所見である[3],[5]。
++- 意識消失または健忘がある成人で、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘があれば、CTを撮る閾値を下げる[3],[5]。
++- 抗凝固薬・抗血小板薬内服中の軽症頭部外傷では、CCHRなどの臨床判断ルールだけでCT不要と判断しない。初回CT陰性で神経所見が基準状態なら、ルーチンの再CTや入院観察は必須ではないが、施設方針と再受診説明が重要である[4]。
++- 「CTを撮らない」判断は、軽症という印象ではなく、危険因子がないこと、症状が改善・安定していること、同伴者や再受診先を含む安全網があることまで確認して初めて成立する[7]。
++
++## 判断の型
++
++1. **最初に重症頭部外傷として扱うべきかを見る**  
++   気道、呼吸、循環、意識、体温、外出血、頸椎損傷を評価する。GCS低下、瞳孔不同、片麻痺、けいれん、ショック、多発外傷、開放創や陥没骨折疑いがあれば、頭部CT、頸椎評価、脳神経外科相談を早める[1],[2]。
++
++2. **成人のCT危険因子をチェックする**  
++   NICEやCanadian CT Head Ruleでは、GCSが戻らない、頭蓋骨骨折徴候、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上、危険機転、30分以上の逆行性健忘が重要なCT適応として整理される[3],[5]。
++   NEXUS Head CTは別の選択肢だが、ACEPはCCHRの方が特異度の面で不要なCTを減らしやすい可能性を示しているため、施設で採用しているルールを確認する[4],[6]。
++
++3. **判断ルールの対象外を先に分ける**  
++   抗凝固薬・抗血小板薬、出血素因、妊娠、小児、穿通外傷、明らかな開放頭蓋骨骨折、多発外傷、受傷機転不明、薬物・アルコール中毒で診察信頼性が低い場合は、通常の軽症頭部外傷ルールをそのまま当てはめない[4],[5]。
++
++4. **CT陰性後の方針を決める**  
++   CT陰性でも症状が悪化する、GCSが下がる、反復嘔吐、頭痛増悪、神経症状、けいれん、抗凝固薬内服、同伴者なし、再診困難があれば観察・再評価・上級医相談を検討する[4],[7]。
++
++5. **日本での注意を確認する**  
++   日本では、日本脳神経外科学会・日本脳神経外傷学会監修の頭部外傷治療・管理のガイドラインが、画像診断、高齢者頭部外傷、軽症・中等症頭部外傷、抗凝固薬・抗血小板薬の影響を扱う国内の主要資料である[1]。CT撮像、脳外科コール、抗凝固薬中和、観察入院、救急搬送先選定は施設差が大きいため、院内プロトコルを優先して確認する。
++
++## 初期対応
++
++- **ABCDEと頸椎保護**: 頭部外傷は単独外傷とは限らない。気道閉塞、低酸素、低血圧は二次性脳損傷につながるため、CT室へ急ぐ前に安定化を図る[1],[2]。
++- **GCSと神経所見を時刻付きで記録する**: 初回GCS、2時間後のGCS、瞳孔、麻痺、感覚障害、失語・構音障害、失調、けいれん、頭痛・嘔吐の回数を残す。あとで「悪化したか」を判断できる形にする。
++- **受傷機転を具体化する**: 転倒か、階段からの転落か、歩行者・自転車対自動車か、車外放出か、高エネルギー外傷か、飲酒や薬剤の関与があるかを確認する[3],[5]。
++- **薬剤と出血素因を確認する**: ワルファリン、DOAC、抗血小板薬、血液疾患、肝疾患、透析、抗がん薬などを確認し、ワルファリンではPT-INR、DOACでは最終内服時刻・腎機能・薬剤名を確認する[4],[8],[9]。
++- **帰宅候補でも観察を入れる**: 症状が進行していないか、鎮痛後に神経所見が隠れていないか、同伴者がいるか、再受診先を理解しているかを確認する[7]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性硬膜下血腫 | 高齢者・抗凝固薬で重症化しやすく、意識清明でも悪化しうる | GCS低下、頭痛増悪、片麻痺、瞳孔不同、抗凝固薬、高エネルギー外傷[1],[4] |
++| 高 | 急性硬膜外血腫 | 初期に会話可能でも急変することがある | 側頭部打撲、意識消失後の清明期、頭蓋骨骨折、瞳孔不同 |
++| 高 | 外傷性くも膜下出血・脳挫傷 | CTで検出され、観察・入院判断に影響する | 頭痛、嘔吐、意識障害、けいれん、局所神経症状 |
++| 高 | 頭蓋骨骨折・頭蓋底骨折 | 髄液漏、感染、血管損傷、頭蓋内出血の手がかりになる | Battle徴候、パンダ眼、髄液鼻漏・耳漏、血鼓室、開放創[3] |
++| 高 | 頸椎・脊髄損傷 | 頭部外傷に合併し、移動で悪化しうる | 頸部痛、しびれ、四肢脱力、高齢、危険機転、多発外傷[3] |
++| 中 | 脳振盪 | CTで異常がなくても症状が残る | 頭痛、めまい、集中困難、健忘、睡眠変化、光過敏[7] |
++| 中 | 転倒原因 | 高齢者では頭部外傷の背景に内因性疾患がある | 失神、不整脈、低血糖、感染、起立性低血圧、薬剤性ふらつき |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 頭部単純CT | 急性頭蓋内出血、脳挫傷、頭蓋骨骨折の評価 | CT適応はGCS、嘔吐、神経症状、骨折徴候、年齢、抗凝固薬、機転で判断する[3]-[5] |
++| 頸椎CT・頸椎画像 | 頭部外傷に伴う頸椎損傷の評価 | 高齢、危険機転、神経症状、頸部痛、多発外傷では閾値を下げる[3] |
++| 血糖 | 意識障害の可逆的原因を拾う | 外傷だけで説明しない。低血糖はすぐ補正対象 |
++| 採血・凝固 | 出血素因、貧血、腎機能、抗凝固薬対応の確認 | ワルファリンではPT-INR、DOACでは腎機能・最終内服時刻が実務上重要[8],[9] |
++| 心電図・内因性評価 | 転倒・失神の原因検索 | 高齢者、転倒状況不明、前失神症状、動悸、胸痛では検討 |
++| 再診察・観察 | 遅れて出る意識障害・嘔吐・神経症状を拾う | 画像だけで安全宣言にしない。症状悪化なら再評価・再CTを検討[4],[7] |
++
++## 治療・マネジメント
++
++- **CTを急ぐ条件**: 成人では、GCS 13未満、初期GCS 13または14、受傷後2時間でGCS 15未満、頭蓋底骨折徴候、開放・陥没骨折疑い、局所神経症状、外傷後けいれん、2回以上の嘔吐があれば、頭部CTを急ぐ[3],[5]。
++- **CTを強く検討する条件**: 意識消失または健忘があり、65歳以上、出血傾向・抗凝固薬、危険機転、30分以上の逆行性健忘がある場合は、CTを撮る方向で上級医と確認する[3],[5]。
++- **抗凝固薬・抗血小板薬**: ACEP 2023は、抗凝固薬またはアスピリン単剤以外の抗血小板薬内服中では、臨床判断ルールだけでCT不要と判定しないよう推奨している[4]。PMDA添付文書でも、ワルファリンやアピキサバンなどは重大な出血に注意すべき薬剤として扱われる[8],[9]。
++- **CT陰性後**: 抗凝固薬・抗血小板薬内服中でも、神経学的に基準状態で初回CTに出血がなければ、ACEPはルーチンの再CTや入院観察を必須とはしていない[4]。ただし、日本では夜間の再診アクセス、同伴者、院内プロトコル、脳外科体制により運用が変わる。
++- **帰宅説明**: 頭痛増悪、繰り返す嘔吐、眠気が強く起こせない、けいれん、麻痺・しびれ、ろれつ不良、混乱、片側の瞳孔散大、異常行動はすぐ再受診するよう説明する[7]。
++- **日本での注意**: DOAC中和薬、プロトロンビン複合体製剤、ビタミンK、輸血、脳外科手術適応は、薬剤名、最終内服、腎機能、出血の有無、施設採用薬、保険・院内手順に左右される。研修医単独で中和や休薬を決めず、上級医・脳神経外科・救急科に確認する。
++
++## 図解
++
++![頭部外傷CT判断フロー](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_01.png)
++
++![頭部外傷初期対応アルゴリズム](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_02.png)
++
++![頭部外傷の帰宅説明と薬剤注意](../../assets/diagrams/頭部外傷患者でCTを撮るべき条件は何か/頭部外傷患者でCTを撮るべき条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は軽症頭部外傷の判断ルールの対象に入るか、それとも抗凝固薬、多発外傷、妊娠、小児、穿通外傷などで対象外か。
++- CTを「今すぐ」撮る所見があるか、観察しながら撮像判断でよいか。
++- 抗凝固薬・抗血小板薬の薬剤名、最終内服、腎機能、PT-INR、血小板数をどう評価するか。
++- CT陰性後に帰宅できるか、観察延長・入院・再CT・脳外科相談が必要か。
++- 頸椎画像、転倒原因検索、社会的安全網、家族説明をどこまで行うか。
++
++## 患者説明
++
++- 「頭をぶつけたあと、頭の中の出血がないかを症状、診察、薬、年齢、けがの強さから判断しています。」
++- 「今すぐ危険な所見があればCTを撮ります。所見が乏しくても、血をサラサラにする薬、高齢、強い機転、繰り返す嘔吐がある場合は検査や観察の必要性が上がります。」
++- 「CTで大きな出血が見つからなくても、まれにあとから症状が強くなることがあります。強い頭痛、繰り返す嘔吐、眠気が強い、けいれん、麻痺、ろれつが回らない、様子がおかしい時はすぐ受診してください。」
++- 「帰宅する場合は、できれば同伴者と一緒に過ごし、薬の内容と再受診先を確認しておきましょう。」
++
++## ピットフォール
++
++- GCS 15だけでCT不要と判断する。嘔吐、65歳以上、抗凝固薬、危険機転、健忘、頭蓋底骨折徴候を別に確認する。
++- 「酔っているから」「認知症だから」と意識障害や健忘を説明してしまう。診察信頼性が低い場合は観察・CT・相談の閾値を下げる。
++- 抗凝固薬内服中にCCHRなどのルールだけで除外する。ACEPはこの集団で判断ルールのみの除外を推奨していない[4]。
++- CT陰性で説明なしに帰す。遅発性出血はまれでも、再受診症状と同伴者への説明は必要である[4],[7]。
++- 頭部CTだけに集中し、頸椎損傷、多発外傷、転倒原因、虐待・暴力、薬剤性転倒を見逃す。
++
++## 関連ノート
++
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[意識障害患者で頭部CTを急ぐべき所見は何か]]
++- [[意識障害患者を見たら最初に何を確認するか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[高齢者の意識障害でせん妄と器質疾患をどう見分けるか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜神経.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本脳神経外科学会・日本脳神経外傷学会 監修, 頭部外傷治療・管理のガイドライン作成委員会 編集. 頭部外傷治療・管理のガイドライン 第4版. 医学書院, 2019. https://www.igaku-shoin.co.jp/book/detail/89453
++
++[2] 日本外傷学会・日本救急医学会 監修, 日本外傷学会外傷初期診療ガイドライン改訂第6版編集委員会 編集. 外傷初期診療ガイドラインJATEC 改訂第6版. へるす出版, 2021. https://www.molcom.jp/products/detail/143545/
++
++[3] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/NG232/chapter/recommendations
++
++[4] American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Mild Traumatic Brain Injury, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[5] Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396. https://doi.org/10.1016/S0140-6736(00)04561-X
++
++[6] Mower WR, Gupta M, Rodriguez R, Hendey GW. Validation of the sensitivity of the National Emergency X-Radiography Utilization Study Head CT decision instrument for selective imaging of blunt head injury patients. PLoS Med. 2017;14(7):e1002313. https://doi.org/10.1371/journal.pmed.1002313
++
++[7] Centers for Disease Control and Prevention. Symptoms of Mild TBI and Concussion. 2025. https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html
++
++[8] PMDA. 医療用医薬品情報 エリキュース錠2.5mg／エリキュース錠5mg（アピキサバン）. 2026年3月6日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[9] PMDA. 医療用医薬品情報 ワーファリン錠0.5mg／1mg／5mg／顆粒0.2％（ワルファリンカリウム）. 2026年4月1日版. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3332001D1023?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:45:23.415209Z ERROR codex_core::session: failed to record rollout items: thread 019dce80-48a4-76f2-a473-ce07d19e4f71 not found
+tokens used
+207,275
+

@@ -1,0 +1,2858 @@
+[START] 2026-04-27 19:46:02
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 造影剤アレルギー疑いの急変ではどう対応するか
+- 実タイトル: 造影剤アレルギー疑いの急変ではどう対応するか
+- 説明: 造影中止、救急対応、記録、今後の造影検査時の注意点を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/アナフィラキシー
+- 記事ファイル: content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+- 図解保存先: content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか
+- 図解ファイル接頭辞: 造影剤アレルギー疑いの急変ではどう対応するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `造影剤アレルギー疑いの急変ではどう対応するか_01.png`, `造影剤アレルギー疑いの急変ではどう対応するか_02.png`, `造影剤アレルギー疑いの急変ではどう対応するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+**作成・更新した記事**
+- [造影剤アレルギー疑いの急変ではどう対応するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md)
+
+**作成した図解**
+- `content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png`
+- `content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png`
+- `content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png`
+
+**確認した日本の主要ソース**
+- 日本アレルギー学会「アナフィラキシーガイドライン2022」
+- 厚生労働省 / PMDA「重篤副作用疾患別対応マニュアル アナフィラキシー」
+- PMDA 医療用医薬品情報：ボスミン注、イオパミロン注
+- Minds掲載「腎障害患者におけるヨード造影剤使用に関するガイドライン2018」
+
+**確認した海外・国際主要ソース**
+- ACR Manual on Contrast Media 2026
+- ESUR Guidelines on Contrast Media
+- World Allergy Organization Anaphylaxis Guidance 2020
+
+検証として、Markdown内の画像リンク6件はすべて実在確認済み、本文中引用 `[1]`-`[8]` は参考文献と対応済み、既知のmojibakeパターンも検出なしです。MOCは大規模更新せず、本文末尾の更新候補に留めています。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce8b-d446-71d0-a060-e1f5fbb1b5be
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 造影剤アレルギー疑いの急変ではどう対応するか
+- 実タイトル: 造影剤アレルギー疑いの急変ではどう対応するか
+- 説明: 造影中止、救急対応、記録、今後の造影検査時の注意点を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/アナフィラキシー
+- 記事ファイル: content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+- 図解保存先: content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか
+- 図解ファイル接頭辞: 造影剤アレルギー疑いの急変ではどう対応するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `造影剤アレルギー疑いの急変ではどう対応するか_01.png`, `造影剤アレルギー疑いの急変ではどう対応するか_02.png`, `造影剤アレルギー疑いの急変ではどう対応するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:46:03.752932Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+作業に入ります。まず該当する臨床記事作成スキルとテンプレートを確認し、既存のfrontmatter・見出し・リンク運用に合わせます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/80_テンプレート/Template｜クリニカルクエスチョン.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 703ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 714ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 753ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+codex
+スキル本文とテンプレート自体に文字化けが混入しているため、そのまま転記せず、AGENTS.mdにある標準見出しと既存記事の実運用を確認して、完成記事には読める日本語だけを残します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | Select-Object -First 80' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/01_救急・初期対応' -Recurse -Filter '*.md' | Select-Object -First 20 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content' -Recurse -Filter '*アナフィラキシー*.md' | Select-Object -First 20 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:46:25.183805Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.7 seconds
+Output:
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_03.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_02.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_01.png
+content\assets\diagrams\意識障害患者で頭部CTを急ぐべき所見は何か\意識障害患者で頭部CTを急ぐべき所見は何か_03.png
+content\assets\diagrams\意識障害患者で頭部CTを急ぐべき所見は何か\意識障害患者で頭部CTを急ぐべき所見は何か_02.png
+content\assets\diagrams\意識障害患者で頭部CTを急ぐべき所見は何か\意識障害患者で頭部CTを急ぐべき所見は何か_01.png
+content\assets\diagrams\意識障害の鑑別をAIUEOTIPSでどう整理するか\意識障害の鑑別をAIUEOTIPSでどう整理するか_02.png
+content\assets\diagrams\意識障害の鑑別をAIUEOTIPSでどう整理するか\意識障害の鑑別をAIUEOTIPSでどう整理するか_01.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_03.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_02.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_01.png
+content\assets\diagrams\急性膵炎を疑ったら救急外来で何をするか\急性膵炎を疑ったら救急外来で何をするか_03.png
+content\assets\diagrams\急性膵炎を疑ったら救急外来で何をするか\急性膵炎を疑ったら救急外来で何をするか_02.png
+content\assets\diagrams\急性膵炎を疑ったら救急外来で何をするか\急性膵炎を疑ったら救急外来で何をするか_01.png
+content\assets\diagrams\心原性ショックを疑う低血圧患者で何を確認するか\心原性ショックを疑う低血圧患者で何を確認するか_03.png
+content\assets\diagrams\心原性ショックを疑う低血圧患者で何を確認するか\心原性ショックを疑う低血圧患者で何を確認するか_02.png
+content\assets\diagrams\心原性ショックを疑う低血圧患者で何を確認するか\心原性ショックを疑う低血圧患者で何を確認するか_01.png
+content\assets\diagrams\下血・吐血患者を見たら最初に何をするか\下血・吐血患者を見たら最初に何をするか_03.png
+content\assets\diagrams\下血・吐血患者を見たら最初に何をするか\下血・吐血患者を見たら最初に何をするか_02.png
+content\assets\diagrams\下血・吐血患者を見たら最初に何をするか\下血・吐血患者を見たら最初に何をするか_01.png
+content\assets\diagrams\ST上昇を見たら救急外来で何をするか\ST上昇を見たら救急外来で何をするか_03.png
+content\assets\diagrams\ST上昇を見たら救急外来で何をするか\ST上昇を見たら救急外来で何をするか_02.png
+content\assets\diagrams\ST上昇を見たら救急外来で何をするか\ST上昇を見たら救急外来で何をするか_01.png
+content\assets\diagrams\急性腹症を見たら最初に何を確認するか\急性腹症を見たら最初に何を確認するか_03.png
+content\assets\diagrams\急性腹症を見たら最初に何を確認するか\急性腹症を見たら最初に何を確認するか_02.png
+content\assets\diagrams\急性腹症を見たら最初に何を確認するか\急性腹症を見たら最初に何を確認するか_01.png
+content\assets\diagrams\心不全による呼吸困難を疑ったら何を見るか\心不全による呼吸困難を疑ったら何を見るか_03.png
+content\assets\diagrams\心不全による呼吸困難を疑ったら何を見るか\心不全による呼吸困難を疑ったら何を見るか_02.png
+content\assets\diagrams\心不全による呼吸困難を疑ったら何を見るか\心不全による呼吸困難を疑ったら何を見るか_01.png
+content\assets\diagrams\SpO2低下を見たとき酸素投与をどう選ぶか\SpO2低下を見たとき酸素投与をどう選ぶか_03.png
+content\assets\diagrams\SpO2低下を見たとき酸素投与をどう選ぶか\SpO2低下を見たとき酸素投与をどう選ぶか_02.png
+content\assets\diagrams\SpO2低下を見たとき酸素投与をどう選ぶか\SpO2低下を見たとき酸素投与をどう選ぶか_01.png
+content\assets\diagrams\急性脳卒中を疑ったら救急外来で何をするか\急性脳卒中を疑ったら救急外来で何をするか_03.png
+content\assets\diagrams\急性脳卒中を疑ったら救急外来で何をするか\急性脳卒中を疑ったら救急外来で何をするか_02.png
+content\assets\diagrams\急性脳卒中を疑ったら救急外来で何をするか\急性脳卒中を疑ったら救急外来で何をするか_01.png
+content\assets\diagrams\尿路感染症による発熱で入院が必要な条件は何か\尿路感染症による発熱で入院が必要な条件は何か_03.png
+content\assets\diagrams\尿路感染症による発熱で入院が必要な条件は何か\尿路感染症による発熱で入院が必要な条件は何か_02.png
+content\assets\diagrams\尿路感染症による発熱で入院が必要な条件は何か\尿路感染症による発熱で入院が必要な条件は何か_01.png
+content\assets\diagrams\ショック患者を見たら最初に何をするか\ショック患者を見たら最初に何をするか_03.png
+content\assets\diagrams\ショック患者を見たら最初に何をするか\ショック患者を見たら最初に何をするか_02.png
+content\assets\diagrams\ショック患者を見たら最初に何をするか\ショック患者を見たら最初に何をするか_01.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_03.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_02.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_01.png
+content\assets\diagrams\ショックの4分類を救急外来でどう見分けるか\ショックの4分類を救急外来でどう見分けるか_02.png
+content\assets\diagrams\ショックの4分類を救急外来でどう見分けるか\ショックの4分類を救急外来でどう見分けるか_01.png
+content\assets\diagrams\アルコール関連の意識障害をどう評価するか\アルコール関連の意識障害をどう評価するか_03.png
+content\assets\diagrams\アルコール関連の意識障害をどう評価するか\アルコール関連の意識障害をどう評価するか_02.png
+content\assets\diagrams\アルコール関連の意識障害をどう評価するか\アルコール関連の意識障害をどう評価するか_01.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_03.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_02.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_01.png
+content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_03.png
+content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_02.png
+content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_01.png
+content\assets\diagrams\救急外来でバイタルサイン異常を見たとき何を優先して確認するか\救急外来でバイタルサイン異常を見たとき何を優先して確認するか_03.png
+content\assets\diagrams\救急外来でバイタルサイン異常を見たとき何を優先して確認するか\救急外来でバイタルサイン異常を見たとき何を優先して確認するか_02.png
+content\assets\diagrams\救急外来でバイタルサイン異常を見たとき何を優先して確認するか\救急外来でバイタルサイン異常を見たとき何を優先して確認するか_01.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_02.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_01.png
+content\90_未分類・インボックス\Inbox｜あとで整理.md
+content\90_未分類・インボックス\Draft｜作成中.md
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_03.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_02.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_01.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_03.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_02.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_01.png
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_03.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_02.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_01.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_03.png
+
+ exited 1 in 728ms:
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_03.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_02.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_01.png
+content\assets\diagrams\意識障害患者で頭部CTを急ぐべき所見は何か\意識障害患者で頭部CTを急ぐべき所見は何か_03.png
+content\assets\diagrams\意識障害患者で頭部CTを急ぐべき所見は何か\意識障害患者で頭部CTを急ぐべき所見は何か_02.png
+content\assets\diagrams\意識障害患者で頭部CTを急ぐべき所見は何か\意識障害患者で頭部CTを急ぐべき所見は何か_01.png
+content\assets\diagrams\意識障害の鑑別をAIUEOTIPSでどう整理するか\意識障害の鑑別をAIUEOTIPSでどう整理するか_02.png
+content\assets\diagrams\意識障害の鑑別をAIUEOTIPSでどう整理するか\意識障害の鑑別をAIUEOTIPSでどう整理するか_01.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_03.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_02.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_01.png
+content\assets\diagrams\急性膵炎を疑ったら救急外来で何をするか\急性膵炎を疑ったら救急外来で何をするか_03.png
+content\assets\diagrams\急性膵炎を疑ったら救急外来で何をするか\急性膵炎を疑ったら救急外来で何をするか_02.png
+content\assets\diagrams\急性膵炎を疑ったら救急外来で何をするか\急性膵炎を疑ったら救急外来で何をするか_01.png
+content\assets\diagrams\心原性ショックを疑う低血圧患者で何を確認するか\心原性ショックを疑う低血圧患者で何を確認するか_03.png
+content\assets\diagrams\心原性ショックを疑う低血圧患者で何を確認するか\心原性ショックを疑う低血圧患者で何を確認するか_02.png
+content\assets\diagrams\心原性ショックを疑う低血圧患者で何を確認するか\心原性ショックを疑う低血圧患者で何を確認するか_01.png
+content\assets\diagrams\下血・吐血患者を見たら最初に何をするか\下血・吐血患者を見たら最初に何をするか_03.png
+content\assets\diagrams\下血・吐血患者を見たら最初に何をするか\下血・吐血患者を見たら最初に何をするか_02.png
+content\assets\diagrams\下血・吐血患者を見たら最初に何をするか\下血・吐血患者を見たら最初に何をするか_01.png
+content\assets\diagrams\ST上昇を見たら救急外来で何をするか\ST上昇を見たら救急外来で何をするか_03.png
+content\assets\diagrams\ST上昇を見たら救急外来で何をするか\ST上昇を見たら救急外来で何をするか_02.png
+content\assets\diagrams\ST上昇を見たら救急外来で何をするか\ST上昇を見たら救急外来で何をするか_01.png
+content\assets\diagrams\急性腹症を見たら最初に何を確認するか\急性腹症を見たら最初に何を確認するか_03.png
+content\assets\diagrams\急性腹症を見たら最初に何を確認するか\急性腹症を見たら最初に何を確認するか_02.png
+content\assets\diagrams\急性腹症を見たら最初に何を確認するか\急性腹症を見たら最初に何を確認するか_01.png
+content\assets\diagrams\心不全による呼吸困難を疑ったら何を見るか\心不全による呼吸困難を疑ったら何を見るか_03.png
+content\assets\diagrams\心不全による呼吸困難を疑ったら何を見るか\心不全による呼吸困難を疑ったら何を見るか_02.png
+content\assets\diagrams\心不全による呼吸困難を疑ったら何を見るか\心不全による呼吸困難を疑ったら何を見るか_01.png
+content\assets\diagrams\SpO2低下を見たとき酸素投与をどう選ぶか\SpO2低下を見たとき酸素投与をどう選ぶか_03.png
+content\assets\diagrams\SpO2低下を見たとき酸素投与をどう選ぶか\SpO2低下を見たとき酸素投与をどう選ぶか_02.png
+content\assets\diagrams\SpO2低下を見たとき酸素投与をどう選ぶか\SpO2低下を見たとき酸素投与をどう選ぶか_01.png
+content\assets\diagrams\急性脳卒中を疑ったら救急外来で何をするか\急性脳卒中を疑ったら救急外来で何をするか_03.png
+content\assets\diagrams\急性脳卒中を疑ったら救急外来で何をするか\急性脳卒中を疑ったら救急外来で何をするか_02.png
+content\assets\diagrams\急性脳卒中を疑ったら救急外来で何をするか\急性脳卒中を疑ったら救急外来で何をするか_01.png
+content\assets\diagrams\尿路感染症による発熱で入院が必要な条件は何か\尿路感染症による発熱で入院が必要な条件は何か_03.png
+content\assets\diagrams\尿路感染症による発熱で入院が必要な条件は何か\尿路感染症による発熱で入院が必要な条件は何か_02.png
+content\assets\diagrams\尿路感染症による発熱で入院が必要な条件は何か\尿路感染症による発熱で入院が必要な条件は何か_01.png
+content\assets\diagrams\ショック患者を見たら最初に何をするか\ショック患者を見たら最初に何をするか_03.png
+content\assets\diagrams\ショック患者を見たら最初に何をするか\ショック患者を見たら最初に何をするか_02.png
+content\assets\diagrams\ショック患者を見たら最初に何をするか\ショック患者を見たら最初に何をするか_01.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_03.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_02.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_01.png
+content\assets\diagrams\ショックの4分類を救急外来でどう見分けるか\ショックの4分類を救急外来でどう見分けるか_02.png
+content\assets\diagrams\ショックの4分類を救急外来でどう見分けるか\ショックの4分類を救急外来でどう見分けるか_01.png
+content\assets\diagrams\アルコール関連の意識障害をどう評価するか\アルコール関連の意識障害をどう評価するか_03.png
+content\assets\diagrams\アルコール関連の意識障害をどう評価するか\アルコール関連の意識障害をどう評価するか_02.png
+content\assets\diagrams\アルコール関連の意識障害をどう評価するか\アルコール関連の意識障害をどう評価するか_01.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_03.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_02.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_01.png
+content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_03.png
+content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_02.png
+content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_01.png
+content\assets\diagrams\救急外来でバイタルサイン異常を見たとき何を優先して確認するか\救急外来でバイタルサイン異常を見たとき何を優先して確認するか_03.png
+content\assets\diagrams\救急外来でバイタルサイン異常を見たとき何を優先して確認するか\救急外来でバイタルサイン異常を見たとき何を優先して確認するか_02.png
+content\assets\diagrams\救急外来でバイタルサイン異常を見たとき何を優先して確認するか\救急外来でバイタルサイン異常を見たとき何を優先して確認するか_01.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_02.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_01.png
+content\90_未分類・インボックス\Inbox｜あとで整理.md
+content\90_未分類・インボックス\Draft｜作成中.md
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_03.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_02.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_01.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_03.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_02.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_01.png
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_03.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_02.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_01.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_03.png
+
+ succeeded in 815ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md
+
+ succeeded in 855ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/01_救急・初期対応/ショック・循環不全/アナフィラキシーによるショックをどう見抜き対応するか.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/01_救急・初期対応/ABCDE・一次評価/救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md' -TotalCount 80" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/00_MOC' -Filter '*.md' | Select-Object -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 799ms:
+---
+title: "繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°"
+description: "逧ｮ閹夂裸迥ｶ縺御ｹ上＠縺・い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け繧よΦ螳壹＠縲√い繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧帝≦繧峨○縺ｪ縺・・譛溷愛譁ｭ繧呈紛逅・☆繧九・
+aliases:
+  - "繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°"
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+逧ｮ閹夂裸迥ｶ縺檎岼遶九◆縺ｪ縺・√∪縺溘・荳ｻ險ｴ縺御ｽ手｡蝨ｧ繝ｻ蜻ｼ蜷ｸ蝗ｰ髮｣繝ｻ螟ｱ逾槭□縺代↓隕九∴繧区ぅ閠・〒縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・桝縺・√い繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧帝≦繧峨○縺壹↓蟇ｾ蠢懊☆繧九°縲・
+## 縺ｾ縺夂ｵ占ｫ・
+- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｯ縲梧･縺ｪ逋ｺ逞・阪瑚ｪ伜屏縺ｸ縺ｮ譖晞愆縲阪梧ｰ鈴％繝ｻ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ繝ｻ豸亥喧蝎ｨ繝ｻ逧ｮ閹夂ｲ倩・逞・憾縺ｮ邨・∩蜷医ｏ縺帙阪〒閾ｨ蠎願ｨｺ譁ｭ縺吶ｋ縲ら坩閹夂裸迥ｶ縺後↑縺・％縺ｨ縺縺代〒髯､螟悶＠縺ｪ縺・・1],[4]
+- 菴手｡蝨ｧ縲∝､ｱ逾槭∵э隴伜､牙ｮｹ縲∝迄魑ｴ縲∝淀螢ｰ縲∝朕鬆ｭ驕募柱諢溘∵戟邯壹☆繧句ｼｷ縺・・逞帙・蜿榊ｾｩ蝌泌瑞縺梧･縺ｫ蜃ｺ縺溘ｉ縲√∪縺壹い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け繧帝荘蛻･縺ｮ荳贋ｽ阪↓鄂ｮ縺上・1],[2]
+- 險ｺ譁ｭ縺励◆縲√∪縺溘・蠑ｷ縺冗桝縺・ｴ蜷医・隨ｬ荳驕ｸ謚槭・繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ縺ｧ縺ゅｊ縲∵蒲繝偵せ繧ｿ繝溘Φ阮ｬ繝ｻ繧ｹ繝・Ο繧､繝峨・讀懈渊繧貞・縺ｫ縺励※遲区ｳｨ繧帝≦繧峨○縺ｪ縺・・1],[4],[6]
+- 譌･譛ｬ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟄ｦ莨壹ぎ繧､繝峨Λ繧､繝ｳ2022縺ｧ縺ｯ縲・.1%繧｢繝峨Ξ繝翫Μ繝ｳ 1 mg/mL繧貞､ｧ閻ｿ驛ｨ荳ｭ螟ｮ蜑榊､門・縺ｸ 0.01 mg/kg縲∵怙螟ｧ謌蝉ｺｺ0.5 mg繝ｻ蟆丞・0.3 mg繧堤峩縺｡縺ｫ遲区ｳｨ縺吶ｋ謨ｴ逅・〒縺ゅｋ縲・1]
+- 驟ｸ邏縲∽ｻｰ閾･菴阪∪縺溘・蜻ｼ蜷ｸ迥ｶ諷九↓蠢懊§縺滉ｽ謎ｽ阪∝､ｧ驥剰ｼｸ豸ｲ縲∝次蝗譖晞愆縺ｮ荳ｭ豁｢縲√Δ繝九ち繝ｼ縲∝・隧穂ｾ｡縲∽ｸ顔ｴ壼現繝ｻ謨第･繝ｻICU縺ｸ縺ｮ譌ｩ譛溽嶌隲・ｒ蜷梧凾荳ｦ陦後〒陦後≧縲・1],[4]
+- 繝医Μ繝励ち繝ｼ繧ｼ縲∝ｿ・崕蝗ｳ縲∫判蜒上∵─譟薙・蜃ｺ陦讀懃ｴ｢縺ｯ驥崎ｦ√□縺後∵ｲｻ逋る幕蟋句ｾ後↓縲瑚ｨｺ譁ｭ縺ｮ陬懷勧縲阪碁荘蛻･縺ｮ髯､螟悶阪檎ｵ碁℃險倬鹸縲阪・逶ｮ逧・〒陦後≧縲・1],[5]
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け蛻晄悄蟇ｾ蠢懊・蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_01.png)
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. **譎る俣霆ｸ繧定ｦ九ｋ**  
+   謨ｰ蛻・°繧画焚譎る俣莉･蜀・↓縲・｣溷刀縲∬脈蜑､縲・蠖ｱ蜑､縲∬怩蛻ｺ蛯ｷ縲√Λ繝・ャ繧ｯ繧ｹ縲・°蜍輔∝・鄂ｮ縲∬ｼｸ陦縺ｪ縺ｩ縺ｮ蠕後〒謔ｪ蛹悶＠縺ｦ縺・↑縺・°繧堤｢ｺ隱阪☆繧九・1],[4]
+
+2. **逧ｮ閹壹〒縺ｯ縺ｪ縺就BC縺ｧ驥咲裸蠎ｦ繧定ｦ九ｋ**  
+   阨・ｺｻ逍ｹ繝ｻ邏・桝縺御ｹ上＠縺上※繧ゅ∝淀螢ｰ縲∝精豌玲ｧ蝟倬ｳｴ縲∝迄魑ｴ縲ヾpO2菴惹ｸ九∽ｽ手｡蝨ｧ縲∵忰譴｢蜀ｷ諢溘∝､ｱ逾槭∵э隴伜､牙ｮｹ縺後≠繧後・繧ｷ繝ｧ繝・け縺ｨ縺励※謇ｱ縺・・1],[2]
+
+3. **霑ｷ縺｣縺溘ｉ縲梧ｲｻ逋ゅ＠縺ｦ縺九ｉ隧ｰ繧√ｋ縲・*  
+   繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺悟ｼｷ縺冗桝繧上ｌ縲∝ｾｪ迺ｰ縺ｾ縺溘・蜻ｼ蜷ｸ縺悟ｴｩ繧後※縺・ｋ蝣ｴ髱｢縺ｧ縺ｯ縲∵､懈渊邨先棡繧貞ｾ・◆縺壹↓繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧貞━蜈医☆繧九・1],[4],[6]
+
+4. **髑大挨縺ｯ荳ｦ陦後＠縺ｦ貎ｰ縺・*  
+   謨苓｡逞・∝・陦縲∝ｿ・ｭ区｢怜｡槭・荳肴紛閼医∬ぜ蝪樊薙∵ｰ苓・縲∬｡邂｡霑ｷ襍ｰ逾樒ｵ悟渚蟆・∝迄諱ｯ逋ｺ菴懊∫焚迚ｩ繝ｻ蝟蛾ｭ豬ｮ閻ｫ繧貞酔譎ゅ↓隧穂ｾ｡縺吶ｋ縲・1],[5]
+
+5. **蜿榊ｿ懊ｒ譎る俣縺ｧ蜀崎ｩ穂ｾ｡縺吶ｋ**  
+   繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ蠕後ｂ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ縺梧隼蝟・＠縺ｪ縺・√∪縺溘・謔ｪ蛹悶☆繧句ｴ蜷医・縲・-15蛻・＃縺ｨ縺ｮ蜀肴兜荳弱∬ｼｸ豸ｲ縲∵・蝨ｧ阮ｬ縲∵ｰ鈴％遒ｺ菫昴！CU邂｡逅・ｒ荳顔ｴ壼現縺ｨ讀懆ｨ弱☆繧九・1],[4]
+
+## 蛻晄悄蟇ｾ蠢・
+- 蠢懈抄繧貞他縺ｳ縲∵舞諤･繧ｫ繝ｼ繝医・・邏縲∝精蠑輔√ヰ繝・げ繝舌Ν繝悶・繧ｹ繧ｯ縲∵諺邂｡貅門ｙ縲√Δ繝九ち繝ｼ縲・撕閼郁ｷｯ繧堤｢ｺ菫昴☆繧九・- 蜴溷屏阮ｬ蜑､繝ｻ霈ｸ豸ｲ繝ｻ騾蠖ｱ蜑､繝ｻ霈ｸ陦繝ｻ鬟溽黄鞫ょ叙繧貞庄閭ｽ縺ｪ遽・峇縺ｧ荳ｭ豁｢縺励∬怩驥昴↑縺ｩ髯､蜴ｻ縺ｧ縺阪ｋ隱伜屏縺ｯ蜃ｦ鄂ｮ縺吶ｋ縲・1],[4]
+- ABCDE縺ｧ縲∵ｰ鈴％迢ｭ遯・∝他蜷ｸ莉穂ｺ矩㍼縲ヾpO2縲∬｡蝨ｧ縲∬ц諡阪∵э隴倥∫坩閹壽ｸｩ縲∝ｰｿ驥上ｒ遒ｺ隱阪☆繧九・- 菴手｡蝨ｧ繧・､ｱ逾槭′縺ゅｌ縺ｰ莉ｰ閾･菴阪ｒ蝓ｺ譛ｬ縺ｫ縺励∽ｸ玖い謖吩ｸ翫ｒ讀懆ｨ弱☆繧九ょ・蜷舌ｄ蜻ｼ蜷ｸ蝗ｰ髮｣縺悟ｼｷ縺・ｴ蜷医・隱､蝴･繝ｻ謠帶ｰ励ｒ蜆ｪ蜈医＠縺ｦ菴謎ｽ阪ｒ隱ｿ謨ｴ縺吶ｋ縲・1],[4]
+- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｨ險ｺ譁ｭ縺ｾ縺溘・蠑ｷ縺冗桝縺・ｴ蜷医・縲・.1%繧｢繝峨Ξ繝翫Μ繝ｳ 1 mg/mL繧貞､ｧ閻ｿ驛ｨ荳ｭ螟ｮ蜑榊､門・縺ｸ遲区ｳｨ縺吶ｋ縲ょ嵜蜀・ぎ繧､繝峨Λ繧､繝ｳ縺ｮ逶ｮ螳峨・ 0.01 mg/kg縲∵怙螟ｧ謌蝉ｺｺ0.5 mg繝ｻ蟆丞・0.3 mg縺ｧ縺ゅｋ縲・1]
+- 驟ｸ邏謚穂ｸ弱∫ｭ牙ｼｵ譎ｶ雉ｪ豸ｲ縺ｮ諤･騾滓兜荳弱∵ｰ礼ｮ｡謾ｯ謾｣邵ｮ縺ｸ縺ｮ蜷ｸ蜈･ﾎｲ2蛻ｺ豼阮ｬ縲∽ｸ頑ｰ鈴％豬ｮ閻ｫ縺ｸ縺ｮ豌鈴％遒ｺ菫晄ｺ門ｙ繧剃ｸｦ陦後☆繧九・1],[4]
+- 蠢・●豁｢縺ｾ縺溘・蠢・●豁｢縺ｫ霑代＞迥ｶ諷九ｒ髯､縺阪∝・蝗槫ｯｾ蠢懊→縺励※縺ｮ繧｢繝峨Ξ繝翫Μ繝ｳ髱呎ｳｨ繝懊・繝ｩ繧ｹ縺ｯ荳肴紛閼医・鬮倩｡蝨ｧ縺ｪ縺ｩ縺ｮ譛牙ｮｳ莠玖ｱ｡繝ｪ繧ｹ繧ｯ縺後≠繧九◆繧・∩縺代∝ｿ・ｦ∵凾縺ｯ逶｣隕紋ｸ九〒邨碁ｨ楢・′蟶碁㊧繝ｻ謖∫ｶ壽兜荳弱ｒ謇ｱ縺・・1],[4]
+
+## 髑大挨繝ｻ隕矩・＠
+
+- **逧ｮ閹夂裸迥ｶ縺後↑縺・い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ**  
+  諤･縺ｪ菴手｡蝨ｧ縲∵ｰ礼ｮ｡謾ｯ謾｣邵ｮ縲∽ｸ頑ｰ鈴％髢牙｡槭∝ｼｷ縺・ｶ亥喧蝎ｨ逞・憾縺ｧ縺ｯ縲∝・蝙狗噪縺ｪ阨・ｺｻ逍ｹ縺後↑縺上※繧ら桝縺・・1],[4]
+
+- **陦邂｡霑ｷ襍ｰ逾樒ｵ悟渚蟆・*  
+  蠕占ц縲∝・豎励・｡秘擇闥ｼ逋ｽ縲∽ｻｰ閾･菴阪〒騾溘ｄ縺九↓謾ｹ蝟・☆繧狗ｵ碁℃縺ｯ遉ｺ蜚・噪縲ゅ◆縺縺玲屎髴ｲ蠕後・蜻ｼ蜷ｸ蝎ｨ逞・憾繧・戟邯壹☆繧倶ｽ手｡蝨ｧ縺後≠繧後・繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧貞━蜈医☆繧九・
+- **謨苓｡逞・・蜃ｺ陦繝ｻ蠢・次諤ｧ繧ｷ繝ｧ繝・け**  
+  逋ｺ辭ｱ縲∵─譟灘ｷ｣縲∝・陦縲∬・逞帙∝ｿ・崕蝗ｳ逡ｰ蟶ｸ縲∝ｿ・お繧ｳ繝ｼ謇隕九ｒ遒ｺ隱阪☆繧九ゅい繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｨ縺励※蜃ｦ鄂ｮ縺励↑縺後ｉ縲∫泝逶ｾ縺吶ｋ謇隕九′蜃ｺ縺溘ｉ險ｺ譁ｭ繧呈峩譁ｰ縺吶ｋ縲・
+- **蝟俶・逋ｺ菴懊・COPD諤･諤ｧ蠅玲が**  
+  蝟倬ｳｴ縺縺代↓隕九∴縺ｦ繧ゅ・｣溽黄繝ｻ阮ｬ蜑､繝ｻ陷よｯ偵・騾蠖ｱ蜑､蠕後・諤･縺ｪ蜈ｨ霄ｫ逞・憾縲∽ｽ手｡蝨ｧ縲∫坩閹夂ｲ倩・逞・憾縲∬・逞帙・蝌泌瑞縺後≠繧後・繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧定・∴繧九・
+- **ACE髦ｻ螳ｳ阮ｬ髢｢騾｣陦邂｡諤ｧ豬ｮ閻ｫ繝ｻ驕ｺ莨晄ｧ陦邂｡諤ｧ豬ｮ閻ｫ**  
+  阨・ｺｻ逍ｹ繧剃ｼｴ繧上↑縺・｡秘擇繝ｻ闊後・蝟蛾ｭ豬ｮ閻ｫ縺ｧ縺ｯ髑大挨縺ｫ蜈･繧後ｋ縲よｰ鈴％隧穂ｾ｡縺ｨ閠ｳ鮠ｻ遘代・鮗ｻ驟皮ｧ醍嶌隲・ｒ驕・ｉ縺帙↑縺・・
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け繧定ｦ矩・＆縺ｪ縺・荘蛻･縺ｨ豐ｻ逋ゅ・豬√ｌ](../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_02.png)
+
+## 讀懈渊
+
+- **讀懈渊縺ｯ豐ｻ逋ゅｒ驕・ｉ縺帙↑縺・*  
+  繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｯ閾ｨ蠎願ｨｺ譁ｭ縺ｧ蛻晄悄豐ｻ逋ゅｒ髢句ｧ九☆繧九よ治陦繧・判蜒上・縺溘ａ縺ｫ繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧貞ｾ・◆縺ｪ縺・・1],[4]
+
+- **繝医Μ繝励ち繝ｼ繧ｼ**  
+  險ｺ譁ｭ陬懷勧縺ｨ縺励※譛臥畑縺ｪ縺薙→縺後≠繧九′縲・匆諤ｧ縺ｧ繧る勁螟悶〒縺阪↑縺・ょ庄閭ｽ縺ｪ繧画･諤ｧ譛溘→蠕梧律縺ｮ繝吶・繧ｹ繝ｩ繧､繝ｳ繧呈ｯ碑ｼ・〒縺阪ｋ蠖｢縺ｧ謗｡陦繧呈､懆ｨ弱☆繧九・4],[5]
+
+- **繧ｷ繝ｧ繝・け髑大挨縺ｮ縺溘ａ縺ｮ讀懈渊**  
+  陦邂励・崕隗｣雉ｪ縲∬・閧晄ｩ溯・縲∬｡邉悶∬｡豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ縲∝ｿ・崕蝗ｳ縲∬・驛ｨX邱壹∝ｿ・お繧ｳ繝ｼ縲∵─譟薙・蜃ｺ陦讀懃ｴ｢縺ｯ縲∫ｵ碁℃縺ｨ遏帷崟縺後≠繧九→縺阪ｄ蜿榊ｿ應ｸ榊香蛻・↑縺ｨ縺阪↓迚ｹ縺ｫ驥崎ｦ√・
+- **隱伜屏蜷悟ｮ壹・縺溘ａ縺ｮ諠・ｱ**  
+  逋ｺ逞・凾蛻ｻ縲∵曹蜿也黄縲∝・譁ｹ阮ｬ縲∵ｳｨ蟆・脈縲・蠖ｱ蜑､縲∵ｶ域ｯ定脈縲√Λ繝・ャ繧ｯ繧ｹ縲∬怩蛻ｺ蛯ｷ縲・°蜍輔∵怦邨後・｣ｲ驟偵¨SAIDs縲∃ｲ驕ｮ譁ｭ阮ｬ繝ｻACE髦ｻ螳ｳ阮ｬ縺ｮ蜀・恪繧定ｨ倬鹸縺吶ｋ縲・1],[4]
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **隨ｬ荳驕ｸ謚槭・繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ**  
+  蝗ｽ蜀・ぎ繧､繝峨Λ繧､繝ｳ縺ｯ縲∬ｨｺ譁ｭ縺ｾ縺溘・蠑ｷ縺冗桝縺・ｴ蜷医↓螟ｧ閻ｿ驛ｨ荳ｭ螟ｮ蜑榊､門・縺ｸ 0.01 mg/kg縲∵怙螟ｧ謌蝉ｺｺ0.5 mg繝ｻ蟆丞・0.3 mg縺ｮ遲区ｳｨ繧呈耳螂ｨ縺励※縺・ｋ縲・1]
+
+- **蜀肴兜荳弱→髮｣豐ｻ萓・*  
+  蜉ｹ譫懊′遏ｭ譎る俣縺ｧ貂帛ｼｱ縺吶ｋ縺溘ａ縲∝渚蠢應ｸ榊香蛻・↑繧・-15蛻・＃縺ｨ縺ｮ蜀肴兜荳弱ｒ讀懆ｨ弱☆繧九り､・焚蝗樒ｭ区ｳｨ繧定ｦ√☆繧九∽ｽ手｡蝨ｧ縺碁・蟒ｶ縺吶ｋ縲∵ｰ鈴％迢ｭ遯・′騾ｲ繧蝣ｴ蜷医・縲∵舞諤･繝ｻICU繝ｻ鮗ｻ驟皮ｧ代→謖∫ｶ壹い繝峨Ξ繝翫Μ繝ｳ縲∵・蝨ｧ阮ｬ縲∵ｰ鈴％遒ｺ菫昴ｒ逶ｸ隲・☆繧九・1],[4]
+
+- **陬懷勧逋よｳ輔・菴咲ｽｮ縺･縺・*  
+  謚励ヲ繧ｹ繧ｿ繝溘Φ阮ｬ縺ｯ逧ｮ閹夂裸迥ｶ縺ｮ邱ｩ蜥後√せ繝・Ο繧､繝峨・驕・匱繝ｻ莠檎嶌諤ｧ蜿榊ｿ懊∈縺ｮ譛溷ｾ・→縺励※菴ｿ繧上ｌ繧九％縺ｨ縺後≠繧九′縲∵･諤ｧ譛溘・蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ遐ｴ邯ｻ繧帝溘ｄ縺九↓謾ｹ蝟・☆繧倶ｸｻ豐ｻ逋ゅ〒縺ｯ縺ｪ縺・ゅ％繧後ｉ縺ｧ繧｢繝峨Ξ繝翫Μ繝ｳ繧堤ｽｮ縺肴鋤縺医↑縺・・6]
+
+- **隕ｳ蟇溘→莠檎嶌諤ｧ蜿榊ｿ・*  
+  驥咲裸萓九√い繝峨Ξ繝翫Μ繝ｳ隍・焚蝗樊兜荳弱∝迄諱ｯ繝ｻ蠢・｡邂｡逍ｾ謔｣縲∝次蝗荳肴・縲・□譁ｹ蟶ｰ螳・∝・辯・Μ繧ｹ繧ｯ縺碁ｫ倥＞蝣ｴ蜷医・髟ｷ繧√・隕ｳ蟇溘ｄ蜈･髯｢繧呈､懆ｨ弱☆繧九らｱｳ蝗ｽ邉ｻpractice parameter縺ｧ縺ｯ縲・㍾逞・∪縺溘・蜿榊ｾｩ繧｢繝峨Ξ繝翫Μ繝ｳ縺御ｺ檎嶌諤ｧ蜿榊ｿ懊・繝ｪ繧ｹ繧ｯ蝗蟄舌→縺輔ｌ繧九・6]
+
+- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*  
+  蛹ｻ阮ｬ蜩・未騾｣縺ｧ縺ｯ縲∝字逕溷感蜒咲怐/PMDA縺ｮ驥咲ｯ､蜑ｯ菴懃畑逍ｾ謔｣蛻･蟇ｾ蠢懊・繝九Η繧｢繝ｫ繧ゅ∝・譛溽裸迥ｶ縺ｸ縺ｮ譌ｩ譛溷ｯｾ蠢懊→蛹ｻ逋り・髄縺鷹荘蛻･繝ｻ豐ｻ逋よ紛逅・ｒ遒ｺ隱阪☆繧玖ｳ・侭縺ｫ縺ｪ繧九・2],[3]  
+  繧ｨ繝斐・繝ｳ縺ｯ譌･譛ｬ縺ｮ豺ｻ莉俶枚譖ｸ荳翫∬怩豈偵・鬟溽黄繝ｻ阮ｬ迚ｩ縺ｪ縺ｩ縺ｫ繧医ｋ繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ蜿榊ｿ懊∈縺ｮ縲瑚｣懷勧豐ｻ逋ょ王縲阪〒縺ゅｊ縲∽ｽｿ逕ｨ蠕後ｂ蛹ｻ逋よｩ滄未縺ｧ縺ｮ隧穂ｾ｡繝ｻ隕ｳ蟇溘′蠢・ｦ√〒縺ゅｋ縲・8]  
+  縺ｾ縺溘√い繝峨Ξ繝翫Μ繝ｳ陬ｽ蜑､縺ｮ豺ｻ莉俶枚譖ｸ縺ｫ縺ｯ謚礼ｲｾ逾樒羅阮ｬ繝ｻﾎｱ驕ｮ譁ｭ阮ｬ縺ｪ縺ｩ縺ｨ縺ｮ遖∝ｿ瑚ｨ倩ｼ峨′縺ゅｋ縺後√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け縺ｮ謨第･豐ｻ逋よ凾縺ｯ萓句､悶→縺輔ｌ繧玖ｨ倩ｼ峨′縺ゅｋ縲ら樟蝣ｴ縺ｧ縺ｯ豺ｻ莉俶枚譖ｸ縲∵命險ｭ謇矩・∽ｸ顔ｴ壼現蛻､譁ｭ繧堤｢ｺ隱阪☆繧九・7],[9]
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け縺ｮ阮ｬ蜑､豕ｨ諢上→謔｣閠・ｪｬ譏讃(../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_03.png)
+
+## 蝗ｳ隗｣
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け蛻晄悄蟇ｾ蠢懊・蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_01.png)
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け繧定ｦ矩・＆縺ｪ縺・荘蛻･縺ｨ豐ｻ逋ゅ・豬√ｌ](../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_02.png)
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け縺ｮ阮ｬ蜑､豕ｨ諢上→謔｣閠・ｪｬ譏讃(../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 縺薙・謔｣閠・〒繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧呈怙繧ら桝縺・ｹ諡縺ｨ縲∝酔譎ゅ↓髯､螟悶☆縺ｹ縺阪す繝ｧ繝・け髑大挨縺ｯ菴輔°縲・- 繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ驥上∝・謚穂ｸ朱俣髫斐∽ｽｿ逕ｨ陬ｽ蜑､縲∵兜荳朱Κ菴阪′譁ｽ險ｭ謇矩・→蜷医▲縺ｦ縺・ｋ縺九・- 豌鈴％遒ｺ菫昴！CU蜈･螳､縲・ｺｻ驟皮ｧ代・閠ｳ鮠ｻ遘代・謨第･遘代・繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟆る摩遘醍嶌隲・・繧ｿ繧､繝溘Φ繧ｰ縲・- 蜴溷屏阮ｬ蜑､繝ｻ騾蠖ｱ蜑､繝ｻ鬟溷刀繝ｻ陷よｯ偵・險倬鹸縲∫ｦ∝ｿ檎匳骭ｲ縲∫ｴｹ莉狗憾縲∝・逋ｺ譎り｡悟虚險育判繧偵←縺・ｮ九☆縺九・- ﾎｲ驕ｮ譁ｭ阮ｬ蜀・恪縲∝ｦ雁ｨ縲・ｫ倬ｽ｢縲∝・蜍戊ц逍ｾ謔｣縲∝迄諱ｯ蜷井ｽｵ縺ｪ縺ｩ縺ｧ豕ｨ諢上☆縺ｹ縺咲せ縲・
+## 謔｣閠・ｪｬ譏・
+- 縲梧･縺ｪ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蜿榊ｿ懊〒縲∝他蜷ｸ繧・｡蝨ｧ縺ｫ蠖ｱ髻ｿ縺励※蜻ｽ縺ｫ髢｢繧上ｋ縺薙→縺後≠繧翫∪縺吶ら坩閹壹・逋ｺ逍ｹ縺檎岼遶九◆縺ｪ縺・ｴ蜷医〒繧りｵｷ縺薙ｊ縺ｾ縺吶阪→隱ｬ譏弱☆繧九・- 縲梧怙蛻昴↓蜉ｹ縺乗ｲｻ逋ゅ・繧｢繝峨Ξ繝翫Μ繝ｳ縺ｮ遲玖ｉ豕ｨ蟆・〒縲∵蒲繧｢繝ｬ繝ｫ繧ｮ繝ｼ阮ｬ繧・せ繝・Ο繧､繝峨・陬懷勧逧・↓菴ｿ縺・∪縺吶阪→莨昴∴繧九・- 縲御ｸ蠎ｦ繧医￥縺ｪ縺｣縺ｦ繧ょ・縺ｳ謔ｪ縺上↑繧九％縺ｨ縺後≠繧九◆繧√√＠縺ｰ繧峨￥隕ｳ蟇溘＠縺ｾ縺吶阪→隱ｬ譏弱☆繧九・- 縲悟次蝗蛟呵｣懊∫匱逞・凾蛻ｻ縲・｣溘∋縺溽黄縲∽ｽｿ縺｣縺溯脈縲∬怩蛻ｺ縺輔ｌ縲・蠖ｱ蜑､縲・°蜍輔↑縺ｩ繧剃ｸ邱偵↓遒ｺ隱阪＠縺ｾ縺吶阪→蜈ｱ譛峨☆繧九・- 蟶ｰ螳・凾縺ｯ蜀咲匱譎ゅ・蜿苓ｨｺ陦悟虚縲√お繝斐・繝ｳ蜃ｦ譁ｹ繝ｻ菴ｿ逕ｨ謖・ｰ弱・隕∝凄縲√い繝ｬ繝ｫ繧ｮ繝ｼ蟆る摩螟匁擂繝輔か繝ｭ繝ｼ繧剃ｸ顔ｴ壼現縺ｨ逶ｸ隲・☆繧九・4],[8]
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 阨・ｺｻ逍ｹ縺後↑縺・◆繧√↓縲∽ｽ手｡蝨ｧ繝ｻ蝟倬ｳｴ繝ｻ螟ｱ逾槭ｒ蛻･逍ｾ謔｣縺縺代〒隱ｬ譏弱＠縺ｦ縺励∪縺・・- 謚励ヲ繧ｹ繧ｿ繝溘Φ阮ｬ繧・せ繝・Ο繧､繝峨ｒ蜈医↓謚穂ｸ弱＠縲√い繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ縺碁≦繧後ｋ縲・- 謗｡陦縲，T縲∝ｿ・崕蝗ｳ縲∬・驛ｨX邱壹ｒ縺昴ｍ縺医ｋ縺ｾ縺ｧ豐ｻ逋る幕蟋九ｒ蠕・▽縲・- 繧｢繝峨Ξ繝翫Μ繝ｳ縺ｮ豼・ｺｦ縲∵兜荳守ｵ瑚ｷｯ縲∵兜荳朱㍼繧貞叙繧企＆縺医ｋ縲らｭ区ｳｨ縺ｯ 1 mg/mL陬ｽ蜑､繧貞､ｧ閻ｿ驛ｨ荳ｭ螟ｮ蜑榊､門・縺ｸ陦後≧謨ｴ逅・ｒ繝√・繝縺ｧ遒ｺ隱阪☆繧九・1],[4]
+- 謾ｹ蝟・ｾ後↓隕ｳ蟇溘・蜴溷屏險倬鹸繝ｻ蜀咲匱譎りｪｬ譏弱・蟆る摩螟匁擂繝輔か繝ｭ繝ｼ繧堤怐逡･縺吶ｋ縲・- 縲後い繝峨Ξ繝翫Μ繝ｳ縺ｯ蜊ｱ髯ｺ縲阪→縺・≧荳榊ｮ峨□縺代〒縲√す繝ｧ繝・け縺ｫ蟇ｾ縺吶ｋ隨ｬ荳驕ｸ謚櫁脈繧呈而縺医ｋ縲る℃驥乗兜荳弱ｄ髱呎ｳｨ繝懊・繝ｩ繧ｹ縺ｯ蜊ｱ髯ｺ縺縺後・←蛻・↑遲区ｳｨ繧帝≦繧峨○繧九％縺ｨ繧ょ些髯ｺ縺ｧ縺ゅｋ縲・1],[4]
+
+## 髢｢騾｣繝弱・繝・
+迴ｾ譎らせ縺ｧ縺ｯ譛ｪ菴懈・繝弱・繝医∈縺ｮ繝ｪ繝ｳ繧ｯ縺ｯ蠑ｵ繧峨↑縺・・
+髢｢騾｣繝弱・繝亥呵｣・
+
+- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧堤桝縺｣縺溘ｉ繧｢繝峨Ξ繝翫Μ繝ｳ繧偵＞縺､謇薙▽縺・- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｧ繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ蠕後・菴輔ｒ隕ｳ蟇溘☆繧九°
+- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｨ陦邂｡霑ｷ襍ｰ逾樒ｵ悟渚蟆・ｒ縺ｩ縺・ｦ句・縺代ｋ縺・- ﾎｲ驕ｮ譁ｭ阮ｬ蜀・恪荳ｭ縺ｮ繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｧ縺ｯ菴輔↓豕ｨ諢上☆繧九°
+- 繧ｷ繝ｧ繝・け謔｣閠・ｒ隕九◆繧画怙蛻昴↓菴輔ｒ縺吶ｋ縺・
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md`
+- `content/00_MOC/MOC・懊す繝ｧ繝・け繝ｻ蠕ｪ迺ｰ荳榊・.md`
+- `content/00_MOC/MOC・懊い繝ｬ繝ｫ繧ｮ繝ｼ.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 譌･譛ｬ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟄ｦ莨哂naphylaxis蟇ｾ遲門ｧ泌藤莨・ 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｬ繧､繝峨Λ繧､繝ｳ2022. 2022・・023蟷ｴ菫ｮ豁｣迚茨ｼ・ https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+
+[2] 蜴夂函蜉ｴ蜒咲怐. 驥咲ｯ､蜑ｯ菴懃畑逍ｾ謔｣蛻･蟇ｾ蠢懊・繝九Η繧｢繝ｫ 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ. 2008蟷ｴ3譛茨ｼ・019蟷ｴ9譛域隼螳壹・026蟷ｴ2譛域隼螳夲ｼ・ https://www.pmda.go.jp/files/000279383.pdf
+
+[3] PMDA. 驥咲ｯ､蜑ｯ菴懃畑逍ｾ謔｣蛻･蟇ｾ蠢懊・繝九Η繧｢繝ｫ・亥現逋る未菫り・髄縺托ｼ・ 2026蟷ｴ2譛域隼螳壽軸霈・ https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+
+[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
+
+[5] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
+
+[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
+
+[7] PMDA. 繝懊せ繝溘Φ豕ｨ1mg 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. 2026蟷ｴ3譛域隼險・ https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
+
+[8] PMDA. 繧ｨ繝斐・繝ｳ豕ｨ蟆・ｶｲ0.15mg・上お繝斐・繝ｳ豕ｨ蟆・ｶｲ0.3mg 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. 2026蟷ｴ3譛域隼險・ https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
+
+[9] PMDA. 繧｢繝峨Ξ繝翫Μ繝ｳ豕ｨ0.1%繧ｷ繝ｪ繝ｳ繧ｸ縲後ユ繝ｫ繝｢縲・蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. 2026蟷ｴ3譛域隼險・ https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲よ律譛ｬ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟄ｦ莨壹ぎ繧､繝峨Λ繧､繝ｳ2022縲∝字逕溷感蜒咲怐/PMDA雉・侭縲仝AO/EAACI/AAAAI-ACAAI邉ｻ雉・侭縲￣MDA豺ｻ莉俶枚譖ｸ繧堤｢ｺ隱阪・
+
+ succeeded in 839ms:
+---
+title: "謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°"
+description: "鬆ｻ閼医・菴手｡蝨ｧ繝ｻ菴朱・邏繝ｻ逋ｺ辭ｱ繝ｻ諢剰ｭ倬囿螳ｳ繧堤ｵｱ蜷医＠縲∵舞諤･螟匁擂縺ｧ邱頑･蠎ｦ繧貞愛譁ｭ縺吶ｋ縺溘ａ縺ｮ荳谺｡隧穂ｾ｡縺ｮ蝙九・
+aliases:
+  - "繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ縺ｮ荳谺｡隧穂ｾ｡"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°"
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・縲∽ｸ顔ｴ壼現繝ｻ蟆る摩遘代・謨第･繝√・繝縺ｫ譌ｩ譛溘↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂縺ｧ鬆ｻ閼医∽ｽ手｡蝨ｧ縲∽ｽ朱・邏縲∫匱辭ｱ縲∵э隴倬囿螳ｳ縺ｪ縺ｩ縺ｮ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺阪∽ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪＠縲√←縺ｮ繧医≧縺ｫ邱頑･蠎ｦ繧貞愛譁ｭ縺吶ｋ縺九・
+## 縺ｾ縺夂ｵ占ｫ・
+- 繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ繧定ｦ九◆繧峨√∪縺壹梧ｸｬ螳壹お繝ｩ繝ｼ縺九阪ｈ繧雁・縺ｫ縲梧ぅ閠・′莉雁ｴｩ繧後※縺・ｋ縺九阪ｒ逶ｴ謗･隕九↓陦後￥縲ょ他蜷ｸ莉穂ｺ矩㍼縲・｡碑牡縲∝・豎励∵忰譴｢蜀ｷ諢溘∽ｼ夊ｩｱ縲∵э隴倥∝ｰｿ驥上∫坩閹壽園隕九ｒ蜷梧凾縺ｫ遒ｺ隱阪☆繧九・- 蜊倅ｸ縺ｮ謨ｰ蛟､縺ｧ蛻､譁ｭ縺帙★縲、BCDE縲∫′豬√・・邏蛹悶∵э隴倥∽ｽ捺ｸｩ縲∫ｵ梧凾螟牙喧繧堤ｵｱ蜷医☆繧九・EWS2繧ЙTAS縺ｮ繧医≧縺ｪ隍・焚繝代Λ繝｡繝ｼ繧ｿ隧穂ｾ｡縺ｯ縲∵･諤ｧ謔ｪ蛹悶ｒ諡ｾ縺・ｸ翫￡繧玖｣懷勧縺ｫ縺ｪ繧擬1,2]縲・- 菴手｡蝨ｧ縲∽ｽ朱・邏縲∝他蜷ｸ謨ｰ逡ｰ蟶ｸ縲∵э隴倬囿螳ｳ縲∝・豎励・譛ｫ譴｢蜀ｷ諢溘∽ｹｳ驟ｸ荳頑・縺ｯ縲∵ｸｬ繧顔峩縺励ｒ蠕・◆縺壹↓蠢懈抄隕∬ｫ九→蛻晄悄莉句・繧剃ｸｦ陦後☆繧九し繧､繝ｳ縺ｧ縺ゅｋ[2,3]縲・- 逋ｺ辭ｱ縺ｨ鬆ｻ閼医□縺代〒縲梧─譟鍋裸縲阪→豎ｺ繧√↑縺・よ風陦逞・∝・陦縲、CS縲∽ｸ肴紛閼医∬ぜ蝪樊薙∫ｷ雁ｼｵ諤ｧ豌苓・縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縲∽ｽ手｡邉悶∬┻蜊剃ｸｭ繧貞酔譎ゅ↓髯､螟悶☆繧九・- 譌･譛ｬ縺ｧ縺ｯJ-SSCG2024繝舌Φ繝峨Ν縲゛RC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ縲゛TAS2023縲￣MDA豺ｻ莉俶枚譖ｸ縲・劼蜀・・繝ｭ繝医さ繝ｫ繧堤｢ｺ隱阪＠縲∬脈蜑､繝ｻ逕ｨ驥上・謚穂ｸ守ｵ瑚ｷｯ繝ｻ菫晞匱驕狗畑繧呈ｵｷ螟冶ｳ・侭縺九ｉ縺昴・縺ｾ縺ｾ謖√■霎ｼ縺ｾ縺ｪ縺Ъ3-6]縲・
+![繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ繧堤ｵｱ蜷医＠縺ｦ蛻晄悄蟇ｾ蠢懊∈騾ｲ繧讎ょｿｵ蝗ｳ](../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_01.png)
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. **貂ｬ螳壼､繧定ｦ九◆迸ｬ髢薙↓謔｣閠・ｒ逶ｴ謗･隕九ｋ**  
+   繝｢繝九ち繝ｼ縺縺代〒縺ｪ縺上∝他蜷ｸ縺ｮ蜉ｪ蜉帙∽ｼ夊ｩｱ縺ｮ蜿ｯ蜷ｦ縲√メ繧｢繝弱・繧ｼ縲∝・豎励∵忰譴｢蜀ｷ諢溘∫ｶｲ迥ｶ逧ｮ譁代，RT蟒ｶ髟ｷ縲∝ｰｿ驥上∝ｧｿ蜍｢縲∬協謔ｶ陦ｨ諠・ｒ遒ｺ隱阪☆繧九・ICE CG50縺ｯ縲∝ｿ・牛謨ｰ縲∝他蜷ｸ謨ｰ縲∝庶邵ｮ譛溯｡蝨ｧ縲∵э隴倥・・邏鬟ｽ蜥悟ｺｦ縲∽ｽ捺ｸｩ繧呈怙菴朱剞縺ｮ逕溽炊蟄ｦ逧・ｦｳ蟇滄・岼縺ｨ縺励※縺・ｋ[2]縲・
+2. **ABCDE縺ｧ縲御ｻ翫☆縺蝉ｻ句・縺吶ｋ蟠ｩ繧後阪ｒ謗｢縺・*  
+   A: 豌鈴％髢牙｡槭。: 菴朱・邏繝ｻ蜻ｼ蜷ｸ謨ｰ逡ｰ蟶ｸ繝ｻ蜻ｼ蜷ｸ莉穂ｺ矩㍼縲，: 菴手｡蝨ｧ繝ｻ鬆ｻ閼医・譛ｫ譴｢蠕ｪ迺ｰ荳榊・繝ｻ蜃ｺ陦縲．: 諢剰ｭ倬囿螳ｳ繝ｻ縺代＞繧後ｓ繝ｻ菴手｡邉悶・: 鬮倡・/菴惹ｽ捺ｸｩ繝ｻ逋ｺ逍ｹ繝ｻ螟門す繝ｻ逧ｮ閹壽園隕九ｒ鬆・↓隕九ｋ縲・RC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ縺ｯ縲∵･螟画凾縺ｫBLS/ALS縺ｮ譫邨・∩縺ｧ霑・溘↑隱崎ｭ倥→莉句・繧帝㍾隕悶☆繧擬4]縲・
+3. **襍､譌励↑繧峨∬ｩ穂ｾ｡縺ｨ莉句・繧貞酔譎るｲ陦後↓縺吶ｋ**  
+   SpO2菴惹ｸ九∝他蜷ｸ謨ｰ蠅怜刈縺ｾ縺溘・菴惹ｸ九∝庶邵ｮ譛溯｡蝨ｧ菴惹ｸ九√す繝ｧ繝・け謇隕九；CS菴惹ｸ・譁ｰ縺溘↑骭ｯ荵ｱ縲∽ｹｳ驟ｸ荳頑・縲∵戟邯壹☆繧玖・逞帙√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ謇隕九〒縺ｯ縲・・邏縲√Δ繝九ち繝ｼ縲・撕閼郁ｷｯ縲∵治陦縲∬｡豸ｲ繧ｬ繧ｹ縲∝ｿ・崕蝗ｳ縲∽ｸ顔ｴ壼現繧ｳ繝ｼ繝ｫ繧剃ｸｦ陦後☆繧擬2,7]縲・
+4. **縲悟次蝗讀懃ｴ｢縲阪ｈ繧雁・縺ｫ縲梧ｭｻ縺ｫ縺・ｋ蜿ｯ騾・羅諷九阪ｒ螟悶☆**  
+   蜃ｺ陦縲∵風陦逞・、CS/閾ｴ豁ｻ逧・ｸ肴紛閼医∬ぜ蝪樊薙∫ｷ雁ｼｵ諤ｧ豌苓・縲∝ｿ・ち繝ｳ繝昴リ繝ｼ繝・√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縲∽ｽ手｡邉悶√が繝斐が繧､繝・荳ｭ豈偵∬┻蜊剃ｸｭ縺ｯ縲∝・譛滓ｮｵ髫弱°繧牙呵｣懊↓鄂ｮ縺上・
+5. **蜀崎ｩ穂ｾ｡縺ｮ譎ょ綾繧呈ｱｺ繧√ｋ**  
+   蛻晄悄莉句・蠕後↓縲∝他蜷ｸ謨ｰ縲ヾpO2縲∬｡蝨ｧ縲∝ｿ・牛謨ｰ縲∵э隴倥∝ｰｿ驥上∫坩閹壽園隕九∽ｹｳ驟ｸ/陦豸ｲ繧ｬ繧ｹ繧貞・隧穂ｾ｡縺吶ｋ縲ゆｻ句・縺ｫ蜿榊ｿ懊＠縺ｪ縺・ｴ蜷医・縲∬ｨｺ逋ょｴ謇縺ｮ蠑輔″荳翫￡縲∝ｰる摩遘代！CU/謨第･繝√・繝逶ｸ隲・ｒ讀懆ｨ弱☆繧擬2,3]縲・
+## 蛻晄悄蟇ｾ蠢・
+- **蠢懈抄隕∬ｫ・*: 縲御ｽ手｡蝨ｧ縺ｨ諢剰ｭ倬囿螳ｳ縲阪御ｽ朱・邏縺ｨ蜻ｼ蜷ｸ莉穂ｺ矩㍼蠅怜刈縲阪檎匱辭ｱ縺ｨ繧ｷ繝ｧ繝・け謇隕九阪↑縺ｩ縲∝腰荳險ｺ譁ｭ縺ｧ縺ｯ縺ｪ縺丞些髯ｺ縺ｪ邨・∩蜷医ｏ縺帙ｒ遏ｭ縺丞・譛峨☆繧九・- **蜀肴ｸｬ螳・*: 繧ｫ繝輔し繧､繧ｺ縲∽ｽ灘虚縲∵忰譴｢蜀ｷ諢溘∵ｸｬ螳夐Κ菴阪ヾpO2豕｢蠖｢縲・・邏謚穂ｸ朱㍼縲∽ｽ捺ｸｩ貂ｬ螳夐Κ菴阪ｒ遒ｺ隱阪☆繧九ゅ◆縺縺励∽ｽ朱・邏繝ｻ菴手｡蝨ｧ繝ｻ諢剰ｭ倬囿螳ｳ縺ｧ縺ｯ蜀肴ｸｬ螳壹□縺代〒蠕・◆縺ｪ縺・・- **繝｢繝九ち繝ｼ**: 蠢・崕蝗ｳ縲ヾpO2縲・撼隕ｳ陦陦蝨ｧ繧定｣・捩縺励∝他蜷ｸ謨ｰ縺ｯ謇九〒謨ｰ縺医ｋ縲・EWS2縺ｯ蜻ｼ蜷ｸ謨ｰ縲・・邏鬟ｽ蜥悟ｺｦ縲∝庶邵ｮ譛溯｡蝨ｧ縲∬ц諡阪∵э隴・譁ｰ隕城険荵ｱ縲∽ｽ捺ｸｩ繧堤ｵ・∩蜷医ｏ縺帙ｋ[1]縲・- **驟ｸ邏**: 菴朱・邏縺ｾ縺溘・繧ｷ繝ｧ繝・け縺ｧ縺ｯ驟ｸ邏謚穂ｸ弱ｒ髢句ｧ九＠縲，OPD縺ｪ縺ｩ鬮呂O2陦逞・Μ繧ｹ繧ｯ縺後≠繧後・逶ｮ讓儡pO2繧貞句挨縺ｫ險ｭ螳壹☆繧九・TS縺ｯ諤･諤ｧ譛滄・邏繧偵檎岼讓儡pO2遽・峇縺ｫ蜷医ｏ縺帙※蜃ｦ譁ｹ繝ｻ隱ｿ謨ｴ縺吶ｋ阮ｬ蜑､縲阪→縺励※謇ｱ縺・％縺ｨ繧呈耳螂ｨ縺励※縺・ｋ[7]縲・- **髱呵ц霍ｯ繝ｻ謗｡陦**: 螟ｪ縺・撕閼郁ｷｯ繧堤｢ｺ菫昴＠縲∬｡邂励∫函蛹門ｭｦ縲∝・蝗ｺ縲∬｡邉悶∬｡豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ縲∝ｿ・ｦ∵凾縺ｫ陦豸ｲ蝓ｹ鬢翫ｒ謠仙・縺吶ｋ縲よ─譟薙→閾灘勣髫懷ｮｳ縺檎桝繧上ｌ繧句ｴ蜷医゛-SSCG2024繝舌Φ繝峨Ν縺ｯSOFA隧穂ｾ｡縲∽ｹｳ驟ｸ貂ｬ螳壹∬｡豸ｲ蝓ｹ鬢翫∵蒲闖瑚脈縲∵─譟灘ｷ｣讀懃ｴ｢縲∝・譛溯ｼｸ豸ｲ縲∽ｽ手｡蝨ｧ譎ゅ・繝弱Ν繧｢繝峨Ξ繝翫Μ繝ｳ繧堤､ｺ縺励※縺・ｋ[3]縲・- **蠢・崕蝗ｳ繝ｻ逕ｻ蜒上・POCUS**: 閭ｸ逞帙∝他蜷ｸ蝗ｰ髮｣縲√す繝ｧ繝・け縲∵э隴倬囿螳ｳ縲・崕隗｣雉ｪ逡ｰ蟶ｸ逍代＞縺ｧ縺ｯ12隱伜ｰ主ｿ・崕蝗ｳ繧呈掠譛溘↓蜿悶ｋ縲１OCUS縺ｯ蠢・ｩ溯・縲∝承螳､雋闕ｷ縲！VC縲∬ぜ繧ｨ繧ｳ繝ｼ縲∬・閻泌・豸ｲ菴薙∝､ｧ蜍戊ц縺ｪ縺ｩ繧偵・繝・ラ繧ｵ繧､繝峨〒遒ｺ隱阪☆繧玖｣懷勧縺ｫ縺ｪ繧九・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＠繧・☆縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 謨苓｡逞・謨苓｡逞・ｧ繧ｷ繝ｧ繝・け | 逋ｺ辭ｱ縺後↑縺・√・縺励ｍ菴惹ｽ捺ｸｩ縲・ｫ倬ｽ｢閠・〒逞・憾縺御ｹ上＠縺・| 諢滓沒逍代＞縲；CS菴惹ｸ九ヽR 22莉･荳翫ヾBP 100莉･荳九∽ｹｳ驟ｸ荳頑・縲∽ｹ丞ｰｿ[3] |
+| 鬮・| 蜃ｺ陦/蠕ｪ迺ｰ陦豸ｲ驥乗ｸ帛ｰ・| 闍･蟷ｴ閠・〒縺ｯ陦蝨ｧ縺御ｿ昴◆繧後ｋ | 鬆ｻ閼医∝・豎励∵忰譴｢蜀ｷ諢溘∬ｵｷ遶区ｧ螟牙喧縲？b菴惹ｸ九∬・逞帙・ｻ定牡萓ｿ縲∝､門す |
+| 鬮・| ACS/閾ｴ豁ｻ逧・ｸ肴紛閼・| 閭ｸ逞帙′縺ｪ縺・∝他蜷ｸ蝗ｰ髮｣繧・､ｱ逾槭□縺代〒譚･繧・| 蠢・崕蝗ｳ螟牙喧縲√ヨ繝ｭ繝昴ル繝ｳ縲∽ｽ手｡蝨ｧ縲∬ぜ縺・▲陦縲∝ｾ占ц/鬆ｻ閼・|
+| 鬮・| 閧ｺ蝪樊・邱雁ｼｵ諤ｧ豌苓・ | SpO2菴惹ｸ九′霆ｽ縺・％縺ｨ縺後≠繧・| 蜻ｼ蜷ｸ謨ｰ蠅怜刈縲∬・逞帙∝､ｱ逾槭∝承螳､雋闕ｷ縲∫援蛛ｴ蜻ｼ蜷ｸ髻ｳ菴惹ｸ・|
+| 鬮・| 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ | 逧ｮ逍ｹ縺檎岼遶九◆縺ｪ縺・％縺ｨ縺後≠繧・| 諤･縺ｪ菴手｡蝨ｧ縲∝迄魑ｴ縲∝朕鬆ｭ驕募柱諢溘∵ｶ亥喧蝎ｨ逞・憾縲∵屎髴ｲ豁ｴ |
+| 鬮・| 菴手｡邉・荳ｭ豈・閼ｳ蜊剃ｸｭ | 諢剰ｭ倬囿螳ｳ繧偵後○繧灘ｦ・阪→隱､繧・| 陦邉悶∫楜蟄斐∫･樒ｵ悟ｱ蝨ｨ縲∬脈蜑､豁ｴ縲∫匱逞・凾蛻ｻ |
+
+![繧ｷ繝ｧ繝・け繧・ｾｪ迺ｰ荳榊・繧定ｦ九◆縺ｨ縺阪↓隕矩・＠繧呈ｸ帙ｉ縺吝・譛溘い繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_02.png)
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 陦邉・| 諢剰ｭ倬囿螳ｳ縲√￠縺・ｌ繧薙∝・豎励・蜊ｳ譎る勁螟・| 菴手｡邉悶・豐ｻ逋ょ庄閭ｽ縺ｪ諢剰ｭ倬囿螳ｳ縺ｨ縺励※譛蜆ｪ蜈・|
+| 陦豸ｲ繧ｬ繧ｹ繝ｻ荵ｳ驟ｸ | 謠帶ｰ励・・蝪ｩ蝓ｺ縲∫ｵ・ｹ比ｽ守′豬√・隧穂ｾ｡ | 荵ｳ驟ｸ縺ｯ繧ｷ繝ｧ繝・け莉･螟悶〒繧ゆｸ翫′繧九◆繧∫ｵ梧凾螟牙喧縺ｨ譁・ц縺ｧ隗｣驥医☆繧擬3,8] |
+| 12隱伜ｰ主ｿ・崕蝗ｳ | ACS縲∽ｸ肴紛閼医・ｫ婁陦逞・↑縺ｩ | 菴手｡蝨ｧ縲∬・逞帙∝他蜷ｸ蝗ｰ髮｣縲∝､ｱ逾槭〒縺ｯ譌ｩ譛溘↓陦後≧ |
+| 謗｡陦 | 雋ｧ陦縲∵─譟薙∬・閧晄ｩ溯・縲・崕隗｣雉ｪ縲∝・蝗ｺ | 邨先棡蠕・■縺ｧ蛻晄悄莉句・繧帝≦繧峨○縺ｪ縺・|
+| 陦豸ｲ蝓ｹ鬢・| 謨苓｡逞・桝縺・〒謚苓曙阮ｬ蜑阪↓蜴溷屏闖梧､懃ｴ｢ | 謗｡蜿悶〒謚苓曙阮ｬ縺悟､ｧ縺阪￥驕・ｌ繧句ｴ蜷医・荳顔ｴ壼現縺ｨ蛻､譁ｭ |
+| 閭ｸ驛ｨX邱・CT | 閧ｺ轤弱∵ｰ苓・縲∝ｿ・ｸ榊・縲∝・陦縲∬ぜ蝪樊薙↑縺ｩ | 荳榊ｮ牙ｮ壽ぅ閠・・遘ｻ蜍輔Μ繧ｹ繧ｯ繧定ｩ穂ｾ｡縺励√・繝・ラ繧ｵ繧､繝画､懈渊繧貞━蜈・|
+| POCUS | 繧ｷ繝ｧ繝・け蛻・｡槭→蜴溷屏讀懃ｴ｢ | POCUS髯ｰ諤ｧ縺縺代〒驥咲裸逍ｾ謔｣繧帝勁螟悶＠縺ｪ縺・|
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **菴朱・邏**: 驟ｸ邏謚穂ｸ弱∵ｰ鈴％遒ｺ菫昴∵鋤豌苓｣懷勧縺ｮ隕∝凄繧定ｩ穂ｾ｡縺吶ｋ縲４pO2縺縺代〒縺ｪ縺丞他蜷ｸ謨ｰ縲∝他蜷ｸ莉穂ｺ矩㍼縲∵э隴倥，O2雋ｯ逡吶Μ繧ｹ繧ｯ繧定ｦ九ｋ[7]縲・- **菴手｡蝨ｧ/繧ｷ繝ｧ繝・け**: 蜃ｺ陦縲∵風陦逞・∝ｿ・次諤ｧ縲・哩蝪樊ｧ縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧貞酔譎ゅ↓閠・∴繧九りｼｸ豸ｲ蜿榊ｿ懈ｧ縲∬ぜ縺・▲陦縲∝ｿ・ｩ溯・繧定ｦ九↑縺後ｉ蛻晄悄霈ｸ豸ｲ繧定｡後＞縲∝渚蠢應ｸ榊香蛻・↑繧我ｸ顔ｴ壼現縺ｨ譏・悸阮ｬ縲！CU逶ｸ隲・ｒ諤･縺深3,8]縲・- **謨苓｡逞・桝縺・*: J-SSCG2024繝舌Φ繝峨Ν縺ｫ豐ｿ縺・∽ｹｳ驟ｸ縲ヾOFA縲∬｡豸ｲ蝓ｹ鬢翫∵蒲闖瑚脈縲∵─譟灘ｷ｣讀懃ｴ｢/繧ｳ繝ｳ繝医Ο繝ｼ繝ｫ縲∝・譛溯ｼｸ豸ｲ繧剃ｸｦ陦後☆繧九４SC2021繧よ風陦逞・謨苓｡逞・ｧ繧ｷ繝ｧ繝・け繧貞現逋らｷ頑･莠区・縺ｨ縺励※縲∵ｲｻ逋ゅ→陂・函繧堤峩縺｡縺ｫ髢句ｧ九☆繧九％縺ｨ繧呈耳螂ｨ縺励※縺・ｋ[3,8]縲・- **鬆ｻ閼・*: 逞帙∩縲∫匱辭ｱ縲∽ｽ朱・邏縲∬┳豌ｴ縲∝・陦縲∽ｸ榊ｮ峨□縺代〒隱ｬ譏弱＠縺ｪ縺・ょｺ・＞QRS鬆ｻ諡阪∽ｸ肴紛閼医∬ぜ蝪樊薙∫抜迥ｶ閻ｺ繧ｯ繝ｪ繝ｼ繧ｼ縲∬脈迚ｩ縲∽ｸｭ豈偵ｂ遒ｺ隱阪☆繧九・- **逋ｺ辭ｱ**: 菴捺ｸｩ縺ｮ鬮倥＆縺縺代〒邱頑･蠎ｦ繧呈ｱｺ繧√↑縺・よэ隴倬囿螳ｳ縲∽ｽ手｡蝨ｧ縲∝他蜷ｸ謨ｰ蠅怜刈縲∫坩逍ｹ縲・・Κ遑ｬ逶ｴ縲∝・逍ｫ荳榊・縲∵蒲縺後ｓ阮ｬ縲∝ｦ雁ｨ縲∬｡灘ｾ後√ョ繝舌う繧ｹ諢滓沒繧堤ｵ・∩蜷医ｏ縺帙※蛻､譁ｭ縺吶ｋ縲・- **諢剰ｭ倬囿螳ｳ**: 陦邉悶・・邏蛹悶∵鋤豌励∝ｾｪ迺ｰ縲∽ｽ捺ｸｩ縲∬脈蜑､/荳ｭ豈偵∫･樒ｵ悟ｱ蝨ｨ繧貞酔譎ゅ↓隕九ｋ縲・CS菴惹ｸ九ｄ譁ｰ隕城険荵ｱ縺ｯNEWS2縺ｧ繧る㍾隕√↑謔ｪ蛹悶し繧､繝ｳ縺ｧ縺ゅｋ[1]縲・
+### 譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・
+- **繝医Μ繧｢繝ｼ繧ｸ驕狗畑**: 譌･譛ｬ縺ｧ縺ｯJTAS2023縺碁劼蜀・ヨ繝ｪ繧｢繝ｼ繧ｸ縺ｮ讓呎ｺ也噪縺ｪ蜿ら・雉・侭縺ｨ縺励※菴ｿ繧上ｌ繧区命險ｭ縺後≠繧九ょ字逕溷感蜒咲怐縺ｮ謨第･蛹ｻ逋よ命遲悶・險ｺ逋ょｱ驟ｬ縺ｧ縺ｯ縲∵舞諤･螟匁擂縺ｧ邱頑･蠎ｦ縺ｫ蠢懊§縺溷━蜈磯・ｽ堺ｻ倥￠繧定｡後≧驕狗畑縺悟宛蠎ｦ髱｢縺ｧ繧よ桶繧上ｌ繧擬5,9]縲・- **謨苓｡逞・*: 譌･譛ｬ縺ｧ縺ｯJ-SSCG2024縺ｨ譁ｽ險ｭ繝舌Φ繝峨Ν繧貞━蜈医＠縺ｦ遒ｺ隱阪☆繧九よｵｷ螟悶・SSC2021縺ｨ螟ｧ譫縺ｯ霑代＞縺後∝嵜蜀・・蛻ｩ逕ｨ蜿ｯ閭ｽ阮ｬ縲．IC險ｺ逋ゅ・寔荳ｭ豐ｻ逋ゆｽ灘宛縲∵蒲闖瑚脈謗｡逕ｨ蜩∫岼縺ｯ譁ｽ險ｭ蟾ｮ縺後≠繧擬3,8]縲・- **譏・悸阮ｬ**: 繝弱Ν繧｢繝峨Ξ繝翫Μ繝ｳ縺ｯPMDA豺ｻ莉俶枚譖ｸ荳翫∝推遞ｮ繧ｷ繝ｧ繝・け譎ゅ・諤･諤ｧ菴手｡蝨ｧ縺ｮ陬懷勧豐ｻ逋ゅ→縺励※菴咲ｽｮ縺･縺代ｉ繧後ｋ縲よ兜荳取ｿ・ｺｦ縲∵忰譴｢謚穂ｸ主庄蜷ｦ縲∽ｸｭ蠢・撕閼郁ｷｯ縲∵ｼ丞・蟇ｾ蠢懊・髯｢蜀・焔鬆・ｒ遒ｺ隱阪☆繧擬6]縲・- **驟ｸ邏**: BTS縺ｮ逶ｮ讓儡pO2縺ｮ閠・∴譁ｹ縺ｯ螳溯ｷｵ逧・□縺後∵律譛ｬ縺ｧ縺ｯ驟ｸ邏謚穂ｸ弱・險倬鹸縲√ョ繝舌う繧ｹ縲∵ｵ・㍼縲∫岼讓吝､縲∝現蟶ｫ謖・､ｺ縺ｮ謇ｱ縺・ｒ髯｢蜀・ｦ丞ｮ壹↓蜷医ｏ縺帙ｋ[7]縲・
+## 蝗ｳ隗｣
+
+![繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ繧堤ｵｱ蜷医＠縺ｦ蛻晄悄蟇ｾ蠢懊∈騾ｲ繧讎ょｿｵ蝗ｳ](../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_01.png)
+
+![繧ｷ繝ｧ繝・け繧・ｾｪ迺ｰ荳榊・繧定ｦ九◆縺ｨ縺阪↓隕矩・＠繧呈ｸ帙ｉ縺吝・譛溘い繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_02.png)
+
+![譌･譛ｬ縺ｧ縺ｮ豕ｨ諢上→隱ｬ譏弱・險倬鹸縺ｮ蝙犠(../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 縺薙・謔｣閠・・縲御ｻ翫☆縺占・逕溘・蜃ｦ鄂ｮ繝ｻICU逶ｸ隲・′蠢・ｦ√↑迥ｶ諷九阪°縲√檎洒譎る俣縺ｧ蜀崎ｩ穂ｾ｡縺励↑縺後ｉ蜴溷屏讀懃ｴ｢縺ｧ縺阪ｋ迥ｶ諷九阪°縲・- 菴手｡蝨ｧ縺ｮ荳ｻ逞・・縺ｯ縲∝・陦諤ｧ縲∵風陦逞・ｧ縲∝ｿ・次諤ｧ縲・哩蝪樊ｧ縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ諤ｧ縺ｮ縺ｩ繧後ｒ譛繧ら桝縺・°縲・- 驟ｸ邏逶ｮ讓吶∬ｼｸ豸ｲ驥上∵・蝨ｧ阮ｬ髢句ｧ九∵蒲闖瑚脈髢句ｧ九∫判蜒乗､懈渊縺ｸ縺ｮ遘ｻ蜍募庄蜷ｦ繧偵←縺・ｱｺ繧√ｋ縺九・- 縺ｩ縺ｮ譎らせ縺ｧ謨第･遘代・寔荳ｭ豐ｻ逋ゅ∝ｾｪ迺ｰ蝎ｨ縲∝他蜷ｸ蝎ｨ縲∝､也ｧ代∬┻蜊剃ｸｭ繝√・繝縺ｫ逶ｸ隲・☆繧九°縲・- 謔｣閠・・螳ｶ譌上↓縲∫樟蝨ｨ縺ｮ蜊ｱ髯ｺ蠎ｦ縺ｨ谺｡縺ｮ讀懈渊繝ｻ蜃ｦ鄂ｮ繧偵←縺ｮ險闡峨〒隱ｬ譏弱☆繧九°縲・
+## 謔｣閠・ｪｬ譏・
+
+ succeeded in 881ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜内分泌・代謝.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜医療安全・法律・倫理.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜呼吸器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜外科・整形・皮膚.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜小児・産婦人科.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜心電図・循環器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜感染症・抗菌薬.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜救急・初期対応.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜未分類・インボックス.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜検査・画像・手技.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜消化器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜病棟管理・退院支援.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜研修医の働き方・学習法.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜神経.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜精神・せん妄・睡眠.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜総合入口.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜腎臓・泌尿器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜膠原病・免疫・アレルギー.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜薬剤・処方・副作用.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜血液・腫瘍・輸血.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜輸液・電解質・酸塩基.md
+
+web search: 
+web search: 造影剤 急性副作用 アナフィラキシー ガイドライン 造影剤 日本医学放射線学会 2022 PDF
+web search: 
+web search: site:radiology.jp 造影剤 安全 使用 ガイドライン 急性副作用 PDF
+web search: 
+web search: PMDA オムニパーク 添付文書 ショック アナフィラキシー 造影剤
+web search: 
+web search: site:pmda.go.jp PmdaSearch iohexol Omnipaque 造影剤 添付文書
+web search: 
+web search: https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual
+web search: 
+web search: https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual
+web search: 
+web search: https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Contrast-Manual/ACR-Manual-on-Contrast-Media.pdf
+web search: 
+web search: https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Contrast-Manual/ACR-Manual-on-Contrast-Media.pdf
+web search: 
+web search: 'TABLE 3. MANAGEMENT OF ACUTE REACTIONS TO CONTRAST MEDIA IN ADULTS' in https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Contrast-Manual/ACR-Manual-on-Contrast-Media.pdf
+web search: 
+web search: 日本アレルギー学会 アナフィラキシーガイドライン2022 アドレナリン 0.01 mg/kg 成人 0.5 mg PDF
+web search: 
+web search: https://www.pmda.go.jp/files/000279383.pdf
+codex
+根拠は、国内は厚労省/PMDAの重篤副作用マニュアル、PMDA添付文書情報、日本アレルギー学会関与資料、Minds掲載の造影剤関連ガイドラインを軸にします。海外はACR 2026 Contrast ManualとESUR造影剤ガイドラインを優先し、特に「急変時は検査継続ではなく救急対応」「記録と次回検査計画」を本文の中心にします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath 'content/01_救急・初期対応/アナフィラキシー'; Test-Path -LiteralPath 'content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md'; Test-Path -LiteralPath 'content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "造影剤|アナフィラキシー|造影" content/00_MOC content/01_救急・初期対応 content/12_膠原病・免疫・アレルギー content/15_検査・画像・手技 2>$null' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 811ms:
+True
+False
+True
+
+2026-04-27T10:47:43.094949Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.8 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 815ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1065ms:
+content/01_救急・初期対応\外傷・熱傷・中毒\転倒高齢者を救急外来でどう評価するか.md:77:| 血算、電解質、腎機能、肝機能 | 貧血、感染、脱水、薬剤調整 | 抗凝固薬・鎮痛薬・造影検査の判断にも関わる |
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:3:description: "腹部外傷で出血を疑う場面で、FAST、造影CT、輸液・輸血、外科・IVR相談をどう並行して進めるかを整理する。"
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:25:腹部外傷で腹腔内または後腹膜出血を疑うとき、FAST、造影CT、輸液・輸血、外科・IVR相談をどの順番で考えるか。
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:31:- 循環が安定または蘇生で一時安定した患者では、造影CTが損傷臓器、造影剤漏出、後腹膜血腫、腸管・腸間膜損傷、IVR適応を決める中心になる。[6],[7],[8]
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:42:3. **安定なら造影CTへ進む。** 造影CTで損傷臓器、造影剤漏出、血腫、腹腔内遊離ガス、腸間膜損傷、尿路損傷を確認し、保存、IVR、手術のいずれに乗せるか相談する。[6],[7],[8]
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:59:| 高 | 肝損傷・脾損傷 | 急速な腹腔内出血、遅発性破裂、動脈性出血がある | 左右季肋部痛、FAST陽性、造影CTで造影剤漏出・仮性動脈瘤 |
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:61:| 高 | 後腹膜出血・腎損傷 | FAST陰性になり得る。血尿がない腎血管損傷もあり得る | 背部痛、側腹部打撲、骨盤骨折、造影CT遅延相、肉眼的血尿 |
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:72:| 造影CT | 損傷部位、造影剤漏出、仮性動脈瘤、血腫、腸管損傷の評価 | 原則として安定または蘇生で一時安定した患者で行う。CT室への移動リスクを上級医と判断する。[6],[7],[8] |
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:83:- **安定＋造影剤漏出。** 肝・脾・腎の動脈性出血や仮性動脈瘤ではIVRが候補になる。WSESの肝・脾外傷ガイドラインでも、安定例の造影剤漏出では血管造影・塞栓術が選択肢になる。[7],[10]
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:104:- 抗凝固薬・抗血小板薬、妊娠、小児、高齢者、腎機能障害、造影剤アレルギーなどの修正因子はあるか。
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:111:- 「輸血や造影CT、手術、カテーテル治療にはそれぞれリスクがありますが、出血が続く危険と比べて必要性が高いと判断される場合があります。」
+content/01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md:163:- 2026-04-27: 初版作成。FAST、造影CT、輸液・輸血、外科・IVR相談の流れを整理し、imagegen由来のラスター図解3枚を添付。
+content/01_救急・初期対応\発熱・敗血症\尿路感染症による発熱で入院が必要な条件は何か.md:87:| CT | 結石、閉塞、膿瘍、他の腹部感染巣 | 腎機能、造影可否、妊娠可能性を確認。閉塞疑いでは早めに相談 |
+content/01_救急・初期対応\胸痛・呼吸困難\SpO2低下を見たとき酸素投与をどう選ぶか.md:63:| 高 | 気道閉塞・アナフィラキシー | 酸素だけでは解決せず、気道確保や原因治療が必要 | 吸気性喘鳴、嗄声、顔面・舌浮腫、蕁麻疹、急な血圧低下 |
+content/01_救急・初期対応\胸痛・呼吸困難\SpO2低下を見たとき酸素投与をどう選ぶか.md:80:| Dダイマー・造影CT | 肺塞栓などを評価する | 検査前確率、腎機能、造影禁忌、搬送リスクを考える |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md:63:| 中 | アナフィラキシー・薬剤副作用 | 初期改善後に再燃や遷延がある | 皮膚症状、喘鳴、消化器症状、低血圧、投薬後の時間経過 |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:32:- 発熱と頻脈だけで「感染症」と決めない。敗血症、出血、ACS、不整脈、肺塞栓、緊張性気胸、アナフィラキシー、低血糖、脳卒中を同時に除外する。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:46:   SpO2低下、呼吸数増加または低下、収縮期血圧低下、ショック所見、GCS低下/新たな錯乱、乳酸上昇、持続する胸痛、アナフィラキシー所見では、酸素、モニター、静脈路、採血、血液ガス、心電図、上級医コールを並行する[2,7]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:49:   出血、敗血症、ACS/致死的不整脈、肺塞栓、緊張性気胸、心タンポナーデ、アナフィラキシー、低血糖、オピオイド/中毒、脳卒中は、初期段階から候補に置く。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:71:| 高 | アナフィラキシー | 皮疹が目立たないことがある | 急な低血圧、喘鳴、咽頭違和感、消化器症状、曝露歴 |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:91:- **低血圧/ショック**: 出血、敗血症、心原性、閉塞性、アナフィラキシーを同時に考える。輸液反応性、肺うっ血、心機能を見ながら初期輸液を行い、反応不十分なら上級医と昇圧薬、ICU相談を急ぐ[3,8]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:115:- 低血圧の主病態は、出血性、敗血症性、心原性、閉塞性、アナフィラキシー性のどれを最も疑うか。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:32:- 画像検査は「撮れるから撮る」ではなく、検査結果で方針が変わるか、被ばく・造影剤・搬送リスクに見合うかを確認する。[6][7][8]
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:74:| 生化学・電解質・腎肝機能 | 腎不全、電解質異常、肝胆道疾患、造影や薬剤の安全性をみる | CT造影、NSAIDs、抗菌薬、メトホルミン使用の判断に関わる。[10] |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:82:| CT・MRI | 出血、梗塞、解離、PE、急性腹症、外傷などの方針決定 | 検査結果で方針が変わるか、造影・被ばく・搬送リスクを確認する。[6][7][8] |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:91:| 胸痛・背部痛 | ACS、解離、PE、気胸、食道破裂 | 心電図、トロポニン、胸部X線を早く。解離・PEはリスクと所見で造影CTを検討。[5][6][7] |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:103:- 造影CTを考える時は、腎機能、脱水、ショック、アレルギー歴、メトホルミン、施設の造影剤腎症対策を確認する。PMDAはヨード造影剤使用時のメトホルミン一時中止と造影後48時間の再開回避を注意喚起している。ただし緊急検査の必要性が上回る場合があるため、上級医・放射線科と相談する。[10]
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:120:- CT造影、Dダイマー、尿培養、凝固、血液培養を出す理由は何か。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:128:- 「造影CTや薬の使用は、腎機能、アレルギー、内服薬を確認して安全性を見ながら判断します。」
+content/01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:33:- 成人で診断が不確実、鑑別が広い、合併症を見たい場合は造影CTが有用で、CTの診断精度は高い。ただし被ばく、造影剤、腎機能、妊娠可能性を確認する[3]-[6]。
+content/01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:36:- 日本での注意として、造影CTの適応、妊婦・小児の画像選択、緊急手術の流れ、抗菌薬選択は施設差が大きい。抗菌薬は院内アンチバイオグラム、腎機能、アレルギー、国内添付文書、抗微生物薬適正使用の方針を確認する[8]-[10]。
+content/01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:87:| 電解質、腎機能、肝胆道系、膵酵素 | 脱水、造影CT可否、鑑別を確認 | 嘔吐・発熱・絶食、造影剤使用前の評価に使う |
+content/01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:91:| 造影CT | 虫垂炎の診断、穿孔・膿瘍、鑑別を評価 | 成人の診断精度は高い。被ばく、造影剤、腎機能、妊娠可能性を確認する[3],[5],[6] |
+content/01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:116:- 成人として造影CTを優先するか、エコーから始めるか。造影禁忌、妊娠可能性、腎機能、アレルギーをどう扱うか。
+content/01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:75:| 腎機能、電解質、凝固、血ガス/乳酸 | 臓器障害、造影CT・抗菌薬投与、敗血症評価 | TG18重症度は臓器障害を重視する。処置前の凝固・抗凝固薬確認も必要。[2-4] |
+content/01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:79:| 造影CT | 合併症、穿孔、膿瘍、膵炎、腫瘍、他の腹部救急を評価 | 腎機能、アレルギー、妊娠可能性、循環不安定時の搬送リスクを確認する。 |
+content/01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:32:- 鮮血便でも、ショックがあれば上部出血の可能性を残す。下部消化管出血で血行動態が不安定なら、内視鏡前に造影CT/CT angiographyで活動性出血を探す運用が推奨されることがある。[9][10]
+content/01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:40:4. **内視鏡かCTかを相談する**: 上部疑いは消化器内科へ早期内視鏡相談、下部で不安定なら造影CT/CTAやIVRを含めて相談する。[8][10]
+content/01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:51:- **内視鏡相談に必要な情報**: バイタル推移、吐血/下血の量と持続、意識、Hb、血小板、PT-INR、抗血栓薬、肝硬変所見、造影CT可否、挿管の必要性を簡潔に伝える。
+content/01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:73:| BUN/Cr、肝機能、電解質 | 上部出血示唆、薬剤・造影・中和薬判断 | 腎機能低下はDOAC作用持続や造影CT可否に関わる。 |
+content/01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:76:| 造影CT/CTA | 活動性出血、下部出血、血行動態不安定例の局在 | 下部出血で不安定なら早期CTAを検討する。腎機能、造影禁忌、IVR可否を同時に確認。[9][10] |
+content/01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:102:- 上部内視鏡を優先するか、造影CT/CTAを先にするか。
+content/01_救急・初期対応\腹痛・消化管出血\急性腹症を見たら最初に何を確認するか.md:49:- **禁食とルート確保**: 手術、内視鏡、鎮静、造影検査の可能性がある場合は禁食を指示し、末梢静脈路を確保する。
+content/01_救急・初期対応\腹痛・消化管出血\急性腹症を見たら最初に何を確認するか.md:70:| 血算、生化学、肝胆道系酵素、腎機能、電解質、CRP | 炎症、出血、腎機能、造影可否、臓器障害の把握 | CRP陰性でも早期重症疾患は除外できない。 |
+content/01_救急・初期対応\腹痛・消化管出血\急性腹症を見たら最初に何を確認するか.md:75:| 造影CT | 出血、穿孔、炎症、閉塞、虚血、血管病変の評価 | 非限局性腹痛や重症疾患検索で有用だが、妊娠、腎機能、造影剤アレルギー、施設方針を確認する[2,5]。 |
+content/01_救急・初期対応\腹痛・消化管出血\急性腹症を見たら最初に何を確認するか.md:87:- **日本での注意**: 造影CT、NSAIDs、オピオイド、抗菌薬は施設採用薬、腎機能、妊娠可能性、アレルギー、保険適用、院内プロトコルに沿って選択する。妊娠後期のNSAIDsは添付文書上禁忌である[4]。
+content/01_救急・初期対応\腹痛・消化管出血\急性腹症を見たら最初に何を確認するか.md:102:- 造影CT、腹部エコー、婦人科エコー、内視鏡、手術相談の順番をどうするか。
+content/01_救急・初期対応\腹痛・消化管出血\急性腹症を見たら最初に何を確認するか.md:120:- 造影CTの前に腎機能、アレルギー、妊娠可能性を確認しない。
+content/01_救急・初期対応\腹痛・消化管出血\急性腹症を見たら最初に何を確認するか.md:126:- 作成候補: 急性腹症で造影CTを撮るタイミング
+content/01_救急・初期対応\腹痛・消化管出血\急性膵炎を疑ったら救急外来で何をするか.md:36:- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
+content/01_救急・初期対応\腹痛・消化管出血\急性膵炎を疑ったら救急外来で何をするか.md:78:| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
+content/01_救急・初期対応\腹痛・消化管出血\急性膵炎を疑ったら救急外来で何をするか.md:87:- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
+content/01_救急・初期対応\腹痛・消化管出血\急性膵炎を疑ったら救急外来で何をするか.md:91:- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
+content/01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:34:- 分布異常性は敗血症、アナフィラキシー、神経原性などを考える。皮膚が温かいこともあるため、「温かいから軽い」と判断しない [2,3]。
+content/01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:43:   出血・脱水なら血管内量、心筋梗塞・心不全・不整脈ならポンプ、PE・タンポナーデ・緊張性気胸なら閉塞、敗血症・アナフィラキシーなら血管トーンを中心に考える [1]。
+content/01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:73:| 高 | アナフィラキシー | 皮疹が目立たないことがある | 薬剤・食物・造影剤曝露、喘鳴、粘膜症状、急な血圧低下 |
+content/01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:85:| 造影CT | PE、大動脈疾患、出血、感染巣の確認 | 不安定ならCT搬送リスクを上級医と相談 |
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:2:title: "アナフィラキシーによるショックをどう見抜き対応するか"
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:3:description: "皮膚症状が乏しいアナフィラキシーショックも想定し、アドレナリン筋注を遅らせない初期判断を整理する。"
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:5:  - "アナフィラキシーショック"
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:10:question: "アナフィラキシーによるショックをどう見抜き対応するか"
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:19:# アナフィラキシーによるショックをどう見抜き対応するか
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:25:皮膚症状が目立たない、または主訴が低血圧・呼吸困難・失神だけに見える患者で、アナフィラキシーによるショックをどう疑い、アドレナリン筋注を遅らせずに対応するか。
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:29:- アナフィラキシーは「急な発症」「誘因への曝露」「気道・呼吸・循環・消化器・皮膚粘膜症状の組み合わせ」で臨床診断する。皮膚症状がないことだけで除外しない。[1],[4]
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:30:- 低血圧、失神、意識変容、喘鳴、嗄声、咽頭違和感、持続する強い腹痛・反復嘔吐が急に出たら、まずアナフィラキシーショックを鑑別の上位に置く。[1],[2]
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:36:![アナフィラキシーショック初期対応の全体フロー](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_01.png)
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:41:   数分から数時間以内に、食品、薬剤、造影剤、蜂刺傷、ラテックス、運動、処置、輸血などの後で悪化していないかを確認する。[1],[4]
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:47:   アナフィラキシーが強く疑われ、循環または呼吸が崩れている場面では、検査結果を待たずにアドレナリン筋注を優先する。[1],[4],[6]
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:58:- 原因薬剤・輸液・造影剤・輸血・食物摂取を可能な範囲で中止し、蜂針など除去できる誘因は処置する。[1],[4]
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:61:- アナフィラキシーと診断または強く疑う場合は、0.1%アドレナリン 1 mg/mLを大腿部中央前外側へ筋注する。国内ガイドラインの目安は 0.01 mg/kg、最大成人0.5 mg・小児0.3 mgである。[1]
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:67:- **皮膚症状がないアナフィラキシー**  
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:71:  徐脈、冷汗、顔面蒼白、仰臥位で速やかに改善する経過は示唆的。ただし曝露後の呼吸器症状や持続する低血圧があればアナフィラキシーを優先する。
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:74:  発熱、感染巣、出血、胸痛、心電図異常、心エコー所見を確認する。アナフィラキシーとして処置しながら、矛盾する所見が出たら診断を更新する。
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:77:  喘鳴だけに見えても、食物・薬剤・蜂毒・造影剤後の急な全身症状、低血圧、皮膚粘膜症状、腹痛・嘔吐があればアナフィラキシーを考える。
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:82:![アナフィラキシーショックを見逃さない鑑別と治療の流れ](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_02.png)
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:87:  アナフィラキシーは臨床診断で初期治療を開始する。採血や画像のためにアドレナリン筋注を待たない。[1],[4]
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:96:  発症時刻、摂取物、処方薬、注射薬、造影剤、消毒薬、ラテックス、蜂刺傷、運動、月経、飲酒、NSAIDs、β遮断薬・ACE阻害薬の内服を記録する。[1],[4]
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:114:  エピペンは日本の添付文書上、蜂毒・食物・薬物などによるアナフィラキシー反応への「補助治療剤」であり、使用後も医療機関での評価・観察が必要である。[8]  
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:115:  また、アドレナリン製剤の添付文書には抗精神病薬・α遮断薬などとの禁忌記載があるが、アナフィラキシーショックの救急治療時は例外とされる記載がある。現場では添付文書、施設手順、上級医判断を確認する。[7],[9]
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:117:![アナフィラキシーショックの薬剤注意と患者説明](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_03.png)
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:121:![アナフィラキシーショック初期対応の全体フロー](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_01.png)
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:123:![アナフィラキシーショックを見逃さない鑑別と治療の流れ](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_02.png)
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:125:![アナフィラキシーショックの薬剤注意と患者説明](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_03.png)
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:129:- この患者でアナフィラキシーを最も疑う根拠と、同時に除外すべきショック鑑別は何か。
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:132:- 原因薬剤・造影剤・食品・蜂毒の記録、禁忌登録、紹介状、再発時行動計画をどう残すか。
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:140:- 「原因候補、発症時刻、食べた物、使った薬、蜂刺され、造影剤、運動などを一緒に確認します」と共有する。
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:158:- アナフィラキシーを疑ったらアドレナリンをいつ打つか
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:159:- アナフィラキシーでアドレナリン筋注後は何を観察するか
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:160:- アナフィラキシーと血管迷走神経反射をどう見分けるか
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:161:- β遮断薬内服中のアナフィラキシーでは何に注意するか
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:172:[1] 日本アレルギー学会Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+content/01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:174:[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:33:- 原因別に、出血なら止血・輸血、敗血症なら培養と抗菌薬、心原性なら心電図・心エコーと循環器相談、閉塞性なら緊張性気胸・肺塞栓・心タンポナーデの解除、アナフィラキシーならアドレナリン筋注を遅らせない[1][3][4][5][6]。
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:66:| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:89:- アナフィラキシー: アドレナリン筋注を第一選択として遅らせない。酸素、輸液、気道管理、抗ヒスタミン薬、ステロイドは補助であり、アドレナリンの代わりではない[4][5]。
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:96:- アドレナリン製剤は添付文書上、アナフィラキシーショックの救急治療の第一次選択剤とされる一方、用量、投与経路、希釈、禁忌例外、過量投与リスクは製剤ごとに確認する[5]。
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:113:- どの原因群が最も危険か。出血、敗血症、心原性、閉塞性、アナフィラキシーのうち、今すぐ除外できないものは何か。
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:116:- 施設の敗血症バンドル、MTP、末梢ノルアドレナリン、アナフィラキシー対応、挿管応援のルールは何か。
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:131:- アナフィラキシーで抗ヒスタミン薬やステロイドを先に使い、アドレナリン筋注が遅れる[4][5]。
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:138:- 関連ノート候補: 「敗血症性ショックの初期対応」「アナフィラキシーを疑ったら何をするか」「大量出血でMTPをいつ起動するか」「不安定頻拍を見たらどう動くか」
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:143:- 将来、「ショック・循環不全」配下に敗血症性ショック、出血性ショック、心原性ショック、閉塞性ショック、アナフィラキシーの記事をまとめる候補。
+content/01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:153:[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
+content/01_救急・初期対応\胸痛・呼吸困難\ST上昇を見たら救急外来で何をするか.md:77:| 血算・凝固・腎機能・電解質 | 出血リスク、抗凝固薬、造影剤、K異常の評価 | 採血は重要だが、再灌流判断の停止理由にしない |
+content/01_救急・初期対応\胸痛・呼吸困難\ST上昇を見たら救急外来で何をするか.md:87:- PCI可能施設では、循環器コール、カテ室起動、同意、造影剤・腎機能・出血リスク確認を並行する。
+content/01_救急・初期対応\胸痛・呼吸困難\ST上昇を見たら救急外来で何をするか.md:102:- **血栓溶解療法**: 国内のアルテプラーゼ添付文書では、急性心筋梗塞における冠動脈血栓溶解は発症後6時間以内などの条件があり、冠動脈造影で血栓確認後が望ましいが困難な場合の条件も記載されている。救急外来単独で始めず、施設運用と専門科判断を優先する [8]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md:64:| 高 | 気道閉塞・アナフィラキシー・重症喘息 | 数分で低酸素、心停止へ進みうる | 話せない、吸気性喘鳴、努力呼吸、SpO2低下、膨疹、顔面浮腫 |
+content/01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:74:| BUN/Cr、肝機能 | 上部出血、腎機能、肝硬変背景の評価 | 輸血量、薬剤、造影CT、内視鏡前評価にも関わる。 |
+content/01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:76:| 造影CT、内視鏡 | 出血源と止血方針の決定 | 不安定例ではCTで待たず、内視鏡・IVR・外科へ早期相談する。 |
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:32:- 画像は腹部X線だけで終わらせず、閉塞部位、原因、closed loop、腸管壁造影不良、腸間膜浮腫、腹水、free air などを評価する目的で、必要時に造影CTを検討する[3,5,6]。
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:43:5. **保存でよいかを外科と共有する。** 保存的管理を選ぶ場合も、再診察間隔、減圧の方法、造影剤使用の可否、手術へ切り替える基準を明確にする[4,8,9]。
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:57:| 高 | 絞扼性腸閉塞・closed loop obstruction | 腸管虚血、壊死、穿孔へ進む | 持続痛、腹膜刺激、発熱、頻脈、乳酸上昇、CTでclosed loop・造影不良・腹水[4,6] |
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:70:| 血算、電解質、腎機能、肝胆膵酵素、CRP | 脱水、炎症、腎機能、鑑別疾患、造影CT可否の評価 | WBCやCRPが軽いだけで絞扼を否定しない |
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:74:| 造影CT | 閉塞点、原因、closed loop、腸管壁造影不良、腹水、穿孔、腫瘍、ヘルニアの評価 | 腎機能、造影剤アレルギー、妊娠可能性、搬送安全性を確認し、必要性を上級医と判断する[3,5,6] |
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:75:| 水溶性消化管造影剤 | 癒着性小腸閉塞の通過予測や造影評価に使われることがある | 日本では添付文書上の禁忌、過敏反応、脱水・電解質異常、誤嚥リスクを確認する[7-9] |
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:85:- **日本での注意:** 海外文献では「water-soluble contrast challenge」や Gastrografin が管理に組み込まれることがあるが、日本では PMDA 添付文書、施設プロトコル、誤嚥リスク、ヨード造影剤過敏歴、脱水・電解質異常を確認する。治療目的で漫然と投与するのではなく、外科・放射線科と目的を明確にする[7-9]。
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:98:- CTは単純で足りるか、造影CTが必要か。腎機能、造影剤アレルギー、妊娠可能性、搬送リスクをどう扱うか。
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:99:- 胃管・イレウス管・水溶性造影剤を使う目的は何か。誤嚥リスクと禁忌を確認したか。
+content/01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:119:- 水溶性造影剤を「腸閉塞に効く薬」として扱い、禁忌、誤嚥、脱水・電解質異常、施設運用を確認しない。
+content/01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:50:- **ショックなら原因別に動く:** 低容量性なら出血・脱水、心原性なら心電図・心エコー、閉塞性なら肺塞栓・緊張性気胸・心タンポナーデ、分布異常なら敗血症・アナフィラキシー・副腎不全を考える。
+content/01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:63:| 高 | 肺塞栓・重症低酸素 | 低酸素と右心負荷で乳酸が上がる。 | 急な呼吸困難、胸痛、失神、Dダイマー、心エコー、造影CT |
+content/01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:77:| 造影CT、腹部診察反復、外科相談 | 腸管虚血、出血、感染源、塞栓症を探す。 | 腎機能だけを理由に造影判断を遅らせない場面があるため上級医と相談する。 |
+content/01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:123:- メトホルミン内服中に、腎機能、脱水、低酸素、肝障害、飲酒、造影検査前後の情報を確認しない。[6], [7]
+content/01_救急・初期対応\発熱・敗血症\発熱患者で血液培養はいつ何セット取るべきか.md:95:- 日本での注意: 消毒薬は薬剤ごとに効能・効果、禁忌、使用上の注意が異なる。クロルヘキシジン製剤では過敏症既往、耳・中枢神経領域などへの使用禁忌、アナフィラキシーに注意する[10]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md:58:| 高 | 気道閉塞・誤嚥・アナフィラキシー | Aの異常は数分で低酸素、心停止につながる | 話せない、喘鳴、嗄声、流涎、顔面/咽頭浮腫、吐物 |
+content/01_救急・初期対応\胸痛・呼吸困難\呼吸困難患者を見たら最初に何をするか.md:59:| 高 | 気道閉塞、アナフィラキシー、誤嚥 | 気道が閉じると急速に低酸素・心停止へ進む | 話せない、吸気性喘鳴、嗄声、流涎、顔面・口腔咽頭浮腫、蕁麻疹、嘔吐 |
+content/01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md:41:   循環血液量減少性（脱水・出血）、分布異常性（敗血症・アナフィラキシー）、心原性、閉塞性（緊張性気胸・心タンポナーデ・肺塞栓）に分ける [3]。
+content/01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md:56:- 明らかな外出血は圧迫止血を優先し、内出血が疑わしければFAST、造影CT可否、外科・IVR・輸血部門への連絡を早める。
+content/01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md:66:- **薬剤・内分泌・代謝**: 降圧薬、硝酸薬、利尿薬、β遮断薬、Ca拮抗薬、鎮静薬、副腎不全、低血糖、アナフィラキシー。
+content/01_救急・初期対応\胸痛・呼吸困難\喘息発作を救急外来でどう重症度評価するか.md:59:| 高 | アナフィラキシー | 喘鳴を伴い喘息発作に見えるが、アドレナリンが遅れると危険 | 蕁麻疹、血圧低下、消化器症状、曝露歴、急速な発症 |
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:35:- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:75:| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:101:- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:34:- 研修医が単独で決めないほうがよいものは、薬剤投与の開始・増量、輸血、造影CT、鎮静、侵襲的処置、帰宅可否、DNARや治療制限の決定である。初動オーダー後は「結果を待つ」のではなく、ABCDEとバイタルを戻って再評価する[1,2]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:50:- **ルート**: ショック、出血、嘔吐・脱水、敗血症疑い、造影・鎮静・輸血の可能性がある患者では末梢静脈路を確保する。太さ、本数、採血を同時に行うかは病態と施設手順で調整する。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:60:| 高 | 気道閉塞・アナフィラキシー | 酸素や採血より先に気道・循環の介入が必要になる | 話せない、喘鳴、顔面・舌の腫脹、蕁麻疹、血圧低下 |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:83:| 画像検査 | 出血、肺炎、気胸、脳卒中、大動脈疾患などの評価 | 造影CT、鎮静、搬送リスクは単独判断にしない |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:88:- **上級医へ確認して進めるもの**: 抗菌薬選択、輸液量の大きなボーラス、昇圧薬、抗血小板薬・抗凝固薬、鎮痛・鎮静、輸血、造影CT、侵襲的処置、帰宅判断、入院先調整は、病態・禁忌・施設運用の影響が大きい。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:92:- **日本での注意**: 酸素、抗菌薬、抗凝固薬、造影剤、輸血、昇圧薬は、日本の添付文書、保険適用、院内採用薬、救急外来プロトコル、看護師実施可能範囲に左右される。海外ガイドラインの用量・運用をそのままオーダーに落とし込まず、日本の添付文書と院内手順を確認する。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:107:- 抗菌薬、輸液量、昇圧薬、鎮痛・鎮静、輸血、造影CTを開始してよい条件は何か。
+content/01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:72:| FAST、単純X線、造影CT | 外傷出血源の推定 | 不安定ならCT室へ行く前に止血ルートを相談する。[6] |
+content/01_救急・初期対応\発熱・敗血症\高齢者の発熱で典型症状が乏しいとき何を考えるか.md:68:| 血算、CRP、腎機能、電解質、肝胆道系酵素、血糖 | 感染の程度、脱水、胆道系、薬剤選択の土台 | CRP単独で感染源を決めない。腎機能は抗菌薬・NSAIDs・造影の判断に必要。 |
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:3:description: "痛みの性状、血圧左右差、神経症状、失神、縦隔拡大から急性大動脈解離を疑い、造影CTと専門科相談につなげるための実践的整理。"
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:25:胸痛・背部痛で来院した患者で、どの所見がそろうと急性大動脈解離を疑い、造影CTや心臓血管外科・循環器への早期相談につなげるべきか。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:31:- ADD-RS は、ハイリスク背景、ハイリスク疼痛、ハイリスク身体所見の3領域で疑いを構造化する道具である。低リスク例では Dダイマーとの組み合わせが除外補助になるが、疑いが高い例で造影CTを遅らせる検査ではない [4], [5]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:32:- 胸部X線の縦隔拡大や異常大動脈陰影は疑いを上げるが、正常X線で解離は否定できない。診断の中心は造影CTで、TEEやMRIは状況に応じて選択される [3], [6]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:49:5. **疑いが残れば造影CTへ進める**  
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:50:   安定して搬送できるなら胸腹部造影CTを検討する。不安定、造影不可、ベッドサイド判断が必要な場合は、上級医とTEE、心エコー、転送を含めて決める [3], [6]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:60:- **画像前に搬送安全性を確認**: 造影CTへ送る前に、血圧、意識、酸素化、点滴ルート、付き添い、急変時対応をチームでそろえる。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:84:| 造影CT | 解離の有無、範囲、分枝虚血、破裂所見の評価 | 腎機能、造影剤アレルギー、妊娠可能性、搬送リスクを確認しつつ、緊急度と利益を上級医と判断する [3], [6] |
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:93:- **造影CTの注意**: ヨード造影剤の副作用、腎機能、アレルギー歴、妊娠可能性を確認する。ただし、解離疑いが強い場合は検査リスクと診断遅延リスクを上級医と明示的に比較する [3], [9]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:108:- 造影CTへ今すぐ行ける状態か。搬送中急変、腎機能、造影剤アレルギー、妊娠可能性をどう扱うか。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:116:- 「左右の血圧、脈、神経症状、胸の写真やCTを組み合わせて判断します。必要なら造影剤を使うCTを急いで行います。」
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:139:- 作成候補: 造影CTを急ぐべき救急疾患は何か
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:164:[9] PMDA. X線造影剤に関する添付文書改訂情報（イオジキサノール、イオヘキソール等）. https://www.pmda.go.jp/files/000235796.pdf
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者に鎮痛薬を使ってよいか.md:78:| CT | 穿孔、腸閉塞、虫垂炎、憩室炎、血管疾患などの評価 | 造影は腎機能、アレルギー、妊娠可能性を確認する |
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者に鎮痛薬を使ってよいか.md:121:- 画像検査が陰性だったことを、発症早期・撮像範囲・造影有無・読影限界を考えずに「異常なし」と扱う。
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:33:- 造影CTは多くの急性腹症で診断と方針決定に有用だが、不安定例では画像完了を待たずに上級医・外科へ共有する。腎機能、造影剤アレルギー、メトホルミン内服、妊娠可能性は確認する[1][4][8][9]。
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:42:   free air、腸管壁造影不良、気腫、門脈ガス、closed loop、腸間膜浮腫、腹水、膿瘍、虫垂炎・胆嚢炎の穿孔や壊疽疑いは、外科へ早く共有する[1][4][7]。
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:75:| 血算、電解質、腎機能、肝胆道系、凝固、CRP | 感染、出血、臓器障害、造影CTや手術準備を評価 | 白血球やCRPが軽いだけで重症疾患を除外しない[2][3] |
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:79:| 造影CT | 穿孔、膿瘍、腸閉塞、虚血、出血、炎症の範囲を評価 | 発熱を伴う非限局性腹痛ではCT腹部骨盤造影が通常適切とされる[4] |
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:82:**日本での注意**: 腎障害患者のヨード造影剤使用は、日本腎臓学会・日本医学放射線学会・日本循環器学会のガイドラインで腎機能評価と適正使用が整理されている[8]。メトホルミン内服中は、PMDAと厚生労働省の安全対策資料で、ヨード造影剤検査前の一時中止、緊急検査を除くこと、造影剤投与後48時間は再開しないことなどが示されている[9][10]。ただし、急性腸間膜虚血や破裂AAAなどでは、検査遅延の害が大きいことがあるため、上級医・放射線科とリスクを共有して判断する[7][8][9][10]。
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:106:- 造影CT、CTA、超音波、産婦人科診察のどれを優先するか。
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:116:- 「造影剤を使う場合は、腎臓の機能、アレルギー、糖尿病薬、妊娠の可能性を確認します。」
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:124:- 造影CTの準備に集中し、不安定例の外科コールと蘇生が遅れる。
+content/01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:160:[8] 日本腎臓学会, 日本医学放射線学会, 日本循環器学会 編. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. 東京医学社; 2018. https://minds.jcqhc.or.jp/summary/c00490/
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:3:description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:25:胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:30:- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1][2][5][6]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:32:- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1][5]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:42:   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5][6]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:51:- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:52:- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:72:| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1][5] |
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:83:### 造影CTを強く考える場面
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:109:- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:117:- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:127:- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:134:- 作成候補: 造影CT前に確認すること
+content/01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md:74:| 採血一般、凝固、腎肝機能 | 臓器障害、出血、感染、薬剤調整を評価する | 昇圧薬、造影、MCSのリスク評価にも関わる [2,3] |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:60:- **日本での注意**: 救急外来のトリアージ、救急救命士からの引き継ぎ、専門科コール、ICU入室、緊急画像、緊急内視鏡、緊急手術の運用は施設差が大きい。薬剤は国内添付文書、院内プロトコル、保険適用、投与経路を確認する。アナフィラキシーで使用するアドレナリン製剤など、同じ一般名でも製剤・濃度・適応の確認が必要である[10]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:88:| CT・超音波・X線 | 出血、穿孔、肺炎、気胸、解離、尿路閉塞などの評価 | 画像の種類と造影可否は腎機能、妊娠、緊急度、施設運用で変わる |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:95:- **抗菌薬・抗凝固・血栓溶解・造影検査は「取り返しのつかない分岐」を意識する**: 敗血症では遅れが問題になる一方、大動脈解離などでは抗血栓療法が害になりうる。迷う場合は上級医・専門科に早く相談する[4],[6]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:97:- **日本での注意**: 敗血症初期対応、アナフィラキシー対応、脳卒中ホットライン、循環器カテーテル、緊急内視鏡、緊急手術、精神科身体合併症対応は院内導線が転帰を左右する。薬剤の具体的投与量は添付文書と院内手順を確認し、研修医単独で判断しない[4],[10]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:112:- 造影CT、髄液検査、緊急内視鏡、緊急カテーテル、緊急手術、ICU相談の閾値はどこか。
+content/01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:43:5. **開始後も原因治療を止めない。** 抗菌薬、感染源コントロール、止血、再灌流、アナフィラキシーへのアドレナリン筋注など、原因別治療が予後を左右する。
+content/01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:50:- **原因治療:** 敗血症が疑わしければ抗菌薬と感染源検索を急ぐ。出血なら止血と輸血、アナフィラキシーならアドレナリン筋注を優先する [4]。
+content/01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:61:| 高 | アナフィラキシー | 第一選択はアドレナリン筋注で、ノルアドレナリン開始だけでは初期治療にならない | 蕁麻疹、喘鳴、喉頭症状、曝露歴、急速な血圧低下 [4] |
+content/01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:85:- **アナフィラキシー:** 低血圧があっても第一選択はアドレナリン筋注である。ノルアドレナリンは反応不十分な循環不全の補助として上級医・ICU管理下で考える [4]。
+content/01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:139:[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:48:- **ABCDEで再評価する。** 気道閉塞、呼吸不全、ショック、意識障害、低体温・高体温、出血、アナフィラキシーなどがあれば、原因検索を待たずに安定化を優先する[2]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:53:- **日本での注意: 造影CTを急ぐ時も安全確認を短く入れる。** ヨード造影剤はショック・アナフィラキシーを起こし得るため、アレルギー歴、喘息、過去の造影剤反応、腎機能、メトホルミンなどを施設手順に沿って確認する。ただし生命危機が強い場合は、上級医・放射線科とリスクを共有して遅延を最小化する[10]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:64:| 高 | 腹部穿孔・腸管虚血・胆道感染 | 初期に腹部所見が乏しいことがある | 高齢者、抗菌薬・ステロイド使用、乳酸上昇、持続痛、腹膜刺激、造影CT適応 |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:83:| CT・エコー・X線 | 重症疾患の検索、侵襲的処置の判断 | 画像陰性でも早期疾患は残る。造影のリスクと遅延リスクを比較する[10]。 |
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:128:- 造影CT、専門科コール、入院相談を遅らせることで、どのリスクが増えるか[10]。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:152:- 関連ノート候補（未リンク）: ABCDE評価、ショックの初期対応、胸痛の救急対応、腹痛の救急対応、めまい・頭痛の危険徴候、敗血症の初期対応、造影CTの適応と注意。
+content/01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:180:[10] PMDA. イオパミロン注（イオパミドール）医療用医薬品情報; 日本腎臓学会・日本医学放射線学会・日本循環器学会. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1 / https://minds.jcqhc.or.jp/summary/c00490/
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:33:- 大動脈解離を疑う痛み、血圧左右差、神経症状、背部痛がある場合は、抗血栓薬を進める前に上級医へ相談し、造影CTなどで評価する[4][5]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:35:- 日本での注意: 抗血小板薬・抗凝固薬、造影CT、心カテ、血栓溶解、胸腔ドレナージは施設手順と専門科連携に依存する。添付文書・禁忌・出血リスクを確認し、研修医単独で開始判断を完結させない[6][10]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:50:- 造影CT、心カテ、胸腔処置、抗血栓療法が必要になりそうなら、早い段階で救急上級医、循環器、心臓血管外科、呼吸器/集中治療へ相談する。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:76:| 造影CT | 大動脈解離、肺塞栓、他の胸腹部疾患の評価 | 腎機能、造影剤アレルギー、妊娠可能性、搬送中の安全性を確認する[4][6] |
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:85:- **大動脈解離疑い:** 鎮痛、血圧・心拍管理、造影CT、心臓血管外科/循環器相談を優先する。解離があり得る状況で抗血栓薬を先行させると害になり得るため、上級医と確認する[4][5]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:86:- **肺塞栓疑い:** ショック・低血圧があれば高リスクPEとして早期に上級医・専門科へ相談する。安定例では検査前確率、Dダイマー、造影CT、下肢静脈エコーなどを組み合わせる[6][7][8]。
+content/01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:103:- 造影CTへ行く安全性はあるか。モニター、酸素、搬送者、急変時対応は整っているか。
+content/01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md:64:| 高 | アナフィラキシー | アドレナリン筋注が遅れると致命的 | 蕁麻疹、喘鳴、薬剤・食物・造影剤曝露、急速な血圧低下 |
+content/01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md:82:| 胸部CT / CTPA | 肺塞栓、間質性肺炎、腫瘍、複雑な肺炎の評価 | 搬送リスクと腎機能、造影禁忌を確認 |
+content/01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:39:   心停止・呼吸停止、気道閉塞、SpO2低下、収縮期血圧低下、ショック徴候、意識障害、けいれん、急速な出血、アナフィラキシー疑い、重症外傷は、診断確定前に上級医・救急チームへ連絡する。[1],[2]
+content/01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:67:| 高 | アナフィラキシー | 気道浮腫・ショックへ急速に進む | 蕁麻疹、喘鳴、血圧低下、消化器症状、曝露歴 |
+content/01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:89:- **日本での注意**: NEWS2は有用な共通言語だが、国内全施設で標準化された法的・制度的起動基準ではない。RRSの有無、救急外来の指揮系統、ICU受け入れ、当直専門科、輸血・造影・鎮静の承認手順は施設ごとに異なる。[3],[6]
+content/01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:106:- 敗血症疑い、胸痛、脳卒中疑い、アナフィラキシー、外傷、大出血で専門科へ同時連絡する基準は何か。
+content/01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:107:- 輸液、昇圧薬、抗菌薬、鎮静、輸血、造影CT、気管挿管の施設プロトコルと、研修医が単独で行ってよい範囲はどこまでか。
+content/01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md:44:   分布異常性、循環血液量減少性、心原性、閉塞性を想定し、感染、出血、脱水、心筋梗塞、不整脈、肺塞栓、緊張性気胸、アナフィラキシーを先に拾う [1]。
+content/01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md:64:| 高 | アナフィラキシー | 皮膚が温かいことも冷たいこともあり、気道浮腫を伴う | 蕁麻疹、喘鳴、血圧低下、曝露歴、消化器症状 |
+content/01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:135:- 関連ノート候補: アナフィラキシーでアドレナリン筋注後は何を観察するか
+content/01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md:76:| CTA/MRA | 主幹動脈閉塞、血栓回収候補の評価 | 腎機能や造影リスクよりも治療可能性が優先される場面があるため、上級医・放射線と相談する[4],[5] |
+content/01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md:77:| 採血、凝固、腎機能、心電図 | 禁忌、抗凝固状態、造影、塞栓源評価の補助 | 全結果を待って再灌流判断を止めない。抗凝固薬内服時は薬剤名と最終内服時刻が重要 |
+content/01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:45:   CTPA、胸部X線、造影CT、心エコー、心嚢穿刺、胸腔ドレーン、再灌流治療は施設リソースに依存する。画像室へ運ぶ前に、搬送中に破綻しないかを上級医と確認する。
+content/01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:73:| CTPA | 急性肺塞栓の診断・部位評価の中心。 | 循環不安定、造影禁忌、腎機能、搬送リスクを確認する[4]。 |
+content/01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:35:- ショック、敗血症、アナフィラキシー、大量出血、ACS/PE、脳卒中、緊張性気胸など、時間依存性の病態を「除外すべき危険」として並行して考える。[5],[6],[7]
+content/01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:63:| 高 | アナフィラキシー | 気道・呼吸・循環が急速に悪化しうる | 急な発症、皮疹・粘膜症状、喘鳴、血圧低下、アレルゲン曝露。ただし皮膚症状がない例もある |
+content/01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:86:- **アナフィラキシーを疑うときはアドレナリン筋注を遅らせない**: 気道・呼吸・循環症状を伴う急速なアレルギー反応では、アドレナリンが第一選択である。[7]
+content/01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:87:- **日本での注意**: 院内の酸素、輸液、昇圧薬、アドレナリン製剤は、施設の採用品、添付文書、院内急変・アナフィラキシー手順に従う。PMDAのアドレナリン注0.1%シリンジやエピペンの添付文書では、製剤ごとに適応、禁忌・注意、用法が異なるため、用途を取り違えない。[8],[9]
+content/01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:88:- **「検査がそろってから治療」では遅い場面がある**: 気道閉塞、換気不全、ショック、大量出血、アナフィラキシー、心停止では、検査と介入を並行する。[1],[2],[5]
+content/01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:105:- アナフィラキシーを疑う場合のアドレナリン筋注、再投与間隔、点滴ルート、観察時間、処方済みエピペンの扱い。[7],[9]
+content/01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:124:- アナフィラキシーで皮疹がないため否定する。皮膚・粘膜症状が目立たない例でも、急な気道・呼吸・循環障害なら疑う。[7]
+content/01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:153:[7] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー（令和8年2月改定）. https://www.mhlw.go.jp/topics/2006/11/tp1122-1h.html
+content/01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:29:- 頻脈と低血圧を見たら、最初に「頻拍が低血圧・ショックの主因か」を判断する。敗血症、出血、肺塞栓、アナフィラキシー、緊張性気胸などが主因なら、不整脈だけを止めても循環は改善しないことがある [1]。
+content/01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:65:| 高 | アナフィラキシー | アドレナリン筋注など原因治療が優先 | 皮疹、喘鳴、粘膜症状、曝露歴 |
+content/00_MOC\MOC｜膠原病・免疫・アレルギー.md:17:- 関節痛、ステロイド、薬疹、アナフィラキシー、不明熱を整理する。
+content/00_MOC\MOC｜膠原病・免疫・アレルギー.md:21:- アナフィラキシーで最初に何をするか
+content/01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:70:| 血算、生化学、電解質、腎機能、肝機能 | 代謝性意識障害、出血リスク、造影/薬剤判断 | DOACでは腎機能と最終内服時刻が重要[5] |
+
+codex
+既存の関連ノートは確認できました。本文では既存ノートだけを内部リンク化し、未作成テーマは「候補」として残します。これから記事本文と図解3枚を作成します。
+codex
+3枚とも日本語テキストは概ね読める生成結果になっています。次に生成物をプロジェクト内の指定ディレクトリへ移し、実在確認後にMarkdownリンクを張ります。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\" -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか' -Force | Select-Object FullName,Length,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1050ms:
+2026-04-27T10:55:54.785931Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 3.5 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef407ca934819186f...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef401e73448191992...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef405ef6448191a3f...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef406281c481919cc...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef40524ce08191ae5...
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949\ig_0f44dece435770b60169ef4034cb188191b5c...
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef404312308191864...
+C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce\ig_01165712441fd4170169ef403169348191901...
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef4030abbc8191804...
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef4020c0908191a2b...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef401654608191a99...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef400b113c8191b12...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 3463ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef407ca934819186f...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef401e73448191992...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef405ef6448191a3f...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef406281c481919cc...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef40524ce08191ae5...
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949\ig_0f44dece435770b60169ef4034cb188191b5c...
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef404312308191864...
+C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce\ig_01165712441fd4170169ef403169348191901...
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef4030abbc8191804...
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef4020c0908191a2b...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef401654608191a99...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef400b113c8191b12...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 712ms:
+
+FullName                                                                    LastWriteTime      
+--------                                                                    -------------      
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e 2026/04/27 19:55:49
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be 2026/04/27 19:55:46
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e 2026/04/27 19:55:42
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605 2026/04/27 19:55:28
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27 2026/04/27 19:55:12
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949 2026/04/27 19:55:05
+C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce 2026/04/27 19:54:50
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42 2026/04/27 19:54:50
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e 2026/04/27 19:54:39
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918 2026/04/27 19:54:37
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce90-d2ff-7611-91bf-a8b3ce75101e\" -File | Select-Object FullName,Length,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8b-d446-71d0-a060-e1f5fbb1b5be\" -File | Select-Object FullName,Length,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8e-8a23-7ad0-b525-d22e79bd593e\" -File | Select-Object FullName,Length,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1097ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef400520ec8191abf...
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef404312308191864...
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef407ca934819186f...
+
+
+
+ succeeded in 1095ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3ef2eeb88191800...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3f824bec81918a5...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef401e73448191992...
+
+
+
+ succeeded in 1098ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3f6ccaac81919d1...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3fc9cc44819187a...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef402383cc8191b5f...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef405ef6448191a3f...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dirs = @('"'019dce90-d2ff-7611-91bf-a8b3ce75101e','019dce8b-d446-71d0-a060-e1f5fbb1b5be','019dce8e-8a23-7ad0-b525-d22e79bd593e'); foreach ("'$d in $dirs) { Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\"'$d" -File | Sort-Object LastWriteTime -Descending | Select-Object -First 1 -ExpandProperty FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 672ms:
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef407ca934819186f208fdaf00482a.png
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef401e734481919923daf2b3961df9.png
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef405ef6448191a3f35674ea99657f.png
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dirs = Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 12; foreach ("'$d in $dirs) { $f = Get-ChildItem -LiteralPath $d.FullName -File | Sort-Object LastWriteTime -Descending | Select-Object -First 1; [PSCustomObject]@{Dir=$d.Name; Time=$d.LastWriteTime; File=$f.FullName} } | Format-List' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:56:47.785987Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.1 seconds
+Output:
+発生場所 行:2 文字:371
++ ... t]@{Dir=$d.Name; Time=$d.LastWriteTime; File=$f.FullName} } | Format- ...
++                                                                 ~
+空のパイプ要素は許可されていません。
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : EmptyPipeElement
+ 
+
+ exited 1 in 1079ms:
+発生場所 行:2 文字:371
++ ... t]@{Dir=$d.Name; Time=$d.LastWriteTime; File=$f.FullName} } | Format- ...
++                                                                 ~
+空のパイプ要素は許可されていません。
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : EmptyPipeElement
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$items = foreach ($d in (Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 12)) { "'$f = Get-ChildItem -LiteralPath $d.FullName -File | Sort-Object LastWriteTime -Descending | Select-Object -First 1; [PSCustomObject]@{Dir=$d.Name; Time=$d.LastWriteTime; File=$f.FullName} }; $items | Format-List' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1031ms:
+
+
+Dir  : 019dce90-497f-72d1-83b2-8f1970587605
+Time : 2026/04/27 19:56:33
+File : C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef40a146cc819
+       1a806ee84247bcdcd.png
+
+Dir  : 019dce86-db4e-7961-a128-2d2b4c1c15ba
+Time : 2026/04/27 19:56:26
+File : C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef408ca810819
+       19a5bd19660ae8def.png
+
+Dir  : 019dce92-db34-7071-b622-7d62434d85b6
+Time : 2026/04/27 19:56:23
+File : C:\Users\mtmoi\.codex\generated_images\019dce92-db34-7071-b622-7d62434d85b6\ig_0db11051cf7ce7c40169ef40739a04819
+       1ac0cc097227a981a.png
+
+Dir  : 019dce91-8f59-7200-bd18-d483fe6dc7ce
+Time : 2026/04/27 19:56:22
+File : C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce\ig_01165712441fd4170169ef407b1698819
+       18368573ed96abfc8.png
+
+Dir  : 019dce90-d2ff-7611-91bf-a8b3ce75101e
+Time : 2026/04/27 19:55:49
+File : C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef407ca934819
+       186f208fdaf00482a.png
+
+Dir  : 019dce8b-d446-71d0-a060-e1f5fbb1b5be
+Time : 2026/04/27 19:55:46
+File : C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef401e7344819
+       19923daf2b3961df9.png
+
+Dir  : 019dce8e-8a23-7ad0-b525-d22e79bd593e
+Time : 2026/04/27 19:55:42
+File : C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef405ef644819
+       1a3f35674ea99657f.png
+
+Dir  : 019dce8b-8d21-7263-b06d-ecdbae940c27
+Time : 2026/04/27 19:55:12
+File : C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef40524ce0819
+       1ae5f75f7bf119b22.png
+
+Dir  : 019dce91-c6fc-7c12-ba1d-d143cb6fe949
+Time : 2026/04/27 19:55:05
+File : C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949\ig_0f44dece435770b60169ef4034cb18819
+       1b5c986e48d6bcb50.png
+
+Dir  : 019dce8d-48f3-75f0-9744-38b1109c5d42
+Time : 2026/04/27 19:54:50
+File : C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef4030abbc819
+       1804f940568b44226.png
+
+Dir  : 019dce91-b1af-71f0-a8a2-f8b06541609e
+Time : 2026/04/27 19:54:39
+File : C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef40703ea4819
+       18c27732f566bf1bd.png
+
+Dir  : 019dce8b-3a5b-7001-9a2b-4a28611a9918
+Time : 2026/04/27 19:54:37
+File : C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef40165460819
+       1a991976edb847095.png
+
+
+
+
+codex
+同じ環境で別ジョブの画像生成物も混在しているため、今回のプロンプトに対応した出力だけを時刻で切り分けて再生成します。画像は中身を見て、造影剤急変の図として使えるものだけを指定先へコピーします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Date -Format o' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 656ms:
+2026-04-27T19:58:04.3431998+09:00
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Date -Format o' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 652ms:
+2026-04-27T19:59:53.6875220+09:00
+
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 6 FullName,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 792ms:
+
+FullName                                                                    LastWriteTime      
+--------                                                                    -------------      
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605 2026/04/27 20:00:23
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be 2026/04/27 19:59:49
+C:\Users\mtmoi\.codex\generated_images\019dce94-6583-78c2-9ef2-2d4a06e687c0 2026/04/27 19:59:47
+C:\Users\mtmoi\.codex\generated_images\019dce94-4efc-7f63-b0e6-368ed2aba8a1 2026/04/27 19:59:46
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949 2026/04/27 19:58:59
+C:\Users\mtmoi\.codex\generated_images\019dce92-db34-7071-b622-7d62434d85b6 2026/04/27 19:58:34
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dirs = '"'019dce90-497f-72d1-83b2-8f1970587605','019dce8b-d446-71d0-a060-e1f5fbb1b5be','019dce94-6583-78c2-9ef2-2d4a06e687c0','019dce94-4efc-7f63-b0e6-368ed2aba8a1'; foreach ("'$d in $dirs) { $f=Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\"'$d" -File | Sort-Object LastWriteTime -Descending | Select-Object -First 1; Write-Output $f.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 765ms:
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef418531e88191b3bb67a3891780cf.png
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef414992688191b8663b803e6bdc95.png
+C:\Users\mtmoi\.codex\generated_images\019dce94-6583-78c2-9ef2-2d4a06e687c0\ig_074c00ed2e17b9040169ef415c20a08191a4e54a74ba231b26.png
+C:\Users\mtmoi\.codex\generated_images\019dce94-4efc-7f63-b0e6-368ed2aba8a1\ig_0da0ff9a5e55f7020169ef4169b14c8191a424237d1b4e919d.png
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Date -Format o' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 670ms:
+2026-04-27T20:01:38.8289507+09:00
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 8 FullName,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 804ms:
+
+FullName                                                                    LastWriteTime      
+--------                                                                    -------------      
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be 2026/04/27 20:03:44
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605 2026/04/27 20:00:23
+C:\Users\mtmoi\.codex\generated_images\019dce94-6583-78c2-9ef2-2d4a06e687c0 2026/04/27 19:59:47
+C:\Users\mtmoi\.codex\generated_images\019dce94-4efc-7f63-b0e6-368ed2aba8a1 2026/04/27 19:59:46
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949 2026/04/27 19:58:59
+C:\Users\mtmoi\.codex\generated_images\019dce92-db34-7071-b622-7d62434d85b6 2026/04/27 19:58:34
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e 2026/04/27 19:58:04
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba 2026/04/27 19:57:58
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8b-d446-71d0-a060-e1f5fbb1b5be\" -File | Sort-Object LastWriteTime -Descending | Select-Object -First 8 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 821ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef4290ecd08191b54...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef42259d788191ad8...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef414992688191b86...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef401e73448191992...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3f824bec81918a5...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3ef2eeb88191800...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8b-d446-71d0-a060-e1f5fbb1b5be\" -File | Sort-Object LastWriteTime -Descending | Select-Object -First 3 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 769ms:
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef4290ecd08191b54cbc702f68c746.png
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef42259d788191ad8bea631113269c.png
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef414992688191b8663b803e6bdc95.png
+
+web search: 
+web search: https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
+web search: 
+web search: ESUR Guidelines on Contrast Media adverse reactions acute management PDF 10.0
+web search: 
+web search: https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
+web search: 
+web search: '腎障害患者におけるヨード造影剤使用に関するガイドライン2018' in https://minds.jcqhc.or.jp/summary/c00490/
+web search: 
+web search: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1
+codex
+図解3枚は今回の内容に合うものを選別できました。これから指定ディレクトリへコピーし、その実在確認を取ってから記事ファイルを作成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか'; New-Item -ItemType Directory -Force -LiteralPath "'$dest | Out-Null; Copy-Item -LiteralPath '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-d446-71d0-a060-e1f5fbb1b5be\\ig_0b3ebc9d196b22aa0169ef414992688191b8663b803e6bdc95.png' -Destination (Join-Path "'$dest '"'造影剤アレルギー疑いの急変ではどう対応するか_01.png'); Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-d446-71d0-a060-e1f5fbb1b5be\\ig_0b3ebc9d196b22aa0169ef42259d788191ad8bea631113269c.png' -Destination (Join-Path "'$dest '"'造影剤アレルギー疑いの急変ではどう対応するか_02.png'); Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-d446-71d0-a060-e1f5fbb1b5be\\ig_0b3ebc9d196b22aa0169ef4290ecd08191b54cbc702f68c746.png' -Destination (Join-Path "'$dest '"'造影剤アレルギー疑いの急変ではどう対応するか_03.png'); Get-ChildItem -LiteralPath "'$dest | Select-Object Name,Length,LastWriteTime' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 850ms:
+
+Name                           Length LastWriteTime      
+----                           ------ -------------      
+造影剤アレルギー疑いの急変ではどう対応するか_01.png 2009186 2026/04/27 19:59:49
+造影剤アレルギー疑いの急変ではどう対応するか_02.png 1888548 2026/04/27 20:03:44
+造影剤アレルギー疑いの急変ではどう対応するか_03.png 1816747 2026/04/27 20:05:26
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:95
++ ... 変ではどう対応するか'; New-Item -ItemType Directory -Force -LiteralPath $dest | ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+codex
+記事本文を書き込みます。重複する既存アナフィラキシー総論ではなく、造影室・CT/MRI検査中の急変、記録、次回造影計画に絞ります。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\アナフィラキシー\造影剤アレルギー疑いの急変ではどう対応するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..459638e0aad05ff313360202578d7872d9b2b971
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+@@ -0,0 +1,170 @@
++---
++title: "造影剤アレルギー疑いの急変ではどう対応するか"
++description: "造影検査中の急変で、造影中止、救急対応、記録、次回造影検査時の注意点を整理する。"
++aliases:
++  - "造影剤急変対応"
++  - "造影剤アナフィラキシー"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "造影剤アレルギー疑いの急変ではどう対応するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 造影剤アレルギー疑いの急変ではどう対応するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。急変時、判断に迷う場合、施設手順が関わる場合は上級医、救急チーム、放射線科、麻酔科・集中治療チームに早期相談してください。
++
++## クリニカルクエスチョン
++
++造影CT・造影MRIなどの検査中または直後に、低血圧、呼吸困難、喘鳴、咽頭違和感、蕁麻疹、嘔吐、意識変容などが出たとき、造影剤アレルギー疑いとして何を止め、何を先に行い、何を記録し、次回造影検査にどうつなげるか。
++
++## まず結論
++
++- 造影中または直後に急変したら、まず造影剤投与を止め、患者を直接確認し、応援要請、ABCDE評価、酸素、モニター、静脈路確保を同時に始める。検査継続より安定化を優先する。[1],[5],[6]
++- 低血圧、気道症状、呼吸症状、強い消化器症状を伴う急性反応では、皮疹が乏しくてもアナフィラキシーとして扱う。治療判断を検査結果待ちにしない。[1],[2],[5]
++- アナフィラキシーが疑わしければ、第一選択はアドレナリン筋注である。日本のアナフィラキシーガイドラインでは、0.1%アドレナリン（1 mg/mL）を大腿外側へ0.01 mg/kg、成人最大0.5 mgを目安に筋注する。[1],[2]
++- 抗ヒスタミン薬やステロイドは補助療法であり、低血圧・気道・呼吸症状への初期治療としてアドレナリン筋注を置き換えない。[1],[5],[8]
++- 急変後は「ヨード禁忌」とだけ記録せず、造影剤名、投与量、投与経路、発症時刻、症状、重症度、処置、反応を具体的に残す。次回は必要性、代替検査、造影剤変更、放射線科・アレルギー専門診療への相談を検討する。[5],[6]
++- 日本での注意: 薬剤の濃度、適応、禁忌、院内救急カートの採用品、造影検査時の同意・説明、放射線科への連絡手順は施設差がある。国内添付文書、PMDA情報、院内プロトコルで確認する。[3],[4]
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++## 判断の型
++
++1. **造影剤投与を止める**  
++   造影剤の注入を止め、可能ならルートを生理食塩水でフラッシュし、患者を寝台上で安全な体位にする。急変時は「撮像完遂」ではなく「急変対応」へ切り替える。[5],[6]
++
++2. **急性アレルギー様反応か、別の急変かを同時に考える**  
++   造影剤反応は蕁麻疹、掻痒、顔面・咽頭浮腫、喘鳴、低血圧、嘔吐などで出るが、皮膚症状が目立たない重症例もある。血管迷走神経反射、血管外漏出、心筋梗塞、肺塞栓、喘息発作、低血糖、けいれんも並行して見る。[1],[5]
++
++3. **重症ならアナフィラキシーとして治療を先行する**  
++   急な低血圧、失神、喘鳴、嗄声、咽頭違和感、SpO2低下、反復嘔吐がある場合は、アナフィラキシーを上位に置く。アドレナリン筋注、酸素、輸液、気道対応、救急チーム要請を遅らせない。[1],[2],[5]
++
++4. **記録と次回対策までを急変対応に含める**  
++   症状が改善しても、薬剤名と反応内容が曖昧なままだと次回検査で同じリスクが繰り返される。放射線科、主治医、患者へ同じ情報が伝わる形で残す。[5],[6]
++
++## 初期対応
++
++- **応援要請**: 検査室内で一人対応にしない。放射線科医、救急チーム、看護師、上級医へ連絡し、救急カート、酸素、吸引、バッグバルブマスク、モニター、除細動器を準備する。[5],[6]
++- **A/B**: 気道閉塞、嗄声、舌・咽頭浮腫、吸気性喘鳴、喘鳴、SpO2低下を確認する。高流量酸素を開始し、気道悪化が疑わしければ挿管可能なチームへ早めに相談する。[1],[5]
++- **C**: 血圧、脈拍、末梢冷感、皮膚色、意識、尿量を確認し、太い静脈路を確保する。低血圧では仰臥位、下肢挙上、急速輸液を検討する。[1],[5]
++- **アナフィラキシー疑い**: アドレナリン筋注を第一選択にする。日本の目安は0.1%アドレナリン（1 mg/mL）0.01 mg/kg、大腿外側筋注、成人最大0.5 mgである。[1],[2]
++- **再評価**: 5-15分ごとに気道、呼吸、血圧、意識、皮膚、消化器症状を再評価し、改善不十分なら追加治療、ICU/救急外来への移動、持続的監視を相談する。[1],[5]
++- **補助療法**: 抗ヒスタミン薬、気管支拡張薬、ステロイドは症状に応じて使うが、ショックや気道・呼吸障害への初期対応としてアドレナリン筋注を置き換えない。[1],[5],[8]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹がないと否定されやすい | 造影直後、低血圧、喘鳴、咽頭違和感、嘔吐、失神 |
++| 高 | 血管迷走神経反射 | 造影剤反応と時間的に重なる | 徐脈、顔面蒼白、冷汗、仰臥位で改善 |
++| 高 | 造影剤血管外漏出 | 全身急変ではなく局所症状に見える | 注入部痛、腫脹、皮膚緊満、神経血管障害 |
++| 高 | 心筋梗塞・肺塞栓・不整脈 | 検査前から進行していた急変が重なる | 胸痛、心電図変化、SpO2低下、頻脈、ショック |
++| 中 | 喘息発作・COPD増悪 | 喘鳴だけで造影剤反応と決めやすい | 既往、感染症状、呼気延長、気管支拡張薬反応 |
++| 中 | 不安・過換気・パニック | 軽症反応と混同される | しびれ、過呼吸、血圧維持、SpO2維持 |
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタルサイン連続監視 | 反応の重症度と治療反応を見る | 血圧、SpO2、心電図、呼吸数、意識を繰り返す |
++| 心電図 | ACS、不整脈、低酸素の影響を確認 | 胸痛、低血圧、意識変容では早めに行う |
++| 血液ガス・乳酸 | 低酸素、ショック、代謝性異常を確認 | 採血でアドレナリン筋注を遅らせない |
++| 血算、生化学、腎機能、電解質 | 鑑別、輸液・薬剤、次回造影計画の基礎情報 | 結果待ちで初期治療を止めない |
++| 血清トリプターゼ | アナフィラキシー診断の補助 | 急性期とベースライン比較が有用だが、陰性でも除外しない。[1],[8] |
++| 注入部観察 | 血管外漏出の評価 | 疼痛、腫脹、皮膚色、末梢循環、神経症状を記録 |
++
++## 治療・マネジメント
++
++- **軽症の皮膚症状のみ**: 掻痒、限局性蕁麻疹のみで気道・呼吸・循環症状がなければ、観察、抗ヒスタミン薬、再評価を行う。ただし進行があれば直ちに重症対応へ移る。[5],[6]
++- **中等症以上または進行性**: 広範な蕁麻疹、顔面・咽頭症状、喘鳴、反復嘔吐、低血圧、意識変容があれば、アナフィラキシーとして酸素、アドレナリン筋注、輸液、救急チーム要請を並行する。[1],[5]
++- **低血圧・ショック**: 仰臥位、下肢挙上、急速輸液、アドレナリン筋注を行い、反応不十分なら上級医・集中治療管理下で昇圧薬や気道確保を検討する。[1],[5]
++- **気道症状**: 嗄声、咽頭違和感、舌・口唇浮腫、吸気性喘鳴は悪化が早い。挿管困難になり得るため、麻酔科・救急・耳鼻科など施設の気道チームへ早期相談する。[1],[5]
++- **血管外漏出**: 造影剤注入を止め、注入部の状態、疼痛、神経血管障害を確認する。重症の腫脹、皮膚障害、コンパートメント症候群疑いでは外科系相談を行う。[5]
++- **日本での注意**: アドレナリン製剤は、ボスミン注、アドレナリン注シリンジ、自己注射製剤などで濃度、適応、投与経路が異なる。急変時は院内手順と添付文書を確認し、取り違えを避ける。[3],[4]
++- **次回造影計画**: 反応歴がある患者では、前投薬だけで安全が保証されるわけではない。検査の必要性、非造影CT、MRI、超音波、核医学、造影剤種類の変更、実施場所、監視体制を放射線科と事前に相談する。[5],[6]
++
++## 図解
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## 指導医に確認するポイント
++
++- この急変はアナフィラキシーとして扱うべき重症度か、別疾患の同時評価をどこまで進めるか。
++- アドレナリン筋注の用量、製剤、投与部位、再投与間隔が院内手順と合っているか。
++- 検査室から救急外来、ICU、病棟へどのタイミングで移動するか。
++- 造影剤名、投与量、発症時刻、処置、反応を誰が診療録・放射線部門システム・アレルギー欄へ記録するか。
++- 次回造影の可否、代替検査、放射線科・アレルギー専門診療への相談をどう手配するか。
++
++## 患者説明
++
++- 「造影剤を使った直後に、血圧や呼吸に影響する急な反応が疑われたため、検査を止めて救急対応を優先しました。」
++- 「皮膚の発疹が目立たなくても、急な血圧低下や息苦しさがある場合は重いアレルギー反応として扱うことがあります。」
++- 「次に造影検査を受ける可能性がある時は、今回使った造影剤名と起きた症状を医療者に伝えてください。」
++- 「今後は造影検査が本当に必要か、代わりの検査でよいか、放射線科と相談して計画します。前もって薬を飲めば必ず安全という意味ではありません。」
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## ピットフォール
++
++- 造影を最後まで入れることを優先して、患者確認と応援要請が遅れる。
++- 蕁麻疹がないためアナフィラキシーを否定する。
++- 抗ヒスタミン薬やステロイドを先に使い、低血圧・気道・呼吸症状へのアドレナリン筋注が遅れる。
++- 採血、心電図、画像確認を待って初期治療を遅らせる。
++- 「ヨードアレルギー」「造影剤禁忌」だけを記録し、具体的な造影剤名、症状、重症度、処置、反応を残さない。
++- 次回検査時に前投薬だけで対応可能と判断し、代替検査や実施体制を検討しない。
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++- [[ショック患者を見たら最初に何をするか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で初期検査セットはどのように選ぶか]]
++
++関連ノート候補:
++
++- 造影CT前に確認すること
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- 造影剤反応歴がある患者の次回検査をどう計画するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[2] 厚生労働省 / PMDA. 重篤副作用疾患別対応マニュアル アナフィラキシー. 令和8年2月改定. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[4] PMDA. イオパミロン注（イオパミドール）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1
++
++[5] American College of Radiology. ACR Manual on Contrast Media 2026. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
++
++[6] European Society of Urogenital Radiology Contrast Media Safety Committee. ESUR Guidelines on Contrast Media. https://www.esur.org/esur-guidelines-on-contrast-media/
++
++[7] 日本腎臓学会, 日本医学放射線学会, 日本循環器学会. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. Minds. https://minds.jcqhc.or.jp/summary/c00490/
++
++[8] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。造影中止、急変対応、鑑別、記録、次回造影検査時の注意点を整理し、imagegen由来のラスター図解3枚を添付。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..459638e0aad05ff313360202578d7872d9b2b971
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+@@ -0,0 +1,170 @@
++---
++title: "造影剤アレルギー疑いの急変ではどう対応するか"
++description: "造影検査中の急変で、造影中止、救急対応、記録、次回造影検査時の注意点を整理する。"
++aliases:
++  - "造影剤急変対応"
++  - "造影剤アナフィラキシー"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "造影剤アレルギー疑いの急変ではどう対応するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 造影剤アレルギー疑いの急変ではどう対応するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。急変時、判断に迷う場合、施設手順が関わる場合は上級医、救急チーム、放射線科、麻酔科・集中治療チームに早期相談してください。
++
++## クリニカルクエスチョン
++
++造影CT・造影MRIなどの検査中または直後に、低血圧、呼吸困難、喘鳴、咽頭違和感、蕁麻疹、嘔吐、意識変容などが出たとき、造影剤アレルギー疑いとして何を止め、何を先に行い、何を記録し、次回造影検査にどうつなげるか。
++
++## まず結論
++
++- 造影中または直後に急変したら、まず造影剤投与を止め、患者を直接確認し、応援要請、ABCDE評価、酸素、モニター、静脈路確保を同時に始める。検査継続より安定化を優先する。[1],[5],[6]
++- 低血圧、気道症状、呼吸症状、強い消化器症状を伴う急性反応では、皮疹が乏しくてもアナフィラキシーとして扱う。治療判断を検査結果待ちにしない。[1],[2],[5]
++- アナフィラキシーが疑わしければ、第一選択はアドレナリン筋注である。日本のアナフィラキシーガイドラインでは、0.1%アドレナリン（1 mg/mL）を大腿外側へ0.01 mg/kg、成人最大0.5 mgを目安に筋注する。[1],[2]
++- 抗ヒスタミン薬やステロイドは補助療法であり、低血圧・気道・呼吸症状への初期治療としてアドレナリン筋注を置き換えない。[1],[5],[8]
++- 急変後は「ヨード禁忌」とだけ記録せず、造影剤名、投与量、投与経路、発症時刻、症状、重症度、処置、反応を具体的に残す。次回は必要性、代替検査、造影剤変更、放射線科・アレルギー専門診療への相談を検討する。[5],[6]
++- 日本での注意: 薬剤の濃度、適応、禁忌、院内救急カートの採用品、造影検査時の同意・説明、放射線科への連絡手順は施設差がある。国内添付文書、PMDA情報、院内プロトコルで確認する。[3],[4]
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++## 判断の型
++
++1. **造影剤投与を止める**  
++   造影剤の注入を止め、可能ならルートを生理食塩水でフラッシュし、患者を寝台上で安全な体位にする。急変時は「撮像完遂」ではなく「急変対応」へ切り替える。[5],[6]
++
++2. **急性アレルギー様反応か、別の急変かを同時に考える**  
++   造影剤反応は蕁麻疹、掻痒、顔面・咽頭浮腫、喘鳴、低血圧、嘔吐などで出るが、皮膚症状が目立たない重症例もある。血管迷走神経反射、血管外漏出、心筋梗塞、肺塞栓、喘息発作、低血糖、けいれんも並行して見る。[1],[5]
++
++3. **重症ならアナフィラキシーとして治療を先行する**  
++   急な低血圧、失神、喘鳴、嗄声、咽頭違和感、SpO2低下、反復嘔吐がある場合は、アナフィラキシーを上位に置く。アドレナリン筋注、酸素、輸液、気道対応、救急チーム要請を遅らせない。[1],[2],[5]
++
++4. **記録と次回対策までを急変対応に含める**  
++   症状が改善しても、薬剤名と反応内容が曖昧なままだと次回検査で同じリスクが繰り返される。放射線科、主治医、患者へ同じ情報が伝わる形で残す。[5],[6]
++
++## 初期対応
++
++- **応援要請**: 検査室内で一人対応にしない。放射線科医、救急チーム、看護師、上級医へ連絡し、救急カート、酸素、吸引、バッグバルブマスク、モニター、除細動器を準備する。[5],[6]
++- **A/B**: 気道閉塞、嗄声、舌・咽頭浮腫、吸気性喘鳴、喘鳴、SpO2低下を確認する。高流量酸素を開始し、気道悪化が疑わしければ挿管可能なチームへ早めに相談する。[1],[5]
++- **C**: 血圧、脈拍、末梢冷感、皮膚色、意識、尿量を確認し、太い静脈路を確保する。低血圧では仰臥位、下肢挙上、急速輸液を検討する。[1],[5]
++- **アナフィラキシー疑い**: アドレナリン筋注を第一選択にする。日本の目安は0.1%アドレナリン（1 mg/mL）0.01 mg/kg、大腿外側筋注、成人最大0.5 mgである。[1],[2]
++- **再評価**: 5-15分ごとに気道、呼吸、血圧、意識、皮膚、消化器症状を再評価し、改善不十分なら追加治療、ICU/救急外来への移動、持続的監視を相談する。[1],[5]
++- **補助療法**: 抗ヒスタミン薬、気管支拡張薬、ステロイドは症状に応じて使うが、ショックや気道・呼吸障害への初期対応としてアドレナリン筋注を置き換えない。[1],[5],[8]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹がないと否定されやすい | 造影直後、低血圧、喘鳴、咽頭違和感、嘔吐、失神 |
++| 高 | 血管迷走神経反射 | 造影剤反応と時間的に重なる | 徐脈、顔面蒼白、冷汗、仰臥位で改善 |
++| 高 | 造影剤血管外漏出 | 全身急変ではなく局所症状に見える | 注入部痛、腫脹、皮膚緊満、神経血管障害 |
++| 高 | 心筋梗塞・肺塞栓・不整脈 | 検査前から進行していた急変が重なる | 胸痛、心電図変化、SpO2低下、頻脈、ショック |
++| 中 | 喘息発作・COPD増悪 | 喘鳴だけで造影剤反応と決めやすい | 既往、感染症状、呼気延長、気管支拡張薬反応 |
++| 中 | 不安・過換気・パニック | 軽症反応と混同される | しびれ、過呼吸、血圧維持、SpO2維持 |
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタルサイン連続監視 | 反応の重症度と治療反応を見る | 血圧、SpO2、心電図、呼吸数、意識を繰り返す |
++| 心電図 | ACS、不整脈、低酸素の影響を確認 | 胸痛、低血圧、意識変容では早めに行う |
++| 血液ガス・乳酸 | 低酸素、ショック、代謝性異常を確認 | 採血でアドレナリン筋注を遅らせない |
++| 血算、生化学、腎機能、電解質 | 鑑別、輸液・薬剤、次回造影計画の基礎情報 | 結果待ちで初期治療を止めない |
++| 血清トリプターゼ | アナフィラキシー診断の補助 | 急性期とベースライン比較が有用だが、陰性でも除外しない。[1],[8] |
++| 注入部観察 | 血管外漏出の評価 | 疼痛、腫脹、皮膚色、末梢循環、神経症状を記録 |
++
++## 治療・マネジメント
++
++- **軽症の皮膚症状のみ**: 掻痒、限局性蕁麻疹のみで気道・呼吸・循環症状がなければ、観察、抗ヒスタミン薬、再評価を行う。ただし進行があれば直ちに重症対応へ移る。[5],[6]
++- **中等症以上または進行性**: 広範な蕁麻疹、顔面・咽頭症状、喘鳴、反復嘔吐、低血圧、意識変容があれば、アナフィラキシーとして酸素、アドレナリン筋注、輸液、救急チーム要請を並行する。[1],[5]
++- **低血圧・ショック**: 仰臥位、下肢挙上、急速輸液、アドレナリン筋注を行い、反応不十分なら上級医・集中治療管理下で昇圧薬や気道確保を検討する。[1],[5]
++- **気道症状**: 嗄声、咽頭違和感、舌・口唇浮腫、吸気性喘鳴は悪化が早い。挿管困難になり得るため、麻酔科・救急・耳鼻科など施設の気道チームへ早期相談する。[1],[5]
++- **血管外漏出**: 造影剤注入を止め、注入部の状態、疼痛、神経血管障害を確認する。重症の腫脹、皮膚障害、コンパートメント症候群疑いでは外科系相談を行う。[5]
++- **日本での注意**: アドレナリン製剤は、ボスミン注、アドレナリン注シリンジ、自己注射製剤などで濃度、適応、投与経路が異なる。急変時は院内手順と添付文書を確認し、取り違えを避ける。[3],[4]
++- **次回造影計画**: 反応歴がある患者では、前投薬だけで安全が保証されるわけではない。検査の必要性、非造影CT、MRI、超音波、核医学、造影剤種類の変更、実施場所、監視体制を放射線科と事前に相談する。[5],[6]
++
++## 図解
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## 指導医に確認するポイント
++
++- この急変はアナフィラキシーとして扱うべき重症度か、別疾患の同時評価をどこまで進めるか。
++- アドレナリン筋注の用量、製剤、投与部位、再投与間隔が院内手順と合っているか。
++- 検査室から救急外来、ICU、病棟へどのタイミングで移動するか。
++- 造影剤名、投与量、発症時刻、処置、反応を誰が診療録・放射線部門システム・アレルギー欄へ記録するか。
++- 次回造影の可否、代替検査、放射線科・アレルギー専門診療への相談をどう手配するか。
++
++## 患者説明
++
++- 「造影剤を使った直後に、血圧や呼吸に影響する急な反応が疑われたため、検査を止めて救急対応を優先しました。」
++- 「皮膚の発疹が目立たなくても、急な血圧低下や息苦しさがある場合は重いアレルギー反応として扱うことがあります。」
++- 「次に造影検査を受ける可能性がある時は、今回使った造影剤名と起きた症状を医療者に伝えてください。」
++- 「今後は造影検査が本当に必要か、代わりの検査でよいか、放射線科と相談して計画します。前もって薬を飲めば必ず安全という意味ではありません。」
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## ピットフォール
++
++- 造影を最後まで入れることを優先して、患者確認と応援要請が遅れる。
++- 蕁麻疹がないためアナフィラキシーを否定する。
++- 抗ヒスタミン薬やステロイドを先に使い、低血圧・気道・呼吸症状へのアドレナリン筋注が遅れる。
++- 採血、心電図、画像確認を待って初期治療を遅らせる。
++- 「ヨードアレルギー」「造影剤禁忌」だけを記録し、具体的な造影剤名、症状、重症度、処置、反応を残さない。
++- 次回検査時に前投薬だけで対応可能と判断し、代替検査や実施体制を検討しない。
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++- [[ショック患者を見たら最初に何をするか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で初期検査セットはどのように選ぶか]]
++
++関連ノート候補:
++
++- 造影CT前に確認すること
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- 造影剤反応歴がある患者の次回検査をどう計画するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[2] 厚生労働省 / PMDA. 重篤副作用疾患別対応マニュアル アナフィラキシー. 令和8年2月改定. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[4] PMDA. イオパミロン注（イオパミドール）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1
++
++[5] American College of Radiology. ACR Manual on Contrast Media 2026. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
++
++[6] European Society of Urogenital Radiology Contrast Media Safety Committee. ESUR Guidelines on Contrast Media. https://www.esur.org/esur-guidelines-on-contrast-media/
++
++[7] 日本腎臓学会, 日本医学放射線学会, 日本循環器学会. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. Minds. https://minds.jcqhc.or.jp/summary/c00490/
++
++[8] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。造影中止、急変対応、鑑別、記録、次回造影検査時の注意点を整理し、imagegen由来のラスター図解3枚を添付。
+
+codex
+本文と画像リンクを入れました。仕上げに、画像ファイルの実在、Markdownリンク、標準見出し、文字化けらしい文字列が残っていないかを確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$article='"'content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md'; Test-Path -LiteralPath "'$article; (Get-Content -LiteralPath $article -Raw -Encoding UTF8) -match '"'縺|繧|譁|荳|蛹|蜿|逕|逡|鬆|蝙|隕|豐|鬟'; rg -n \""'^## |!'"\\[|\\[\\d+\\]\" "'$article' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dir='"'content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか'; "'$files=@('"'造影剤アレルギー疑いの急変ではどう対応するか_01.png','造影剤アレルギー疑いの急変ではどう対応するか_02.png','造影剤アレルギー疑いの急変ではどう対応するか_03.png'); foreach("'$f in $files){ $p=Join-Path $dir $f; [PSCustomObject]@{Path=$p; Exists=(Test-Path -LiteralPath $p); Length=(Get-Item -LiteralPath $p).Length} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$targets=@('"'content/01_救急・初期対応/ショック・循環不全/アナフィラキシーによるショックをどう見抜き対応するか.md','content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md','content/01_救急・初期対応/ABCDE・一次評価/救急患者で上級医を呼ぶタイミングはどう判断するか.md','content/01_救急・初期対応/ABCDE・一次評価/救急外来で初期検査セットはどのように選ぶか.md'); foreach("'$t in $targets){ [PSCustomObject]@{Path=$t; Exists=(Test-Path -LiteralPath $t)} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 753ms:
+
+Path                                                                         Exists  Length
+----                                                                         ------  ------
+content\assets\diagrams\造影剤アレルギー疑いの急変ではどう対応するか\造影剤アレルギー疑いの急変ではどう対応するか_01.png   True 2009186
+content\assets\diagrams\造影剤アレルギー疑いの急変ではどう対応するか\造影剤アレルギー疑いの急変ではどう対応するか_02.png   True 1888548
+content\assets\diagrams\造影剤アレルギー疑いの急変ではどう対応するか\造影剤アレルギー疑いの急変ではどう対応するか_03.png   True 1816747
+
+
+
+ succeeded in 767ms:
+
+Path                                                       Exists
+----                                                       ------
+content/01_救急・初期対応/ショック・循環不全/アナフィラキシーによるショックをどう見抜き対応するか.md   True
+content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md           True
+content/01_救急・初期対応/ABCDE・一次評価/救急患者で上級医を呼ぶタイミングはどう判断するか.md    True
+content/01_救急・初期対応/ABCDE・一次評価/救急外来で初期検査セットはどのように選ぶか.md       True
+
+
+
+ succeeded in 824ms:
+True
+False
+24:## クリニカルクエスチョン
+28:## まず結論
+30:- 造影中または直後に急変したら、まず造影剤投与を止め、患者を直接確認し、応援要請、ABCDE評価、酸素、モニター、静脈路確保を同時に始める。検査継続より安定化を優先する。[1],[5],[6]
+31:- 低血圧、気道症状、呼吸症状、強い消化器症状を伴う急性反応では、皮疹が乏しくてもアナフィラキシーとして扱う。治療判断を検査結果待ちにしない。[1],[2],[5]
+32:- アナフィラキシーが疑わしければ、第一選択はアドレナリン筋注である。日本のアナフィラキシーガイドラインでは、0.1%アドレナリン（1 mg/mL）を大腿外側へ0.01 mg/kg、成人最大0.5 mgを目安に筋注する。[1],[2]
+33:- 抗ヒスタミン薬やステロイドは補助療法であり、低血圧・気道・呼吸症状への初期治療としてアドレナリン筋注を置き換えない。[1],[5],[8]
+34:- 急変後は「ヨード禁忌」とだけ記録せず、造影剤名、投与量、投与経路、発症時刻、症状、重症度、処置、反応を具体的に残す。次回は必要性、代替検査、造影剤変更、放射線科・アレルギー専門診療への相談を検討する。[5],[6]
+35:- 日本での注意: 薬剤の濃度、適応、禁忌、院内救急カートの採用品、造影検査時の同意・説明、放射線科への連絡手順は施設差がある。国内添付文書、PMDA情報、院内プロトコルで確認する。[3],[4]
+37:![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
+39:## 判断の型
+42:   造影剤の注入を止め、可能ならルートを生理食塩水でフラッシュし、患者を寝台上で安全な体位にする。急変時は「撮像完遂」ではなく「急変対応」へ切り替える。[5],[6]
+45:   造影剤反応は蕁麻疹、掻痒、顔面・咽頭浮腫、喘鳴、低血圧、嘔吐などで出るが、皮膚症状が目立たない重症例もある。血管迷走神経反射、血管外漏出、心筋梗塞、肺塞栓、喘息発作、低血糖、けいれんも並行して見る。[1],[5]
+48:   急な低血圧、失神、喘鳴、嗄声、咽頭違和感、SpO2低下、反復嘔吐がある場合は、アナフィラキシーを上位に置く。アドレナリン筋注、酸素、輸液、気道対応、救急チーム要請を遅らせない。[1],[2],[5]
+51:   症状が改善しても、薬剤名と反応内容が曖昧なままだと次回検査で同じリスクが繰り返される。放射線科、主治医、患者へ同じ情報が伝わる形で残す。[5],[6]
+53:## 初期対応
+55:- **応援要請**: 検査室内で一人対応にしない。放射線科医、救急チーム、看護師、上級医へ連絡し、救急カート、酸素、吸引、バッグバルブマスク、モニター、除細動器を準備する。[5],[6]
+56:- **A/B**: 気道閉塞、嗄声、舌・咽頭浮腫、吸気性喘鳴、喘鳴、SpO2低下を確認する。高流量酸素を開始し、気道悪化が疑わしければ挿管可能なチームへ早めに相談する。[1],[5]
+57:- **C**: 血圧、脈拍、末梢冷感、皮膚色、意識、尿量を確認し、太い静脈路を確保する。低血圧では仰臥位、下肢挙上、急速輸液を検討する。[1],[5]
+58:- **アナフィラキシー疑い**: アドレナリン筋注を第一選択にする。日本の目安は0.1%アドレナリン（1 mg/mL）0.01 mg/kg、大腿外側筋注、成人最大0.5 mgである。[1],[2]
+59:- **再評価**: 5-15分ごとに気道、呼吸、血圧、意識、皮膚、消化器症状を再評価し、改善不十分なら追加治療、ICU/救急外来への移動、持続的監視を相談する。[1],[5]
+60:- **補助療法**: 抗ヒスタミン薬、気管支拡張薬、ステロイドは症状に応じて使うが、ショックや気道・呼吸障害への初期対応としてアドレナリン筋注を置き換えない。[1],[5],[8]
+62:## 鑑別・見逃し
+73:![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
+75:## 検査
+83:| 血清トリプターゼ | アナフィラキシー診断の補助 | 急性期とベースライン比較が有用だが、陰性でも除外しない。[1],[8] |
+86:## 治療・マネジメント
+88:- **軽症の皮膚症状のみ**: 掻痒、限局性蕁麻疹のみで気道・呼吸・循環症状がなければ、観察、抗ヒスタミン薬、再評価を行う。ただし進行があれば直ちに重症対応へ移る。[5],[6]
+89:- **中等症以上または進行性**: 広範な蕁麻疹、顔面・咽頭症状、喘鳴、反復嘔吐、低血圧、意識変容があれば、アナフィラキシーとして酸素、アドレナリン筋注、輸液、救急チーム要請を並行する。[1],[5]
+90:- **低血圧・ショック**: 仰臥位、下肢挙上、急速輸液、アドレナリン筋注を行い、反応不十分なら上級医・集中治療管理下で昇圧薬や気道確保を検討する。[1],[5]
+91:- **気道症状**: 嗄声、咽頭違和感、舌・口唇浮腫、吸気性喘鳴は悪化が早い。挿管困難になり得るため、麻酔科・救急・耳鼻科など施設の気道チームへ早期相談する。[1],[5]
+92:- **血管外漏出**: 造影剤注入を止め、注入部の状態、疼痛、神経血管障害を確認する。重症の腫脹、皮膚障害、コンパートメント症候群疑いでは外科系相談を行う。[5]
+93:- **日本での注意**: アドレナリン製剤は、ボスミン注、アドレナリン注シリンジ、自己注射製剤などで濃度、適応、投与経路が異なる。急変時は院内手順と添付文書を確認し、取り違えを避ける。[3],[4]
+94:- **次回造影計画**: 反応歴がある患者では、前投薬だけで安全が保証されるわけではない。検査の必要性、非造影CT、MRI、超音波、核医学、造影剤種類の変更、実施場所、監視体制を放射線科と事前に相談する。[5],[6]
+96:## 図解
+98:![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
+100:![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
+102:![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
+104:## 指導医に確認するポイント
+112:## 患者説明
+119:![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
+121:## ピットフォール
+130:## 関連ノート
+143:## MOC更新候補
+150:## 参考文献
+152:[1] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
+154:[2] 厚生労働省 / PMDA. 重篤副作用疾患別対応マニュアル アナフィラキシー. 令和8年2月改定. https://www.pmda.go.jp/files/000279383.pdf
+156:[3] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
+158:[4] PMDA. イオパミロン注（イオパミドール）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1
+160:[5] American College of Radiology. ACR Manual on Contrast Media 2026. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
+162:[6] European Society of Urogenital Radiology Contrast Media Safety Committee. ESUR Guidelines on Contrast Media. https://www.esur.org/esur-guidelines-on-contrast-media/
+164:[7] 日本腎臓学会, 日本医学放射線学会, 日本循環器学会. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. Minds. https://minds.jcqhc.or.jp/summary/c00490/
+166:[8] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
+168:## 更新ログ
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..459638e0aad05ff313360202578d7872d9b2b971
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+@@ -0,0 +1,170 @@
++---
++title: "造影剤アレルギー疑いの急変ではどう対応するか"
++description: "造影検査中の急変で、造影中止、救急対応、記録、次回造影検査時の注意点を整理する。"
++aliases:
++  - "造影剤急変対応"
++  - "造影剤アナフィラキシー"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "造影剤アレルギー疑いの急変ではどう対応するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 造影剤アレルギー疑いの急変ではどう対応するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。急変時、判断に迷う場合、施設手順が関わる場合は上級医、救急チーム、放射線科、麻酔科・集中治療チームに早期相談してください。
++
++## クリニカルクエスチョン
++
++造影CT・造影MRIなどの検査中または直後に、低血圧、呼吸困難、喘鳴、咽頭違和感、蕁麻疹、嘔吐、意識変容などが出たとき、造影剤アレルギー疑いとして何を止め、何を先に行い、何を記録し、次回造影検査にどうつなげるか。
++
++## まず結論
++
++- 造影中または直後に急変したら、まず造影剤投与を止め、患者を直接確認し、応援要請、ABCDE評価、酸素、モニター、静脈路確保を同時に始める。検査継続より安定化を優先する。[1],[5],[6]
++- 低血圧、気道症状、呼吸症状、強い消化器症状を伴う急性反応では、皮疹が乏しくてもアナフィラキシーとして扱う。治療判断を検査結果待ちにしない。[1],[2],[5]
++- アナフィラキシーが疑わしければ、第一選択はアドレナリン筋注である。日本のアナフィラキシーガイドラインでは、0.1%アドレナリン（1 mg/mL）を大腿外側へ0.01 mg/kg、成人最大0.5 mgを目安に筋注する。[1],[2]
++- 抗ヒスタミン薬やステロイドは補助療法であり、低血圧・気道・呼吸症状への初期治療としてアドレナリン筋注を置き換えない。[1],[5],[8]
++- 急変後は「ヨード禁忌」とだけ記録せず、造影剤名、投与量、投与経路、発症時刻、症状、重症度、処置、反応を具体的に残す。次回は必要性、代替検査、造影剤変更、放射線科・アレルギー専門診療への相談を検討する。[5],[6]
++- 日本での注意: 薬剤の濃度、適応、禁忌、院内救急カートの採用品、造影検査時の同意・説明、放射線科への連絡手順は施設差がある。国内添付文書、PMDA情報、院内プロトコルで確認する。[3],[4]
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++## 判断の型
++
++1. **造影剤投与を止める**  
++   造影剤の注入を止め、可能ならルートを生理食塩水でフラッシュし、患者を寝台上で安全な体位にする。急変時は「撮像完遂」ではなく「急変対応」へ切り替える。[5],[6]
++
++2. **急性アレルギー様反応か、別の急変かを同時に考える**  
++   造影剤反応は蕁麻疹、掻痒、顔面・咽頭浮腫、喘鳴、低血圧、嘔吐などで出るが、皮膚症状が目立たない重症例もある。血管迷走神経反射、血管外漏出、心筋梗塞、肺塞栓、喘息発作、低血糖、けいれんも並行して見る。[1],[5]
++
++3. **重症ならアナフィラキシーとして治療を先行する**  
++   急な低血圧、失神、喘鳴、嗄声、咽頭違和感、SpO2低下、反復嘔吐がある場合は、アナフィラキシーを上位に置く。アドレナリン筋注、酸素、輸液、気道対応、救急チーム要請を遅らせない。[1],[2],[5]
++
++4. **記録と次回対策までを急変対応に含める**  
++   症状が改善しても、薬剤名と反応内容が曖昧なままだと次回検査で同じリスクが繰り返される。放射線科、主治医、患者へ同じ情報が伝わる形で残す。[5],[6]
++
++## 初期対応
++
++- **応援要請**: 検査室内で一人対応にしない。放射線科医、救急チーム、看護師、上級医へ連絡し、救急カート、酸素、吸引、バッグバルブマスク、モニター、除細動器を準備する。[5],[6]
++- **A/B**: 気道閉塞、嗄声、舌・咽頭浮腫、吸気性喘鳴、喘鳴、SpO2低下を確認する。高流量酸素を開始し、気道悪化が疑わしければ挿管可能なチームへ早めに相談する。[1],[5]
++- **C**: 血圧、脈拍、末梢冷感、皮膚色、意識、尿量を確認し、太い静脈路を確保する。低血圧では仰臥位、下肢挙上、急速輸液を検討する。[1],[5]
++- **アナフィラキシー疑い**: アドレナリン筋注を第一選択にする。日本の目安は0.1%アドレナリン（1 mg/mL）0.01 mg/kg、大腿外側筋注、成人最大0.5 mgである。[1],[2]
++- **再評価**: 5-15分ごとに気道、呼吸、血圧、意識、皮膚、消化器症状を再評価し、改善不十分なら追加治療、ICU/救急外来への移動、持続的監視を相談する。[1],[5]
++- **補助療法**: 抗ヒスタミン薬、気管支拡張薬、ステロイドは症状に応じて使うが、ショックや気道・呼吸障害への初期対応としてアドレナリン筋注を置き換えない。[1],[5],[8]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹がないと否定されやすい | 造影直後、低血圧、喘鳴、咽頭違和感、嘔吐、失神 |
++| 高 | 血管迷走神経反射 | 造影剤反応と時間的に重なる | 徐脈、顔面蒼白、冷汗、仰臥位で改善 |
++| 高 | 造影剤血管外漏出 | 全身急変ではなく局所症状に見える | 注入部痛、腫脹、皮膚緊満、神経血管障害 |
++| 高 | 心筋梗塞・肺塞栓・不整脈 | 検査前から進行していた急変が重なる | 胸痛、心電図変化、SpO2低下、頻脈、ショック |
++| 中 | 喘息発作・COPD増悪 | 喘鳴だけで造影剤反応と決めやすい | 既往、感染症状、呼気延長、気管支拡張薬反応 |
++| 中 | 不安・過換気・パニック | 軽症反応と混同される | しびれ、過呼吸、血圧維持、SpO2維持 |
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタルサイン連続監視 | 反応の重症度と治療反応を見る | 血圧、SpO2、心電図、呼吸数、意識を繰り返す |
++| 心電図 | ACS、不整脈、低酸素の影響を確認 | 胸痛、低血圧、意識変容では早めに行う |
++| 血液ガス・乳酸 | 低酸素、ショック、代謝性異常を確認 | 採血でアドレナリン筋注を遅らせない |
++| 血算、生化学、腎機能、電解質 | 鑑別、輸液・薬剤、次回造影計画の基礎情報 | 結果待ちで初期治療を止めない |
++| 血清トリプターゼ | アナフィラキシー診断の補助 | 急性期とベースライン比較が有用だが、陰性でも除外しない。[1],[8] |
++| 注入部観察 | 血管外漏出の評価 | 疼痛、腫脹、皮膚色、末梢循環、神経症状を記録 |
++
++## 治療・マネジメント
++
++- **軽症の皮膚症状のみ**: 掻痒、限局性蕁麻疹のみで気道・呼吸・循環症状がなければ、観察、抗ヒスタミン薬、再評価を行う。ただし進行があれば直ちに重症対応へ移る。[5],[6]
++- **中等症以上または進行性**: 広範な蕁麻疹、顔面・咽頭症状、喘鳴、反復嘔吐、低血圧、意識変容があれば、アナフィラキシーとして酸素、アドレナリン筋注、輸液、救急チーム要請を並行する。[1],[5]
++- **低血圧・ショック**: 仰臥位、下肢挙上、急速輸液、アドレナリン筋注を行い、反応不十分なら上級医・集中治療管理下で昇圧薬や気道確保を検討する。[1],[5]
++- **気道症状**: 嗄声、咽頭違和感、舌・口唇浮腫、吸気性喘鳴は悪化が早い。挿管困難になり得るため、麻酔科・救急・耳鼻科など施設の気道チームへ早期相談する。[1],[5]
++- **血管外漏出**: 造影剤注入を止め、注入部の状態、疼痛、神経血管障害を確認する。重症の腫脹、皮膚障害、コンパートメント症候群疑いでは外科系相談を行う。[5]
++- **日本での注意**: アドレナリン製剤は、ボスミン注、アドレナリン注シリンジ、自己注射製剤などで濃度、適応、投与経路が異なる。急変時は院内手順と添付文書を確認し、取り違えを避ける。[3],[4]
++- **次回造影計画**: 反応歴がある患者では、前投薬だけで安全が保証されるわけではない。検査の必要性、非造影CT、MRI、超音波、核医学、造影剤種類の変更、実施場所、監視体制を放射線科と事前に相談する。[5],[6]
++
++## 図解
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## 指導医に確認するポイント
++
++- この急変はアナフィラキシーとして扱うべき重症度か、別疾患の同時評価をどこまで進めるか。
++- アドレナリン筋注の用量、製剤、投与部位、再投与間隔が院内手順と合っているか。
++- 検査室から救急外来、ICU、病棟へどのタイミングで移動するか。
++- 造影剤名、投与量、発症時刻、処置、反応を誰が診療録・放射線部門システム・アレルギー欄へ記録するか。
++- 次回造影の可否、代替検査、放射線科・アレルギー専門診療への相談をどう手配するか。
++
++## 患者説明
++
++- 「造影剤を使った直後に、血圧や呼吸に影響する急な反応が疑われたため、検査を止めて救急対応を優先しました。」
++- 「皮膚の発疹が目立たなくても、急な血圧低下や息苦しさがある場合は重いアレルギー反応として扱うことがあります。」
++- 「次に造影検査を受ける可能性がある時は、今回使った造影剤名と起きた症状を医療者に伝えてください。」
++- 「今後は造影検査が本当に必要か、代わりの検査でよいか、放射線科と相談して計画します。前もって薬を飲めば必ず安全という意味ではありません。」
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## ピットフォール
++
++- 造影を最後まで入れることを優先して、患者確認と応援要請が遅れる。
++- 蕁麻疹がないためアナフィラキシーを否定する。
++- 抗ヒスタミン薬やステロイドを先に使い、低血圧・気道・呼吸症状へのアドレナリン筋注が遅れる。
++- 採血、心電図、画像確認を待って初期治療を遅らせる。
++- 「ヨードアレルギー」「造影剤禁忌」だけを記録し、具体的な造影剤名、症状、重症度、処置、反応を残さない。
++- 次回検査時に前投薬だけで対応可能と判断し、代替検査や実施体制を検討しない。
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++- [[ショック患者を見たら最初に何をするか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で初期検査セットはどのように選ぶか]]
++
++関連ノート候補:
++
++- 造影CT前に確認すること
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- 造影剤反応歴がある患者の次回検査をどう計画するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[2] 厚生労働省 / PMDA. 重篤副作用疾患別対応マニュアル アナフィラキシー. 令和8年2月改定. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[4] PMDA. イオパミロン注（イオパミドール）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1
++
++[5] American College of Radiology. ACR Manual on Contrast Media 2026. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
++
++[6] European Society of Urogenital Radiology Contrast Media Safety Committee. ESUR Guidelines on Contrast Media. https://www.esur.org/esur-guidelines-on-contrast-media/
++
++[7] 日本腎臓学会, 日本医学放射線学会, 日本循環器学会. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. Minds. https://minds.jcqhc.or.jp/summary/c00490/
++
++[8] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。造影中止、急変対応、鑑別、記録、次回造影検査時の注意点を整理し、imagegen由来のラスター図解3枚を添付。
+
+codex
+確認で、記事内には既知のmojibakeパターンは残っていませんでした。1か所だけ薬剤添付文書の引用対応をより正確にするため、アドレナリン製剤の注意はアドレナリン添付文書側だけを指すよう整えます。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\アナフィラキシー\造影剤アレルギー疑いの急変ではどう対応するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b537bd9332d8e2be5ab4ef862f6a8f17f4f44b37
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+@@ -0,0 +1,170 @@
++---
++title: "造影剤アレルギー疑いの急変ではどう対応するか"
++description: "造影検査中の急変で、造影中止、救急対応、記録、次回造影検査時の注意点を整理する。"
++aliases:
++  - "造影剤急変対応"
++  - "造影剤アナフィラキシー"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "造影剤アレルギー疑いの急変ではどう対応するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 造影剤アレルギー疑いの急変ではどう対応するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。急変時、判断に迷う場合、施設手順が関わる場合は上級医、救急チーム、放射線科、麻酔科・集中治療チームに早期相談してください。
++
++## クリニカルクエスチョン
++
++造影CT・造影MRIなどの検査中または直後に、低血圧、呼吸困難、喘鳴、咽頭違和感、蕁麻疹、嘔吐、意識変容などが出たとき、造影剤アレルギー疑いとして何を止め、何を先に行い、何を記録し、次回造影検査にどうつなげるか。
++
++## まず結論
++
++- 造影中または直後に急変したら、まず造影剤投与を止め、患者を直接確認し、応援要請、ABCDE評価、酸素、モニター、静脈路確保を同時に始める。検査継続より安定化を優先する。[1],[5],[6]
++- 低血圧、気道症状、呼吸症状、強い消化器症状を伴う急性反応では、皮疹が乏しくてもアナフィラキシーとして扱う。治療判断を検査結果待ちにしない。[1],[2],[5]
++- アナフィラキシーが疑わしければ、第一選択はアドレナリン筋注である。日本のアナフィラキシーガイドラインでは、0.1%アドレナリン（1 mg/mL）を大腿外側へ0.01 mg/kg、成人最大0.5 mgを目安に筋注する。[1],[2]
++- 抗ヒスタミン薬やステロイドは補助療法であり、低血圧・気道・呼吸症状への初期治療としてアドレナリン筋注を置き換えない。[1],[5],[8]
++- 急変後は「ヨード禁忌」とだけ記録せず、造影剤名、投与量、投与経路、発症時刻、症状、重症度、処置、反応を具体的に残す。次回は必要性、代替検査、造影剤変更、放射線科・アレルギー専門診療への相談を検討する。[5],[6]
++- 日本での注意: 薬剤の濃度、適応、禁忌、院内救急カートの採用品、造影検査時の同意・説明、放射線科への連絡手順は施設差がある。国内添付文書、PMDA情報、院内プロトコルで確認する。[3],[4]
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++## 判断の型
++
++1. **造影剤投与を止める**  
++   造影剤の注入を止め、可能ならルートを生理食塩水でフラッシュし、患者を寝台上で安全な体位にする。急変時は「撮像完遂」ではなく「急変対応」へ切り替える。[5],[6]
++
++2. **急性アレルギー様反応か、別の急変かを同時に考える**  
++   造影剤反応は蕁麻疹、掻痒、顔面・咽頭浮腫、喘鳴、低血圧、嘔吐などで出るが、皮膚症状が目立たない重症例もある。血管迷走神経反射、血管外漏出、心筋梗塞、肺塞栓、喘息発作、低血糖、けいれんも並行して見る。[1],[5]
++
++3. **重症ならアナフィラキシーとして治療を先行する**  
++   急な低血圧、失神、喘鳴、嗄声、咽頭違和感、SpO2低下、反復嘔吐がある場合は、アナフィラキシーを上位に置く。アドレナリン筋注、酸素、輸液、気道対応、救急チーム要請を遅らせない。[1],[2],[5]
++
++4. **記録と次回対策までを急変対応に含める**  
++   症状が改善しても、薬剤名と反応内容が曖昧なままだと次回検査で同じリスクが繰り返される。放射線科、主治医、患者へ同じ情報が伝わる形で残す。[5],[6]
++
++## 初期対応
++
++- **応援要請**: 検査室内で一人対応にしない。放射線科医、救急チーム、看護師、上級医へ連絡し、救急カート、酸素、吸引、バッグバルブマスク、モニター、除細動器を準備する。[5],[6]
++- **A/B**: 気道閉塞、嗄声、舌・咽頭浮腫、吸気性喘鳴、喘鳴、SpO2低下を確認する。高流量酸素を開始し、気道悪化が疑わしければ挿管可能なチームへ早めに相談する。[1],[5]
++- **C**: 血圧、脈拍、末梢冷感、皮膚色、意識、尿量を確認し、太い静脈路を確保する。低血圧では仰臥位、下肢挙上、急速輸液を検討する。[1],[5]
++- **アナフィラキシー疑い**: アドレナリン筋注を第一選択にする。日本の目安は0.1%アドレナリン（1 mg/mL）0.01 mg/kg、大腿外側筋注、成人最大0.5 mgである。[1],[2]
++- **再評価**: 5-15分ごとに気道、呼吸、血圧、意識、皮膚、消化器症状を再評価し、改善不十分なら追加治療、ICU/救急外来への移動、持続的監視を相談する。[1],[5]
++- **補助療法**: 抗ヒスタミン薬、気管支拡張薬、ステロイドは症状に応じて使うが、ショックや気道・呼吸障害への初期対応としてアドレナリン筋注を置き換えない。[1],[5],[8]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹がないと否定されやすい | 造影直後、低血圧、喘鳴、咽頭違和感、嘔吐、失神 |
++| 高 | 血管迷走神経反射 | 造影剤反応と時間的に重なる | 徐脈、顔面蒼白、冷汗、仰臥位で改善 |
++| 高 | 造影剤血管外漏出 | 全身急変ではなく局所症状に見える | 注入部痛、腫脹、皮膚緊満、神経血管障害 |
++| 高 | 心筋梗塞・肺塞栓・不整脈 | 検査前から進行していた急変が重なる | 胸痛、心電図変化、SpO2低下、頻脈、ショック |
++| 中 | 喘息発作・COPD増悪 | 喘鳴だけで造影剤反応と決めやすい | 既往、感染症状、呼気延長、気管支拡張薬反応 |
++| 中 | 不安・過換気・パニック | 軽症反応と混同される | しびれ、過呼吸、血圧維持、SpO2維持 |
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタルサイン連続監視 | 反応の重症度と治療反応を見る | 血圧、SpO2、心電図、呼吸数、意識を繰り返す |
++| 心電図 | ACS、不整脈、低酸素の影響を確認 | 胸痛、低血圧、意識変容では早めに行う |
++| 血液ガス・乳酸 | 低酸素、ショック、代謝性異常を確認 | 採血でアドレナリン筋注を遅らせない |
++| 血算、生化学、腎機能、電解質 | 鑑別、輸液・薬剤、次回造影計画の基礎情報 | 結果待ちで初期治療を止めない |
++| 血清トリプターゼ | アナフィラキシー診断の補助 | 急性期とベースライン比較が有用だが、陰性でも除外しない。[1],[8] |
++| 注入部観察 | 血管外漏出の評価 | 疼痛、腫脹、皮膚色、末梢循環、神経症状を記録 |
++
++## 治療・マネジメント
++
++- **軽症の皮膚症状のみ**: 掻痒、限局性蕁麻疹のみで気道・呼吸・循環症状がなければ、観察、抗ヒスタミン薬、再評価を行う。ただし進行があれば直ちに重症対応へ移る。[5],[6]
++- **中等症以上または進行性**: 広範な蕁麻疹、顔面・咽頭症状、喘鳴、反復嘔吐、低血圧、意識変容があれば、アナフィラキシーとして酸素、アドレナリン筋注、輸液、救急チーム要請を並行する。[1],[5]
++- **低血圧・ショック**: 仰臥位、下肢挙上、急速輸液、アドレナリン筋注を行い、反応不十分なら上級医・集中治療管理下で昇圧薬や気道確保を検討する。[1],[5]
++- **気道症状**: 嗄声、咽頭違和感、舌・口唇浮腫、吸気性喘鳴は悪化が早い。挿管困難になり得るため、麻酔科・救急・耳鼻科など施設の気道チームへ早期相談する。[1],[5]
++- **血管外漏出**: 造影剤注入を止め、注入部の状態、疼痛、神経血管障害を確認する。重症の腫脹、皮膚障害、コンパートメント症候群疑いでは外科系相談を行う。[5]
++- **日本での注意**: アドレナリン製剤は、ボスミン注、アドレナリン注シリンジ、自己注射製剤などで濃度、適応、投与経路が異なる。急変時は院内手順と添付文書を確認し、取り違えを避ける。[3]
++- **次回造影計画**: 反応歴がある患者では、前投薬だけで安全が保証されるわけではない。検査の必要性、非造影CT、MRI、超音波、核医学、造影剤種類の変更、実施場所、監視体制を放射線科と事前に相談する。[5],[6]
++
++## 図解
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## 指導医に確認するポイント
++
++- この急変はアナフィラキシーとして扱うべき重症度か、別疾患の同時評価をどこまで進めるか。
++- アドレナリン筋注の用量、製剤、投与部位、再投与間隔が院内手順と合っているか。
++- 検査室から救急外来、ICU、病棟へどのタイミングで移動するか。
++- 造影剤名、投与量、発症時刻、処置、反応を誰が診療録・放射線部門システム・アレルギー欄へ記録するか。
++- 次回造影の可否、代替検査、放射線科・アレルギー専門診療への相談をどう手配するか。
++
++## 患者説明
++
++- 「造影剤を使った直後に、血圧や呼吸に影響する急な反応が疑われたため、検査を止めて救急対応を優先しました。」
++- 「皮膚の発疹が目立たなくても、急な血圧低下や息苦しさがある場合は重いアレルギー反応として扱うことがあります。」
++- 「次に造影検査を受ける可能性がある時は、今回使った造影剤名と起きた症状を医療者に伝えてください。」
++- 「今後は造影検査が本当に必要か、代わりの検査でよいか、放射線科と相談して計画します。前もって薬を飲めば必ず安全という意味ではありません。」
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## ピットフォール
++
++- 造影を最後まで入れることを優先して、患者確認と応援要請が遅れる。
++- 蕁麻疹がないためアナフィラキシーを否定する。
++- 抗ヒスタミン薬やステロイドを先に使い、低血圧・気道・呼吸症状へのアドレナリン筋注が遅れる。
++- 採血、心電図、画像確認を待って初期治療を遅らせる。
++- 「ヨードアレルギー」「造影剤禁忌」だけを記録し、具体的な造影剤名、症状、重症度、処置、反応を残さない。
++- 次回検査時に前投薬だけで対応可能と判断し、代替検査や実施体制を検討しない。
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++- [[ショック患者を見たら最初に何をするか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で初期検査セットはどのように選ぶか]]
++
++関連ノート候補:
++
++- 造影CT前に確認すること
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- 造影剤反応歴がある患者の次回検査をどう計画するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[2] 厚生労働省 / PMDA. 重篤副作用疾患別対応マニュアル アナフィラキシー. 令和8年2月改定. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[4] PMDA. イオパミロン注（イオパミドール）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1
++
++[5] American College of Radiology. ACR Manual on Contrast Media 2026. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
++
++[6] European Society of Urogenital Radiology Contrast Media Safety Committee. ESUR Guidelines on Contrast Media. https://www.esur.org/esur-guidelines-on-contrast-media/
++
++[7] 日本腎臓学会, 日本医学放射線学会, 日本循環器学会. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. Minds. https://minds.jcqhc.or.jp/summary/c00490/
++
++[8] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。造影中止、急変対応、鑑別、記録、次回造影検査時の注意点を整理し、imagegen由来のラスター図解3枚を添付。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b537bd9332d8e2be5ab4ef862f6a8f17f4f44b37
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+@@ -0,0 +1,170 @@
++---
++title: "造影剤アレルギー疑いの急変ではどう対応するか"
++description: "造影検査中の急変で、造影中止、救急対応、記録、次回造影検査時の注意点を整理する。"
++aliases:
++  - "造影剤急変対応"
++  - "造影剤アナフィラキシー"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "造影剤アレルギー疑いの急変ではどう対応するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 造影剤アレルギー疑いの急変ではどう対応するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。急変時、判断に迷う場合、施設手順が関わる場合は上級医、救急チーム、放射線科、麻酔科・集中治療チームに早期相談してください。
++
++## クリニカルクエスチョン
++
++造影CT・造影MRIなどの検査中または直後に、低血圧、呼吸困難、喘鳴、咽頭違和感、蕁麻疹、嘔吐、意識変容などが出たとき、造影剤アレルギー疑いとして何を止め、何を先に行い、何を記録し、次回造影検査にどうつなげるか。
++
++## まず結論
++
++- 造影中または直後に急変したら、まず造影剤投与を止め、患者を直接確認し、応援要請、ABCDE評価、酸素、モニター、静脈路確保を同時に始める。検査継続より安定化を優先する。[1],[5],[6]
++- 低血圧、気道症状、呼吸症状、強い消化器症状を伴う急性反応では、皮疹が乏しくてもアナフィラキシーとして扱う。治療判断を検査結果待ちにしない。[1],[2],[5]
++- アナフィラキシーが疑わしければ、第一選択はアドレナリン筋注である。日本のアナフィラキシーガイドラインでは、0.1%アドレナリン（1 mg/mL）を大腿外側へ0.01 mg/kg、成人最大0.5 mgを目安に筋注する。[1],[2]
++- 抗ヒスタミン薬やステロイドは補助療法であり、低血圧・気道・呼吸症状への初期治療としてアドレナリン筋注を置き換えない。[1],[5],[8]
++- 急変後は「ヨード禁忌」とだけ記録せず、造影剤名、投与量、投与経路、発症時刻、症状、重症度、処置、反応を具体的に残す。次回は必要性、代替検査、造影剤変更、放射線科・アレルギー専門診療への相談を検討する。[5],[6]
++- 日本での注意: 薬剤の濃度、適応、禁忌、院内救急カートの採用品、造影検査時の同意・説明、放射線科への連絡手順は施設差がある。国内添付文書、PMDA情報、院内プロトコルで確認する。[3],[4]
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++## 判断の型
++
++1. **造影剤投与を止める**  
++   造影剤の注入を止め、可能ならルートを生理食塩水でフラッシュし、患者を寝台上で安全な体位にする。急変時は「撮像完遂」ではなく「急変対応」へ切り替える。[5],[6]
++
++2. **急性アレルギー様反応か、別の急変かを同時に考える**  
++   造影剤反応は蕁麻疹、掻痒、顔面・咽頭浮腫、喘鳴、低血圧、嘔吐などで出るが、皮膚症状が目立たない重症例もある。血管迷走神経反射、血管外漏出、心筋梗塞、肺塞栓、喘息発作、低血糖、けいれんも並行して見る。[1],[5]
++
++3. **重症ならアナフィラキシーとして治療を先行する**  
++   急な低血圧、失神、喘鳴、嗄声、咽頭違和感、SpO2低下、反復嘔吐がある場合は、アナフィラキシーを上位に置く。アドレナリン筋注、酸素、輸液、気道対応、救急チーム要請を遅らせない。[1],[2],[5]
++
++4. **記録と次回対策までを急変対応に含める**  
++   症状が改善しても、薬剤名と反応内容が曖昧なままだと次回検査で同じリスクが繰り返される。放射線科、主治医、患者へ同じ情報が伝わる形で残す。[5],[6]
++
++## 初期対応
++
++- **応援要請**: 検査室内で一人対応にしない。放射線科医、救急チーム、看護師、上級医へ連絡し、救急カート、酸素、吸引、バッグバルブマスク、モニター、除細動器を準備する。[5],[6]
++- **A/B**: 気道閉塞、嗄声、舌・咽頭浮腫、吸気性喘鳴、喘鳴、SpO2低下を確認する。高流量酸素を開始し、気道悪化が疑わしければ挿管可能なチームへ早めに相談する。[1],[5]
++- **C**: 血圧、脈拍、末梢冷感、皮膚色、意識、尿量を確認し、太い静脈路を確保する。低血圧では仰臥位、下肢挙上、急速輸液を検討する。[1],[5]
++- **アナフィラキシー疑い**: アドレナリン筋注を第一選択にする。日本の目安は0.1%アドレナリン（1 mg/mL）0.01 mg/kg、大腿外側筋注、成人最大0.5 mgである。[1],[2]
++- **再評価**: 5-15分ごとに気道、呼吸、血圧、意識、皮膚、消化器症状を再評価し、改善不十分なら追加治療、ICU/救急外来への移動、持続的監視を相談する。[1],[5]
++- **補助療法**: 抗ヒスタミン薬、気管支拡張薬、ステロイドは症状に応じて使うが、ショックや気道・呼吸障害への初期対応としてアドレナリン筋注を置き換えない。[1],[5],[8]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹がないと否定されやすい | 造影直後、低血圧、喘鳴、咽頭違和感、嘔吐、失神 |
++| 高 | 血管迷走神経反射 | 造影剤反応と時間的に重なる | 徐脈、顔面蒼白、冷汗、仰臥位で改善 |
++| 高 | 造影剤血管外漏出 | 全身急変ではなく局所症状に見える | 注入部痛、腫脹、皮膚緊満、神経血管障害 |
++| 高 | 心筋梗塞・肺塞栓・不整脈 | 検査前から進行していた急変が重なる | 胸痛、心電図変化、SpO2低下、頻脈、ショック |
++| 中 | 喘息発作・COPD増悪 | 喘鳴だけで造影剤反応と決めやすい | 既往、感染症状、呼気延長、気管支拡張薬反応 |
++| 中 | 不安・過換気・パニック | 軽症反応と混同される | しびれ、過呼吸、血圧維持、SpO2維持 |
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタルサイン連続監視 | 反応の重症度と治療反応を見る | 血圧、SpO2、心電図、呼吸数、意識を繰り返す |
++| 心電図 | ACS、不整脈、低酸素の影響を確認 | 胸痛、低血圧、意識変容では早めに行う |
++| 血液ガス・乳酸 | 低酸素、ショック、代謝性異常を確認 | 採血でアドレナリン筋注を遅らせない |
++| 血算、生化学、腎機能、電解質 | 鑑別、輸液・薬剤、次回造影計画の基礎情報 | 結果待ちで初期治療を止めない |
++| 血清トリプターゼ | アナフィラキシー診断の補助 | 急性期とベースライン比較が有用だが、陰性でも除外しない。[1],[8] |
++| 注入部観察 | 血管外漏出の評価 | 疼痛、腫脹、皮膚色、末梢循環、神経症状を記録 |
++
++## 治療・マネジメント
++
++- **軽症の皮膚症状のみ**: 掻痒、限局性蕁麻疹のみで気道・呼吸・循環症状がなければ、観察、抗ヒスタミン薬、再評価を行う。ただし進行があれば直ちに重症対応へ移る。[5],[6]
++- **中等症以上または進行性**: 広範な蕁麻疹、顔面・咽頭症状、喘鳴、反復嘔吐、低血圧、意識変容があれば、アナフィラキシーとして酸素、アドレナリン筋注、輸液、救急チーム要請を並行する。[1],[5]
++- **低血圧・ショック**: 仰臥位、下肢挙上、急速輸液、アドレナリン筋注を行い、反応不十分なら上級医・集中治療管理下で昇圧薬や気道確保を検討する。[1],[5]
++- **気道症状**: 嗄声、咽頭違和感、舌・口唇浮腫、吸気性喘鳴は悪化が早い。挿管困難になり得るため、麻酔科・救急・耳鼻科など施設の気道チームへ早期相談する。[1],[5]
++- **血管外漏出**: 造影剤注入を止め、注入部の状態、疼痛、神経血管障害を確認する。重症の腫脹、皮膚障害、コンパートメント症候群疑いでは外科系相談を行う。[5]
++- **日本での注意**: アドレナリン製剤は、ボスミン注、アドレナリン注シリンジ、自己注射製剤などで濃度、適応、投与経路が異なる。急変時は院内手順と添付文書を確認し、取り違えを避ける。[3]
++- **次回造影計画**: 反応歴がある患者では、前投薬だけで安全が保証されるわけではない。検査の必要性、非造影CT、MRI、超音波、核医学、造影剤種類の変更、実施場所、監視体制を放射線科と事前に相談する。[5],[6]
++
++## 図解
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## 指導医に確認するポイント
++
++- この急変はアナフィラキシーとして扱うべき重症度か、別疾患の同時評価をどこまで進めるか。
++- アドレナリン筋注の用量、製剤、投与部位、再投与間隔が院内手順と合っているか。
++- 検査室から救急外来、ICU、病棟へどのタイミングで移動するか。
++- 造影剤名、投与量、発症時刻、処置、反応を誰が診療録・放射線部門システム・アレルギー欄へ記録するか。
++- 次回造影の可否、代替検査、放射線科・アレルギー専門診療への相談をどう手配するか。
++
++## 患者説明
++
++- 「造影剤を使った直後に、血圧や呼吸に影響する急な反応が疑われたため、検査を止めて救急対応を優先しました。」
++- 「皮膚の発疹が目立たなくても、急な血圧低下や息苦しさがある場合は重いアレルギー反応として扱うことがあります。」
++- 「次に造影検査を受ける可能性がある時は、今回使った造影剤名と起きた症状を医療者に伝えてください。」
++- 「今後は造影検査が本当に必要か、代わりの検査でよいか、放射線科と相談して計画します。前もって薬を飲めば必ず安全という意味ではありません。」
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## ピットフォール
++
++- 造影を最後まで入れることを優先して、患者確認と応援要請が遅れる。
++- 蕁麻疹がないためアナフィラキシーを否定する。
++- 抗ヒスタミン薬やステロイドを先に使い、低血圧・気道・呼吸症状へのアドレナリン筋注が遅れる。
++- 採血、心電図、画像確認を待って初期治療を遅らせる。
++- 「ヨードアレルギー」「造影剤禁忌」だけを記録し、具体的な造影剤名、症状、重症度、処置、反応を残さない。
++- 次回検査時に前投薬だけで対応可能と判断し、代替検査や実施体制を検討しない。
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++- [[ショック患者を見たら最初に何をするか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で初期検査セットはどのように選ぶか]]
++
++関連ノート候補:
++
++- 造影CT前に確認すること
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- 造影剤反応歴がある患者の次回検査をどう計画するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[2] 厚生労働省 / PMDA. 重篤副作用疾患別対応マニュアル アナフィラキシー. 令和8年2月改定. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[4] PMDA. イオパミロン注（イオパミドール）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1
++
++[5] American College of Radiology. ACR Manual on Contrast Media 2026. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
++
++[6] European Society of Urogenital Radiology Contrast Media Safety Committee. ESUR Guidelines on Contrast Media. https://www.esur.org/esur-guidelines-on-contrast-media/
++
++[7] 日本腎臓学会, 日本医学放射線学会, 日本循環器学会. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. Minds. https://minds.jcqhc.or.jp/summary/c00490/
++
++[8] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。造影中止、急変対応、鑑別、記録、次回造影検査時の注意点を整理し、imagegen由来のラスター図解3枚を添付。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$article='"'content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md'; "'$base=Split-Path -Parent $article; $text=Get-Content -LiteralPath $article -Raw -Encoding UTF8; [regex]::Matches($text,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]*)\\)') | ForEach-Object { "'$rel=$_.Groups[1].Value; $full=Join-Path $base $rel; [PSCustomObject]@{Link=$rel; Exists=(Test-Path -LiteralPath $full)} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$article='"'content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md'; "'$text=Get-Content -LiteralPath $article -Raw -Encoding UTF8; $nums = [regex]::Matches($text,'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; $refs = [regex]::Matches($text,'"'"'^'"\\[(\\d+)\\]', 'Multiline') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; [PSCustomObject]@{Cited=($nums -join '"','); References=("'$refs -join '"','); MojibakeLike=("'$text -match '"'縺|繧|譁|荳|蛹|蜿|逕|逡|鬆|蝙|隕|豐|鬟')}" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md' -TotalCount 35 -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 884ms:
+---
+title: "造影剤アレルギー疑いの急変ではどう対応するか"
+description: "造影検査中の急変で、造影中止、救急対応、記録、次回造影検査時の注意点を整理する。"
+aliases:
+  - "造影剤急変対応"
+  - "造影剤アナフィラキシー"
+tags:
+  - 領域/救急・初期対応
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "造影剤アレルギー疑いの急変ではどう対応するか"
+clinical_area: "救急・初期対応"
+audience: "研修医"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 造影剤アレルギー疑いの急変ではどう対応するか
+
+> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。急変時、判断に迷う場合、施設手順が関わる場合は上級医、救急チーム、放射線科、麻酔科・集中治療チームに早期相談してください。
+
+## クリニカルクエスチョン
+
+造影CT・造影MRIなどの検査中または直後に、低血圧、呼吸困難、喘鳴、咽頭違和感、蕁麻疹、嘔吐、意識変容などが出たとき、造影剤アレルギー疑いとして何を止め、何を先に行い、何を記録し、次回造影検査にどうつなげるか。
+
+## まず結論
+
+- 造影中または直後に急変したら、まず造影剤投与を止め、患者を直接確認し、応援要請、ABCDE評価、酸素、モニター、静脈路確保を同時に始める。検査継続より安定化を優先する。[1],[5],[6]
+- 低血圧、気道症状、呼吸症状、強い消化器症状を伴う急性反応では、皮疹が乏しくてもアナフィラキシーとして扱う。治療判断を検査結果待ちにしない。[1],[2],[5]
+- アナフィラキシーが疑わしければ、第一選択はアドレナリン筋注である。日本のアナフィラキシーガイドラインでは、0.1%アドレナリン（1 mg/mL）を大腿外側へ0.01 mg/kg、成人最大0.5 mgを目安に筋注する。[1],[2]
+- 抗ヒスタミン薬やステロイドは補助療法であり、低血圧・気道・呼吸症状への初期治療としてアドレナリン筋注を置き換えない。[1],[5],[8]
+- 急変後は「ヨード禁忌」とだけ記録せず、造影剤名、投与量、投与経路、発症時刻、症状、重症度、処置、反応を具体的に残す。次回は必要性、代替検査、造影剤変更、放射線科・アレルギー専門診療への相談を検討する。[5],[6]
+- 日本での注意: 薬剤の濃度、適応、禁忌、院内救急カートの採用品、造影検査時の同意・説明、放射線科への連絡手順は施設差がある。国内添付文書、PMDA情報、院内プロトコルで確認する。[3],[4]
+
+ succeeded in 985ms:
+
+Link                                                                       Exists
+----                                                                       ------
+../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png   True
+../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png   True
+../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png   True
+../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png   True
+../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png   True
+../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png   True
+
+
+
+ succeeded in 1039ms:
+
+Cited           References      MojibakeLike
+-----           ----------      ------------
+1,2,3,4,5,6,7,8 1,2,3,4,5,6,7,8        False
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b537bd9332d8e2be5ab4ef862f6a8f17f4f44b37
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+@@ -0,0 +1,170 @@
++---
++title: "造影剤アレルギー疑いの急変ではどう対応するか"
++description: "造影検査中の急変で、造影中止、救急対応、記録、次回造影検査時の注意点を整理する。"
++aliases:
++  - "造影剤急変対応"
++  - "造影剤アナフィラキシー"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "造影剤アレルギー疑いの急変ではどう対応するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 造影剤アレルギー疑いの急変ではどう対応するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。急変時、判断に迷う場合、施設手順が関わる場合は上級医、救急チーム、放射線科、麻酔科・集中治療チームに早期相談してください。
++
++## クリニカルクエスチョン
++
++造影CT・造影MRIなどの検査中または直後に、低血圧、呼吸困難、喘鳴、咽頭違和感、蕁麻疹、嘔吐、意識変容などが出たとき、造影剤アレルギー疑いとして何を止め、何を先に行い、何を記録し、次回造影検査にどうつなげるか。
++
++## まず結論
++
++- 造影中または直後に急変したら、まず造影剤投与を止め、患者を直接確認し、応援要請、ABCDE評価、酸素、モニター、静脈路確保を同時に始める。検査継続より安定化を優先する。[1],[5],[6]
++- 低血圧、気道症状、呼吸症状、強い消化器症状を伴う急性反応では、皮疹が乏しくてもアナフィラキシーとして扱う。治療判断を検査結果待ちにしない。[1],[2],[5]
++- アナフィラキシーが疑わしければ、第一選択はアドレナリン筋注である。日本のアナフィラキシーガイドラインでは、0.1%アドレナリン（1 mg/mL）を大腿外側へ0.01 mg/kg、成人最大0.5 mgを目安に筋注する。[1],[2]
++- 抗ヒスタミン薬やステロイドは補助療法であり、低血圧・気道・呼吸症状への初期治療としてアドレナリン筋注を置き換えない。[1],[5],[8]
++- 急変後は「ヨード禁忌」とだけ記録せず、造影剤名、投与量、投与経路、発症時刻、症状、重症度、処置、反応を具体的に残す。次回は必要性、代替検査、造影剤変更、放射線科・アレルギー専門診療への相談を検討する。[5],[6]
++- 日本での注意: 薬剤の濃度、適応、禁忌、院内救急カートの採用品、造影検査時の同意・説明、放射線科への連絡手順は施設差がある。国内添付文書、PMDA情報、院内プロトコルで確認する。[3],[4]
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++## 判断の型
++
++1. **造影剤投与を止める**  
++   造影剤の注入を止め、可能ならルートを生理食塩水でフラッシュし、患者を寝台上で安全な体位にする。急変時は「撮像完遂」ではなく「急変対応」へ切り替える。[5],[6]
++
++2. **急性アレルギー様反応か、別の急変かを同時に考える**  
++   造影剤反応は蕁麻疹、掻痒、顔面・咽頭浮腫、喘鳴、低血圧、嘔吐などで出るが、皮膚症状が目立たない重症例もある。血管迷走神経反射、血管外漏出、心筋梗塞、肺塞栓、喘息発作、低血糖、けいれんも並行して見る。[1],[5]
++
++3. **重症ならアナフィラキシーとして治療を先行する**  
++   急な低血圧、失神、喘鳴、嗄声、咽頭違和感、SpO2低下、反復嘔吐がある場合は、アナフィラキシーを上位に置く。アドレナリン筋注、酸素、輸液、気道対応、救急チーム要請を遅らせない。[1],[2],[5]
++
++4. **記録と次回対策までを急変対応に含める**  
++   症状が改善しても、薬剤名と反応内容が曖昧なままだと次回検査で同じリスクが繰り返される。放射線科、主治医、患者へ同じ情報が伝わる形で残す。[5],[6]
++
++## 初期対応
++
++- **応援要請**: 検査室内で一人対応にしない。放射線科医、救急チーム、看護師、上級医へ連絡し、救急カート、酸素、吸引、バッグバルブマスク、モニター、除細動器を準備する。[5],[6]
++- **A/B**: 気道閉塞、嗄声、舌・咽頭浮腫、吸気性喘鳴、喘鳴、SpO2低下を確認する。高流量酸素を開始し、気道悪化が疑わしければ挿管可能なチームへ早めに相談する。[1],[5]
++- **C**: 血圧、脈拍、末梢冷感、皮膚色、意識、尿量を確認し、太い静脈路を確保する。低血圧では仰臥位、下肢挙上、急速輸液を検討する。[1],[5]
++- **アナフィラキシー疑い**: アドレナリン筋注を第一選択にする。日本の目安は0.1%アドレナリン（1 mg/mL）0.01 mg/kg、大腿外側筋注、成人最大0.5 mgである。[1],[2]
++- **再評価**: 5-15分ごとに気道、呼吸、血圧、意識、皮膚、消化器症状を再評価し、改善不十分なら追加治療、ICU/救急外来への移動、持続的監視を相談する。[1],[5]
++- **補助療法**: 抗ヒスタミン薬、気管支拡張薬、ステロイドは症状に応じて使うが、ショックや気道・呼吸障害への初期対応としてアドレナリン筋注を置き換えない。[1],[5],[8]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹がないと否定されやすい | 造影直後、低血圧、喘鳴、咽頭違和感、嘔吐、失神 |
++| 高 | 血管迷走神経反射 | 造影剤反応と時間的に重なる | 徐脈、顔面蒼白、冷汗、仰臥位で改善 |
++| 高 | 造影剤血管外漏出 | 全身急変ではなく局所症状に見える | 注入部痛、腫脹、皮膚緊満、神経血管障害 |
++| 高 | 心筋梗塞・肺塞栓・不整脈 | 検査前から進行していた急変が重なる | 胸痛、心電図変化、SpO2低下、頻脈、ショック |
++| 中 | 喘息発作・COPD増悪 | 喘鳴だけで造影剤反応と決めやすい | 既往、感染症状、呼気延長、気管支拡張薬反応 |
++| 中 | 不安・過換気・パニック | 軽症反応と混同される | しびれ、過呼吸、血圧維持、SpO2維持 |
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタルサイン連続監視 | 反応の重症度と治療反応を見る | 血圧、SpO2、心電図、呼吸数、意識を繰り返す |
++| 心電図 | ACS、不整脈、低酸素の影響を確認 | 胸痛、低血圧、意識変容では早めに行う |
++| 血液ガス・乳酸 | 低酸素、ショック、代謝性異常を確認 | 採血でアドレナリン筋注を遅らせない |
++| 血算、生化学、腎機能、電解質 | 鑑別、輸液・薬剤、次回造影計画の基礎情報 | 結果待ちで初期治療を止めない |
++| 血清トリプターゼ | アナフィラキシー診断の補助 | 急性期とベースライン比較が有用だが、陰性でも除外しない。[1],[8] |
++| 注入部観察 | 血管外漏出の評価 | 疼痛、腫脹、皮膚色、末梢循環、神経症状を記録 |
++
++## 治療・マネジメント
++
++- **軽症の皮膚症状のみ**: 掻痒、限局性蕁麻疹のみで気道・呼吸・循環症状がなければ、観察、抗ヒスタミン薬、再評価を行う。ただし進行があれば直ちに重症対応へ移る。[5],[6]
++- **中等症以上または進行性**: 広範な蕁麻疹、顔面・咽頭症状、喘鳴、反復嘔吐、低血圧、意識変容があれば、アナフィラキシーとして酸素、アドレナリン筋注、輸液、救急チーム要請を並行する。[1],[5]
++- **低血圧・ショック**: 仰臥位、下肢挙上、急速輸液、アドレナリン筋注を行い、反応不十分なら上級医・集中治療管理下で昇圧薬や気道確保を検討する。[1],[5]
++- **気道症状**: 嗄声、咽頭違和感、舌・口唇浮腫、吸気性喘鳴は悪化が早い。挿管困難になり得るため、麻酔科・救急・耳鼻科など施設の気道チームへ早期相談する。[1],[5]
++- **血管外漏出**: 造影剤注入を止め、注入部の状態、疼痛、神経血管障害を確認する。重症の腫脹、皮膚障害、コンパートメント症候群疑いでは外科系相談を行う。[5]
++- **日本での注意**: アドレナリン製剤は、ボスミン注、アドレナリン注シリンジ、自己注射製剤などで濃度、適応、投与経路が異なる。急変時は院内手順と添付文書を確認し、取り違えを避ける。[3]
++- **次回造影計画**: 反応歴がある患者では、前投薬だけで安全が保証されるわけではない。検査の必要性、非造影CT、MRI、超音波、核医学、造影剤種類の変更、実施場所、監視体制を放射線科と事前に相談する。[5],[6]
++
++## 図解
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## 指導医に確認するポイント
++
++- この急変はアナフィラキシーとして扱うべき重症度か、別疾患の同時評価をどこまで進めるか。
++- アドレナリン筋注の用量、製剤、投与部位、再投与間隔が院内手順と合っているか。
++- 検査室から救急外来、ICU、病棟へどのタイミングで移動するか。
++- 造影剤名、投与量、発症時刻、処置、反応を誰が診療録・放射線部門システム・アレルギー欄へ記録するか。
++- 次回造影の可否、代替検査、放射線科・アレルギー専門診療への相談をどう手配するか。
++
++## 患者説明
++
++- 「造影剤を使った直後に、血圧や呼吸に影響する急な反応が疑われたため、検査を止めて救急対応を優先しました。」
++- 「皮膚の発疹が目立たなくても、急な血圧低下や息苦しさがある場合は重いアレルギー反応として扱うことがあります。」
++- 「次に造影検査を受ける可能性がある時は、今回使った造影剤名と起きた症状を医療者に伝えてください。」
++- 「今後は造影検査が本当に必要か、代わりの検査でよいか、放射線科と相談して計画します。前もって薬を飲めば必ず安全という意味ではありません。」
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## ピットフォール
++
++- 造影を最後まで入れることを優先して、患者確認と応援要請が遅れる。
++- 蕁麻疹がないためアナフィラキシーを否定する。
++- 抗ヒスタミン薬やステロイドを先に使い、低血圧・気道・呼吸症状へのアドレナリン筋注が遅れる。
++- 採血、心電図、画像確認を待って初期治療を遅らせる。
++- 「ヨードアレルギー」「造影剤禁忌」だけを記録し、具体的な造影剤名、症状、重症度、処置、反応を残さない。
++- 次回検査時に前投薬だけで対応可能と判断し、代替検査や実施体制を検討しない。
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++- [[ショック患者を見たら最初に何をするか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で初期検査セットはどのように選ぶか]]
++
++関連ノート候補:
++
++- 造影CT前に確認すること
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- 造影剤反応歴がある患者の次回検査をどう計画するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[2] 厚生労働省 / PMDA. 重篤副作用疾患別対応マニュアル アナフィラキシー. 令和8年2月改定. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[4] PMDA. イオパミロン注（イオパミドール）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1
++
++[5] American College of Radiology. ACR Manual on Contrast Media 2026. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
++
++[6] European Society of Urogenital Radiology Contrast Media Safety Committee. ESUR Guidelines on Contrast Media. https://www.esur.org/esur-guidelines-on-contrast-media/
++
++[7] 日本腎臓学会, 日本医学放射線学会, 日本循環器学会. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. Minds. https://minds.jcqhc.or.jp/summary/c00490/
++
++[8] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。造影中止、急変対応、鑑別、記録、次回造影検査時の注意点を整理し、imagegen由来のラスター図解3枚を添付。
+
+codex
+作成しました。
+
+**作成・更新した記事**
+- [造影剤アレルギー疑いの急変ではどう対応するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md)
+
+**作成した図解**
+- `content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png`
+- `content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png`
+- `content/assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png`
+
+**確認した日本の主要ソース**
+- 日本アレルギー学会「アナフィラキシーガイドライン2022」
+- 厚生労働省 / PMDA「重篤副作用疾患別対応マニュアル アナフィラキシー」
+- PMDA 医療用医薬品情報：ボスミン注、イオパミロン注
+- Minds掲載「腎障害患者におけるヨード造影剤使用に関するガイドライン2018」
+
+**確認した海外・国際主要ソース**
+- ACR Manual on Contrast Media 2026
+- ESUR Guidelines on Contrast Media
+- World Allergy Organization Anaphylaxis Guidance 2020
+
+検証として、Markdown内の画像リンク6件はすべて実在確認済み、本文中引用 `[1]`-`[8]` は参考文献と対応済み、既知のmojibakeパターンも検出なしです。MOCは大規模更新せず、本文末尾の更新候補に留めています。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b537bd9332d8e2be5ab4ef862f6a8f17f4f44b37
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md
+@@ -0,0 +1,170 @@
++---
++title: "造影剤アレルギー疑いの急変ではどう対応するか"
++description: "造影検査中の急変で、造影中止、救急対応、記録、次回造影検査時の注意点を整理する。"
++aliases:
++  - "造影剤急変対応"
++  - "造影剤アナフィラキシー"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "造影剤アレルギー疑いの急変ではどう対応するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 造影剤アレルギー疑いの急変ではどう対応するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。急変時、判断に迷う場合、施設手順が関わる場合は上級医、救急チーム、放射線科、麻酔科・集中治療チームに早期相談してください。
++
++## クリニカルクエスチョン
++
++造影CT・造影MRIなどの検査中または直後に、低血圧、呼吸困難、喘鳴、咽頭違和感、蕁麻疹、嘔吐、意識変容などが出たとき、造影剤アレルギー疑いとして何を止め、何を先に行い、何を記録し、次回造影検査にどうつなげるか。
++
++## まず結論
++
++- 造影中または直後に急変したら、まず造影剤投与を止め、患者を直接確認し、応援要請、ABCDE評価、酸素、モニター、静脈路確保を同時に始める。検査継続より安定化を優先する。[1],[5],[6]
++- 低血圧、気道症状、呼吸症状、強い消化器症状を伴う急性反応では、皮疹が乏しくてもアナフィラキシーとして扱う。治療判断を検査結果待ちにしない。[1],[2],[5]
++- アナフィラキシーが疑わしければ、第一選択はアドレナリン筋注である。日本のアナフィラキシーガイドラインでは、0.1%アドレナリン（1 mg/mL）を大腿外側へ0.01 mg/kg、成人最大0.5 mgを目安に筋注する。[1],[2]
++- 抗ヒスタミン薬やステロイドは補助療法であり、低血圧・気道・呼吸症状への初期治療としてアドレナリン筋注を置き換えない。[1],[5],[8]
++- 急変後は「ヨード禁忌」とだけ記録せず、造影剤名、投与量、投与経路、発症時刻、症状、重症度、処置、反応を具体的に残す。次回は必要性、代替検査、造影剤変更、放射線科・アレルギー専門診療への相談を検討する。[5],[6]
++- 日本での注意: 薬剤の濃度、適応、禁忌、院内救急カートの採用品、造影検査時の同意・説明、放射線科への連絡手順は施設差がある。国内添付文書、PMDA情報、院内プロトコルで確認する。[3],[4]
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++## 判断の型
++
++1. **造影剤投与を止める**  
++   造影剤の注入を止め、可能ならルートを生理食塩水でフラッシュし、患者を寝台上で安全な体位にする。急変時は「撮像完遂」ではなく「急変対応」へ切り替える。[5],[6]
++
++2. **急性アレルギー様反応か、別の急変かを同時に考える**  
++   造影剤反応は蕁麻疹、掻痒、顔面・咽頭浮腫、喘鳴、低血圧、嘔吐などで出るが、皮膚症状が目立たない重症例もある。血管迷走神経反射、血管外漏出、心筋梗塞、肺塞栓、喘息発作、低血糖、けいれんも並行して見る。[1],[5]
++
++3. **重症ならアナフィラキシーとして治療を先行する**  
++   急な低血圧、失神、喘鳴、嗄声、咽頭違和感、SpO2低下、反復嘔吐がある場合は、アナフィラキシーを上位に置く。アドレナリン筋注、酸素、輸液、気道対応、救急チーム要請を遅らせない。[1],[2],[5]
++
++4. **記録と次回対策までを急変対応に含める**  
++   症状が改善しても、薬剤名と反応内容が曖昧なままだと次回検査で同じリスクが繰り返される。放射線科、主治医、患者へ同じ情報が伝わる形で残す。[5],[6]
++
++## 初期対応
++
++- **応援要請**: 検査室内で一人対応にしない。放射線科医、救急チーム、看護師、上級医へ連絡し、救急カート、酸素、吸引、バッグバルブマスク、モニター、除細動器を準備する。[5],[6]
++- **A/B**: 気道閉塞、嗄声、舌・咽頭浮腫、吸気性喘鳴、喘鳴、SpO2低下を確認する。高流量酸素を開始し、気道悪化が疑わしければ挿管可能なチームへ早めに相談する。[1],[5]
++- **C**: 血圧、脈拍、末梢冷感、皮膚色、意識、尿量を確認し、太い静脈路を確保する。低血圧では仰臥位、下肢挙上、急速輸液を検討する。[1],[5]
++- **アナフィラキシー疑い**: アドレナリン筋注を第一選択にする。日本の目安は0.1%アドレナリン（1 mg/mL）0.01 mg/kg、大腿外側筋注、成人最大0.5 mgである。[1],[2]
++- **再評価**: 5-15分ごとに気道、呼吸、血圧、意識、皮膚、消化器症状を再評価し、改善不十分なら追加治療、ICU/救急外来への移動、持続的監視を相談する。[1],[5]
++- **補助療法**: 抗ヒスタミン薬、気管支拡張薬、ステロイドは症状に応じて使うが、ショックや気道・呼吸障害への初期対応としてアドレナリン筋注を置き換えない。[1],[5],[8]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹がないと否定されやすい | 造影直後、低血圧、喘鳴、咽頭違和感、嘔吐、失神 |
++| 高 | 血管迷走神経反射 | 造影剤反応と時間的に重なる | 徐脈、顔面蒼白、冷汗、仰臥位で改善 |
++| 高 | 造影剤血管外漏出 | 全身急変ではなく局所症状に見える | 注入部痛、腫脹、皮膚緊満、神経血管障害 |
++| 高 | 心筋梗塞・肺塞栓・不整脈 | 検査前から進行していた急変が重なる | 胸痛、心電図変化、SpO2低下、頻脈、ショック |
++| 中 | 喘息発作・COPD増悪 | 喘鳴だけで造影剤反応と決めやすい | 既往、感染症状、呼気延長、気管支拡張薬反応 |
++| 中 | 不安・過換気・パニック | 軽症反応と混同される | しびれ、過呼吸、血圧維持、SpO2維持 |
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタルサイン連続監視 | 反応の重症度と治療反応を見る | 血圧、SpO2、心電図、呼吸数、意識を繰り返す |
++| 心電図 | ACS、不整脈、低酸素の影響を確認 | 胸痛、低血圧、意識変容では早めに行う |
++| 血液ガス・乳酸 | 低酸素、ショック、代謝性異常を確認 | 採血でアドレナリン筋注を遅らせない |
++| 血算、生化学、腎機能、電解質 | 鑑別、輸液・薬剤、次回造影計画の基礎情報 | 結果待ちで初期治療を止めない |
++| 血清トリプターゼ | アナフィラキシー診断の補助 | 急性期とベースライン比較が有用だが、陰性でも除外しない。[1],[8] |
++| 注入部観察 | 血管外漏出の評価 | 疼痛、腫脹、皮膚色、末梢循環、神経症状を記録 |
++
++## 治療・マネジメント
++
++- **軽症の皮膚症状のみ**: 掻痒、限局性蕁麻疹のみで気道・呼吸・循環症状がなければ、観察、抗ヒスタミン薬、再評価を行う。ただし進行があれば直ちに重症対応へ移る。[5],[6]
++- **中等症以上または進行性**: 広範な蕁麻疹、顔面・咽頭症状、喘鳴、反復嘔吐、低血圧、意識変容があれば、アナフィラキシーとして酸素、アドレナリン筋注、輸液、救急チーム要請を並行する。[1],[5]
++- **低血圧・ショック**: 仰臥位、下肢挙上、急速輸液、アドレナリン筋注を行い、反応不十分なら上級医・集中治療管理下で昇圧薬や気道確保を検討する。[1],[5]
++- **気道症状**: 嗄声、咽頭違和感、舌・口唇浮腫、吸気性喘鳴は悪化が早い。挿管困難になり得るため、麻酔科・救急・耳鼻科など施設の気道チームへ早期相談する。[1],[5]
++- **血管外漏出**: 造影剤注入を止め、注入部の状態、疼痛、神経血管障害を確認する。重症の腫脹、皮膚障害、コンパートメント症候群疑いでは外科系相談を行う。[5]
++- **日本での注意**: アドレナリン製剤は、ボスミン注、アドレナリン注シリンジ、自己注射製剤などで濃度、適応、投与経路が異なる。急変時は院内手順と添付文書を確認し、取り違えを避ける。[3]
++- **次回造影計画**: 反応歴がある患者では、前投薬だけで安全が保証されるわけではない。検査の必要性、非造影CT、MRI、超音波、核医学、造影剤種類の変更、実施場所、監視体制を放射線科と事前に相談する。[5],[6]
++
++## 図解
++
++![造影剤急変対応の全体フロー](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png)
++
++![造影剤急変時の鑑別と治療](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png)
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## 指導医に確認するポイント
++
++- この急変はアナフィラキシーとして扱うべき重症度か、別疾患の同時評価をどこまで進めるか。
++- アドレナリン筋注の用量、製剤、投与部位、再投与間隔が院内手順と合っているか。
++- 検査室から救急外来、ICU、病棟へどのタイミングで移動するか。
++- 造影剤名、投与量、発症時刻、処置、反応を誰が診療録・放射線部門システム・アレルギー欄へ記録するか。
++- 次回造影の可否、代替検査、放射線科・アレルギー専門診療への相談をどう手配するか。
++
++## 患者説明
++
++- 「造影剤を使った直後に、血圧や呼吸に影響する急な反応が疑われたため、検査を止めて救急対応を優先しました。」
++- 「皮膚の発疹が目立たなくても、急な血圧低下や息苦しさがある場合は重いアレルギー反応として扱うことがあります。」
++- 「次に造影検査を受ける可能性がある時は、今回使った造影剤名と起きた症状を医療者に伝えてください。」
++- 「今後は造影検査が本当に必要か、代わりの検査でよいか、放射線科と相談して計画します。前もって薬を飲めば必ず安全という意味ではありません。」
++
++![造影剤反応後の記録と次回対策](../../assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png)
++
++## ピットフォール
++
++- 造影を最後まで入れることを優先して、患者確認と応援要請が遅れる。
++- 蕁麻疹がないためアナフィラキシーを否定する。
++- 抗ヒスタミン薬やステロイドを先に使い、低血圧・気道・呼吸症状へのアドレナリン筋注が遅れる。
++- 採血、心電図、画像確認を待って初期治療を遅らせる。
++- 「ヨードアレルギー」「造影剤禁忌」だけを記録し、具体的な造影剤名、症状、重症度、処置、反応を残さない。
++- 次回検査時に前投薬だけで対応可能と判断し、代替検査や実施体制を検討しない。
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++- [[ショック患者を見たら最初に何をするか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で初期検査セットはどのように選ぶか]]
++
++関連ノート候補:
++
++- 造影CT前に確認すること
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- 造影剤反応歴がある患者の次回検査をどう計画するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[2] 厚生労働省 / PMDA. 重篤副作用疾患別対応マニュアル アナフィラキシー. 令和8年2月改定. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[4] PMDA. イオパミロン注（イオパミドール）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/7219412A6071?user=1
++
++[5] American College of Radiology. ACR Manual on Contrast Media 2026. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
++
++[6] European Society of Urogenital Radiology Contrast Media Safety Committee. ESUR Guidelines on Contrast Media. https://www.esur.org/esur-guidelines-on-contrast-media/
++
++[7] 日本腎臓学会, 日本医学放射線学会, 日本循環器学会. 腎障害患者におけるヨード造影剤使用に関するガイドライン2018. Minds. https://minds.jcqhc.or.jp/summary/c00490/
++
++[8] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。造影中止、急変対応、鑑別、記録、次回造影検査時の注意点を整理し、imagegen由来のラスター図解3枚を添付。
+
+2026-04-27T11:14:05.331742Z ERROR codex_core::session: failed to record rollout items: thread 019dce8b-d446-71d0-a060-e1f5fbb1b5be not found
+tokens used
+297,283
+

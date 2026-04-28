@@ -1,0 +1,2088 @@
+[START] 2026-04-27 19:21:21
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 急性膵炎を疑ったら救急外来で何をするか
+- 実タイトル: 急性膵炎を疑ったら救急外来で何をするか
+- 説明: 腹痛、アミラーゼ・リパーゼ、CT適応、輸液、重症度評価を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/腹痛・消化管出血
+- 記事ファイル: content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+- 図解保存先: content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか
+- 図解ファイル接頭辞: 急性膵炎を疑ったら救急外来で何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `急性膵炎を疑ったら救急外来で何をするか_01.png`, `急性膵炎を疑ったら救急外来で何をするか_02.png`, `急性膵炎を疑ったら救急外来で何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+記事ファイル:
+- [急性膵炎を疑ったら救急外来で何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md)
+
+作成した図解ファイル:
+- [急性膵炎を疑ったら救急外来で何をするか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
+- [急性膵炎を疑ったら救急外来で何をするか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
+- [急性膵炎を疑ったら救急外来で何をするか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
+
+確認した日本の主要ソース:
+- Minds: 急性膵炎診療ガイドライン2021
+- J-STAGE: Pancreatitis Bundles 2021
+- 厚労省系の急性膵炎重症度判定基準2008関連資料
+- PMDA: ナファモスタット、ガベキサート添付文書
+
+確認した海外・国際主要ソース:
+- ACG Guideline 2024: https://doi.org/10.14309/ajg.0000000000002645
+- Revised Atlanta Classification: https://doi.org/10.1136/gutjnl-2012-302779
+- AGA Guideline 2018: https://doi.org/10.1053/j.gastro.2018.01.032
+- WATERFALL trial: https://doi.org/10.1056/NEJMoa2202884
+
+確認結果:
+- 画像リンク先はすべて実在確認済み。
+- 本文内に mojibake 検出なし。
+- SVG / Mermaid / HTML/CSS / Canvas / Graphviz / PlantUML 図解は未使用。
+- `git status` は、このディレクトリが git repository として認識されず実行できませんでした。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce75-3833-7d81-9ebf-5f566f22fd64
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 急性膵炎を疑ったら救急外来で何をするか
+- 実タイトル: 急性膵炎を疑ったら救急外来で何をするか
+- 説明: 腹痛、アミラーゼ・リパーゼ、CT適応、輸液、重症度評価を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/腹痛・消化管出血
+- 記事ファイル: content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+- 図解保存先: content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか
+- 図解ファイル接頭辞: 急性膵炎を疑ったら救急外来で何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `急性膵炎を疑ったら救急外来で何をするか_01.png`, `急性膵炎を疑ったら救急外来で何をするか_02.png`, `急性膵炎を疑ったら救急外来で何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:21:22.069725Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用する Skills は、記事本文・引用設計に `clinical-evidence-curator` と `resident-clinical-question-writer`、図解生成に `imagegen` です。まずテンプレートと既存ノートの形式を確認し、同時に国内外ソースを集めます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg --files content | rg '膵炎|腹痛|消化|テンプレート'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw '.agents/skills/研修医クリニカルクエスチョン作成/SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw '.agents/skills/臨床エビデンス評価/SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'content/80_テンプレート/Template｜クリニカルクエスチョン.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1836ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 1838ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 2096ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+2026-04-27T10:21:37.547299Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2.2 seconds
+Output:
+
+ exited 1 in 2240ms:
+web search: 
+web search: 急性膵炎 診療ガイドライン 2021 PDF 日本膵臓学会 急性膵炎診療ガイドライン
+web search: 
+web search: American College of Gastroenterology guideline acute pancreatitis 2024 DOI 10.14309/ajg.0000000000002645
+web search: 
+web search: site:pubmed.ncbi.nlm.nih.gov acute pancreatitis ACG guideline 2024 Tenner 10.14309 ajg 0000000000002645
+web search: 
+web search: 厚生労働省 難治性膵疾患 急性膵炎 重症度判定基準 PDF
+web search: 
+web search: PMDA ガベキサートメシル酸塩 急性膵炎 添付文書
+web search: 
+web search: https://www.jshbps.jp/modules/publications/index.php?content_id=16
+codex
+国内資料では 2021 年版ガイドライン本文、Pancreatitis Bundles、厚労省重症度判定基準、PMDA添付文書を軸にします。海外は ACG 2024 と改訂Atlanta分類を中心にし、救急外来での初期判断に絞って本文へ落とし込みます。
+codex
+図解は3枚とも `$imagegen` で生成済みです。これから生成先からプロジェクト配下へコピーし、画像リンクを張る前に実在確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 6 FullName,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1566ms:
+
+FullName                                                                    LastWriteTime      
+--------                                                                    -------------      
+C:\Users\mtmoi\.codex\generated_images\019dce75-e606-75b3-af46-7fdbfdaf2ed4 2026/04/27 19:28:14
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea 2026/04/27 19:28:02
+C:\Users\mtmoi\.codex\generated_images\019dce77-d7a6-7903-bb96-499ca8635295 2026/04/27 19:28:00
+C:\Users\mtmoi\.codex\generated_images\019dce76-2ef9-78e3-b361-1b4982f08efa 2026/04/27 19:27:49
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0 2026/04/27 19:27:37
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98 2026/04/27 19:27:34
+
+
+
+ succeeded in 2206ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef3a1a400c8191b19...
+C:\Users\mtmoi\.codex\generated_images\019dce75-3833-7d81-9ebf-5f566f22fd64\ig_09135c9d26d442640169ef3a13a9b08191b6a...
+C:\Users\mtmoi\.codex\generated_images\019dce75-e606-75b3-af46-7fdbfdaf2ed4\ig_0719732258596c930169ef3a06f3908191959...
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef39d0d9f88191a01...
+C:\Users\mtmoi\.codex\generated_images\019dce77-d7a6-7903-bb96-499ca8635295\ig_0acf9952b52e0fa60169ef39f2c4508191ad6...
+C:\Users\mtmoi\.codex\generated_images\019dce76-2ef9-78e3-b361-1b4982f08efa\ig_0fdb6d2f729fef900169ef39ddf0448191ad4...
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef39d48ce08191b5d...
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef39dfb0988191aee...
+C:\Users\mtmoi\.codex\generated_images\019dce75-3833-7d81-9ebf-5f566f22fd64\ig_09135c9d26d442640169ef39bcbea48191bbe...
+C:\Users\mtmoi\.codex\generated_images\019dce75-e606-75b3-af46-7fdbfdaf2ed4\ig_0719732258596c930169ef39be016c81919a5...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 12 | ForEach-Object { \""'$($_.LastWriteTime.ToString('"'yyyy-MM-dd HH:mm:ss'))"'`t$($_.Length)`t$($_.FullName)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 943ms:
+2026-04-27 19:28:49	1472900	C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef3a1a400c8191b19a9e13e2adcf4d.png
+2026-04-27 19:28:43	1591246	C:\Users\mtmoi\.codex\generated_images\019dce75-3833-7d81-9ebf-5f566f22fd64\ig_09135c9d26d442640169ef3a13a9b08191b6a7b01e1e338c91.png
+2026-04-27 19:28:14	1258391	C:\Users\mtmoi\.codex\generated_images\019dce75-e606-75b3-af46-7fdbfdaf2ed4\ig_0719732258596c930169ef3a06f3908191959b5ba0c43e06af.png
+2026-04-27 19:28:02	1794736	C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef39d0d9f88191a01dcdb921ba7560.png
+2026-04-27 19:28:00	1398981	C:\Users\mtmoi\.codex\generated_images\019dce77-d7a6-7903-bb96-499ca8635295\ig_0acf9952b52e0fa60169ef39f2c4508191ad61aba25897d7f3.png
+2026-04-27 19:27:49	1960543	C:\Users\mtmoi\.codex\generated_images\019dce76-2ef9-78e3-b361-1b4982f08efa\ig_0fdb6d2f729fef900169ef39ddf0448191ad46f4158060b1a5.png
+2026-04-27 19:27:37	1641383	C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef39d48ce08191b5d042e3f8ef7c87.png
+2026-04-27 19:27:34	1412856	C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef39dfb0988191aee35740ec6136d7.png
+2026-04-27 19:27:30	1729738	C:\Users\mtmoi\.codex\generated_images\019dce75-3833-7d81-9ebf-5f566f22fd64\ig_09135c9d26d442640169ef39bcbea48191bbe5e4bcbd740840.png
+2026-04-27 19:27:17	1139524	C:\Users\mtmoi\.codex\generated_images\019dce75-e606-75b3-af46-7fdbfdaf2ed4\ig_0719732258596c930169ef39be016c81919a572df808d7c76b.png
+2026-04-27 19:27:17	1355038	C:\Users\mtmoi\.codex\generated_images\019dce74-c5e2-7141-9f10-d41ac731bb59\ig_072bf369eef0e5d90169ef39be3f248191a69117d9c249b93f.png
+2026-04-27 19:26:59	1455957	C:\Users\mtmoi\.codex\generated_images\019dce73-80f2-7613-894d-b6aa3332e27c\ig_0b7d9e38eb4802060169ef39534b88819197519b8b577b64a9.png
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -Path 'content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか' | Out-Null
+"'$files = @(
+'"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce75-3833-7d81-9ebf-5f566f22fd64\\ig_09135c9d26d442640169ef39bcbea48191bbe5e4bcbd740840.png',
+'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce72-4381-75e0-8b63-67b355058aea\\ig_0ce70c65bc9d352d0169ef39d0d9f88191a01dcdb921ba7560.png',
+'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce71-7e54-7a10-a19a-6f9228c4e7e0\\ig_01909940631501ee0169ef3a1a400c8191b19a9e13e2adcf4d.png'
+)
+"'$names = @('"'急性膵炎を疑ったら救急外来で何をするか_01.png','急性膵炎を疑ったら救急外来で何をするか_02.png','急性膵炎を疑ったら救急外来で何をするか_03.png')
+for ("'$i=0; $i -lt 3; $i++) { Copy-Item -LiteralPath $files[$i] -Destination (Join-Path '"'content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか' "'$names[$i]) -Force }
+Get-ChildItem '"'content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか' | Select-Object Name,Length,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 677ms:
+
+Name                        Length LastWriteTime      
+----                        ------ -------------      
+急性膵炎を疑ったら救急外来で何をするか_01.png 1729738 2026/04/27 19:27:30
+急性膵炎を疑ったら救急外来で何をするか_02.png 1794736 2026/04/27 19:28:02
+急性膵炎を疑ったら救急外来で何をするか_03.png 1472900 2026/04/27 19:28:49
+
+
+
+codex
+コピーした候補のうち2枚が別テーマの生成物でした。本文へは使わず、正しい急性膵炎図解の候補を確認して差し替えます。
+codex
+再生成が必要です。1枚目は使えるため残し、2枚目・3枚目は急性膵炎に限定した短い日本語テキストで再生成してから差し替えます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 6 | ForEach-Object { \""'$($_.LastWriteTime.ToString('"'yyyy-MM-dd HH:mm:ss'))"'`t$($_.Length)`t$($_.FullName)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 921ms:
+2026-04-27 19:32:53	1289810	C:\Users\mtmoi\.codex\generated_images\019dce75-3833-7d81-9ebf-5f566f22fd64\ig_09135c9d26d442640169ef3afca35481918e71c283f046aaff.png
+2026-04-27 19:32:23	1659622	C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3aac1f5881918642304e841759b1.png
+2026-04-27 19:32:20	1937084	C:\Users\mtmoi\.codex\generated_images\019dce73-80f2-7613-894d-b6aa3332e27c\ig_0b7d9e38eb4802060169ef3ae39178819186a98f58d6f55f4d.png
+2026-04-27 19:32:14	1215758	C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3aa996948191b489aa1cbbad015f.png
+2026-04-27 19:31:54	1864324	C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef3acfed508191a1e41bbf1b197d19.png
+2026-04-27 19:31:45	1511581	C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3ad634c481919d340b4012954501.png
+
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+codex
+2枚目の差し替え用に、検査・CT適応だけへテーマを絞った図解をもう1枚生成します。生成物の内容を確認してからプロジェクト内のファイルを上書きします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dir = '"'content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce75-3833-7d81-9ebf-5f566f22fd64\\ig_09135c9d26d442640169ef39bcbea48191bbe5e4bcbd740840.png' -Destination (Join-Path "'$dir '"'急性膵炎を疑ったら救急外来で何をするか_01.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce75-3833-7d81-9ebf-5f566f22fd64\\ig_09135c9d26d442640169ef3b6a67808191a4b4c7d57df68a5.png' -Destination (Join-Path "'$dir '"'急性膵炎を疑ったら救急外来で何をするか_02.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce75-3833-7d81-9ebf-5f566f22fd64\\ig_09135c9d26d442640169ef3afca35481918e71c283f046aaff.png' -Destination (Join-Path "'$dir '"'急性膵炎を疑ったら救急外来で何をするか_03.png') -Force
+Get-ChildItem "'$dir | Select-Object Name,Length,LastWriteTime' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 873ms:
+
+Name                        Length LastWriteTime      
+----                        ------ -------------      
+急性膵炎を疑ったら救急外来で何をするか_01.png 1729738 2026/04/27 19:27:30
+急性膵炎を疑ったら救急外来で何をするか_02.png 1794736 2026/04/27 19:28:02
+急性膵炎を疑ったら救急外来で何をするか_03.png 1289810 2026/04/27 19:32:53
+
+
+Copy-Item : パス 'C:\Users\mtmoi\.codex\generated_images\019dce75-3833-7d81-9ebf-5f566f22fd64\ig_09135c9d26d442640169ef3b
+6a67808191a4b4c7d57df68a5.png' が存在しないため検出できません。
+発生場所 行:4 文字:1
++ Copy-Item -LiteralPath 'C:\Users\mtmoi\.codex\generated_images\019dce ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\mtmoi\...c7d57df68a5.png:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 5 | ForEach-Object { \""'$($_.LastWriteTime.ToString('"'yyyy-MM-dd HH:mm:ss'))"'`t$($_.Length)`t$($_.FullName)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 771ms:
+2026-04-27 19:37:28	1493802	C:\Users\mtmoi\.codex\generated_images\019dce7f-72bd-7693-b0ed-f3b73dac46bb\ig_07a96ae82bf3b7ce0169ef3bfbc900819197c4c74adc0e5a23.png
+2026-04-27 19:37:28	1442182	C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3c0f654c81918aefacee40401d24.png
+2026-04-27 19:37:17	1362356	C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3bfc88b88191be1135792989671b.png
+2026-04-27 19:37:14	1533795	C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3c2238e88191891389c466bc8cec.png
+2026-04-27 19:37:11	1776566	C:\Users\mtmoi\.codex\generated_images\019dce81-0ea9-7273-b745-2cd14472b425\ig_0a6316a09fa324520169ef3c19c6e88191ae1a9a031f1d11e1.png
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dir = '"'content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce75-3833-7d81-9ebf-5f566f22fd64\\ig_09135c9d26d442640169ef39bcbea48191bbe5e4bcbd740840.png' -Destination (Join-Path "'$dir '"'急性膵炎を疑ったら救急外来で何をするか_01.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce73-80f2-7613-894d-b6aa3332e27c\\ig_0b7d9e38eb4802060169ef3ae39178819186a98f58d6f55f4d.png' -Destination (Join-Path "'$dir '"'急性膵炎を疑ったら救急外来で何をするか_02.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce75-3833-7d81-9ebf-5f566f22fd64\\ig_09135c9d26d442640169ef3afca35481918e71c283f046aaff.png' -Destination (Join-Path "'$dir '"'急性膵炎を疑ったら救急外来で何をするか_03.png') -Force
+Get-ChildItem "'$dir | ForEach-Object { "$($_.Name)`t$($_.Length)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 741ms:
+急性膵炎を疑ったら救急外来で何をするか_01.png	1729738
+急性膵炎を疑ったら救急外来で何をするか_02.png	1937084
+急性膵炎を疑ったら救急外来で何をするか_03.png	1289810
+
+web search: 
+web search: 急性膵炎診療ガイドライン2021 Minds 急性膵炎 診療ガイドライン 2021
+web search: 
+web search: 厚生労働省 急性膵炎 重症度判定基準 予後因子 9項目 PDF
+web search: 
+web search: ACG Guidelines Management Acute Pancreatitis 2024 PubMed
+web search: 
+web search: Tenner Vege Sheth Sauer Management of Acute Pancreatitis ACG Guideline 2024 DOI
+web search: 
+web search: PMDA ナファモスタットメシル酸塩 添付文書 急性膵炎
+web search: 
+web search: WATERFALL trial acute pancreatitis aggressive moderate fluid resuscitation NEJM 2022 DOI
+codex
+本文を作成します。テンプレートのキー構造は合わせつつ、テンプレート自体にある文字化けした見出し・注意文は日本語の標準見出しへ復元して書きます。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\腹痛・消化管出血\急性膵炎を疑ったら救急外来で何をするか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..322ade134e07bbf1ffa41fa6c52334baecea0d78
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+@@ -0,0 +1,166 @@
++---
++title: "急性膵炎を疑ったら救急外来で何をするか"
++description: "腹痛、膵酵素、CT適応、輸液、重症度評価を救急外来で使う順に整理する。"
++aliases:
++  - "急性膵炎初期対応"
++  - "急性膵炎の救急対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急性膵炎を疑ったら救急外来で何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急性膵炎を疑ったら救急外来で何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感が強い、診断に迷う、施設方針や搬送判断が関わる場合は、上級医・救急科・消化器内科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++急性膵炎を疑う腹痛患者で、救急外来の最初の数時間に何を確認し、どの検査を出し、いつCTを撮り、輸液・鎮痛・重症度評価をどう進めるか。
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++## まず結論
++
++- まず「急性膵炎らしいか」より前に、ショック、低酸素、腹膜刺激、消化管穿孔、腸管虚血、大動脈疾患、胆管炎を同時に拾う。
++- 急性膵炎は、典型的腹痛、膵酵素が基準上限の3倍以上、画像所見の3項目中2項目で診断する。血中リパーゼを優先し、アミラーゼだけで安心しない。[1], [4]
++- CTは全例の初手ではない。診断不確実、重症疑い、合併症疑い、経過不良、ほかの腹部救急を除外したい場面で検討する。[1], [3]
++- 初期治療は、循環評価を反復しながらの適切な輸液、鎮痛、嘔吐対応、原因検索、重症度評価である。過剰輸液は害になりうるため、BUN/Cr、ヘマトクリット、尿量、呼吸状態で調整する。[3], [9]
++- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
++
++## 判断の型
++
++1. **まず腹痛の危険疾患を同時に除外する。** 血圧低下、冷汗、意識変容、低酸素、板状硬、反跳痛、黄疸・発熱、突然発症の背部痛では、膵炎だけに固定しない。
++2. **診断は2/3基準で置く。** 上腹部痛が背部へ放散し、悪心・嘔吐を伴い、血中リパーゼまたはアミラーゼが基準上限の3倍以上なら、画像なしでも診断できることが多い。[1], [4]
++3. **原因を初期から探す。** 胆石、飲酒、高トリグリセリド血症、高カルシウム血症、薬剤、ERCP後、外傷、腫瘍を意識する。胆石性では胆管炎・閉塞性黄疸がERCP相談の分岐になる。[1], [3]
++4. **重症化を早く拾う。** 診断時に軽症でも悪化しうるため、バイタル、尿量、呼吸状態、BUN/Cr、ヘマトクリット、SIRS、臓器不全を反復評価する。[3], [6]
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、ショックや低酸素があれば蘇生を優先する。
++- 末梢静脈路を確保し、採血を出す。必要なら心電図、胸腹部X線、腹部エコー、妊娠可能性がある患者では妊娠反応も同時に検討する。
++- 輸液は「たくさん入れる」ではなく「循環不全を補正し、過剰輸液を避ける」方針で開始する。乳酸リンゲル液を用いた中等量・目標指向型の輸液が海外ガイドラインで重視されるが、心不全・腎不全・高齢者ではより慎重に調整する。[3], [9]
++- 疼痛は我慢させない。オピオイドを含む鎮痛薬を、呼吸抑制・血圧・意識・腎機能を見ながら使う。
++- 嘔吐、腸管麻痺、重症感が強い間は絶飲食とし、改善すれば早期経口摂取または経腸栄養を検討する。不要な長期絶食は避ける。[2], [5]
++- 胆管炎、持続する胆道閉塞、感染性膵壊死が疑われる場合を除き、予防的抗菌薬を漫然と開始しない。[1], [2], [5]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状況 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 消化管穿孔・汎発性腹膜炎 | 手術・緊急介入が遅れる | 板状硬、反跳痛、free air、急な増悪 |
++| 高 | 腸管虚血 | 早期所見が乏しく致死的 | 強い疼痛、乳酸上昇、心房細動、血便 |
++| 高 | 大動脈解離・腹部大動脈瘤破裂 | 背部痛で膵炎に見える | 突然発症、血圧左右差、拍動性腫瘤、ショック |
++| 高 | 急性胆管炎・胆嚢炎 | ERCP・抗菌薬・ドレナージの判断が必要 | 発熱、黄疸、胆道系酵素上昇、胆管拡張 |
++| 中 | 急性冠症候群 | 心窩部痛で来る | ECG変化、トロポニン、冷汗、リスク因子 |
++| 中 | 高TG血症性膵炎・高Ca血症 | 初期原因検索で治療が変わる | TG高値、乳び血清、Ca高値 |
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血中リパーゼ | 診断の中心 | アミラーゼより膵特異性が高く、可能なら優先する。[1] |
++| 血清アミラーゼ | 診断補助 | 唾液腺疾患、腎不全、腸管疾患でも上がる。発症時期で正常化しうる。 |
++| 血算、BUN/Cr、電解質、血糖 | 重症化・脱水・腎機能評価 | BUN上昇、Cr上昇、ヘマトクリット上昇は輸液反応性と重症化評価に使う。[3] |
++| AST/ALT、ALP、γ-GTP、Bil | 胆石性・胆管炎の評価 | ALT高値、黄疸、胆管拡張があれば胆道閉塞を疑う。 |
++| Ca、TG | 原因検索 | TGは1000 mg/dL以上で原因として強く疑うが、採血タイミングにも注意する。[3] |
++| CRP、動脈血ガス、乳酸 | 重症度・鑑別 | 低酸素、代謝性アシドーシス、乳酸上昇は膵炎以外の腹部救急も再考する。 |
++| 腹部エコー | 胆石・胆管拡張 | 初期評価に有用。陰性でも胆石性を完全には否定しない。[3] |
++| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
++
++## 治療・マネジメント
++
++- **輸液:** 循環不全、BUN/Cr上昇、ヘマトクリット上昇、尿量低下があれば補正する。WATERFALL試験では早期の過剰輸液が臨床転帰を改善せず、体液過剰を増やしたため、反復評価で調整する。[9]
++- **鎮痛:** 痛みは交感神経亢進、換気低下、評価困難につながる。禁忌を確認し、NSAIDs、アセトアミノフェン、オピオイドを施設手順に沿って使う。
++- **栄養:** 軽症で嘔吐や腸管麻痺が落ち着けば、早期経口摂取を検討する。重症で経口困難な場合も、可能なら早期経腸栄養を検討する。[2], [5]
++- **抗菌薬:** 予防投与は原則避ける。胆管炎、感染性壊死、肺炎・尿路感染など明確な感染巣があれば、その感染症として治療する。[1], [5]
++- **胆石性膵炎:** 胆管炎または持続する胆道閉塞があれば早期ERCPを専門科へ相談する。胆石性軽症例では再発予防の胆嚢摘出時期を入院中に相談する。[3], [5]
++- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
++
++### 日本での注意
++
++- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
++- ナファモスタット、ガベキサートなどの蛋白分解酵素阻害薬は、日本の添付文書上は膵炎の急性症状改善に効能・効果がある製剤がある。ただし、救急外来の初期対応の主役は輸液、鎮痛、重症度評価、原因治療であり、使用は院内方針、添付文書、専門科判断を確認する。[7], [8]
++- PMDA添付文書は改訂されるため、投与量、配合変化、禁忌、相互作用、重篤な副作用は投与時点の最新版で確認する。[7], [8]
++
++## 図解
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は膵炎でよいか、ほかの腹部救急を先に除外すべきか。
++- CTを今撮る理由があるか。診断不確実、重症疑い、合併症疑い、鑑別除外のどれか。
++- 輸液量は過不足ないか。尿量、BUN/Cr、ヘマトクリット、呼吸状態で調整できているか。
++- 重症度判定基準、ICU適応、転送基準、専門科コンサルトのタイミング。
++- 胆管炎・胆道閉塞があり、ERCPを急ぐべきか。
++- 抗菌薬や蛋白分解酵素阻害薬を使う場合、その根拠と施設方針。
++
++## 患者説明
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++- 「膵臓に急な炎症が起きている可能性があります。血液検査と必要な画像検査で確認します。」
++- 「多くは点滴、痛み止め、吐き気への対応で改善しますが、一部は呼吸・腎臓・循環に影響して重くなるため、何度も状態を見直します。」
++- 「原因として胆石、飲酒、脂質、カルシウム、薬剤などを調べます。原因によっては内視鏡や手術の相談が必要です。」
++- 「息苦しさ、痛みの増悪、尿が少ない、ぼんやりする、発熱や黄疸が出る場合はすぐ知らせてください。」
++
++## ピットフォール
++
++- アミラーゼが高いだけで膵炎と決めつける。リパーゼ、症状、画像、鑑別を合わせる。
++- CTを撮ったから安全と考える。発症早期は壊死や重症化を十分に反映しないことがある。
++- 「膵炎らしい腹痛」に引っ張られて、消化管穿孔、腸管虚血、大動脈疾患、ACSを見落とす。
++- 初期に大量輸液を固定量で続け、低酸素や体液過剰を見逃す。
++- 予防的抗菌薬をルーチンで開始する。
++- 胆管炎・閉塞性黄疸を伴う胆石性膵炎でERCP相談が遅れる。
++- 重症度判定を診断時だけで終え、24時間以内、24-48時間の再評価を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `腹痛で見逃してはいけない疾患.md`
++- 関連ノート候補: `急性胆管炎を疑ったら何をするか.md`
++- 関連ノート候補: `救急外来での輸液の考え方.md`
++- 関連ノート候補: `腹部CTを救急外来でいつ撮るか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜消化器.md`
++- `content/01_救急・初期対応/腹痛・消化管出血/MOC｜腹痛・消化管出血.md`
++
++## 参考文献
++
++[1] 急性膵炎診療ガイドライン2021改訂出版委員会. 急性膵炎診療ガイドライン 2021 第5版. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00697/
++
++[2] 岡本好司. 急性膵炎診療フローチャートとPancreatitis Bundles 2021. 膵臓. 2022;37(5):222-228. https://doi.org/10.2958/suizo.37.222
++
++[3] Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437. https://doi.org/10.14309/ajg.0000000000002645
++
++[4] Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. https://doi.org/10.1136/gutjnl-2012-302779
++
++[5] Crockett SD, Wani S, Gardner TB, et al. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018;154(4):1096-1101. https://doi.org/10.1053/j.gastro.2018.01.032
++
++[6] 片岡慶正. 急性膵炎重症度判定基準2008改訂―検証と今後の展開. 日本消化器病学会雑誌. 2008;105(8):1166-1173. https://doi.org/10.11405/nisshoshi.105.1166
++
++[7] PMDA. ナファモスタットメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999407D1343?user=1
++
++[8] PMDA. ガベキサートメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999403D2120?user=1
++
++[9] de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis. N Engl J Med. 2022;387(11):989-1000. https://doi.org/10.1056/NEJMoa2202884
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。急性膵炎の救急外来初期対応、検査、CT適応、輸液、重症度評価、図解3点を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..322ade134e07bbf1ffa41fa6c52334baecea0d78
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+@@ -0,0 +1,166 @@
++---
++title: "急性膵炎を疑ったら救急外来で何をするか"
++description: "腹痛、膵酵素、CT適応、輸液、重症度評価を救急外来で使う順に整理する。"
++aliases:
++  - "急性膵炎初期対応"
++  - "急性膵炎の救急対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急性膵炎を疑ったら救急外来で何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急性膵炎を疑ったら救急外来で何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感が強い、診断に迷う、施設方針や搬送判断が関わる場合は、上級医・救急科・消化器内科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++急性膵炎を疑う腹痛患者で、救急外来の最初の数時間に何を確認し、どの検査を出し、いつCTを撮り、輸液・鎮痛・重症度評価をどう進めるか。
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++## まず結論
++
++- まず「急性膵炎らしいか」より前に、ショック、低酸素、腹膜刺激、消化管穿孔、腸管虚血、大動脈疾患、胆管炎を同時に拾う。
++- 急性膵炎は、典型的腹痛、膵酵素が基準上限の3倍以上、画像所見の3項目中2項目で診断する。血中リパーゼを優先し、アミラーゼだけで安心しない。[1], [4]
++- CTは全例の初手ではない。診断不確実、重症疑い、合併症疑い、経過不良、ほかの腹部救急を除外したい場面で検討する。[1], [3]
++- 初期治療は、循環評価を反復しながらの適切な輸液、鎮痛、嘔吐対応、原因検索、重症度評価である。過剰輸液は害になりうるため、BUN/Cr、ヘマトクリット、尿量、呼吸状態で調整する。[3], [9]
++- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
++
++## 判断の型
++
++1. **まず腹痛の危険疾患を同時に除外する。** 血圧低下、冷汗、意識変容、低酸素、板状硬、反跳痛、黄疸・発熱、突然発症の背部痛では、膵炎だけに固定しない。
++2. **診断は2/3基準で置く。** 上腹部痛が背部へ放散し、悪心・嘔吐を伴い、血中リパーゼまたはアミラーゼが基準上限の3倍以上なら、画像なしでも診断できることが多い。[1], [4]
++3. **原因を初期から探す。** 胆石、飲酒、高トリグリセリド血症、高カルシウム血症、薬剤、ERCP後、外傷、腫瘍を意識する。胆石性では胆管炎・閉塞性黄疸がERCP相談の分岐になる。[1], [3]
++4. **重症化を早く拾う。** 診断時に軽症でも悪化しうるため、バイタル、尿量、呼吸状態、BUN/Cr、ヘマトクリット、SIRS、臓器不全を反復評価する。[3], [6]
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、ショックや低酸素があれば蘇生を優先する。
++- 末梢静脈路を確保し、採血を出す。必要なら心電図、胸腹部X線、腹部エコー、妊娠可能性がある患者では妊娠反応も同時に検討する。
++- 輸液は「たくさん入れる」ではなく「循環不全を補正し、過剰輸液を避ける」方針で開始する。乳酸リンゲル液を用いた中等量・目標指向型の輸液が海外ガイドラインで重視されるが、心不全・腎不全・高齢者ではより慎重に調整する。[3], [9]
++- 疼痛は我慢させない。オピオイドを含む鎮痛薬を、呼吸抑制・血圧・意識・腎機能を見ながら使う。
++- 嘔吐、腸管麻痺、重症感が強い間は絶飲食とし、改善すれば早期経口摂取または経腸栄養を検討する。不要な長期絶食は避ける。[2], [5]
++- 胆管炎、持続する胆道閉塞、感染性膵壊死が疑われる場合を除き、予防的抗菌薬を漫然と開始しない。[1], [2], [5]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状況 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 消化管穿孔・汎発性腹膜炎 | 手術・緊急介入が遅れる | 板状硬、反跳痛、free air、急な増悪 |
++| 高 | 腸管虚血 | 早期所見が乏しく致死的 | 強い疼痛、乳酸上昇、心房細動、血便 |
++| 高 | 大動脈解離・腹部大動脈瘤破裂 | 背部痛で膵炎に見える | 突然発症、血圧左右差、拍動性腫瘤、ショック |
++| 高 | 急性胆管炎・胆嚢炎 | ERCP・抗菌薬・ドレナージの判断が必要 | 発熱、黄疸、胆道系酵素上昇、胆管拡張 |
++| 中 | 急性冠症候群 | 心窩部痛で来る | ECG変化、トロポニン、冷汗、リスク因子 |
++| 中 | 高TG血症性膵炎・高Ca血症 | 初期原因検索で治療が変わる | TG高値、乳び血清、Ca高値 |
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血中リパーゼ | 診断の中心 | アミラーゼより膵特異性が高く、可能なら優先する。[1] |
++| 血清アミラーゼ | 診断補助 | 唾液腺疾患、腎不全、腸管疾患でも上がる。発症時期で正常化しうる。 |
++| 血算、BUN/Cr、電解質、血糖 | 重症化・脱水・腎機能評価 | BUN上昇、Cr上昇、ヘマトクリット上昇は輸液反応性と重症化評価に使う。[3] |
++| AST/ALT、ALP、γ-GTP、Bil | 胆石性・胆管炎の評価 | ALT高値、黄疸、胆管拡張があれば胆道閉塞を疑う。 |
++| Ca、TG | 原因検索 | TGは1000 mg/dL以上で原因として強く疑うが、採血タイミングにも注意する。[3] |
++| CRP、動脈血ガス、乳酸 | 重症度・鑑別 | 低酸素、代謝性アシドーシス、乳酸上昇は膵炎以外の腹部救急も再考する。 |
++| 腹部エコー | 胆石・胆管拡張 | 初期評価に有用。陰性でも胆石性を完全には否定しない。[3] |
++| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
++
++## 治療・マネジメント
++
++- **輸液:** 循環不全、BUN/Cr上昇、ヘマトクリット上昇、尿量低下があれば補正する。WATERFALL試験では早期の過剰輸液が臨床転帰を改善せず、体液過剰を増やしたため、反復評価で調整する。[9]
++- **鎮痛:** 痛みは交感神経亢進、換気低下、評価困難につながる。禁忌を確認し、NSAIDs、アセトアミノフェン、オピオイドを施設手順に沿って使う。
++- **栄養:** 軽症で嘔吐や腸管麻痺が落ち着けば、早期経口摂取を検討する。重症で経口困難な場合も、可能なら早期経腸栄養を検討する。[2], [5]
++- **抗菌薬:** 予防投与は原則避ける。胆管炎、感染性壊死、肺炎・尿路感染など明確な感染巣があれば、その感染症として治療する。[1], [5]
++- **胆石性膵炎:** 胆管炎または持続する胆道閉塞があれば早期ERCPを専門科へ相談する。胆石性軽症例では再発予防の胆嚢摘出時期を入院中に相談する。[3], [5]
++- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
++
++### 日本での注意
++
++- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
++- ナファモスタット、ガベキサートなどの蛋白分解酵素阻害薬は、日本の添付文書上は膵炎の急性症状改善に効能・効果がある製剤がある。ただし、救急外来の初期対応の主役は輸液、鎮痛、重症度評価、原因治療であり、使用は院内方針、添付文書、専門科判断を確認する。[7], [8]
++- PMDA添付文書は改訂されるため、投与量、配合変化、禁忌、相互作用、重篤な副作用は投与時点の最新版で確認する。[7], [8]
++
++## 図解
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は膵炎でよいか、ほかの腹部救急を先に除外すべきか。
++- CTを今撮る理由があるか。診断不確実、重症疑い、合併症疑い、鑑別除外のどれか。
++- 輸液量は過不足ないか。尿量、BUN/Cr、ヘマトクリット、呼吸状態で調整できているか。
++- 重症度判定基準、ICU適応、転送基準、専門科コンサルトのタイミング。
++- 胆管炎・胆道閉塞があり、ERCPを急ぐべきか。
++- 抗菌薬や蛋白分解酵素阻害薬を使う場合、その根拠と施設方針。
++
++## 患者説明
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++- 「膵臓に急な炎症が起きている可能性があります。血液検査と必要な画像検査で確認します。」
++- 「多くは点滴、痛み止め、吐き気への対応で改善しますが、一部は呼吸・腎臓・循環に影響して重くなるため、何度も状態を見直します。」
++- 「原因として胆石、飲酒、脂質、カルシウム、薬剤などを調べます。原因によっては内視鏡や手術の相談が必要です。」
++- 「息苦しさ、痛みの増悪、尿が少ない、ぼんやりする、発熱や黄疸が出る場合はすぐ知らせてください。」
++
++## ピットフォール
++
++- アミラーゼが高いだけで膵炎と決めつける。リパーゼ、症状、画像、鑑別を合わせる。
++- CTを撮ったから安全と考える。発症早期は壊死や重症化を十分に反映しないことがある。
++- 「膵炎らしい腹痛」に引っ張られて、消化管穿孔、腸管虚血、大動脈疾患、ACSを見落とす。
++- 初期に大量輸液を固定量で続け、低酸素や体液過剰を見逃す。
++- 予防的抗菌薬をルーチンで開始する。
++- 胆管炎・閉塞性黄疸を伴う胆石性膵炎でERCP相談が遅れる。
++- 重症度判定を診断時だけで終え、24時間以内、24-48時間の再評価を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `腹痛で見逃してはいけない疾患.md`
++- 関連ノート候補: `急性胆管炎を疑ったら何をするか.md`
++- 関連ノート候補: `救急外来での輸液の考え方.md`
++- 関連ノート候補: `腹部CTを救急外来でいつ撮るか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜消化器.md`
++- `content/01_救急・初期対応/腹痛・消化管出血/MOC｜腹痛・消化管出血.md`
++
++## 参考文献
++
++[1] 急性膵炎診療ガイドライン2021改訂出版委員会. 急性膵炎診療ガイドライン 2021 第5版. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00697/
++
++[2] 岡本好司. 急性膵炎診療フローチャートとPancreatitis Bundles 2021. 膵臓. 2022;37(5):222-228. https://doi.org/10.2958/suizo.37.222
++
++[3] Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437. https://doi.org/10.14309/ajg.0000000000002645
++
++[4] Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. https://doi.org/10.1136/gutjnl-2012-302779
++
++[5] Crockett SD, Wani S, Gardner TB, et al. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018;154(4):1096-1101. https://doi.org/10.1053/j.gastro.2018.01.032
++
++[6] 片岡慶正. 急性膵炎重症度判定基準2008改訂―検証と今後の展開. 日本消化器病学会雑誌. 2008;105(8):1166-1173. https://doi.org/10.11405/nisshoshi.105.1166
++
++[7] PMDA. ナファモスタットメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999407D1343?user=1
++
++[8] PMDA. ガベキサートメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999403D2120?user=1
++
++[9] de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis. N Engl J Med. 2022;387(11):989-1000. https://doi.org/10.1056/NEJMoa2202884
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。急性膵炎の救急外来初期対応、検査、CT適応、輸液、重症度評価、図解3点を追加。
+
+codex
+記事本文を配置しました。次に画像リンクの実在、テンプレート見出し、引用番号、文字化けパターンを機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path 'content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md'; Get-ChildItem 'content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか' | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"縺|繧|譁|髢|逶|荳|螟|蜑|豐|蝗|�|mojibake|Mermaid|SVG|Canvas|Graphviz|PlantUML\" 'content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^## |''^---|''^title:|''^description:|''^tags:|''^question:|''^clinical_area:|''^audience:|''^evidence_level:|''^created:|''^updated:|''^enableToc:" '"'content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "!'"\\[.*\\]\\((["'^)]*)'"\\)\" 'content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1673ms:
+28:![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
+65:![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
+97:![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
+99:![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
+101:![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
+114:![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
+
+2026-04-27T10:47:10.835826Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.7 seconds
+Output:
+
+ exited 1 in 1739ms:
+ succeeded in 1747ms:
+1:---
+2:title: "急性膵炎を疑ったら救急外来で何をするか"
+3:description: "腹痛、膵酵素、CT適応、輸液、重症度評価を救急外来で使う順に整理する。"
+7:tags:
+11:question: "急性膵炎を疑ったら救急外来で何をするか"
+12:clinical_area: "救急・初期対応"
+13:audience: "研修医"
+14:evidence_level: "guideline"
+15:created: "2026-04-27"
+16:updated: "2026-04-27"
+17:enableToc: true
+18:---
+24:## クリニカルクエスチョン
+30:## まず結論
+38:## 判断の型
+45:## 初期対応
+54:## 鑑別・見逃し
+67:## 検査
+80:## 治療・マネジメント
+95:## 図解
+103:## 指導医に確認するポイント
+112:## 患者説明
+121:## ピットフォール
+131:## 関連ノート
+138:## MOC更新候補
+144:## 参考文献
+164:## 更新ログ
+
+ succeeded in 1797ms:
+True
+
+Name                        Length
+----                        ------
+急性膵炎を疑ったら救急外来で何をするか_01.png 1729738
+急性膵炎を疑ったら救急外来で何をするか_02.png 1937084
+急性膵炎を疑ったら救急外来で何をするか_03.png 1289810
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..322ade134e07bbf1ffa41fa6c52334baecea0d78
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+@@ -0,0 +1,166 @@
++---
++title: "急性膵炎を疑ったら救急外来で何をするか"
++description: "腹痛、膵酵素、CT適応、輸液、重症度評価を救急外来で使う順に整理する。"
++aliases:
++  - "急性膵炎初期対応"
++  - "急性膵炎の救急対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急性膵炎を疑ったら救急外来で何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急性膵炎を疑ったら救急外来で何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感が強い、診断に迷う、施設方針や搬送判断が関わる場合は、上級医・救急科・消化器内科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++急性膵炎を疑う腹痛患者で、救急外来の最初の数時間に何を確認し、どの検査を出し、いつCTを撮り、輸液・鎮痛・重症度評価をどう進めるか。
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++## まず結論
++
++- まず「急性膵炎らしいか」より前に、ショック、低酸素、腹膜刺激、消化管穿孔、腸管虚血、大動脈疾患、胆管炎を同時に拾う。
++- 急性膵炎は、典型的腹痛、膵酵素が基準上限の3倍以上、画像所見の3項目中2項目で診断する。血中リパーゼを優先し、アミラーゼだけで安心しない。[1], [4]
++- CTは全例の初手ではない。診断不確実、重症疑い、合併症疑い、経過不良、ほかの腹部救急を除外したい場面で検討する。[1], [3]
++- 初期治療は、循環評価を反復しながらの適切な輸液、鎮痛、嘔吐対応、原因検索、重症度評価である。過剰輸液は害になりうるため、BUN/Cr、ヘマトクリット、尿量、呼吸状態で調整する。[3], [9]
++- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
++
++## 判断の型
++
++1. **まず腹痛の危険疾患を同時に除外する。** 血圧低下、冷汗、意識変容、低酸素、板状硬、反跳痛、黄疸・発熱、突然発症の背部痛では、膵炎だけに固定しない。
++2. **診断は2/3基準で置く。** 上腹部痛が背部へ放散し、悪心・嘔吐を伴い、血中リパーゼまたはアミラーゼが基準上限の3倍以上なら、画像なしでも診断できることが多い。[1], [4]
++3. **原因を初期から探す。** 胆石、飲酒、高トリグリセリド血症、高カルシウム血症、薬剤、ERCP後、外傷、腫瘍を意識する。胆石性では胆管炎・閉塞性黄疸がERCP相談の分岐になる。[1], [3]
++4. **重症化を早く拾う。** 診断時に軽症でも悪化しうるため、バイタル、尿量、呼吸状態、BUN/Cr、ヘマトクリット、SIRS、臓器不全を反復評価する。[3], [6]
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、ショックや低酸素があれば蘇生を優先する。
++- 末梢静脈路を確保し、採血を出す。必要なら心電図、胸腹部X線、腹部エコー、妊娠可能性がある患者では妊娠反応も同時に検討する。
++- 輸液は「たくさん入れる」ではなく「循環不全を補正し、過剰輸液を避ける」方針で開始する。乳酸リンゲル液を用いた中等量・目標指向型の輸液が海外ガイドラインで重視されるが、心不全・腎不全・高齢者ではより慎重に調整する。[3], [9]
++- 疼痛は我慢させない。オピオイドを含む鎮痛薬を、呼吸抑制・血圧・意識・腎機能を見ながら使う。
++- 嘔吐、腸管麻痺、重症感が強い間は絶飲食とし、改善すれば早期経口摂取または経腸栄養を検討する。不要な長期絶食は避ける。[2], [5]
++- 胆管炎、持続する胆道閉塞、感染性膵壊死が疑われる場合を除き、予防的抗菌薬を漫然と開始しない。[1], [2], [5]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状況 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 消化管穿孔・汎発性腹膜炎 | 手術・緊急介入が遅れる | 板状硬、反跳痛、free air、急な増悪 |
++| 高 | 腸管虚血 | 早期所見が乏しく致死的 | 強い疼痛、乳酸上昇、心房細動、血便 |
++| 高 | 大動脈解離・腹部大動脈瘤破裂 | 背部痛で膵炎に見える | 突然発症、血圧左右差、拍動性腫瘤、ショック |
++| 高 | 急性胆管炎・胆嚢炎 | ERCP・抗菌薬・ドレナージの判断が必要 | 発熱、黄疸、胆道系酵素上昇、胆管拡張 |
++| 中 | 急性冠症候群 | 心窩部痛で来る | ECG変化、トロポニン、冷汗、リスク因子 |
++| 中 | 高TG血症性膵炎・高Ca血症 | 初期原因検索で治療が変わる | TG高値、乳び血清、Ca高値 |
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血中リパーゼ | 診断の中心 | アミラーゼより膵特異性が高く、可能なら優先する。[1] |
++| 血清アミラーゼ | 診断補助 | 唾液腺疾患、腎不全、腸管疾患でも上がる。発症時期で正常化しうる。 |
++| 血算、BUN/Cr、電解質、血糖 | 重症化・脱水・腎機能評価 | BUN上昇、Cr上昇、ヘマトクリット上昇は輸液反応性と重症化評価に使う。[3] |
++| AST/ALT、ALP、γ-GTP、Bil | 胆石性・胆管炎の評価 | ALT高値、黄疸、胆管拡張があれば胆道閉塞を疑う。 |
++| Ca、TG | 原因検索 | TGは1000 mg/dL以上で原因として強く疑うが、採血タイミングにも注意する。[3] |
++| CRP、動脈血ガス、乳酸 | 重症度・鑑別 | 低酸素、代謝性アシドーシス、乳酸上昇は膵炎以外の腹部救急も再考する。 |
++| 腹部エコー | 胆石・胆管拡張 | 初期評価に有用。陰性でも胆石性を完全には否定しない。[3] |
++| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
++
++## 治療・マネジメント
++
++- **輸液:** 循環不全、BUN/Cr上昇、ヘマトクリット上昇、尿量低下があれば補正する。WATERFALL試験では早期の過剰輸液が臨床転帰を改善せず、体液過剰を増やしたため、反復評価で調整する。[9]
++- **鎮痛:** 痛みは交感神経亢進、換気低下、評価困難につながる。禁忌を確認し、NSAIDs、アセトアミノフェン、オピオイドを施設手順に沿って使う。
++- **栄養:** 軽症で嘔吐や腸管麻痺が落ち着けば、早期経口摂取を検討する。重症で経口困難な場合も、可能なら早期経腸栄養を検討する。[2], [5]
++- **抗菌薬:** 予防投与は原則避ける。胆管炎、感染性壊死、肺炎・尿路感染など明確な感染巣があれば、その感染症として治療する。[1], [5]
++- **胆石性膵炎:** 胆管炎または持続する胆道閉塞があれば早期ERCPを専門科へ相談する。胆石性軽症例では再発予防の胆嚢摘出時期を入院中に相談する。[3], [5]
++- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
++
++### 日本での注意
++
++- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
++- ナファモスタット、ガベキサートなどの蛋白分解酵素阻害薬は、日本の添付文書上は膵炎の急性症状改善に効能・効果がある製剤がある。ただし、救急外来の初期対応の主役は輸液、鎮痛、重症度評価、原因治療であり、使用は院内方針、添付文書、専門科判断を確認する。[7], [8]
++- PMDA添付文書は改訂されるため、投与量、配合変化、禁忌、相互作用、重篤な副作用は投与時点の最新版で確認する。[7], [8]
++
++## 図解
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は膵炎でよいか、ほかの腹部救急を先に除外すべきか。
++- CTを今撮る理由があるか。診断不確実、重症疑い、合併症疑い、鑑別除外のどれか。
++- 輸液量は過不足ないか。尿量、BUN/Cr、ヘマトクリット、呼吸状態で調整できているか。
++- 重症度判定基準、ICU適応、転送基準、専門科コンサルトのタイミング。
++- 胆管炎・胆道閉塞があり、ERCPを急ぐべきか。
++- 抗菌薬や蛋白分解酵素阻害薬を使う場合、その根拠と施設方針。
++
++## 患者説明
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++- 「膵臓に急な炎症が起きている可能性があります。血液検査と必要な画像検査で確認します。」
++- 「多くは点滴、痛み止め、吐き気への対応で改善しますが、一部は呼吸・腎臓・循環に影響して重くなるため、何度も状態を見直します。」
++- 「原因として胆石、飲酒、脂質、カルシウム、薬剤などを調べます。原因によっては内視鏡や手術の相談が必要です。」
++- 「息苦しさ、痛みの増悪、尿が少ない、ぼんやりする、発熱や黄疸が出る場合はすぐ知らせてください。」
++
++## ピットフォール
++
++- アミラーゼが高いだけで膵炎と決めつける。リパーゼ、症状、画像、鑑別を合わせる。
++- CTを撮ったから安全と考える。発症早期は壊死や重症化を十分に反映しないことがある。
++- 「膵炎らしい腹痛」に引っ張られて、消化管穿孔、腸管虚血、大動脈疾患、ACSを見落とす。
++- 初期に大量輸液を固定量で続け、低酸素や体液過剰を見逃す。
++- 予防的抗菌薬をルーチンで開始する。
++- 胆管炎・閉塞性黄疸を伴う胆石性膵炎でERCP相談が遅れる。
++- 重症度判定を診断時だけで終え、24時間以内、24-48時間の再評価を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `腹痛で見逃してはいけない疾患.md`
++- 関連ノート候補: `急性胆管炎を疑ったら何をするか.md`
++- 関連ノート候補: `救急外来での輸液の考え方.md`
++- 関連ノート候補: `腹部CTを救急外来でいつ撮るか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜消化器.md`
++- `content/01_救急・初期対応/腹痛・消化管出血/MOC｜腹痛・消化管出血.md`
++
++## 参考文献
++
++[1] 急性膵炎診療ガイドライン2021改訂出版委員会. 急性膵炎診療ガイドライン 2021 第5版. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00697/
++
++[2] 岡本好司. 急性膵炎診療フローチャートとPancreatitis Bundles 2021. 膵臓. 2022;37(5):222-228. https://doi.org/10.2958/suizo.37.222
++
++[3] Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437. https://doi.org/10.14309/ajg.0000000000002645
++
++[4] Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. https://doi.org/10.1136/gutjnl-2012-302779
++
++[5] Crockett SD, Wani S, Gardner TB, et al. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018;154(4):1096-1101. https://doi.org/10.1053/j.gastro.2018.01.032
++
++[6] 片岡慶正. 急性膵炎重症度判定基準2008改訂―検証と今後の展開. 日本消化器病学会雑誌. 2008;105(8):1166-1173. https://doi.org/10.11405/nisshoshi.105.1166
++
++[7] PMDA. ナファモスタットメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999407D1343?user=1
++
++[8] PMDA. ガベキサートメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999403D2120?user=1
++
++[9] de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis. N Engl J Med. 2022;387(11):989-1000. https://doi.org/10.1056/NEJMoa2202884
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。急性膵炎の救急外来初期対応、検査、CT適応、輸液、重症度評価、図解3点を追加。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note = '"'content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md'
+"'$base = Split-Path $note
+$missing = @()
+Select-String -Path $note -Pattern '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)' | ForEach-Object {
+  "'$rel = $_.Matches[0].Groups[1].Value
+  $path = [System.IO.Path]::GetFullPath((Join-Path $base $rel))
+  if (-not (Test-Path -LiteralPath $path)) { $missing += $rel }
+}
+if ($missing.Count -eq 0) { '"'all image links exist' } else { "'$missing }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 734ms:
+all image links exist
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..322ade134e07bbf1ffa41fa6c52334baecea0d78
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+@@ -0,0 +1,166 @@
++---
++title: "急性膵炎を疑ったら救急外来で何をするか"
++description: "腹痛、膵酵素、CT適応、輸液、重症度評価を救急外来で使う順に整理する。"
++aliases:
++  - "急性膵炎初期対応"
++  - "急性膵炎の救急対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急性膵炎を疑ったら救急外来で何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急性膵炎を疑ったら救急外来で何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感が強い、診断に迷う、施設方針や搬送判断が関わる場合は、上級医・救急科・消化器内科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++急性膵炎を疑う腹痛患者で、救急外来の最初の数時間に何を確認し、どの検査を出し、いつCTを撮り、輸液・鎮痛・重症度評価をどう進めるか。
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++## まず結論
++
++- まず「急性膵炎らしいか」より前に、ショック、低酸素、腹膜刺激、消化管穿孔、腸管虚血、大動脈疾患、胆管炎を同時に拾う。
++- 急性膵炎は、典型的腹痛、膵酵素が基準上限の3倍以上、画像所見の3項目中2項目で診断する。血中リパーゼを優先し、アミラーゼだけで安心しない。[1], [4]
++- CTは全例の初手ではない。診断不確実、重症疑い、合併症疑い、経過不良、ほかの腹部救急を除外したい場面で検討する。[1], [3]
++- 初期治療は、循環評価を反復しながらの適切な輸液、鎮痛、嘔吐対応、原因検索、重症度評価である。過剰輸液は害になりうるため、BUN/Cr、ヘマトクリット、尿量、呼吸状態で調整する。[3], [9]
++- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
++
++## 判断の型
++
++1. **まず腹痛の危険疾患を同時に除外する。** 血圧低下、冷汗、意識変容、低酸素、板状硬、反跳痛、黄疸・発熱、突然発症の背部痛では、膵炎だけに固定しない。
++2. **診断は2/3基準で置く。** 上腹部痛が背部へ放散し、悪心・嘔吐を伴い、血中リパーゼまたはアミラーゼが基準上限の3倍以上なら、画像なしでも診断できることが多い。[1], [4]
++3. **原因を初期から探す。** 胆石、飲酒、高トリグリセリド血症、高カルシウム血症、薬剤、ERCP後、外傷、腫瘍を意識する。胆石性では胆管炎・閉塞性黄疸がERCP相談の分岐になる。[1], [3]
++4. **重症化を早く拾う。** 診断時に軽症でも悪化しうるため、バイタル、尿量、呼吸状態、BUN/Cr、ヘマトクリット、SIRS、臓器不全を反復評価する。[3], [6]
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、ショックや低酸素があれば蘇生を優先する。
++- 末梢静脈路を確保し、採血を出す。必要なら心電図、胸腹部X線、腹部エコー、妊娠可能性がある患者では妊娠反応も同時に検討する。
++- 輸液は「たくさん入れる」ではなく「循環不全を補正し、過剰輸液を避ける」方針で開始する。乳酸リンゲル液を用いた中等量・目標指向型の輸液が海外ガイドラインで重視されるが、心不全・腎不全・高齢者ではより慎重に調整する。[3], [9]
++- 疼痛は我慢させない。オピオイドを含む鎮痛薬を、呼吸抑制・血圧・意識・腎機能を見ながら使う。
++- 嘔吐、腸管麻痺、重症感が強い間は絶飲食とし、改善すれば早期経口摂取または経腸栄養を検討する。不要な長期絶食は避ける。[2], [5]
++- 胆管炎、持続する胆道閉塞、感染性膵壊死が疑われる場合を除き、予防的抗菌薬を漫然と開始しない。[1], [2], [5]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状況 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 消化管穿孔・汎発性腹膜炎 | 手術・緊急介入が遅れる | 板状硬、反跳痛、free air、急な増悪 |
++| 高 | 腸管虚血 | 早期所見が乏しく致死的 | 強い疼痛、乳酸上昇、心房細動、血便 |
++| 高 | 大動脈解離・腹部大動脈瘤破裂 | 背部痛で膵炎に見える | 突然発症、血圧左右差、拍動性腫瘤、ショック |
++| 高 | 急性胆管炎・胆嚢炎 | ERCP・抗菌薬・ドレナージの判断が必要 | 発熱、黄疸、胆道系酵素上昇、胆管拡張 |
++| 中 | 急性冠症候群 | 心窩部痛で来る | ECG変化、トロポニン、冷汗、リスク因子 |
++| 中 | 高TG血症性膵炎・高Ca血症 | 初期原因検索で治療が変わる | TG高値、乳び血清、Ca高値 |
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血中リパーゼ | 診断の中心 | アミラーゼより膵特異性が高く、可能なら優先する。[1] |
++| 血清アミラーゼ | 診断補助 | 唾液腺疾患、腎不全、腸管疾患でも上がる。発症時期で正常化しうる。 |
++| 血算、BUN/Cr、電解質、血糖 | 重症化・脱水・腎機能評価 | BUN上昇、Cr上昇、ヘマトクリット上昇は輸液反応性と重症化評価に使う。[3] |
++| AST/ALT、ALP、γ-GTP、Bil | 胆石性・胆管炎の評価 | ALT高値、黄疸、胆管拡張があれば胆道閉塞を疑う。 |
++| Ca、TG | 原因検索 | TGは1000 mg/dL以上で原因として強く疑うが、採血タイミングにも注意する。[3] |
++| CRP、動脈血ガス、乳酸 | 重症度・鑑別 | 低酸素、代謝性アシドーシス、乳酸上昇は膵炎以外の腹部救急も再考する。 |
++| 腹部エコー | 胆石・胆管拡張 | 初期評価に有用。陰性でも胆石性を完全には否定しない。[3] |
++| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
++
++## 治療・マネジメント
++
++- **輸液:** 循環不全、BUN/Cr上昇、ヘマトクリット上昇、尿量低下があれば補正する。WATERFALL試験では早期の過剰輸液が臨床転帰を改善せず、体液過剰を増やしたため、反復評価で調整する。[9]
++- **鎮痛:** 痛みは交感神経亢進、換気低下、評価困難につながる。禁忌を確認し、NSAIDs、アセトアミノフェン、オピオイドを施設手順に沿って使う。
++- **栄養:** 軽症で嘔吐や腸管麻痺が落ち着けば、早期経口摂取を検討する。重症で経口困難な場合も、可能なら早期経腸栄養を検討する。[2], [5]
++- **抗菌薬:** 予防投与は原則避ける。胆管炎、感染性壊死、肺炎・尿路感染など明確な感染巣があれば、その感染症として治療する。[1], [5]
++- **胆石性膵炎:** 胆管炎または持続する胆道閉塞があれば早期ERCPを専門科へ相談する。胆石性軽症例では再発予防の胆嚢摘出時期を入院中に相談する。[3], [5]
++- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
++
++### 日本での注意
++
++- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
++- ナファモスタット、ガベキサートなどの蛋白分解酵素阻害薬は、日本の添付文書上は膵炎の急性症状改善に効能・効果がある製剤がある。ただし、救急外来の初期対応の主役は輸液、鎮痛、重症度評価、原因治療であり、使用は院内方針、添付文書、専門科判断を確認する。[7], [8]
++- PMDA添付文書は改訂されるため、投与量、配合変化、禁忌、相互作用、重篤な副作用は投与時点の最新版で確認する。[7], [8]
++
++## 図解
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は膵炎でよいか、ほかの腹部救急を先に除外すべきか。
++- CTを今撮る理由があるか。診断不確実、重症疑い、合併症疑い、鑑別除外のどれか。
++- 輸液量は過不足ないか。尿量、BUN/Cr、ヘマトクリット、呼吸状態で調整できているか。
++- 重症度判定基準、ICU適応、転送基準、専門科コンサルトのタイミング。
++- 胆管炎・胆道閉塞があり、ERCPを急ぐべきか。
++- 抗菌薬や蛋白分解酵素阻害薬を使う場合、その根拠と施設方針。
++
++## 患者説明
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++- 「膵臓に急な炎症が起きている可能性があります。血液検査と必要な画像検査で確認します。」
++- 「多くは点滴、痛み止め、吐き気への対応で改善しますが、一部は呼吸・腎臓・循環に影響して重くなるため、何度も状態を見直します。」
++- 「原因として胆石、飲酒、脂質、カルシウム、薬剤などを調べます。原因によっては内視鏡や手術の相談が必要です。」
++- 「息苦しさ、痛みの増悪、尿が少ない、ぼんやりする、発熱や黄疸が出る場合はすぐ知らせてください。」
++
++## ピットフォール
++
++- アミラーゼが高いだけで膵炎と決めつける。リパーゼ、症状、画像、鑑別を合わせる。
++- CTを撮ったから安全と考える。発症早期は壊死や重症化を十分に反映しないことがある。
++- 「膵炎らしい腹痛」に引っ張られて、消化管穿孔、腸管虚血、大動脈疾患、ACSを見落とす。
++- 初期に大量輸液を固定量で続け、低酸素や体液過剰を見逃す。
++- 予防的抗菌薬をルーチンで開始する。
++- 胆管炎・閉塞性黄疸を伴う胆石性膵炎でERCP相談が遅れる。
++- 重症度判定を診断時だけで終え、24時間以内、24-48時間の再評価を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `腹痛で見逃してはいけない疾患.md`
++- 関連ノート候補: `急性胆管炎を疑ったら何をするか.md`
++- 関連ノート候補: `救急外来での輸液の考え方.md`
++- 関連ノート候補: `腹部CTを救急外来でいつ撮るか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜消化器.md`
++- `content/01_救急・初期対応/腹痛・消化管出血/MOC｜腹痛・消化管出血.md`
++
++## 参考文献
++
++[1] 急性膵炎診療ガイドライン2021改訂出版委員会. 急性膵炎診療ガイドライン 2021 第5版. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00697/
++
++[2] 岡本好司. 急性膵炎診療フローチャートとPancreatitis Bundles 2021. 膵臓. 2022;37(5):222-228. https://doi.org/10.2958/suizo.37.222
++
++[3] Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437. https://doi.org/10.14309/ajg.0000000000002645
++
++[4] Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. https://doi.org/10.1136/gutjnl-2012-302779
++
++[5] Crockett SD, Wani S, Gardner TB, et al. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018;154(4):1096-1101. https://doi.org/10.1053/j.gastro.2018.01.032
++
++[6] 片岡慶正. 急性膵炎重症度判定基準2008改訂―検証と今後の展開. 日本消化器病学会雑誌. 2008;105(8):1166-1173. https://doi.org/10.11405/nisshoshi.105.1166
++
++[7] PMDA. ナファモスタットメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999407D1343?user=1
++
++[8] PMDA. ガベキサートメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999403D2120?user=1
++
++[9] de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis. N Engl J Med. 2022;387(11):989-1000. https://doi.org/10.1056/NEJMoa2202884
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。急性膵炎の救急外来初期対応、検査、CT適応、輸液、重症度評価、図解3点を追加。
+
+web search: 
+web search: Minds 急性膵炎診療ガイドライン 2021
+web search: 
+web search: ACG Guidelines Management of Acute Pancreatitis 2024 DOI 10.14309/ajg.0000000000002645
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\腹痛・消化管出血\急性膵炎を疑ったら救急外来で何をするか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ffbdf2069e34bfc6f51e12397270acddf79582fb
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+@@ -0,0 +1,166 @@
++---
++title: "急性膵炎を疑ったら救急外来で何をするか"
++description: "腹痛、膵酵素、CT適応、輸液、重症度評価を救急外来で使う順に整理する。"
++aliases:
++  - "急性膵炎初期対応"
++  - "急性膵炎の救急対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急性膵炎を疑ったら救急外来で何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急性膵炎を疑ったら救急外来で何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感が強い、診断に迷う、施設方針や搬送判断が関わる場合は、上級医・救急科・消化器内科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++急性膵炎を疑う腹痛患者で、救急外来の最初の数時間に何を確認し、どの検査を出し、いつCTを撮り、輸液・鎮痛・重症度評価をどう進めるか。
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++## まず結論
++
++- まず「急性膵炎らしいか」より前に、ショック、低酸素、腹膜刺激、消化管穿孔、腸管虚血、大動脈疾患、胆管炎を同時に拾う。
++- 急性膵炎は、典型的腹痛、膵酵素が基準上限の3倍以上、画像所見の3項目中2項目で診断する。血中リパーゼを優先し、アミラーゼだけで安心しない。[1], [4]
++- CTは全例の初手ではない。診断不確実、重症疑い、合併症疑い、経過不良、ほかの腹部救急を除外したい場面で検討する。[1], [3]
++- 初期治療は、循環評価を反復しながらの適切な輸液、鎮痛、嘔吐対応、原因検索、重症度評価である。過剰輸液は害になりうるため、BUN/Cr、ヘマトクリット、尿量、呼吸状態で調整する。[3], [9]
++- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
++
++## 判断の型
++
++1. **まず腹痛の危険疾患を同時に除外する。** 血圧低下、冷汗、意識変容、低酸素、板状硬、反跳痛、黄疸・発熱、突然発症の背部痛では、膵炎だけに固定しない。
++2. **診断は2/3基準で置く。** 上腹部痛が背部へ放散し、悪心・嘔吐を伴い、血中リパーゼまたはアミラーゼが基準上限の3倍以上なら、画像なしでも診断できることが多い。[1], [4]
++3. **原因を初期から探す。** 胆石、飲酒、高トリグリセリド血症、高カルシウム血症、薬剤、ERCP後、外傷、腫瘍を意識する。胆石性では胆管炎・閉塞性黄疸がERCP相談の分岐になる。[1], [3]
++4. **重症化を早く拾う。** 診断時に軽症でも悪化しうるため、バイタル、尿量、呼吸状態、BUN/Cr、ヘマトクリット、SIRS、臓器不全を反復評価する。[3], [6]
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、ショックや低酸素があれば蘇生を優先する。
++- 末梢静脈路を確保し、採血を出す。必要なら心電図、胸腹部X線、腹部エコー、妊娠可能性がある患者では妊娠反応も同時に検討する。
++- 輸液は「たくさん入れる」ではなく「循環不全を補正し、過剰輸液を避ける」方針で開始する。乳酸リンゲル液を用いた中等量・目標指向型の輸液が海外ガイドラインで重視されるが、心不全・腎不全・高齢者ではより慎重に調整する。[3], [9]
++- 疼痛は我慢させない。オピオイドを含む鎮痛薬を、呼吸抑制・血圧・意識・腎機能を見ながら使う。
++- 嘔吐、腸管麻痺、重症感が強い間は絶飲食とし、改善すれば早期経口摂取または経腸栄養を検討する。不要な長期絶食は避ける。[2], [5]
++- 胆管炎、持続する胆道閉塞、感染性膵壊死が疑われる場合を除き、予防的抗菌薬を漫然と開始しない。[1], [2], [5]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状況 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 消化管穿孔・汎発性腹膜炎 | 手術・緊急介入が遅れる | 板状硬、反跳痛、free air、急な増悪 |
++| 高 | 腸管虚血 | 早期所見が乏しく致死的 | 強い疼痛、乳酸上昇、心房細動、血便 |
++| 高 | 大動脈解離・腹部大動脈瘤破裂 | 背部痛で膵炎に見える | 突然発症、血圧左右差、拍動性腫瘤、ショック |
++| 高 | 急性胆管炎・胆嚢炎 | ERCP・抗菌薬・ドレナージの判断が必要 | 発熱、黄疸、胆道系酵素上昇、胆管拡張 |
++| 中 | 急性冠症候群 | 心窩部痛で来る | ECG変化、トロポニン、冷汗、リスク因子 |
++| 中 | 高TG血症性膵炎・高Ca血症 | 初期原因検索で治療が変わる | TG高値、乳び血清、Ca高値 |
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血中リパーゼ | 診断の中心 | アミラーゼより膵特異性が高く、可能なら優先する。[1] |
++| 血清アミラーゼ | 診断補助 | 唾液腺疾患、腎不全、腸管疾患でも上がる。発症時期で正常化しうる。 |
++| 血算、BUN/Cr、電解質、血糖 | 重症化・脱水・腎機能評価 | BUN上昇、Cr上昇、ヘマトクリット上昇は輸液反応性と重症化評価に使う。[3] |
++| AST/ALT、ALP、γ-GTP、Bil | 胆石性・胆管炎の評価 | ALT高値、黄疸、胆管拡張があれば胆道閉塞を疑う。 |
++| Ca、TG | 原因検索 | TGは1000 mg/dL以上で原因として強く疑うが、採血タイミングにも注意する。[3] |
++| CRP、動脈血ガス、乳酸 | 重症度・鑑別 | 低酸素、代謝性アシドーシス、乳酸上昇は膵炎以外の腹部救急も再考する。 |
++| 腹部エコー | 胆石・胆管拡張 | 初期評価に有用。陰性でも胆石性を完全には否定しない。[3] |
++| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
++
++## 治療・マネジメント
++
++- **輸液:** 循環不全、BUN/Cr上昇、ヘマトクリット上昇、尿量低下があれば補正する。WATERFALL試験では早期の過剰輸液が臨床転帰を改善せず、体液過剰を増やしたため、反復評価で調整する。[9]
++- **鎮痛:** 痛みは交感神経亢進、換気低下、評価困難につながる。禁忌を確認し、NSAIDs、アセトアミノフェン、オピオイドを施設手順に沿って使う。
++- **栄養:** 軽症で嘔吐や腸管麻痺が落ち着けば、早期経口摂取を検討する。重症で経口困難な場合も、可能なら早期経腸栄養を検討する。[2], [5]
++- **抗菌薬:** 予防投与は原則避ける。胆管炎、感染性壊死、肺炎・尿路感染など明確な感染巣があれば、その感染症として治療する。[1], [5]
++- **胆石性膵炎:** 胆管炎または持続する胆道閉塞があれば早期ERCPを専門科へ相談する。胆石性軽症例では再発予防の胆嚢摘出時期を入院中に相談する。[3], [5]
++- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
++
++### 日本での注意
++
++- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
++- ナファモスタット、ガベキサートなどの蛋白分解酵素阻害薬は、日本の添付文書上は膵炎の急性症状改善に効能・効果がある製剤がある。ただし、救急外来の初期対応の主役は輸液、鎮痛、重症度評価、原因治療であり、使用は院内方針、添付文書、専門科判断を確認する。[7], [8]
++- PMDA添付文書は改訂されるため、投与量、配合変化、禁忌、相互作用、重篤な副作用は投与時点の最新版で確認する。[7], [8]
++
++## 図解
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は膵炎でよいか、ほかの腹部救急を先に除外すべきか。
++- CTを今撮る理由があるか。診断不確実、重症疑い、合併症疑い、鑑別除外のどれか。
++- 輸液量は過不足ないか。尿量、BUN/Cr、ヘマトクリット、呼吸状態で調整できているか。
++- 重症度判定基準、ICU適応、転送基準、専門科コンサルトのタイミング。
++- 胆管炎・胆道閉塞があり、ERCPを急ぐべきか。
++- 抗菌薬や蛋白分解酵素阻害薬を使う場合、その根拠と施設方針。
++
++## 患者説明
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++- 「膵臓に急な炎症が起きている可能性があります。血液検査と必要な画像検査で確認します。」
++- 「多くは点滴、痛み止め、吐き気への対応で改善しますが、一部は呼吸・腎臓・循環に影響して重くなるため、何度も状態を見直します。」
++- 「原因として胆石、飲酒、脂質、カルシウム、薬剤などを調べます。原因によっては内視鏡や手術の相談が必要です。」
++- 「息苦しさ、痛みの増悪、尿が少ない、ぼんやりする、発熱や黄疸が出る場合はすぐ知らせてください。」
++
++## ピットフォール
++
++- アミラーゼが高いだけで膵炎と決めつける。リパーゼ、症状、画像、鑑別を合わせる。
++- CTを撮ったから安全と考える。発症早期は壊死や重症化を十分に反映しないことがある。
++- 「膵炎らしい腹痛」に引っ張られて、消化管穿孔、腸管虚血、大動脈疾患、ACSを見落とす。
++- 初期に大量輸液を固定量で続け、低酸素や体液過剰を見逃す。
++- 予防的抗菌薬をルーチンで開始する。
++- 胆管炎・閉塞性黄疸を伴う胆石性膵炎でERCP相談が遅れる。
++- 重症度判定を診断時だけで終え、24時間以内、24-48時間の再評価を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `腹痛で見逃してはいけない疾患.md`
++- 関連ノート候補: `急性胆管炎を疑ったら何をするか.md`
++- 関連ノート候補: `救急外来での輸液の考え方.md`
++- 関連ノート候補: `腹部CTを救急外来でいつ撮るか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜消化器.md`
++- `content/01_救急・初期対応/腹痛・消化管出血/MOC｜腹痛・消化管出血.md`
++
++## 参考文献
++
++[1] 急性膵炎診療ガイドライン2021改訂出版委員会. 急性膵炎診療ガイドライン 2021 第5版. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00697/
++
++[2] 岡本好司. 急性膵炎診療フローチャートとPancreatitis Bundles 2021. 膵臓. 2022;37(5):222-228. https://doi.org/10.2958/suizo.37.222
++
++[3] Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437. https://doi.org/10.14309/ajg.0000000000002645
++
++[4] Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. https://doi.org/10.1136/gutjnl-2012-302779
++
++[5] Crockett SD, Wani S, Gardner TB, et al. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018;154(4):1096-1101. https://doi.org/10.1053/j.gastro.2018.01.032
++
++[6] 片岡慶正. 急性膵炎重症度判定基準2008改訂―検証と今後の展開. 日本消化器病学会雑誌. 2008;105(8):1166-1173. https://doi.org/10.11405/nisshoshi.105.1166
++
++[7] PMDA. ナファモスタットメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999407D2358?user=1
++
++[8] PMDA. ガベキサートメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999403D2120?user=1
++
++[9] de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis. N Engl J Med. 2022;387(11):989-1000. https://doi.org/10.1056/NEJMoa2202884
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。急性膵炎の救急外来初期対応、検査、CT適応、輸液、重症度評価、図解3点を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ffbdf2069e34bfc6f51e12397270acddf79582fb
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+@@ -0,0 +1,166 @@
++---
++title: "急性膵炎を疑ったら救急外来で何をするか"
++description: "腹痛、膵酵素、CT適応、輸液、重症度評価を救急外来で使う順に整理する。"
++aliases:
++  - "急性膵炎初期対応"
++  - "急性膵炎の救急対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急性膵炎を疑ったら救急外来で何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急性膵炎を疑ったら救急外来で何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感が強い、診断に迷う、施設方針や搬送判断が関わる場合は、上級医・救急科・消化器内科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++急性膵炎を疑う腹痛患者で、救急外来の最初の数時間に何を確認し、どの検査を出し、いつCTを撮り、輸液・鎮痛・重症度評価をどう進めるか。
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++## まず結論
++
++- まず「急性膵炎らしいか」より前に、ショック、低酸素、腹膜刺激、消化管穿孔、腸管虚血、大動脈疾患、胆管炎を同時に拾う。
++- 急性膵炎は、典型的腹痛、膵酵素が基準上限の3倍以上、画像所見の3項目中2項目で診断する。血中リパーゼを優先し、アミラーゼだけで安心しない。[1], [4]
++- CTは全例の初手ではない。診断不確実、重症疑い、合併症疑い、経過不良、ほかの腹部救急を除外したい場面で検討する。[1], [3]
++- 初期治療は、循環評価を反復しながらの適切な輸液、鎮痛、嘔吐対応、原因検索、重症度評価である。過剰輸液は害になりうるため、BUN/Cr、ヘマトクリット、尿量、呼吸状態で調整する。[3], [9]
++- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
++
++## 判断の型
++
++1. **まず腹痛の危険疾患を同時に除外する。** 血圧低下、冷汗、意識変容、低酸素、板状硬、反跳痛、黄疸・発熱、突然発症の背部痛では、膵炎だけに固定しない。
++2. **診断は2/3基準で置く。** 上腹部痛が背部へ放散し、悪心・嘔吐を伴い、血中リパーゼまたはアミラーゼが基準上限の3倍以上なら、画像なしでも診断できることが多い。[1], [4]
++3. **原因を初期から探す。** 胆石、飲酒、高トリグリセリド血症、高カルシウム血症、薬剤、ERCP後、外傷、腫瘍を意識する。胆石性では胆管炎・閉塞性黄疸がERCP相談の分岐になる。[1], [3]
++4. **重症化を早く拾う。** 診断時に軽症でも悪化しうるため、バイタル、尿量、呼吸状態、BUN/Cr、ヘマトクリット、SIRS、臓器不全を反復評価する。[3], [6]
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、ショックや低酸素があれば蘇生を優先する。
++- 末梢静脈路を確保し、採血を出す。必要なら心電図、胸腹部X線、腹部エコー、妊娠可能性がある患者では妊娠反応も同時に検討する。
++- 輸液は「たくさん入れる」ではなく「循環不全を補正し、過剰輸液を避ける」方針で開始する。乳酸リンゲル液を用いた中等量・目標指向型の輸液が海外ガイドラインで重視されるが、心不全・腎不全・高齢者ではより慎重に調整する。[3], [9]
++- 疼痛は我慢させない。オピオイドを含む鎮痛薬を、呼吸抑制・血圧・意識・腎機能を見ながら使う。
++- 嘔吐、腸管麻痺、重症感が強い間は絶飲食とし、改善すれば早期経口摂取または経腸栄養を検討する。不要な長期絶食は避ける。[2], [5]
++- 胆管炎、持続する胆道閉塞、感染性膵壊死が疑われる場合を除き、予防的抗菌薬を漫然と開始しない。[1], [2], [5]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状況 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 消化管穿孔・汎発性腹膜炎 | 手術・緊急介入が遅れる | 板状硬、反跳痛、free air、急な増悪 |
++| 高 | 腸管虚血 | 早期所見が乏しく致死的 | 強い疼痛、乳酸上昇、心房細動、血便 |
++| 高 | 大動脈解離・腹部大動脈瘤破裂 | 背部痛で膵炎に見える | 突然発症、血圧左右差、拍動性腫瘤、ショック |
++| 高 | 急性胆管炎・胆嚢炎 | ERCP・抗菌薬・ドレナージの判断が必要 | 発熱、黄疸、胆道系酵素上昇、胆管拡張 |
++| 中 | 急性冠症候群 | 心窩部痛で来る | ECG変化、トロポニン、冷汗、リスク因子 |
++| 中 | 高TG血症性膵炎・高Ca血症 | 初期原因検索で治療が変わる | TG高値、乳び血清、Ca高値 |
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血中リパーゼ | 診断の中心 | アミラーゼより膵特異性が高く、可能なら優先する。[1] |
++| 血清アミラーゼ | 診断補助 | 唾液腺疾患、腎不全、腸管疾患でも上がる。発症時期で正常化しうる。 |
++| 血算、BUN/Cr、電解質、血糖 | 重症化・脱水・腎機能評価 | BUN上昇、Cr上昇、ヘマトクリット上昇は輸液反応性と重症化評価に使う。[3] |
++| AST/ALT、ALP、γ-GTP、Bil | 胆石性・胆管炎の評価 | ALT高値、黄疸、胆管拡張があれば胆道閉塞を疑う。 |
++| Ca、TG | 原因検索 | TGは1000 mg/dL以上で原因として強く疑うが、採血タイミングにも注意する。[3] |
++| CRP、動脈血ガス、乳酸 | 重症度・鑑別 | 低酸素、代謝性アシドーシス、乳酸上昇は膵炎以外の腹部救急も再考する。 |
++| 腹部エコー | 胆石・胆管拡張 | 初期評価に有用。陰性でも胆石性を完全には否定しない。[3] |
++| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
++
++## 治療・マネジメント
++
++- **輸液:** 循環不全、BUN/Cr上昇、ヘマトクリット上昇、尿量低下があれば補正する。WATERFALL試験では早期の過剰輸液が臨床転帰を改善せず、体液過剰を増やしたため、反復評価で調整する。[9]
++- **鎮痛:** 痛みは交感神経亢進、換気低下、評価困難につながる。禁忌を確認し、NSAIDs、アセトアミノフェン、オピオイドを施設手順に沿って使う。
++- **栄養:** 軽症で嘔吐や腸管麻痺が落ち着けば、早期経口摂取を検討する。重症で経口困難な場合も、可能なら早期経腸栄養を検討する。[2], [5]
++- **抗菌薬:** 予防投与は原則避ける。胆管炎、感染性壊死、肺炎・尿路感染など明確な感染巣があれば、その感染症として治療する。[1], [5]
++- **胆石性膵炎:** 胆管炎または持続する胆道閉塞があれば早期ERCPを専門科へ相談する。胆石性軽症例では再発予防の胆嚢摘出時期を入院中に相談する。[3], [5]
++- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
++
++### 日本での注意
++
++- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
++- ナファモスタット、ガベキサートなどの蛋白分解酵素阻害薬は、日本の添付文書上は膵炎の急性症状改善に効能・効果がある製剤がある。ただし、救急外来の初期対応の主役は輸液、鎮痛、重症度評価、原因治療であり、使用は院内方針、添付文書、専門科判断を確認する。[7], [8]
++- PMDA添付文書は改訂されるため、投与量、配合変化、禁忌、相互作用、重篤な副作用は投与時点の最新版で確認する。[7], [8]
++
++## 図解
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は膵炎でよいか、ほかの腹部救急を先に除外すべきか。
++- CTを今撮る理由があるか。診断不確実、重症疑い、合併症疑い、鑑別除外のどれか。
++- 輸液量は過不足ないか。尿量、BUN/Cr、ヘマトクリット、呼吸状態で調整できているか。
++- 重症度判定基準、ICU適応、転送基準、専門科コンサルトのタイミング。
++- 胆管炎・胆道閉塞があり、ERCPを急ぐべきか。
++- 抗菌薬や蛋白分解酵素阻害薬を使う場合、その根拠と施設方針。
++
++## 患者説明
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++- 「膵臓に急な炎症が起きている可能性があります。血液検査と必要な画像検査で確認します。」
++- 「多くは点滴、痛み止め、吐き気への対応で改善しますが、一部は呼吸・腎臓・循環に影響して重くなるため、何度も状態を見直します。」
++- 「原因として胆石、飲酒、脂質、カルシウム、薬剤などを調べます。原因によっては内視鏡や手術の相談が必要です。」
++- 「息苦しさ、痛みの増悪、尿が少ない、ぼんやりする、発熱や黄疸が出る場合はすぐ知らせてください。」
++
++## ピットフォール
++
++- アミラーゼが高いだけで膵炎と決めつける。リパーゼ、症状、画像、鑑別を合わせる。
++- CTを撮ったから安全と考える。発症早期は壊死や重症化を十分に反映しないことがある。
++- 「膵炎らしい腹痛」に引っ張られて、消化管穿孔、腸管虚血、大動脈疾患、ACSを見落とす。
++- 初期に大量輸液を固定量で続け、低酸素や体液過剰を見逃す。
++- 予防的抗菌薬をルーチンで開始する。
++- 胆管炎・閉塞性黄疸を伴う胆石性膵炎でERCP相談が遅れる。
++- 重症度判定を診断時だけで終え、24時間以内、24-48時間の再評価を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `腹痛で見逃してはいけない疾患.md`
++- 関連ノート候補: `急性胆管炎を疑ったら何をするか.md`
++- 関連ノート候補: `救急外来での輸液の考え方.md`
++- 関連ノート候補: `腹部CTを救急外来でいつ撮るか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜消化器.md`
++- `content/01_救急・初期対応/腹痛・消化管出血/MOC｜腹痛・消化管出血.md`
++
++## 参考文献
++
++[1] 急性膵炎診療ガイドライン2021改訂出版委員会. 急性膵炎診療ガイドライン 2021 第5版. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00697/
++
++[2] 岡本好司. 急性膵炎診療フローチャートとPancreatitis Bundles 2021. 膵臓. 2022;37(5):222-228. https://doi.org/10.2958/suizo.37.222
++
++[3] Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437. https://doi.org/10.14309/ajg.0000000000002645
++
++[4] Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. https://doi.org/10.1136/gutjnl-2012-302779
++
++[5] Crockett SD, Wani S, Gardner TB, et al. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018;154(4):1096-1101. https://doi.org/10.1053/j.gastro.2018.01.032
++
++[6] 片岡慶正. 急性膵炎重症度判定基準2008改訂―検証と今後の展開. 日本消化器病学会雑誌. 2008;105(8):1166-1173. https://doi.org/10.11405/nisshoshi.105.1166
++
++[7] PMDA. ナファモスタットメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999407D2358?user=1
++
++[8] PMDA. ガベキサートメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999403D2120?user=1
++
++[9] de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis. N Engl J Med. 2022;387(11):989-1000. https://doi.org/10.1056/NEJMoa2202884
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。急性膵炎の救急外来初期対応、検査、CT適応、輸液、重症度評価、図解3点を追加。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"\\[[0-9]+\\]\" 'content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "SVG|Mermaid|HTML/CSS|Canvas|Graphviz|PlantUML|ASCII|```mermaid|<svg" '"'content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:50:15.043191Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.1 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1115ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1143ms:
+33:- 急性膵炎は、典型的腹痛、膵酵素が基準上限の3倍以上、画像所見の3項目中2項目で診断する。血中リパーゼを優先し、アミラーゼだけで安心しない。[1], [4]
+34:- CTは全例の初手ではない。診断不確実、重症疑い、合併症疑い、経過不良、ほかの腹部救急を除外したい場面で検討する。[1], [3]
+35:- 初期治療は、循環評価を反復しながらの適切な輸液、鎮痛、嘔吐対応、原因検索、重症度評価である。過剰輸液は害になりうるため、BUN/Cr、ヘマトクリット、尿量、呼吸状態で調整する。[3], [9]
+36:- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
+41:2. **診断は2/3基準で置く。** 上腹部痛が背部へ放散し、悪心・嘔吐を伴い、血中リパーゼまたはアミラーゼが基準上限の3倍以上なら、画像なしでも診断できることが多い。[1], [4]
+42:3. **原因を初期から探す。** 胆石、飲酒、高トリグリセリド血症、高カルシウム血症、薬剤、ERCP後、外傷、腫瘍を意識する。胆石性では胆管炎・閉塞性黄疸がERCP相談の分岐になる。[1], [3]
+43:4. **重症化を早く拾う。** 診断時に軽症でも悪化しうるため、バイタル、尿量、呼吸状態、BUN/Cr、ヘマトクリット、SIRS、臓器不全を反復評価する。[3], [6]
+49:- 輸液は「たくさん入れる」ではなく「循環不全を補正し、過剰輸液を避ける」方針で開始する。乳酸リンゲル液を用いた中等量・目標指向型の輸液が海外ガイドラインで重視されるが、心不全・腎不全・高齢者ではより慎重に調整する。[3], [9]
+51:- 嘔吐、腸管麻痺、重症感が強い間は絶飲食とし、改善すれば早期経口摂取または経腸栄養を検討する。不要な長期絶食は避ける。[2], [5]
+52:- 胆管炎、持続する胆道閉塞、感染性膵壊死が疑われる場合を除き、予防的抗菌薬を漫然と開始しない。[1], [2], [5]
+71:| 血中リパーゼ | 診断の中心 | アミラーゼより膵特異性が高く、可能なら優先する。[1] |
+73:| 血算、BUN/Cr、電解質、血糖 | 重症化・脱水・腎機能評価 | BUN上昇、Cr上昇、ヘマトクリット上昇は輸液反応性と重症化評価に使う。[3] |
+75:| Ca、TG | 原因検索 | TGは1000 mg/dL以上で原因として強く疑うが、採血タイミングにも注意する。[3] |
+77:| 腹部エコー | 胆石・胆管拡張 | 初期評価に有用。陰性でも胆石性を完全には否定しない。[3] |
+78:| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
+82:- **輸液:** 循環不全、BUN/Cr上昇、ヘマトクリット上昇、尿量低下があれば補正する。WATERFALL試験では早期の過剰輸液が臨床転帰を改善せず、体液過剰を増やしたため、反復評価で調整する。[9]
+84:- **栄養:** 軽症で嘔吐や腸管麻痺が落ち着けば、早期経口摂取を検討する。重症で経口困難な場合も、可能なら早期経腸栄養を検討する。[2], [5]
+85:- **抗菌薬:** 予防投与は原則避ける。胆管炎、感染性壊死、肺炎・尿路感染など明確な感染巣があれば、その感染症として治療する。[1], [5]
+86:- **胆石性膵炎:** 胆管炎または持続する胆道閉塞があれば早期ERCPを専門科へ相談する。胆石性軽症例では再発予防の胆嚢摘出時期を入院中に相談する。[3], [5]
+87:- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
+91:- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
+92:- ナファモスタット、ガベキサートなどの蛋白分解酵素阻害薬は、日本の添付文書上は膵炎の急性症状改善に効能・効果がある製剤がある。ただし、救急外来の初期対応の主役は輸液、鎮痛、重症度評価、原因治療であり、使用は院内方針、添付文書、専門科判断を確認する。[7], [8]
+93:- PMDA添付文書は改訂されるため、投与量、配合変化、禁忌、相互作用、重篤な副作用は投与時点の最新版で確認する。[7], [8]
+146:[1] 急性膵炎診療ガイドライン2021改訂出版委員会. 急性膵炎診療ガイドライン 2021 第5版. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00697/
+148:[2] 岡本好司. 急性膵炎診療フローチャートとPancreatitis Bundles 2021. 膵臓. 2022;37(5):222-228. https://doi.org/10.2958/suizo.37.222
+150:[3] Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437. https://doi.org/10.14309/ajg.0000000000002645
+152:[4] Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. https://doi.org/10.1136/gutjnl-2012-302779
+154:[5] Crockett SD, Wani S, Gardner TB, et al. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018;154(4):1096-1101. https://doi.org/10.1053/j.gastro.2018.01.032
+156:[6] 片岡慶正. 急性膵炎重症度判定基準2008改訂―検証と今後の展開. 日本消化器病学会雑誌. 2008;105(8):1166-1173. https://doi.org/10.11405/nisshoshi.105.1166
+158:[7] PMDA. ナファモスタットメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999407D2358?user=1
+160:[8] PMDA. ガベキサートメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999403D2120?user=1
+162:[9] de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis. N Engl J Med. 2022;387(11):989-1000. https://doi.org/10.1056/NEJMoa2202884
+
+2026-04-27T10:50:15.133958Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.2 seconds
+Output:
+
+ exited 1 in 1172ms:
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ffbdf2069e34bfc6f51e12397270acddf79582fb
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+@@ -0,0 +1,166 @@
++---
++title: "急性膵炎を疑ったら救急外来で何をするか"
++description: "腹痛、膵酵素、CT適応、輸液、重症度評価を救急外来で使う順に整理する。"
++aliases:
++  - "急性膵炎初期対応"
++  - "急性膵炎の救急対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急性膵炎を疑ったら救急外来で何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急性膵炎を疑ったら救急外来で何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感が強い、診断に迷う、施設方針や搬送判断が関わる場合は、上級医・救急科・消化器内科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++急性膵炎を疑う腹痛患者で、救急外来の最初の数時間に何を確認し、どの検査を出し、いつCTを撮り、輸液・鎮痛・重症度評価をどう進めるか。
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++## まず結論
++
++- まず「急性膵炎らしいか」より前に、ショック、低酸素、腹膜刺激、消化管穿孔、腸管虚血、大動脈疾患、胆管炎を同時に拾う。
++- 急性膵炎は、典型的腹痛、膵酵素が基準上限の3倍以上、画像所見の3項目中2項目で診断する。血中リパーゼを優先し、アミラーゼだけで安心しない。[1], [4]
++- CTは全例の初手ではない。診断不確実、重症疑い、合併症疑い、経過不良、ほかの腹部救急を除外したい場面で検討する。[1], [3]
++- 初期治療は、循環評価を反復しながらの適切な輸液、鎮痛、嘔吐対応、原因検索、重症度評価である。過剰輸液は害になりうるため、BUN/Cr、ヘマトクリット、尿量、呼吸状態で調整する。[3], [9]
++- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
++
++## 判断の型
++
++1. **まず腹痛の危険疾患を同時に除外する。** 血圧低下、冷汗、意識変容、低酸素、板状硬、反跳痛、黄疸・発熱、突然発症の背部痛では、膵炎だけに固定しない。
++2. **診断は2/3基準で置く。** 上腹部痛が背部へ放散し、悪心・嘔吐を伴い、血中リパーゼまたはアミラーゼが基準上限の3倍以上なら、画像なしでも診断できることが多い。[1], [4]
++3. **原因を初期から探す。** 胆石、飲酒、高トリグリセリド血症、高カルシウム血症、薬剤、ERCP後、外傷、腫瘍を意識する。胆石性では胆管炎・閉塞性黄疸がERCP相談の分岐になる。[1], [3]
++4. **重症化を早く拾う。** 診断時に軽症でも悪化しうるため、バイタル、尿量、呼吸状態、BUN/Cr、ヘマトクリット、SIRS、臓器不全を反復評価する。[3], [6]
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、ショックや低酸素があれば蘇生を優先する。
++- 末梢静脈路を確保し、採血を出す。必要なら心電図、胸腹部X線、腹部エコー、妊娠可能性がある患者では妊娠反応も同時に検討する。
++- 輸液は「たくさん入れる」ではなく「循環不全を補正し、過剰輸液を避ける」方針で開始する。乳酸リンゲル液を用いた中等量・目標指向型の輸液が海外ガイドラインで重視されるが、心不全・腎不全・高齢者ではより慎重に調整する。[3], [9]
++- 疼痛は我慢させない。オピオイドを含む鎮痛薬を、呼吸抑制・血圧・意識・腎機能を見ながら使う。
++- 嘔吐、腸管麻痺、重症感が強い間は絶飲食とし、改善すれば早期経口摂取または経腸栄養を検討する。不要な長期絶食は避ける。[2], [5]
++- 胆管炎、持続する胆道閉塞、感染性膵壊死が疑われる場合を除き、予防的抗菌薬を漫然と開始しない。[1], [2], [5]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状況 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 消化管穿孔・汎発性腹膜炎 | 手術・緊急介入が遅れる | 板状硬、反跳痛、free air、急な増悪 |
++| 高 | 腸管虚血 | 早期所見が乏しく致死的 | 強い疼痛、乳酸上昇、心房細動、血便 |
++| 高 | 大動脈解離・腹部大動脈瘤破裂 | 背部痛で膵炎に見える | 突然発症、血圧左右差、拍動性腫瘤、ショック |
++| 高 | 急性胆管炎・胆嚢炎 | ERCP・抗菌薬・ドレナージの判断が必要 | 発熱、黄疸、胆道系酵素上昇、胆管拡張 |
++| 中 | 急性冠症候群 | 心窩部痛で来る | ECG変化、トロポニン、冷汗、リスク因子 |
++| 中 | 高TG血症性膵炎・高Ca血症 | 初期原因検索で治療が変わる | TG高値、乳び血清、Ca高値 |
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血中リパーゼ | 診断の中心 | アミラーゼより膵特異性が高く、可能なら優先する。[1] |
++| 血清アミラーゼ | 診断補助 | 唾液腺疾患、腎不全、腸管疾患でも上がる。発症時期で正常化しうる。 |
++| 血算、BUN/Cr、電解質、血糖 | 重症化・脱水・腎機能評価 | BUN上昇、Cr上昇、ヘマトクリット上昇は輸液反応性と重症化評価に使う。[3] |
++| AST/ALT、ALP、γ-GTP、Bil | 胆石性・胆管炎の評価 | ALT高値、黄疸、胆管拡張があれば胆道閉塞を疑う。 |
++| Ca、TG | 原因検索 | TGは1000 mg/dL以上で原因として強く疑うが、採血タイミングにも注意する。[3] |
++| CRP、動脈血ガス、乳酸 | 重症度・鑑別 | 低酸素、代謝性アシドーシス、乳酸上昇は膵炎以外の腹部救急も再考する。 |
++| 腹部エコー | 胆石・胆管拡張 | 初期評価に有用。陰性でも胆石性を完全には否定しない。[3] |
++| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
++
++## 治療・マネジメント
++
++- **輸液:** 循環不全、BUN/Cr上昇、ヘマトクリット上昇、尿量低下があれば補正する。WATERFALL試験では早期の過剰輸液が臨床転帰を改善せず、体液過剰を増やしたため、反復評価で調整する。[9]
++- **鎮痛:** 痛みは交感神経亢進、換気低下、評価困難につながる。禁忌を確認し、NSAIDs、アセトアミノフェン、オピオイドを施設手順に沿って使う。
++- **栄養:** 軽症で嘔吐や腸管麻痺が落ち着けば、早期経口摂取を検討する。重症で経口困難な場合も、可能なら早期経腸栄養を検討する。[2], [5]
++- **抗菌薬:** 予防投与は原則避ける。胆管炎、感染性壊死、肺炎・尿路感染など明確な感染巣があれば、その感染症として治療する。[1], [5]
++- **胆石性膵炎:** 胆管炎または持続する胆道閉塞があれば早期ERCPを専門科へ相談する。胆石性軽症例では再発予防の胆嚢摘出時期を入院中に相談する。[3], [5]
++- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
++
++### 日本での注意
++
++- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
++- ナファモスタット、ガベキサートなどの蛋白分解酵素阻害薬は、日本の添付文書上は膵炎の急性症状改善に効能・効果がある製剤がある。ただし、救急外来の初期対応の主役は輸液、鎮痛、重症度評価、原因治療であり、使用は院内方針、添付文書、専門科判断を確認する。[7], [8]
++- PMDA添付文書は改訂されるため、投与量、配合変化、禁忌、相互作用、重篤な副作用は投与時点の最新版で確認する。[7], [8]
++
++## 図解
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は膵炎でよいか、ほかの腹部救急を先に除外すべきか。
++- CTを今撮る理由があるか。診断不確実、重症疑い、合併症疑い、鑑別除外のどれか。
++- 輸液量は過不足ないか。尿量、BUN/Cr、ヘマトクリット、呼吸状態で調整できているか。
++- 重症度判定基準、ICU適応、転送基準、専門科コンサルトのタイミング。
++- 胆管炎・胆道閉塞があり、ERCPを急ぐべきか。
++- 抗菌薬や蛋白分解酵素阻害薬を使う場合、その根拠と施設方針。
++
++## 患者説明
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++- 「膵臓に急な炎症が起きている可能性があります。血液検査と必要な画像検査で確認します。」
++- 「多くは点滴、痛み止め、吐き気への対応で改善しますが、一部は呼吸・腎臓・循環に影響して重くなるため、何度も状態を見直します。」
++- 「原因として胆石、飲酒、脂質、カルシウム、薬剤などを調べます。原因によっては内視鏡や手術の相談が必要です。」
++- 「息苦しさ、痛みの増悪、尿が少ない、ぼんやりする、発熱や黄疸が出る場合はすぐ知らせてください。」
++
++## ピットフォール
++
++- アミラーゼが高いだけで膵炎と決めつける。リパーゼ、症状、画像、鑑別を合わせる。
++- CTを撮ったから安全と考える。発症早期は壊死や重症化を十分に反映しないことがある。
++- 「膵炎らしい腹痛」に引っ張られて、消化管穿孔、腸管虚血、大動脈疾患、ACSを見落とす。
++- 初期に大量輸液を固定量で続け、低酸素や体液過剰を見逃す。
++- 予防的抗菌薬をルーチンで開始する。
++- 胆管炎・閉塞性黄疸を伴う胆石性膵炎でERCP相談が遅れる。
++- 重症度判定を診断時だけで終え、24時間以内、24-48時間の再評価を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `腹痛で見逃してはいけない疾患.md`
++- 関連ノート候補: `急性胆管炎を疑ったら何をするか.md`
++- 関連ノート候補: `救急外来での輸液の考え方.md`
++- 関連ノート候補: `腹部CTを救急外来でいつ撮るか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜消化器.md`
++- `content/01_救急・初期対応/腹痛・消化管出血/MOC｜腹痛・消化管出血.md`
++
++## 参考文献
++
++[1] 急性膵炎診療ガイドライン2021改訂出版委員会. 急性膵炎診療ガイドライン 2021 第5版. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00697/
++
++[2] 岡本好司. 急性膵炎診療フローチャートとPancreatitis Bundles 2021. 膵臓. 2022;37(5):222-228. https://doi.org/10.2958/suizo.37.222
++
++[3] Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437. https://doi.org/10.14309/ajg.0000000000002645
++
++[4] Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. https://doi.org/10.1136/gutjnl-2012-302779
++
++[5] Crockett SD, Wani S, Gardner TB, et al. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018;154(4):1096-1101. https://doi.org/10.1053/j.gastro.2018.01.032
++
++[6] 片岡慶正. 急性膵炎重症度判定基準2008改訂―検証と今後の展開. 日本消化器病学会雑誌. 2008;105(8):1166-1173. https://doi.org/10.11405/nisshoshi.105.1166
++
++[7] PMDA. ナファモスタットメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999407D2358?user=1
++
++[8] PMDA. ガベキサートメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999403D2120?user=1
++
++[9] de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis. N Engl J Med. 2022;387(11):989-1000. https://doi.org/10.1056/NEJMoa2202884
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。急性膵炎の救急外来初期対応、検査、CT適応、輸液、重症度評価、図解3点を追加。
+
+codex
+作成しました。
+
+記事ファイル:
+- [急性膵炎を疑ったら救急外来で何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md)
+
+作成した図解ファイル:
+- [急性膵炎を疑ったら救急外来で何をするか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
+- [急性膵炎を疑ったら救急外来で何をするか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
+- [急性膵炎を疑ったら救急外来で何をするか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
+
+確認した日本の主要ソース:
+- Minds: 急性膵炎診療ガイドライン2021
+- J-STAGE: Pancreatitis Bundles 2021
+- 厚労省系の急性膵炎重症度判定基準2008関連資料
+- PMDA: ナファモスタット、ガベキサート添付文書
+
+確認した海外・国際主要ソース:
+- ACG Guideline 2024: https://doi.org/10.14309/ajg.0000000000002645
+- Revised Atlanta Classification: https://doi.org/10.1136/gutjnl-2012-302779
+- AGA Guideline 2018: https://doi.org/10.1053/j.gastro.2018.01.032
+- WATERFALL trial: https://doi.org/10.1056/NEJMoa2202884
+
+確認結果:
+- 画像リンク先はすべて実在確認済み。
+- 本文内に mojibake 検出なし。
+- SVG / Mermaid / HTML/CSS / Canvas / Graphviz / PlantUML 図解は未使用。
+- `git status` は、このディレクトリが git repository として認識されず実行できませんでした。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ffbdf2069e34bfc6f51e12397270acddf79582fb
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/急性膵炎を疑ったら救急外来で何をするか.md
+@@ -0,0 +1,166 @@
++---
++title: "急性膵炎を疑ったら救急外来で何をするか"
++description: "腹痛、膵酵素、CT適応、輸液、重症度評価を救急外来で使う順に整理する。"
++aliases:
++  - "急性膵炎初期対応"
++  - "急性膵炎の救急対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急性膵炎を疑ったら救急外来で何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急性膵炎を疑ったら救急外来で何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感が強い、診断に迷う、施設方針や搬送判断が関わる場合は、上級医・救急科・消化器内科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++急性膵炎を疑う腹痛患者で、救急外来の最初の数時間に何を確認し、どの検査を出し、いつCTを撮り、輸液・鎮痛・重症度評価をどう進めるか。
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++## まず結論
++
++- まず「急性膵炎らしいか」より前に、ショック、低酸素、腹膜刺激、消化管穿孔、腸管虚血、大動脈疾患、胆管炎を同時に拾う。
++- 急性膵炎は、典型的腹痛、膵酵素が基準上限の3倍以上、画像所見の3項目中2項目で診断する。血中リパーゼを優先し、アミラーゼだけで安心しない。[1], [4]
++- CTは全例の初手ではない。診断不確実、重症疑い、合併症疑い、経過不良、ほかの腹部救急を除外したい場面で検討する。[1], [3]
++- 初期治療は、循環評価を反復しながらの適切な輸液、鎮痛、嘔吐対応、原因検索、重症度評価である。過剰輸液は害になりうるため、BUN/Cr、ヘマトクリット、尿量、呼吸状態で調整する。[3], [9]
++- 日本では厚労省急性膵炎重症度判定基準に基づく予後因子スコアと造影CT gradeを使い、重症例は高次施設・ICU・専門科へ早くつなぐ。[1], [6]
++
++## 判断の型
++
++1. **まず腹痛の危険疾患を同時に除外する。** 血圧低下、冷汗、意識変容、低酸素、板状硬、反跳痛、黄疸・発熱、突然発症の背部痛では、膵炎だけに固定しない。
++2. **診断は2/3基準で置く。** 上腹部痛が背部へ放散し、悪心・嘔吐を伴い、血中リパーゼまたはアミラーゼが基準上限の3倍以上なら、画像なしでも診断できることが多い。[1], [4]
++3. **原因を初期から探す。** 胆石、飲酒、高トリグリセリド血症、高カルシウム血症、薬剤、ERCP後、外傷、腫瘍を意識する。胆石性では胆管炎・閉塞性黄疸がERCP相談の分岐になる。[1], [3]
++4. **重症化を早く拾う。** 診断時に軽症でも悪化しうるため、バイタル、尿量、呼吸状態、BUN/Cr、ヘマトクリット、SIRS、臓器不全を反復評価する。[3], [6]
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、ショックや低酸素があれば蘇生を優先する。
++- 末梢静脈路を確保し、採血を出す。必要なら心電図、胸腹部X線、腹部エコー、妊娠可能性がある患者では妊娠反応も同時に検討する。
++- 輸液は「たくさん入れる」ではなく「循環不全を補正し、過剰輸液を避ける」方針で開始する。乳酸リンゲル液を用いた中等量・目標指向型の輸液が海外ガイドラインで重視されるが、心不全・腎不全・高齢者ではより慎重に調整する。[3], [9]
++- 疼痛は我慢させない。オピオイドを含む鎮痛薬を、呼吸抑制・血圧・意識・腎機能を見ながら使う。
++- 嘔吐、腸管麻痺、重症感が強い間は絶飲食とし、改善すれば早期経口摂取または経腸栄養を検討する。不要な長期絶食は避ける。[2], [5]
++- 胆管炎、持続する胆道閉塞、感染性膵壊死が疑われる場合を除き、予防的抗菌薬を漫然と開始しない。[1], [2], [5]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状況 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 消化管穿孔・汎発性腹膜炎 | 手術・緊急介入が遅れる | 板状硬、反跳痛、free air、急な増悪 |
++| 高 | 腸管虚血 | 早期所見が乏しく致死的 | 強い疼痛、乳酸上昇、心房細動、血便 |
++| 高 | 大動脈解離・腹部大動脈瘤破裂 | 背部痛で膵炎に見える | 突然発症、血圧左右差、拍動性腫瘤、ショック |
++| 高 | 急性胆管炎・胆嚢炎 | ERCP・抗菌薬・ドレナージの判断が必要 | 発熱、黄疸、胆道系酵素上昇、胆管拡張 |
++| 中 | 急性冠症候群 | 心窩部痛で来る | ECG変化、トロポニン、冷汗、リスク因子 |
++| 中 | 高TG血症性膵炎・高Ca血症 | 初期原因検索で治療が変わる | TG高値、乳び血清、Ca高値 |
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血中リパーゼ | 診断の中心 | アミラーゼより膵特異性が高く、可能なら優先する。[1] |
++| 血清アミラーゼ | 診断補助 | 唾液腺疾患、腎不全、腸管疾患でも上がる。発症時期で正常化しうる。 |
++| 血算、BUN/Cr、電解質、血糖 | 重症化・脱水・腎機能評価 | BUN上昇、Cr上昇、ヘマトクリット上昇は輸液反応性と重症化評価に使う。[3] |
++| AST/ALT、ALP、γ-GTP、Bil | 胆石性・胆管炎の評価 | ALT高値、黄疸、胆管拡張があれば胆道閉塞を疑う。 |
++| Ca、TG | 原因検索 | TGは1000 mg/dL以上で原因として強く疑うが、採血タイミングにも注意する。[3] |
++| CRP、動脈血ガス、乳酸 | 重症度・鑑別 | 低酸素、代謝性アシドーシス、乳酸上昇は膵炎以外の腹部救急も再考する。 |
++| 腹部エコー | 胆石・胆管拡張 | 初期評価に有用。陰性でも胆石性を完全には否定しない。[3] |
++| 造影CT | 診断不確実、重症疑い、合併症疑い | 発症早期は壊死評価が不十分なことがあり、腎機能・造影リスクも確認する。[1], [3] |
++
++## 治療・マネジメント
++
++- **輸液:** 循環不全、BUN/Cr上昇、ヘマトクリット上昇、尿量低下があれば補正する。WATERFALL試験では早期の過剰輸液が臨床転帰を改善せず、体液過剰を増やしたため、反復評価で調整する。[9]
++- **鎮痛:** 痛みは交感神経亢進、換気低下、評価困難につながる。禁忌を確認し、NSAIDs、アセトアミノフェン、オピオイドを施設手順に沿って使う。
++- **栄養:** 軽症で嘔吐や腸管麻痺が落ち着けば、早期経口摂取を検討する。重症で経口困難な場合も、可能なら早期経腸栄養を検討する。[2], [5]
++- **抗菌薬:** 予防投与は原則避ける。胆管炎、感染性壊死、肺炎・尿路感染など明確な感染巣があれば、その感染症として治療する。[1], [5]
++- **胆石性膵炎:** 胆管炎または持続する胆道閉塞があれば早期ERCPを専門科へ相談する。胆石性軽症例では再発予防の胆嚢摘出時期を入院中に相談する。[3], [5]
++- **重症例:** 臓器不全、低酸素、ショック、意識障害、尿量低下、予後因子スコア高値、造影CT grade高値では、ICU・高次施設・消化器内科・外科へ早くつなぐ。[1], [6]
++
++### 日本での注意
++
++- 日本の急性膵炎診療では、厚労省急性膵炎重症度判定基準の予後因子スコアと造影CT gradeが使われる。海外文献のBISAP、SIRS、modified Marshall分類だけで完結させない。[1], [6]
++- ナファモスタット、ガベキサートなどの蛋白分解酵素阻害薬は、日本の添付文書上は膵炎の急性症状改善に効能・効果がある製剤がある。ただし、救急外来の初期対応の主役は輸液、鎮痛、重症度評価、原因治療であり、使用は院内方針、添付文書、専門科判断を確認する。[7], [8]
++- PMDA添付文書は改訂されるため、投与量、配合変化、禁忌、相互作用、重篤な副作用は投与時点の最新版で確認する。[7], [8]
++
++## 図解
++
++![急性膵炎の初期アルゴリズム](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_01.png)
++
++![急性腹症で見逃さない確認項目](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_02.png)
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は膵炎でよいか、ほかの腹部救急を先に除外すべきか。
++- CTを今撮る理由があるか。診断不確実、重症疑い、合併症疑い、鑑別除外のどれか。
++- 輸液量は過不足ないか。尿量、BUN/Cr、ヘマトクリット、呼吸状態で調整できているか。
++- 重症度判定基準、ICU適応、転送基準、専門科コンサルトのタイミング。
++- 胆管炎・胆道閉塞があり、ERCPを急ぐべきか。
++- 抗菌薬や蛋白分解酵素阻害薬を使う場合、その根拠と施設方針。
++
++## 患者説明
++
++![急性膵炎の重症度評価と説明](../../assets/diagrams/急性膵炎を疑ったら救急外来で何をするか/急性膵炎を疑ったら救急外来で何をするか_03.png)
++
++- 「膵臓に急な炎症が起きている可能性があります。血液検査と必要な画像検査で確認します。」
++- 「多くは点滴、痛み止め、吐き気への対応で改善しますが、一部は呼吸・腎臓・循環に影響して重くなるため、何度も状態を見直します。」
++- 「原因として胆石、飲酒、脂質、カルシウム、薬剤などを調べます。原因によっては内視鏡や手術の相談が必要です。」
++- 「息苦しさ、痛みの増悪、尿が少ない、ぼんやりする、発熱や黄疸が出る場合はすぐ知らせてください。」
++
++## ピットフォール
++
++- アミラーゼが高いだけで膵炎と決めつける。リパーゼ、症状、画像、鑑別を合わせる。
++- CTを撮ったから安全と考える。発症早期は壊死や重症化を十分に反映しないことがある。
++- 「膵炎らしい腹痛」に引っ張られて、消化管穿孔、腸管虚血、大動脈疾患、ACSを見落とす。
++- 初期に大量輸液を固定量で続け、低酸素や体液過剰を見逃す。
++- 予防的抗菌薬をルーチンで開始する。
++- 胆管炎・閉塞性黄疸を伴う胆石性膵炎でERCP相談が遅れる。
++- 重症度判定を診断時だけで終え、24時間以内、24-48時間の再評価を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `腹痛で見逃してはいけない疾患.md`
++- 関連ノート候補: `急性胆管炎を疑ったら何をするか.md`
++- 関連ノート候補: `救急外来での輸液の考え方.md`
++- 関連ノート候補: `腹部CTを救急外来でいつ撮るか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜消化器.md`
++- `content/01_救急・初期対応/腹痛・消化管出血/MOC｜腹痛・消化管出血.md`
++
++## 参考文献
++
++[1] 急性膵炎診療ガイドライン2021改訂出版委員会. 急性膵炎診療ガイドライン 2021 第5版. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00697/
++
++[2] 岡本好司. 急性膵炎診療フローチャートとPancreatitis Bundles 2021. 膵臓. 2022;37(5):222-228. https://doi.org/10.2958/suizo.37.222
++
++[3] Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437. https://doi.org/10.14309/ajg.0000000000002645
++
++[4] Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. https://doi.org/10.1136/gutjnl-2012-302779
++
++[5] Crockett SD, Wani S, Gardner TB, et al. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018;154(4):1096-1101. https://doi.org/10.1053/j.gastro.2018.01.032
++
++[6] 片岡慶正. 急性膵炎重症度判定基準2008改訂―検証と今後の展開. 日本消化器病学会雑誌. 2008;105(8):1166-1173. https://doi.org/10.11405/nisshoshi.105.1166
++
++[7] PMDA. ナファモスタットメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999407D2358?user=1
++
++[8] PMDA. ガベキサートメシル酸塩注射用 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3999403D2120?user=1
++
++[9] de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis. N Engl J Med. 2022;387(11):989-1000. https://doi.org/10.1056/NEJMoa2202884
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。急性膵炎の救急外来初期対応、検査、CT適応、輸液、重症度評価、図解3点を追加。
+
+2026-04-27T10:51:30.214217Z ERROR codex_core::session: failed to record rollout items: thread 019dce75-3833-7d81-9ebf-5f566f22fd64 not found
+tokens used
+242,646
+

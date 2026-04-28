@@ -1,0 +1,2301 @@
+[START] 2026-04-27 19:33:38
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 転倒高齢者を救急外来でどう評価するか
+- 実タイトル: 転倒高齢者を救急外来でどう評価するか
+- 説明: 外傷評価だけでなく、失神、感染、薬剤、環境要因、虐待リスクまで考える。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+- 図解保存先: content/assets/diagrams/転倒高齢者を救急外来でどう評価するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/転倒高齢者を救急外来でどう評価するか
+- 図解ファイル接頭辞: 転倒高齢者を救急外来でどう評価するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `転倒高齢者を救急外来でどう評価するか_01.png`, `転倒高齢者を救急外来でどう評価するか_02.png`, `転倒高齢者を救急外来でどう評価するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+**記事ファイル**
+- [転倒高齢者を救急外来でどう評価するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md)
+
+**作成した図解ファイル**
+- [転倒高齢者を救急外来でどう評価するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
+- [転倒高齢者を救急外来でどう評価するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
+- [転倒高齢者を救急外来でどう評価するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
+
+**確認した日本の主要ソース**
+- 日本老年医学会「高齢者の安全な薬物療法ガイドライン2015」
+- 厚生労働省「高齢者虐待への対応と養護者支援」国マニュアル
+- PMDA 医療用医薬品情報検索・添付文書
+- 日本脳神経外傷学会「頭部外傷治療・管理のガイドライン 第4版」書誌情報
+- 厚生労働省 介護予防・転倒予防関連資料
+
+**確認した海外・国際主要ソース**
+- NICE NG249 Falls guideline
+- World guidelines for falls prevention and management
+- CDC STEADI
+- NICE NG232 Head injury
+- ACEP 2023 mild traumatic brain injury clinical policy
+- ESC 2018 syncope guideline
+- AGS Beers Criteria 2023
+
+検査では、画像リンク実在、参考文献URL 10件、引用番号対応、wikilinkなし、禁止図解形式なし、明らかな mojibake なしを確認しました。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce80-7a64-70a2-be40-c2faab98ffe4
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 転倒高齢者を救急外来でどう評価するか
+- 実タイトル: 転倒高齢者を救急外来でどう評価するか
+- 説明: 外傷評価だけでなく、失神、感染、薬剤、環境要因、虐待リスクまで考える。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+- 図解保存先: content/assets/diagrams/転倒高齢者を救急外来でどう評価するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/転倒高齢者を救急外来でどう評価するか
+- 図解ファイル接頭辞: 転倒高齢者を救急外来でどう評価するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `転倒高齢者を救急外来でどう評価するか_01.png`, `転倒高齢者を救急外来でどう評価するか_02.png`, `転倒高齢者を救急外来でどう評価するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:33:39.863875Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用する Skills は、臨床根拠の整理、記事作成、図解生成の3つです。まずテンプレートと既存構成を確認し、国内外ソースを調べてから本文と画像を作ります。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\content\\80_テンプレート\\Template｜クリニカルクエスチョン.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\content\\01_救急・初期対応\\外傷・熱傷・中毒' -Force | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 864ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 936ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 933ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 996ms:
+codex
+テンプレートファイル自体に mojibake が残っています。記事には読めない文字列を持ち込めないため、同じ frontmatter キーと標準見出し構成を保ちつつ、日本語として読める値・見出しに直して使います。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | Select-Object -First 30' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^clinical_area:|''^## まず結論|MOC更新候補|''^tags:" content -g "*.md" | Select-Object -First 80' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content' -Recurse -Filter '*.md' | Select-Object -First 8 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1142ms:
+content\90_未分類・インボックス\Inbox｜あとで整理.md:5:tags:
+content\90_未分類・インボックス\Draft｜作成中.md:5:tags:
+content\80_テンプレート\Template｜薬剤まとめ.md:5:tags:
+content\80_テンプレート\Template｜疾患まとめ.md:5:tags:
+content\80_テンプレート\Template｜検査まとめ.md:5:tags:
+content\80_テンプレート\Template｜手技まとめ.md:5:tags:
+content\80_テンプレート\Template｜当直対応.md:5:tags:
+content\80_テンプレート\Template｜クリニカルクエスチョン.md:6:tags:
+content\80_テンプレート\Template｜クリニカルクエスチョン.md:11:clinical_area: "{{clinical_area}}"
+content\80_テンプレート\Template｜クリニカルクエスチョン.md:27:## まず結論
+content\80_テンプレート\Template｜クリニカルクエスチョン.md:79:## MOC更新候補
+content\80_テンプレート\Template｜MOC.md:5:tags:
+content\00_MOC\MOC｜医療安全・法律・倫理.md:5:tags:
+content\00_MOC\MOC｜内分泌・代謝.md:5:tags:
+content\00_MOC\MOC｜呼吸器.md:5:tags:
+content\00_MOC\MOC｜外科・整形・皮膚.md:5:tags:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:27:## まず結論
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:137:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:28:## まず結論
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:129:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:27:## まず結論
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:130:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:27:## まず結論
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:132:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:29:## まず結論
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:147:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:27:## まず結論
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:133:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:27:## まず結論
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:135:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:27:## まず結論
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:127:## MOC更新候補
+content\00_MOC\MOC｜輸液・電解質・酸塩基.md:5:tags:
+content\00_MOC\MOC｜血液・腫瘍・輸血.md:5:tags:
+content\00_MOC\MOC｜薬剤・処方・副作用.md:5:tags:
+content\00_MOC\MOC｜膠原病・免疫・アレルギー.md:5:tags:
+content\00_MOC\MOC｜腎臓・泌尿器.md:5:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:27:## まず結論
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:137:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:27:## まず結論
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:164:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:27:## まず結論
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:132:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md:27:## まず結論
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md:136:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:27:## まず結論
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:124:## MOC更新候補
+content\00_MOC\MOC｜総合入口.md:6:tags:
+content\00_MOC\MOC｜精神・せん妄・睡眠.md:5:tags:
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:27:## まず結論
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:145:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md:6:tags:
+
+2026-04-27T10:34:10.496893Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.2 seconds
+Output:
+content\90_未分類・インボックス\Inbox｜あとで整理.md
+content\90_未分類・インボックス\Draft｜作成中.md
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_03.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_02.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_01.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_03.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_02.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_01.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_03.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_02.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_01.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_03.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_02.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_01.png
+content\assets\diagrams\救急患者で上級医を呼ぶタイミングはどう判断するか\救急患者で上級医を呼ぶタイミングはどう判断するか_03.png
+content\assets\diagrams\救急患者で上級医を呼ぶタイミングはどう判断するか\救急患者で上級医を呼ぶタイミングはどう判断するか_02.png
+content\assets\diagrams\救急患者で上級医を呼ぶタイミングはどう判断するか\救急患者で上級医を呼ぶタイミングはどう判断するか_01.png
+content\assets\diagrams\救急外来で診断がつかない患者をどうマネジメントするか\救急外来で診断がつかない患者をどうマネジメントするか_03.png
+content\assets\diagrams\救急外来で診断がつかない患者をどうマネジメントするか\救急外来で診断がつかない患者をどうマネジメントするか_02.png
+content\assets\diagrams\救急外来で診断がつかない患者をどうマネジメントするか\救急外来で診断がつかない患者をどうマネジメントするか_01.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_03.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_02.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_01.png
+
+ exited 1 in 1191ms:
+content\90_未分類・インボックス\Inbox｜あとで整理.md
+content\90_未分類・インボックス\Draft｜作成中.md
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_03.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_02.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_01.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_03.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_02.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_01.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_03.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_02.png
+content\assets\diagrams\失神とけいれんをどう見分けるか\失神とけいれんをどう見分けるか_01.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_03.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_02.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_01.png
+content\assets\diagrams\救急患者で上級医を呼ぶタイミングはどう判断するか\救急患者で上級医を呼ぶタイミングはどう判断するか_03.png
+content\assets\diagrams\救急患者で上級医を呼ぶタイミングはどう判断するか\救急患者で上級医を呼ぶタイミングはどう判断するか_02.png
+content\assets\diagrams\救急患者で上級医を呼ぶタイミングはどう判断するか\救急患者で上級医を呼ぶタイミングはどう判断するか_01.png
+content\assets\diagrams\救急外来で診断がつかない患者をどうマネジメントするか\救急外来で診断がつかない患者をどうマネジメントするか_03.png
+content\assets\diagrams\救急外来で診断がつかない患者をどうマネジメントするか\救急外来で診断がつかない患者をどうマネジメントするか_02.png
+content\assets\diagrams\救急外来で診断がつかない患者をどうマネジメントするか\救急外来で診断がつかない患者をどうマネジメントするか_01.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_03.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_02.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_01.png
+
+ succeeded in 1258ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜内分泌・代謝.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜医療安全・法律・倫理.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜呼吸器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜外科・整形・皮膚.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜小児・産婦人科.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜心電図・循環器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜感染症・抗菌薬.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜救急・初期対応.md
+
+web search: 
+web search: 日本老年医学会 高齢者 転倒 ガイドライン 薬物療法 2015 PDF
+web search: 
+web search: NICE falls older people assessment emergency department guideline falls in older people
+web search: 
+web search: 2023 AGS Beers Criteria falls benzodiazepines opioids older adults DOI
+web search: 
+web search: 日本循環器学会 失神 ガイドライン 2012 2023 PDF
+web search: 
+web search: PMDA イグザレルト 添付文書 頭蓋内出血 高齢者 転倒
+codex
+国内資料は、老年医学会の薬物療法、厚労省の転倒・高齢者虐待、PMDA添付文書、国内頭部外傷/JATEC系の書誌情報を確認しています。海外は NICE 2025 falls、NICE/ACEP頭部外傷、CDC STEADI、World falls guideline、AGS Beers を軸にします。
+codex
+図解は3点生成でき、表示上は日本語の大きな崩れはありません。次に生成物をプロジェクト配下へ保存し、リンク挿入前に実在確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath $env:USERPROFILE'"\\.codex -Recurse -Include *.png,*.webp,*.jpg -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\ABCDE・一次評価\\救急患者で上級医を呼ぶタイミングはどう判断するか.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\ABCDE・一次評価\\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 840ms:
+---
+title: "謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・
+description: "遐比ｿｮ蛹ｻ縺御ｸ莠ｺ縺ｧ謚ｱ縺郁ｾｼ縺ｾ縺壹∝些髯ｺ縺ｪ繝舌う繧ｿ繝ｫ縲、BCDE逡ｰ蟶ｸ縲∬ｨｺ譁ｭ譛ｪ遒ｺ螳壹・諤･螟我ｾ九〒譌ｩ繧√↓荳顔ｴ壼現縺ｸ繧ｨ繧ｹ繧ｫ繝ｬ繝ｼ繧ｷ繝ｧ繝ｳ縺吶ｋ縺溘ａ縺ｮ蛻､譁ｭ蝓ｺ貅悶・
+aliases:
+  - "荳顔ｴ壼現繧ｳ繝ｼ繝ｫ"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂繝ｻ逞・｣滓･螟峨〒縲∫比ｿｮ蛹ｻ縺後瑚・蛻・〒縺ｩ縺薙∪縺ｧ隕九ｋ縺九阪→縲後＞縺､荳顔ｴ壼現繧貞他縺ｶ縺九阪ｒ縺ｩ縺・愛譁ｭ縺吶ｋ縺九・
+## 縺ｾ縺夂ｵ占ｫ・
+- **ABCDE縺ｮ縺ｩ繧後°縺檎ｴ邯ｻ縺励◎縺・↑繧峨∬ｨｺ譁ｭ蜷阪′縺､縺丞燕縺ｫ荳顔ｴ壼現繧貞他縺ｶ縲・* 豌鈴％縲∝他蜷ｸ縲∝ｾｪ迺ｰ縲∵э隴倥・逡ｰ蟶ｸ縺ｯ縲∝次蝗讀懃ｴ｢繧医ｊ蜈医↓莠ｺ繧帝寔繧√ｋ蜷亥峙縺ｧ縺ゅｋ縲・1],[2]
+- **NEWS2 5轤ｹ莉･荳翫√∪縺溘・蜊倅ｸ鬆・岼3轤ｹ逶ｸ蠖薙・逡ｰ蟶ｸ縺ｯ縲∝ｰ代↑縺上→繧らｷ頑･繝ｬ繝薙Η繝ｼ縺ｮ豌ｴ貅・*縺ｨ縺励※謇ｱ縺・・EWS2 7轤ｹ莉･荳顔嶌蠖薙∝ｿ・●豁｢繝ｻ蜻ｼ蜷ｸ蛛懈ｭ｢繝ｻ繧ｷ繝ｧ繝・け縺ｧ縺ｯ謨第･繝√・繝縲！CU縲∝ｰる摩遘代ｒ蜷ｫ繧√※蜷梧凾縺ｫ蜍輔￥縲・3],[4]
+- **縲瑚ｨｺ譁ｭ譛ｪ遒ｺ螳壹〒謔ｪ蛹悶＠縺ｦ縺・ｋ縲阪梧､懈渊髯ｰ諤ｧ縺縺梧ｧ伜ｭ舌′縺翫°縺励＞縲阪悟・鄂ｮ蠕後ｂ謾ｹ蝟・＠縺ｪ縺・阪ｂ蜻ｼ縺ｶ逅・罰縺ｫ縺ｪ繧九・* 繧ｹ繧ｳ繧｢繧医ｊ繧り・蠎顔噪諛ｸ蠢ｵ繧貞━蜈医☆繧九・3],[4]
+- **蜻ｼ縺ｶ蜑阪↓螳檎挑縺ｪ髑大挨繧剃ｽ懊ｉ縺ｪ縺・・* 縺ｾ縺壼ｿ懈抄隕∬ｫ九√Δ繝九ち繝ｼ縲・・邏縲・撕閼郁ｷｯ縲∬｡邉悶∝ｿ・崕蝗ｳ縲∝ｿ・ｦ√↑陂・函貅門ｙ繧剃ｸｦ陦後☆繧九・1],[2]
+- **SBAR縺ｧ遏ｭ縺丈ｼ昴∴繧九・* 縲檎憾豕√∬レ譎ｯ縲∬ｩ穂ｾ｡縲∽ｾ晞ｼ縲阪ｒ30-60遘偵〒險縺医ｋ縺ｨ縲∽ｸ顔ｴ壼現縺ｯ譚･繧九∋縺咲ｷ頑･蠎ｦ縺ｨ謖∝盾縺吶∋縺肴ｺ門ｙ繧貞愛譁ｭ縺励ｄ縺吶＞縲・5]
+- 譌･譛ｬ縺ｧ縺ｯRRS縲∵舞諤･繧ｳ繝ｼ繝ｫ縲！CU繧ｳ繝ｼ繝ｫ縲∝ｽ鍋峩荳顔ｴ壼現縺ｸ縺ｮ騾｣邨｡邨瑚ｷｯ縺梧命險ｭ縺ｧ逡ｰ縺ｪ繧九・*繝ｭ繝ｼ繧ｫ繝ｫ縺ｪ襍ｷ蜍募渕貅悶→髮ｻ隧ｱ逡ｪ蜿ｷ繧貞共蜍吝燕縺ｫ遒ｺ隱阪☆繧・*縺薙→縺悟ｮ牙・陦悟虚縺ｧ縺ゅｋ縲・6]
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. **襍､菫｡蜿ｷ縺ｪ繧牙叉繧ｳ繝ｼ繝ｫ**  
+   蠢・●豁｢繝ｻ蜻ｼ蜷ｸ蛛懈ｭ｢縲∵ｰ鈴％髢牙｡槭ヾpO2菴惹ｸ九∝庶邵ｮ譛溯｡蝨ｧ菴惹ｸ九√す繝ｧ繝・け蠕ｴ蛟吶∵э隴倬囿螳ｳ縲√￠縺・ｌ繧薙∵･騾溘↑蜃ｺ陦縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ逍代＞縲・㍾逞・､門す縺ｯ縲∬ｨｺ譁ｭ遒ｺ螳壼燕縺ｫ荳顔ｴ壼現繝ｻ謨第･繝√・繝縺ｸ騾｣邨｡縺吶ｋ縲・1],[2]
+2. **繧ｹ繧ｳ繧｢蛹悶〒縺阪ｋ繧ゅ・縺ｯ繧ｹ繧ｳ繧｢蛹悶☆繧・*  
+   蜻ｼ蜷ｸ謨ｰ縲ヾpO2縲・・邏謚穂ｸ弱∝庶邵ｮ譛溯｡蝨ｧ縲∬ц諡阪∵э隴倥∽ｽ捺ｸｩ繧偵◎繧阪∴縲¨EWS2繧・命險ｭ縺ｮ譌ｩ譛溯ｭｦ蜻翫せ繧ｳ繧｢縺ｧ蜈ｱ騾夊ｨ隱槭↓縺吶ｋ縲・3],[4]
+3. **繧ｹ繧ｳ繧｢縺御ｽ弱￥縺ｦ繧ゅ碁＆蜥梧─縲阪′縺ゅｌ縺ｰ逶ｸ隲・☆繧・*  
+   NICE縺ｯ縲∵が蛹悶Μ繧ｹ繧ｯ縺ｸ縺ｮ蜿榊ｿ懊・繧ｹ繧ｳ繧｢縺縺代〒縺ｪ縺剰・蠎顔噪諛ｸ蠢ｵ縺ｧ繧りｵｷ蜍輔☆縺ｹ縺阪→縺励※縺・ｋ縲・3]
+4. **蜻ｼ縺ｶ蜀・ｮｹ繧担BAR縺ｫ蝨ｧ邵ｮ縺吶ｋ**  
+   S: 菴輔′襍ｷ縺阪※縺・ｋ縺九。: 縺ｩ繧薙↑謔｣閠・°縲、: 菴輔′蜊ｱ縺ｪ縺・→閠・∴繧九°縲ヽ: 菴輔ｒ萓晞ｼ縺吶ｋ縺九√・鬆・〒莨昴∴繧九・5]
+5. **荳顔ｴ壼現繧貞ｾ・▽髢薙↓蜀崎ｩ穂ｾ｡縺吶ｋ**  
+   ABCDE縲√ヰ繧､繧ｿ繝ｫ縲√Δ繝九ち繝ｼ豕｢蠖｢縲∝ｰｿ驥上∫名逞帙∵э隴倥∵､懈渊邨先棡繧呈凾邉ｻ蛻励〒霑ｽ縺・∵が蛹悶☆繧後・蜀阪さ繝ｼ繝ｫ縺吶ｋ縲・
+![荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｮ蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇01.png)
+
+## 蛻晄悄蟇ｾ蠢・
+- **莠ｺ繧貞他縺ｶ**: 荳顔ｴ壼現縲∫恚隴ｷ蟶ｫ繝ｪ繝ｼ繝繝ｼ縲∵舞諤･繝√・繝縲ヽRS縲！CU縲∝ｰる摩遘代∵叛蟆・ｷ壹∵､懈渊驛ｨ縺ｪ縺ｩ縲∵命險ｭ縺ｮ邨瑚ｷｯ縺ｧ蜷梧凾縺ｫ蜍輔°縺吶・- **蝣ｴ謇繧呈紛縺医ｋ**: 蜃ｦ鄂ｮ螳､縲∬・逕溷ｮ､縲√Δ繝九ち繝ｼ蜿ｯ閭ｽ縺ｪ繝吶ャ繝峨・・邏繝ｻ蜷ｸ蠑輔・繝舌ャ繧ｰ繝舌Ν繝悶・繧ｹ繧ｯ繝ｻ髯､邏ｰ蜍募勣繧呈ｺ門ｙ縺吶ｋ縲・- **ABCDE繧貞酔譎ゆｸｦ陦後〒隕九ｋ**: 豌鈴％縺ｮ髢矩壹∝他蜷ｸ謨ｰ縺ｨSpO2縲∝ｾｪ迺ｰ縺ｨ譛ｫ譴｢蜀ｷ諢溘∵э隴倥∽ｽ捺ｸｩ繝ｻ逋ｺ逍ｹ繝ｻ螟門す繧堤｢ｺ隱阪☆繧九・- **譛蟆城剞縺ｮ蜊ｳ譎よ､懈渊**: 陦邉悶・2隱伜ｰ主ｿ・崕蝗ｳ縲∬｡豸ｲ繧ｬ繧ｹ繝ｻ荵ｳ驟ｸ縲∵治陦縲∬｡豸ｲ蝓ｹ鬢翫∝ｰｿ讀懈渊縲∝ｦ雁ｨ蜿榊ｿ懊∝ｿ・ｦ√↑逕ｻ蜒上ｒ逶ｮ逧・挨縺ｫ霑ｽ蜉縺吶ｋ縲・- **險倬鹸縺吶ｋ**: 蜻ｼ繧薙□譎ょ綾縲∝他繧薙□逶ｸ謇九∽ｼ昴∴縺溷・螳ｹ縲∬ｿ皮ｭ斐√ヰ繧､繧ｿ繝ｫ謗ｨ遘ｻ縲∝・鄂ｮ縺ｸ縺ｮ蜿榊ｿ懊ｒ谿九☆縲３RS驕狗畑縺ｧ縺ｯ襍ｷ蜍穂ｺ倶ｾ九・繝・・繧ｿ蜿朱寔縺ｨ謖ｯ繧願ｿ斐ｊ繧る㍾隕√〒縺ゅｋ縲・6]
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 蠢・●豁｢繝ｻ蜻ｼ蜷ｸ蛛懈ｭ｢蜑咲憾諷・| 謨ｰ蛻・腰菴阪〒霆｢蟶ｰ縺悟､峨ｏ繧・| 蜿榊ｿ懊↑縺励∫焚蟶ｸ蜻ｼ蜷ｸ縲∬ц諡堺ｸ肴・縲∝ｾ占ц繝ｻ鬆ｻ閼医√メ繧｢繝弱・繧ｼ |
+| 鬮・| 謨苓｡逞・・謨苓｡逞・ｧ繧ｷ繝ｧ繝・け | 霑・溯ｩ穂ｾ｡縲∝淹鬢翫∵蒲闖瑚脈縲∝・譛溯・逕溘！CU蛻､譁ｭ縺悟ｿ・ｦ・| 諢滓沒逍代＞縲；CS菴惹ｸ九∝他蜷ｸ謨ｰ蠅怜刈縲∝庶邵ｮ譛溯｡蝨ｧ菴惹ｸ九∽ｹｳ驟ｸ荳頑・縲∝ｰｿ驥丈ｽ惹ｸ・[7] |
+| 鬮・| 諤･諤ｧ蜀逞・咏ｾ､繝ｻ閾ｴ豁ｻ逧・ｸ肴紛閼・| ECG縺ｨ蜀咲′豬√・髯､邏ｰ蜍輔・驕・ｌ縺悟些髯ｺ | 閭ｸ逞帙∝・豎励∝､ｱ逾槭ヾT螟牙喧縲∝ｺ・ｯ・↑荳肴紛閼・|
+| 鬮・| 閼ｳ蜊剃ｸｭ繝ｻ鬆ｭ闢句・蜃ｺ陦 | 譎る俣萓晏ｭ倥・豐ｻ逋ゅ→豌鈴％邂｡逅・′髢｢繧上ｋ | 迚・ｺｻ逞ｺ縲∝､ｱ隱槭∫ｪ∫┯縺ｮ鬆ｭ逞帙∵э隴倬囿螳ｳ縲∵蒲蜃晏崋阮ｬ |
+| 鬮・| 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ | 豌鈴％豬ｮ閻ｫ繝ｻ繧ｷ繝ｧ繝・け縺ｸ諤･騾溘↓騾ｲ繧 | 阨・ｺｻ逍ｹ縲∝迄魑ｴ縲∬｡蝨ｧ菴惹ｸ九∵ｶ亥喧蝎ｨ逞・憾縲∵屎髴ｲ豁ｴ |
+| 鬮・| 螟ｧ蜃ｺ陦繝ｻ螟ｧ蜍戊ц隗｣髮｢繝ｻ閧ｺ蝪樊薙・邱雁ｼｵ諤ｧ豌苓・ | 蛻晄悄逕ｻ蜒上′縺昴ｍ縺・燕縺ｫ繧ｷ繝ｧ繝・け蛹悶☆繧・| 閭ｸ閭碁Κ逞帙∝他蜷ｸ蝗ｰ髮｣縲∫援蛛ｴ蜻ｼ蜷ｸ髻ｳ菴惹ｸ九・ｸ髱呵ц諤貞ｼｵ縲∝､門す縲．VT繝ｪ繧ｹ繧ｯ |
+| 荳ｭ | 菴手｡邉悶・髮ｻ隗｣雉ｪ逡ｰ蟶ｸ繝ｻ阮ｬ迚ｩ荳ｭ豈・| 豐ｻ逋ょ庄閭ｽ縺縺瑚ｦ矩・☆縺ｨ諢剰ｭ倬囿螳ｳ繝ｻ荳肴紛閼・| 陦邉也焚蟶ｸ縲＿T蟒ｶ髟ｷ縲∝ｾ占ц縲∫ｸｮ迸ｳ縲∵恪阮ｬ豁ｴ |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 繝舌う繧ｿ繝ｫ蜀肴ｸｬ螳壹¨EWS2/譁ｽ險ｭ繧ｹ繧ｳ繧｢ | 謔ｪ蛹悶・螳｢隕ｳ蛹悶∽ｸ顔ｴ壼現縺ｸ縺ｮ蜈ｱ騾夊ｨ隱・| 繧ｹ繧ｳ繧｢縺ｯ閾ｨ蠎雁愛譁ｭ繧堤ｽｮ縺肴鋤縺医↑縺・る＆蜥梧─縺後≠繧後・菴弱せ繧ｳ繧｢縺ｧ繧ら嶌隲・☆繧九・3],[4] |
+| 陦邉・| 諢剰ｭ倬囿螳ｳ繝ｻ縺代＞繧後ｓ繝ｻ逋ｺ豎励・蜿ｯ騾・屏蟄・| 謖・・陦邉悶□縺代〒邨ゅｏ繧峨★縲∝次蝗縺ｨ蜀堺ｽ惹ｸ九ｒ遒ｺ隱阪☆繧九・|
+| 12隱伜ｰ主ｿ・崕蝗ｳ繝ｻ繝｢繝九ち繝ｼ | ACS縲∽ｸ肴紛閼医・ｫ婁陦逞・＿T蟒ｶ髟ｷ | 閭ｸ逞帙↑縺励・ACS繧・崕隗｣雉ｪ逡ｰ蟶ｸ繧ゅ≠繧九・|
+| 陦豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ | 菴朱・邏縲∵鋤豌嶺ｸ榊・縲∽ｻ｣隰晄ｧ繧｢繧ｷ繝峨・繧ｷ繧ｹ縲∝ｾｪ迺ｰ荳榊・ | 謨苓｡逞・桝縺・〒縺ｯ荵ｳ驟ｸ貂ｬ螳壹→蜀崎ｩ穂ｾ｡縺悟・譛溷ｯｾ蠢懊・荳驛ｨ縺ｫ縺ｪ繧九・7] |
+| 謗｡陦縲∬｡豸ｲ蝓ｹ鬢翫∝ｰｿ繝ｻ蝟逞ｰ縺ｪ縺ｩ | 諢滓沒縲∬ｲｧ陦縲・崕隗｣雉ｪ縲∬・閧晄ｩ溯・縲∝・蝗ｺ | 謚苓曙阮ｬ髢句ｧ九ｒ荳榊ｿ・ｦ√↓驕・ｉ縺帙↑縺・ょ淹鬢頑治蜿悶→蛻晄悄豐ｻ逋ゅｒ荳ｦ陦後☆繧九・7],[8] |
+| 逕ｻ蜒乗､懈渊 | 豌苓・縲∬ぜ轤弱∝・陦縲∬ｧ｣髮｢縲∬┻蜊剃ｸｭ縲∬・驛ｨ逍ｾ謔｣ | 荳榊ｮ牙ｮ壽ぅ閠・ｒ讀懈渊螳､縺ｸ蜍輔°縺吝燕縺ｫ縲∵成騾∝庄蜷ｦ繧剃ｸ顔ｴ壼現縺ｨ豎ｺ繧√ｋ縲・|
+
+![隕矩・＠繧呈ｸ帙ｉ縺吝・隧穂ｾ｡繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇02.png)
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **譛蛻昴・豐ｻ逋ゅ・縲瑚ｨｺ譁ｭ遒ｺ螳壹阪〒縺ｯ縺ｪ縺上檎ｴ邯ｻ縺ｮ莠磯亟縲阪°繧牙ｧ九ａ繧九・* 驟ｸ邏縲∵ｰ鈴％遒ｺ菫晄ｺ門ｙ縲∽ｽ謎ｽ阪∝精蠑輔・撕閼郁ｷｯ縲∬ｼｸ豸ｲ縲∝悸霑ｫ豁｢陦縲∽ｽ手｡邉冶｣懈ｭ｣縲・勁邏ｰ蜍募勣貅門ｙ縺ｪ縺ｩ繧偵∽ｸ顔ｴ壼現繧貞他縺ｳ縺ｪ縺後ｉ騾ｲ繧√ｋ縲・1],[2]
+- **謨苓｡逞・桝縺・〒縺ｯ縲∬ｿ・溯ｩ穂ｾ｡縲∽ｹｳ驟ｸ縲∝淹鬢翫∫ｵ碁ｨ鍋噪謚苓曙阮ｬ縲∵─譟灘ｷ｣謗｢邏｢縲∝・譛溯・逕溘ｒ繧ｻ繝・ヨ縺ｧ閠・∴繧九・* J-SSCG2024縺ｯ縲∵─譟薙→閾灘勣髫懷ｮｳ繧堤桝縺｣縺溘ｉ霑・溯ｩ穂ｾ｡縺ｨ蛻晄悄豐ｻ逋ゅヰ繝ｳ繝峨Ν繧定｡後≧讒区・繧堤､ｺ縺励※縺・ｋ縲・7]
+- **譏・悸阮ｬ縲∬ｼｸ陦縲・式髱吶∵ｰ礼ｮ｡謖ｿ邂｡縲∵蒲陦譬鍋凾豕輔∽ｾｵ隘ｲ逧・・鄂ｮ縺ｯ荳莠ｺ縺ｧ髢句ｧ九＠縺ｪ縺・・* 蠢・ｦ∵ｧ縺瑚ｿｫ繧九⊇縺ｩ縲∽ｸ顔ｴ壼現繝ｻ蟆る摩遘代・ICU縺ｸ譌ｩ縺上▽縺ｪ縺舌・- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*: NEWS2縺ｯ譛臥畑縺ｪ蜈ｱ騾夊ｨ隱槭□縺後∝嵜蜀・・譁ｽ險ｭ縺ｧ讓呎ｺ門喧縺輔ｌ縺滓ｳ慕噪繝ｻ蛻ｶ蠎ｦ逧・ｵｷ蜍募渕貅悶〒縺ｯ縺ｪ縺・３RS縺ｮ譛臥┌縲∵舞諤･螟匁擂縺ｮ謖・尚邉ｻ邨ｱ縲！CU蜿励￠蜈･繧後∝ｽ鍋峩蟆る摩遘代∬ｼｸ陦繝ｻ騾蠖ｱ繝ｻ骼ｮ髱吶・謇ｿ隱肴焔鬆・・譁ｽ險ｭ縺斐→縺ｫ逡ｰ縺ｪ繧九・3],[6]
+- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*: 繝弱Ν繧｢繝峨Ξ繝翫Μ繝ｳ繧・い繝峨Ξ繝翫Μ繝ｳ縺ｯPMDA豺ｻ莉俶枚譖ｸ荳翫ｂ繧ｷ繝ｧ繝・け繝ｻ蠢・●豁｢縺ｪ縺ｩ縺ｧ謇ｱ繧上ｌ繧玖脈蜑､縺縺後・←蠢懊∵兜荳守ｵ瑚ｷｯ縲∝ｸ碁㊧縲√Δ繝九ち繝ｪ繝ｳ繧ｰ縲∝憶菴懃畑縲∵命險ｭ繝励Ο繝医さ繝ｫ縺ｮ遒ｺ隱阪′蠢・医〒縺ゅｋ縲ら比ｿｮ蛹ｻ蜊倡峡縺ｮ蛻､譁ｭ縺ｧ謚穂ｸ手ｨｭ險医＠縺ｪ縺・・9],[10]
+- **繧ｨ繧ｹ繧ｫ繝ｬ繝ｼ繧ｷ繝ｧ繝ｳ蠕後ｂ閾ｪ蛻・・蠖ｹ蜑ｲ繧呈戟縺､縲・* 繝舌う繧ｿ繝ｫ謗ｨ遘ｻ繧定ｪｭ繧縲∝ｮｶ譌乗ュ蝣ｱ繧帝寔繧√ｋ縲∵､懈渊繧定ｿｽ縺・∵兜阮ｬ豁ｴ縺ｨ繧｢繝ｬ繝ｫ繧ｮ繝ｼ繧堤｢ｺ隱阪☆繧九∬ｨ倬鹸菫ゅ↓縺ｪ繧九∵成騾∵ｺ門ｙ繧偵☆繧九・
+## 蝗ｳ隗｣
+
+![荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｮ蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇01.png)
+
+![隕矩・＠繧呈ｸ帙ｉ縺吝・隧穂ｾ｡繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇02.png)
+
+![荳顔ｴ壼現繧ｳ繝ｼ繝ｫ縺ｮSBAR縺ｨ謔｣閠・ｪｬ譏讃(../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 縺薙・譁ｽ險ｭ縺ｧ縲悟叉繧ｳ繝ｼ繝ｫ縲阪軍RS襍ｷ蜍輔阪栗CU逶ｸ隲・阪↓縺ｪ繧句・菴鍋噪縺ｪ繝舌う繧ｿ繝ｫ繝ｻ逞・憾繝ｻ繧ｹ繧ｳ繧｢縺ｯ菴輔°縲・- NEWS2繧・劼蜀・掠譛溯ｭｦ蜻翫せ繧ｳ繧｢繧偵←縺ｮ蝣ｴ髱｢縺ｧ菴ｿ縺・√←縺ｮ轤ｹ謨ｰ縺ｧ隱ｰ縺ｫ騾｣邨｡縺吶ｋ縺九・- 謨第･螟匁擂縺ｧ險ｺ譁ｭ譛ｪ遒ｺ螳壹・縺ｾ縺ｾ蟶ｰ螳・ｒ讀懆ｨ弱＠縺ｦ繧医＞譚｡莉ｶ縲∬ｦｳ蟇溷・髯｢縺ｫ縺吶ｋ譚｡莉ｶ縺ｯ菴輔°縲・- 謨苓｡逞・桝縺・∬・逞帙∬┻蜊剃ｸｭ逍代＞縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縲∝､門す縲∝､ｧ蜃ｺ陦縺ｧ蟆る摩遘代∈蜷梧凾騾｣邨｡縺吶ｋ蝓ｺ貅悶・菴輔°縲・- 霈ｸ豸ｲ縲∵・蝨ｧ阮ｬ縲∵蒲闖瑚脈縲・式髱吶∬ｼｸ陦縲・蠖ｱCT縲∵ｰ礼ｮ｡謖ｿ邂｡縺ｮ譁ｽ險ｭ繝励Ο繝医さ繝ｫ縺ｨ縲∫比ｿｮ蛹ｻ縺悟腰迢ｬ縺ｧ陦後▲縺ｦ繧医＞遽・峇縺ｯ縺ｩ縺薙∪縺ｧ縺九・
+## 謔｣閠・ｪｬ譏・
+- 縲檎憾諷九′荳榊ｮ牙ｮ壹↑縺溘ａ縲∝次蝗繧定ｪｿ縺ｹ縺ｪ縺後ｉ隍・焚縺ｮ蛹ｻ蟶ｫ繝ｻ逵玖ｭｷ蟶ｫ縺ｧ蟇ｾ蠢懊＠縺ｾ縺吶ゅ・- 縲檎樟譎らせ縺ｧ縺ｯ險ｺ譁ｭ縺檎｢ｺ螳壹＠縺ｦ縺・↑縺・Κ蛻・′縺ゅｊ縺ｾ縺吶′縲∝些髯ｺ縺ｪ逞・ｰ励ｒ隕矩・＆縺ｪ縺・ｈ縺・↓讀懈渊縺ｨ蜀崎ｩ穂ｾ｡繧帝ｲ繧√∪縺吶ゅ・- 縲悟ｿ・ｦ√↓蠢懊§縺ｦ縲・寔荳ｭ豐ｻ逋ょｮ､縲∝ｰる摩遘代∝挨縺ｮ讀懈渊螳､縺ｸ遘ｻ蜍輔＠縺ｦ隧ｳ縺励￥蟇ｾ蠢懊＠縺ｾ縺吶ゅ・- 縲後＃螳ｶ譌上↓遒ｺ隱阪＠縺溘＞逞・ｭｴ繧・脈縺後≠繧翫∪縺吶ょ・縺九ｋ遽・峇縺ｧ謨吶∴縺ｦ縺上□縺輔＞縲ゅ・
+![荳顔ｴ壼現繧ｳ繝ｼ繝ｫ縺ｮSBAR縺ｨ謔｣閠・ｪｬ譏讃(../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇03.png)
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- **縲後∪縺險ｺ譁ｭ縺後▽縺・※縺・↑縺・°繧牙他縺ｹ縺ｪ縺・阪→閠・∴繧九・* 蜻ｼ縺ｶ逅・罰縺ｯ險ｺ譁ｭ蜷阪〒縺ｯ縺ｪ縺上・㍾逞・ｺｦ縲∽ｸ咲｢ｺ螳滓ｧ縲∵が蛹夜溷ｺｦ縺ｧ縺ゅｋ縲・- **蜻ｼ縺ｶ蜑阪↓讀懈渊繧偵◎繧阪∴繧医≧縺ｨ縺励※譎る俣繧貞､ｱ縺・・* 荳榊ｮ牙ｮ壽ぅ閠・〒縺ｯ縲∵､懈渊繧ｪ繝ｼ繝繝ｼ繧医ｊ蠢懈抄隕∬ｫ九′蜈医↓縺ｪ繧九％縺ｨ縺後≠繧九・- **SpO2繧・｡蝨ｧ縺縺代ｒ隕九ｋ縲・* 蜻ｼ蜷ｸ謨ｰ縲∵э隴倥∝ｰｿ驥上∵忰譴｢蜀ｷ諢溘∫坩閹壹∫名逞帙・螟牙喧縺悟・縺ｫ謔ｪ蛹悶ｒ遉ｺ縺吶％縺ｨ縺後≠繧九・- **縲梧､懈渊髯ｰ諤ｧ縲阪ｒ螳牙・縺ｨ隱､隗｣縺吶ｋ縲・* 蛻晏屓蠢・崕蝗ｳ縲∝・蝗曚T縲∝・蝗櫁｡豸ｲ讀懈渊縺碁匆諤ｧ縺ｧ繧ゅ∫裸迥ｶ縺ｮ騾ｲ陦後ｄ蜀崎ｩ穂ｾ｡縺ｧ譁ｹ驥昴・螟峨ｏ繧九・- **髮ｻ隧ｱ縺ｧ萓晞ｼ蜀・ｮｹ縺梧尠譏ｧ縺ｫ縺ｪ繧九・* 縲瑚ｦ九↓譚･縺ｦ縺ｻ縺励＞縲阪御ｻ翫☆縺先擂縺ｦ縺ｻ縺励＞縲阪栗CU驕ｩ蠢懊ｒ逶ｸ隲・＠縺溘＞縲阪梧諺邂｡貅門ｙ繧剃ｸ邱偵↓蛻､譁ｭ縺励◆縺・阪∪縺ｧ險縺・・- **謔｣閠・・螳ｶ譌剰ｪｬ譏弱ｒ蠕悟屓縺励↓縺励☆縺弱ｋ縲・* 荳咲｢ｺ螳滓ｧ縺ｨ邱頑･諤ｧ繧堤洒縺丞・譛峨＠縲∵､懈渊繝ｻ蜃ｦ鄂ｮ繝ｻ遘ｻ蜍輔・蜷梧э縺ｨ諠・ｱ蜿朱寔繧剃ｸｦ陦後☆繧九・
+## 髢｢騾｣繝弱・繝・
+- 迴ｾ譎らせ縺ｧ遒ｺ隱肴ｸ医∩縺ｮ髢｢騾｣繝弱・繝医↑縺励・- 髢｢騾｣繝弱・繝亥呵｣・ 縲窟BCDE隧穂ｾ｡縺ｮ騾ｲ繧∵婿縲阪後す繝ｧ繝・け謔｣閠・・蛻晄悄蟇ｾ蠢懊阪梧風陦逞・ｒ逍代≧謨第･謔｣閠・・蛻晄悄蟇ｾ蠢懊阪梧舞諤･螟匁擂縺ｧ蟶ｰ螳・＆縺帙※繧医＞縺玖ｿｷ縺・→縺阪・蛻､譁ｭ縲阪・
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md`
+- `content/00_MOC/MOC・懷現逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・md`
+- `content/00_MOC/MOC・懃羅譽溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 譌･譛ｬ陂・函蜊碑ｭｰ莨・ JRC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[2] American Heart Association. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult Basic Life Support. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-and-advanced-life-support
+
+[3] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. NICE guideline CG50. https://www.nice.org.uk/guidance/cg50
+
+[4] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
+
+[5] Agency for Healthcare Research and Quality. TeamSTEPPS: Tool: SBAR. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html
+
+[6] 荳ｭ譚台ｺｬ螟ｪ, 鬟ｯ蟆ｾ邏比ｸ驛・ 鮖ｿ轢ｬ髯ｽ荳, 縺ｻ縺・ Rapid Response System驕狗畑謖・・. 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨夐尅隱・ 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
+
+[7] 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨・ 譌･譛ｬ謨第･蛹ｻ蟄ｦ莨・ 譌･譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2024・・-SSCG2024・・ 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨夐尅隱・ 2024;31(Suppl):S1165-S1313. https://doi.org/10.3918/jsicm.2400001
+
+[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. https://doi.org/10.1007/s00134-021-06506-y
+
+[9] PMDA. 繝弱Ν繧｢繝峨Μ繝翫Μ繝ｳ豕ｨ1mg 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1
+
+[10] PMDA. 繧｢繝峨Ξ繝翫Μ繝ｳ豕ｨ0.1%繧ｷ繝ｪ繝ｳ繧ｸ縲後ユ繝ｫ繝｢縲・蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲・
+
+2026-04-27T10:39:01.611692Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.1 seconds
+Output:
+Get-Content : パス 'content\01_救急・初期対応\ABCDE・一次評価\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md' が存在しないため検出できません。
+発生場所 行:2 文字:1
++ Get-Content -LiteralPath 'content\01_救急・初期対応\ABCDE・一次評価\高齢者の意識障害でせん妄と ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (content\01_救急・初...器質疾患をどう見分けるか.md:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+ exited 1 in 1062ms:
+Get-Content : パス 'content\01_救急・初期対応\ABCDE・一次評価\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md' が存在しないため検出できません。
+発生場所 行:2 文字:1
++ Get-Content -LiteralPath 'content\01_救急・初期対応\ABCDE・一次評価\高齢者の意識障害でせん妄と ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (content\01_救急・初...器質疾患をどう見分けるか.md:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+2026-04-27T10:39:02.916899Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2.4 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-28-13-019dce7b-8020-7e53-891f-82e7bb14faa6.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-28-58-019dce7c-2f4d-7e81-b44e-987e77756cde.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-31-31-019dce7e-84f4-70a0-a88f-d84308bf79c9.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-33-26-019dce80-48a4-76f2-a473-ce07d19e4f71.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-21-21-019dce75-3833-7d81-9ebf-5f566f22fd64.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-33-39-019dce80-7a64-70a2-be40-c2faab98ffe4.jsonl       
+C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3c5b8da8819195d...
+C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4                                            
+
+
+
+ exited 1 in 2392ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-28-13-019dce7b-8020-7e53-891f-82e7bb14faa6.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-28-58-019dce7c-2f4d-7e81-b44e-987e77756cde.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-31-31-019dce7e-84f4-70a0-a88f-d84308bf79c9.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-33-26-019dce80-48a4-76f2-a473-ce07d19e4f71.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-21-21-019dce75-3833-7d81-9ebf-5f566f22fd64.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-33-39-019dce80-7a64-70a2-be40-c2faab98ffe4.jsonl       
+C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3c5b8da8819195d...
+C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4                                            
+
+
+
+web search: 
+web search: site:jpn-geriat-soc.or.jp 高齢者の安全な薬物療法ガイドライン 2015 PDF 転倒
+web search: 
+web search: NICE falls older people assessment guideline 2025 multifactorial assessment
+web search: 
+web search: NICE falls assessment multifactorial older people guideline NG249 2025
+web search: 
+web search: Head injury assessment and early management NICE NG232 anticoagulant CT 2023 recommendations
+web search: 
+web search: 日本脳神経外傷学会 頭部外傷治療管理のガイドライン 第4版 PDF
+web search: 
+web search: PMDA ゾルピデム 添付文書 高齢者 転倒 骨折
+web search: 
+web search: American Geriatrics Society 2023 Beers Criteria falls benzodiazepines doi
+web search: 
+web search: 日本循環器学会 失神 診断 治療 ガイドライン PDF
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-7a64-70a2-be40-c2faab98ffe4' -File | Sort-Object LastWriteTime | Select-Object FullName,Length,LastWriteTime | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 644ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3b
+                c7829c819197937e77a2645f65.png
+Length        : 1743635
+LastWriteTime : 2026/04/27 19:36:17
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3c
+                2238e88191891389c466bc8cec.png
+Length        : 1533795
+LastWriteTime : 2026/04/27 19:37:14
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce80-7a64-70a2-be40-c2faab98ffe4\ig_0b95a53db652b0620169ef3c
+                5b8da8819195d5fe569c50ca95.png
+Length        : 1880276
+LastWriteTime : 2026/04/27 19:38:53
+
+
+
+
+web search: 
+web search: NICE NG249 Falls assessment and prevention in older people older people at higher risk recommendations multifactorial falls assessment
+web search: 
+web search: 日本老年医学会 高齢者の安全な薬物療法ガイドライン 2015 PDF benzodiazepine 転倒
+web search: 
+web search: PMDA ゾルピデム 添付文書 転倒 骨折 高齢者 医薬品医療機器総合機構
+web search: 
+web search: 厚生労働省 高齢者 転倒 予防 フレイル PDF
+web search: 
+web search: ACEP clinical policy mild traumatic brain injury 2023 DOI anticoagulants Annals Emergency Medicine
+web search: 
+web search: 2023 AGS Beers Criteria potentially inappropriate medication use older adults DOI falls benzodiazepines PMC
+codex
+本文は、既存記事の文字化けを真似ず、テンプレートのキーと見出しを日本語で正規化して作成します。図は生成済みPNGを指定ディレクトリへコピーしてから、Markdownリンクを張ります。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -LiteralPath 'content\\assets\\diagrams\\転倒高齢者を救急外来でどう評価するか' | Out-Null
+New-Item -ItemType Directory -Force -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒' | Out-Null
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-7a64-70a2-be40-c2faab98ffe4\\ig_0b95a53db652b0620169ef3bc7829c819197937e77a2645f65.png' -Destination 'content\\assets\\diagrams\\転倒高齢者を救急外来でどう評価するか\\転倒高齢者を救急外来でどう評価するか_01.png'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-7a64-70a2-be40-c2faab98ffe4\\ig_0b95a53db652b0620169ef3c2238e88191891389c466bc8cec.png' -Destination 'content\\assets\\diagrams\\転倒高齢者を救急外来でどう評価するか\\転倒高齢者を救急外来でどう評価するか_02.png'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-7a64-70a2-be40-c2faab98ffe4\\ig_0b95a53db652b0620169ef3c5b8da8819195d5fe569c50ca95.png' -Destination 'content\\assets\\diagrams\\転倒高齢者を救急外来でどう評価するか\\転倒高齢者を救急外来でどう評価するか_03.png'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 964ms:
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath 'content\assets\diag ...
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:3 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath 'content\01_救急・初期対応\ ...
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -Path 'content\\assets\\diagrams\\転倒高齢者を救急外来でどう評価するか' | Out-Null
+New-Item -ItemType Directory -Force -Path 'content\\01_救急・初期対応\\外傷・熱傷・中毒' | Out-Null
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-7a64-70a2-be40-c2faab98ffe4\\ig_0b95a53db652b0620169ef3bc7829c819197937e77a2645f65.png' -Destination 'content\\assets\\diagrams\\転倒高齢者を救急外来でどう評価するか\\転倒高齢者を救急外来でどう評価するか_01.png'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-7a64-70a2-be40-c2faab98ffe4\\ig_0b95a53db652b0620169ef3c2238e88191891389c466bc8cec.png' -Destination 'content\\assets\\diagrams\\転倒高齢者を救急外来でどう評価するか\\転倒高齢者を救急外来でどう評価するか_02.png'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce80-7a64-70a2-be40-c2faab98ffe4\\ig_0b95a53db652b0620169ef3c5b8da8819195d5fe569c50ca95.png' -Destination 'content\\assets\\diagrams\\転倒高齢者を救急外来でどう評価するか\\転倒高齢者を救急外来でどう評価するか_03.png'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 792ms:
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\転倒高齢者を救急外来でどう評価するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dcf86d2f415af1d83a24c8a484492974027dda7d
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+@@ -0,0 +1,164 @@
++---
++title: "転倒高齢者を救急外来でどう評価するか"
++description: "外傷だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまで同時に評価する。"
++aliases:
++  - "高齢者転倒の救急評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "転倒高齢者を救急外来でどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 転倒高齢者を救急外来でどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++転倒高齢者を救急外来で診たとき、外傷評価だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまでどう評価するか。
++
++## まず結論
++
++- 高齢者の転倒は「外傷」かつ「転倒した理由を探す内科・老年医学的イベント」として扱う。NICE は包括的転倒評価に、心血管評価、臥位・立位血圧、認知・気分、視力、歩行・バランス、薬剤、住環境などを含めることを推奨している[1]。
++- まず ABCDE、意識、バイタル、痛み、出血、抗凝固薬・抗血小板薬、頭部打撲、頸椎痛、股関節痛を確認する。高齢者では軽微な転倒でも頭蓋内出血、頸椎損傷、大腿骨近位部骨折を見逃しやすい[4],[5]。
++- 「つまずいた」だけに見えても、失神、不整脈、起立性低血圧、感染、脱水、低血糖、貧血、薬剤性ふらつきを同時に探す。失神が疑われる場合は病歴、身体診察、立位血圧、12誘導心電図が初期評価の基本である[6]。
++- 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド、抗凝固薬は、転倒の原因・転倒後合併症の両方に関わる。AGS Beers Criteria と日本老年医学会ガイドラインは、高齢者でのベンゾジアゼピン系薬・Z-drug などを慎重に扱うよう示している[7],[8]。
++- 帰宅可否は「画像が陰性」だけで決めない。歩行能力、疼痛コントロール、見守り、認知機能、再転倒リスク、虐待・ネグレクト、再受診説明まで確認する[1],[2],[3],[9]。
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++## 判断の型
++
++1. **外傷の重症度を先に切る**  
++   ABCDE、意識障害、出血、ショック、疼痛部位、神経所見を確認し、頭部・頸椎・胸腹部・骨盤・股関節を優先して評価する。
++2. **「なぜ転んだか」を同時に聞く**  
++   転倒前の胸痛、動悸、息切れ、めまい、失神、発熱、食思不振、排尿症状、下痢、服薬変更、飲酒、夜間トイレ、足元環境を確認する[1],[6]。
++3. **薬剤と基礎疾患を原因候補に入れる**  
++   睡眠薬・抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、血糖降下薬、オピオイド、抗凝固薬、抗血小板薬をリスト化する[7],[8],[10]。
++4. **歩けるか、帰れるかを最後に再評価する**  
++   痛み止め後も歩けない、いつものADLから落ちている、独居で見守りがない、認知症・せん妄がある、虐待・ネグレクトが疑わしい場合は、観察・入院・地域連携を検討する[1],[3],[9]。
++
++## 初期対応
++
++- **第一印象と ABCDE**: 気道、呼吸、循環、意識、低体温、活動性出血を確認する。高齢者は頻脈や発熱が目立たないことがあり、普段の血圧や抗凝固薬の有無も重視する。
++- **外傷部位の固定と鎮痛**: 頸椎痛、神経症状、頭部打撲、股関節痛、骨盤痛があれば、動かす前に保護する。痛みが強いとせん妄・歩行評価不能につながるため、腎機能や呼吸状態を考慮して鎮痛する。
++- **最低限の情報を早く集める**: 転倒時刻、目撃者、転倒前後の記憶、意識消失、頭部打撲、抗凝固薬、既往、普段の歩行、独居か、介護サービス、家族連絡先を確認する。
++- **失神らしさを探す**: 前駆症状なしの突然転倒、仰臥位・労作時、動悸、胸痛、心疾患既往、心電図異常、低血圧、貧血、出血、脱水があればリスクが高い[6]。
++- **感染・代謝を探す**: 発熱だけでなく、低体温、頻呼吸、食思不振、尿路症状、咳嗽、皮膚感染、低血糖、電解質異常、腎機能悪化を確認する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない病態 | 手がかり | 初期対応の方向 |
++|---|---|---|---|
++| 高 | 頭蓋内出血・頭部外傷 | 頭部打撲、意識障害、嘔吐、頭痛、抗凝固薬・抗血小板薬、認知症で病歴不明 | 頭部CT適応を検討し、帰宅時は遅発性出血の説明を行う[4],[5] |
++| 高 | 頸椎損傷 | 頸部痛、神経症状、酩酊、意識障害、痛みで評価困難 | 頸椎保護、画像検査、整形外科・脳神経外科相談 |
++| 高 | 大腿骨近位部骨折・骨盤骨折 | 股関節痛、鼠径部痛、歩行不能、外旋短縮、骨粗鬆症 | X線、必要時CT/MRI、鎮痛、整形外科相談 |
++| 高 | 失神・不整脈・ACS | 前駆症状なし、動悸、胸痛、労作時、心疾患既往、心電図異常 | 12誘導心電図、モニター、採血、入院・循環器相談[6] |
++| 中 | 起立性低血圧・脱水 | 立位でふらつく、食思不振、利尿薬、下痢、発汗、脱水所見 | 臥位・立位血圧、補液適応、薬剤見直し[1],[6] |
++| 中 | 感染症・せん妄 | 発熱または低体温、頻呼吸、急な認知変化、尿路・肺炎・皮膚感染 | 感染巣検索、せん妄誘因除去、必要時抗菌薬 |
++| 中 | 薬剤性転倒 | 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド | 服薬照合、処方医への情報提供、減量・中止候補の整理[7],[8],[10] |
++| 中 | 虐待・ネグレクト | 説明と合わない外傷、受診遅れ、複数時期のあざ、栄養不良、不衛生、介護者の説明不一致 | 安全確保、院内相談、地域包括支援センター・市町村への相談[9] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定・SpO2・体温 | 悪化、低体温、感染、ショックの拾い上げ | 初回正常でも疼痛・出血・感染で変化する |
++| 臥位・立位血圧 | 起立性低血圧、脱水、薬剤性低血圧 | 立位不能なら無理に実施しない。安全確保を優先 |
++| 12誘導心電図 | 失神、不整脈、ACS、QT延長 | 失神疑いでは基本検査。必要時モニターへ[6] |
++| 血糖 | 低血糖・高血糖 | 糖尿病薬、食事摂取低下、意識障害で優先 |
++| 血算、電解質、腎機能、肝機能 | 貧血、感染、脱水、薬剤調整 | 抗凝固薬・鎮痛薬・造影検査の判断にも関わる |
++| CRP、尿検査、胸部画像など | 感染巣検索 | 検査だけでなく症状・身体所見で絞る |
++| 頭部CT | 頭蓋内出血評価 | 抗凝固薬・抗血小板薬、意識障害、頭痛、嘔吐、神経症状では閾値を下げる[4],[5] |
++| X線・CT・MRI | 骨折、頸椎損傷、骨盤損傷 | X線陰性でも歩けない股関節痛では潜在骨折を考える |
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++## 治療・マネジメント
++
++- **外傷治療**: 出血制御、創処置、固定、鎮痛、破傷風対応、整形外科・脳神経外科相談を行う。抗凝固薬内服中で頭部外傷がある場合、画像適応と観察方針を上級医と確認する[4],[5]。
++- **原因治療**: 低血糖、脱水、感染、貧血、不整脈、ACS、起立性低血圧を見つけたら、それぞれの初期対応へ進む。転倒後の処置だけで原因を放置しない。
++- **薬剤見直し**: 睡眠薬・抗不安薬・抗精神病薬・抗コリン薬・降圧薬・利尿薬・オピオイド・血糖降下薬は、転倒リスクと継続理由を確認する[7],[8]。
++- **日本での注意**: 日本老年医学会の「高齢者の安全な薬物療法ガイドライン2015」は国内処方実態に即した慎重投与リストを提示している[8]。PMDAの添付文書検索で確認できるゾルピデム製剤の添付文書にも、ふらつき・眠気・転倒や高齢者の骨折例への注意が記載される[10]。救急外来単独で慢性薬を大きく変えるより、処方医・薬剤師・地域連携へ「転倒後なので見直し候補」と明確に伝える。
++- **帰宅支援**: 歩行再評価、トイレ動線、履物、杖・歩行器、夜間照明、家族の見守り、再受診基準を確認する。CDC STEADI は、転倒リスクを Screen、Assess、Intervene の流れで整理する実装ツールを提供している[3]。
++- **虐待・ネグレクト対応**: 不自然な外傷、説明不一致、受診遅れ、介護放棄が疑われる場合は、患者本人の安全を優先し、院内の医療安全・MSW・地域連携部門と相談する。厚労省マニュアルは早期発見、迅速で適切な対応、再発防止を目的としている[9]。
++
++## 図解
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- 頭部CT、頸椎画像、股関節CT/MRIの適応をどこまで広げるか。
++- 抗凝固薬・抗血小板薬内服中の頭部外傷で、観察入院・帰宅・再診説明をどうするか。
++- 失神疑いとして扱うべき病歴・心電図所見・入院基準は何か。
++- 歩けないがX線陰性の股関節痛を、どの時点で潜在骨折として追加画像に進めるか。
++- 睡眠薬、降圧薬、利尿薬、抗凝固薬を救急外来で変更するか、処方医へ申し送るか。
++- 虐待・ネグレクト疑いで、院内の誰に、どのタイミングで相談するか。
++
++## 患者説明
++
++- 「骨折や頭の出血がないかを確認しながら、なぜ転んだかも一緒に調べます。高齢の方では、感染、脱水、血圧、心臓、薬の影響で転ぶことがあります。」
++- 「今日は問題が見つからなくても、頭痛、嘔吐、強い眠気、会話がおかしい、片側の手足が動きにくい、歩けない痛みが出た場合は再受診してください。」
++- 「睡眠薬、血圧の薬、利尿薬、血をさらさらにする薬は、転倒や転倒後の出血に関わることがあります。自己判断で中止せず、処方医と見直しましょう。」
++- 「家の段差、照明、履物、トイレまでの動線、杖や歩行器を家族と一緒に確認してください。」
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## ピットフォール
++
++- 「本人がつまずいたと言った」だけで失神・感染・薬剤性を除外する。
++- 頭部打撲が軽そう、あるいは認知症で訴えが乏しいために、抗凝固薬や神経所見の確認を省く。
++- 股関節X線が陰性という理由だけで、歩けない疼痛を帰宅にする。
++- 鎮痛不足のまま歩行評価し、「歩けない」と判断する、または逆に痛みを過小評価する。
++- 睡眠薬・抗不安薬・降圧薬・利尿薬の最近の追加や増量を聞かない。
++- 独居、見守り不足、虐待・ネグレクト、受診遅れを医学的問題と切り離して扱う。
++
++## 関連ノート
++
++- 現時点で確認済みの関連ノートはありません。
++- 関連ノート候補: 「失神とけいれんをどう見分けるか」「高齢者の意識障害でせん妄と器質疾患をどう見分けるか」「抗凝固薬内服中の頭部外傷をどう評価するか」「大腿骨近位部骨折をどう見逃さないか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜外科・整形・皮膚.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NICE guideline NG249. 2025. https://www.nice.org.uk/guidance/ng249
++
++[2] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205. https://doi.org/10.1093/ageing/afac205
++
++[3] Centers for Disease Control and Prevention. STEADI: Older Adult Fall Prevention. https://www.cdc.gov/steadi/
++
++[4] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/ng232
++
++[5] American College of Emergency Physicians Clinical Policies Subcommittee. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[6] Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-1948. https://doi.org/10.1093/eurheartj/ehy037
++
++[7] American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. https://doi.org/10.1111/jgs.18372
++
++[8] 日本老年医学会. 高齢者の安全な薬物療法ガイドライン2015. https://www.jpn-geriat-soc.or.jp/publications/other/pharmacotherapy_guideline_2015.html
++
++[9] 厚生労働省. 市町村・都道府県における高齢者虐待への対応と養護者支援について（国マニュアル）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000200478_00004.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索（添付文書、患者向医薬品ガイド等）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。NICE、World falls guideline、CDC STEADI、ACEP、ESC、日本老年医学会、厚生労働省、PMDAを確認し、図解3点を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dcf86d2f415af1d83a24c8a484492974027dda7d
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+@@ -0,0 +1,164 @@
++---
++title: "転倒高齢者を救急外来でどう評価するか"
++description: "外傷だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまで同時に評価する。"
++aliases:
++  - "高齢者転倒の救急評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "転倒高齢者を救急外来でどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 転倒高齢者を救急外来でどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++転倒高齢者を救急外来で診たとき、外傷評価だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまでどう評価するか。
++
++## まず結論
++
++- 高齢者の転倒は「外傷」かつ「転倒した理由を探す内科・老年医学的イベント」として扱う。NICE は包括的転倒評価に、心血管評価、臥位・立位血圧、認知・気分、視力、歩行・バランス、薬剤、住環境などを含めることを推奨している[1]。
++- まず ABCDE、意識、バイタル、痛み、出血、抗凝固薬・抗血小板薬、頭部打撲、頸椎痛、股関節痛を確認する。高齢者では軽微な転倒でも頭蓋内出血、頸椎損傷、大腿骨近位部骨折を見逃しやすい[4],[5]。
++- 「つまずいた」だけに見えても、失神、不整脈、起立性低血圧、感染、脱水、低血糖、貧血、薬剤性ふらつきを同時に探す。失神が疑われる場合は病歴、身体診察、立位血圧、12誘導心電図が初期評価の基本である[6]。
++- 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド、抗凝固薬は、転倒の原因・転倒後合併症の両方に関わる。AGS Beers Criteria と日本老年医学会ガイドラインは、高齢者でのベンゾジアゼピン系薬・Z-drug などを慎重に扱うよう示している[7],[8]。
++- 帰宅可否は「画像が陰性」だけで決めない。歩行能力、疼痛コントロール、見守り、認知機能、再転倒リスク、虐待・ネグレクト、再受診説明まで確認する[1],[2],[3],[9]。
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++## 判断の型
++
++1. **外傷の重症度を先に切る**  
++   ABCDE、意識障害、出血、ショック、疼痛部位、神経所見を確認し、頭部・頸椎・胸腹部・骨盤・股関節を優先して評価する。
++2. **「なぜ転んだか」を同時に聞く**  
++   転倒前の胸痛、動悸、息切れ、めまい、失神、発熱、食思不振、排尿症状、下痢、服薬変更、飲酒、夜間トイレ、足元環境を確認する[1],[6]。
++3. **薬剤と基礎疾患を原因候補に入れる**  
++   睡眠薬・抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、血糖降下薬、オピオイド、抗凝固薬、抗血小板薬をリスト化する[7],[8],[10]。
++4. **歩けるか、帰れるかを最後に再評価する**  
++   痛み止め後も歩けない、いつものADLから落ちている、独居で見守りがない、認知症・せん妄がある、虐待・ネグレクトが疑わしい場合は、観察・入院・地域連携を検討する[1],[3],[9]。
++
++## 初期対応
++
++- **第一印象と ABCDE**: 気道、呼吸、循環、意識、低体温、活動性出血を確認する。高齢者は頻脈や発熱が目立たないことがあり、普段の血圧や抗凝固薬の有無も重視する。
++- **外傷部位の固定と鎮痛**: 頸椎痛、神経症状、頭部打撲、股関節痛、骨盤痛があれば、動かす前に保護する。痛みが強いとせん妄・歩行評価不能につながるため、腎機能や呼吸状態を考慮して鎮痛する。
++- **最低限の情報を早く集める**: 転倒時刻、目撃者、転倒前後の記憶、意識消失、頭部打撲、抗凝固薬、既往、普段の歩行、独居か、介護サービス、家族連絡先を確認する。
++- **失神らしさを探す**: 前駆症状なしの突然転倒、仰臥位・労作時、動悸、胸痛、心疾患既往、心電図異常、低血圧、貧血、出血、脱水があればリスクが高い[6]。
++- **感染・代謝を探す**: 発熱だけでなく、低体温、頻呼吸、食思不振、尿路症状、咳嗽、皮膚感染、低血糖、電解質異常、腎機能悪化を確認する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない病態 | 手がかり | 初期対応の方向 |
++|---|---|---|---|
++| 高 | 頭蓋内出血・頭部外傷 | 頭部打撲、意識障害、嘔吐、頭痛、抗凝固薬・抗血小板薬、認知症で病歴不明 | 頭部CT適応を検討し、帰宅時は遅発性出血の説明を行う[4],[5] |
++| 高 | 頸椎損傷 | 頸部痛、神経症状、酩酊、意識障害、痛みで評価困難 | 頸椎保護、画像検査、整形外科・脳神経外科相談 |
++| 高 | 大腿骨近位部骨折・骨盤骨折 | 股関節痛、鼠径部痛、歩行不能、外旋短縮、骨粗鬆症 | X線、必要時CT/MRI、鎮痛、整形外科相談 |
++| 高 | 失神・不整脈・ACS | 前駆症状なし、動悸、胸痛、労作時、心疾患既往、心電図異常 | 12誘導心電図、モニター、採血、入院・循環器相談[6] |
++| 中 | 起立性低血圧・脱水 | 立位でふらつく、食思不振、利尿薬、下痢、発汗、脱水所見 | 臥位・立位血圧、補液適応、薬剤見直し[1],[6] |
++| 中 | 感染症・せん妄 | 発熱または低体温、頻呼吸、急な認知変化、尿路・肺炎・皮膚感染 | 感染巣検索、せん妄誘因除去、必要時抗菌薬 |
++| 中 | 薬剤性転倒 | 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド | 服薬照合、処方医への情報提供、減量・中止候補の整理[7],[8],[10] |
++| 中 | 虐待・ネグレクト | 説明と合わない外傷、受診遅れ、複数時期のあざ、栄養不良、不衛生、介護者の説明不一致 | 安全確保、院内相談、地域包括支援センター・市町村への相談[9] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定・SpO2・体温 | 悪化、低体温、感染、ショックの拾い上げ | 初回正常でも疼痛・出血・感染で変化する |
++| 臥位・立位血圧 | 起立性低血圧、脱水、薬剤性低血圧 | 立位不能なら無理に実施しない。安全確保を優先 |
++| 12誘導心電図 | 失神、不整脈、ACS、QT延長 | 失神疑いでは基本検査。必要時モニターへ[6] |
++| 血糖 | 低血糖・高血糖 | 糖尿病薬、食事摂取低下、意識障害で優先 |
++| 血算、電解質、腎機能、肝機能 | 貧血、感染、脱水、薬剤調整 | 抗凝固薬・鎮痛薬・造影検査の判断にも関わる |
++| CRP、尿検査、胸部画像など | 感染巣検索 | 検査だけでなく症状・身体所見で絞る |
++| 頭部CT | 頭蓋内出血評価 | 抗凝固薬・抗血小板薬、意識障害、頭痛、嘔吐、神経症状では閾値を下げる[4],[5] |
++| X線・CT・MRI | 骨折、頸椎損傷、骨盤損傷 | X線陰性でも歩けない股関節痛では潜在骨折を考える |
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++## 治療・マネジメント
++
++- **外傷治療**: 出血制御、創処置、固定、鎮痛、破傷風対応、整形外科・脳神経外科相談を行う。抗凝固薬内服中で頭部外傷がある場合、画像適応と観察方針を上級医と確認する[4],[5]。
++- **原因治療**: 低血糖、脱水、感染、貧血、不整脈、ACS、起立性低血圧を見つけたら、それぞれの初期対応へ進む。転倒後の処置だけで原因を放置しない。
++- **薬剤見直し**: 睡眠薬・抗不安薬・抗精神病薬・抗コリン薬・降圧薬・利尿薬・オピオイド・血糖降下薬は、転倒リスクと継続理由を確認する[7],[8]。
++- **日本での注意**: 日本老年医学会の「高齢者の安全な薬物療法ガイドライン2015」は国内処方実態に即した慎重投与リストを提示している[8]。PMDAの添付文書検索で確認できるゾルピデム製剤の添付文書にも、ふらつき・眠気・転倒や高齢者の骨折例への注意が記載される[10]。救急外来単独で慢性薬を大きく変えるより、処方医・薬剤師・地域連携へ「転倒後なので見直し候補」と明確に伝える。
++- **帰宅支援**: 歩行再評価、トイレ動線、履物、杖・歩行器、夜間照明、家族の見守り、再受診基準を確認する。CDC STEADI は、転倒リスクを Screen、Assess、Intervene の流れで整理する実装ツールを提供している[3]。
++- **虐待・ネグレクト対応**: 不自然な外傷、説明不一致、受診遅れ、介護放棄が疑われる場合は、患者本人の安全を優先し、院内の医療安全・MSW・地域連携部門と相談する。厚労省マニュアルは早期発見、迅速で適切な対応、再発防止を目的としている[9]。
++
++## 図解
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- 頭部CT、頸椎画像、股関節CT/MRIの適応をどこまで広げるか。
++- 抗凝固薬・抗血小板薬内服中の頭部外傷で、観察入院・帰宅・再診説明をどうするか。
++- 失神疑いとして扱うべき病歴・心電図所見・入院基準は何か。
++- 歩けないがX線陰性の股関節痛を、どの時点で潜在骨折として追加画像に進めるか。
++- 睡眠薬、降圧薬、利尿薬、抗凝固薬を救急外来で変更するか、処方医へ申し送るか。
++- 虐待・ネグレクト疑いで、院内の誰に、どのタイミングで相談するか。
++
++## 患者説明
++
++- 「骨折や頭の出血がないかを確認しながら、なぜ転んだかも一緒に調べます。高齢の方では、感染、脱水、血圧、心臓、薬の影響で転ぶことがあります。」
++- 「今日は問題が見つからなくても、頭痛、嘔吐、強い眠気、会話がおかしい、片側の手足が動きにくい、歩けない痛みが出た場合は再受診してください。」
++- 「睡眠薬、血圧の薬、利尿薬、血をさらさらにする薬は、転倒や転倒後の出血に関わることがあります。自己判断で中止せず、処方医と見直しましょう。」
++- 「家の段差、照明、履物、トイレまでの動線、杖や歩行器を家族と一緒に確認してください。」
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## ピットフォール
++
++- 「本人がつまずいたと言った」だけで失神・感染・薬剤性を除外する。
++- 頭部打撲が軽そう、あるいは認知症で訴えが乏しいために、抗凝固薬や神経所見の確認を省く。
++- 股関節X線が陰性という理由だけで、歩けない疼痛を帰宅にする。
++- 鎮痛不足のまま歩行評価し、「歩けない」と判断する、または逆に痛みを過小評価する。
++- 睡眠薬・抗不安薬・降圧薬・利尿薬の最近の追加や増量を聞かない。
++- 独居、見守り不足、虐待・ネグレクト、受診遅れを医学的問題と切り離して扱う。
++
++## 関連ノート
++
++- 現時点で確認済みの関連ノートはありません。
++- 関連ノート候補: 「失神とけいれんをどう見分けるか」「高齢者の意識障害でせん妄と器質疾患をどう見分けるか」「抗凝固薬内服中の頭部外傷をどう評価するか」「大腿骨近位部骨折をどう見逃さないか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜外科・整形・皮膚.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NICE guideline NG249. 2025. https://www.nice.org.uk/guidance/ng249
++
++[2] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205. https://doi.org/10.1093/ageing/afac205
++
++[3] Centers for Disease Control and Prevention. STEADI: Older Adult Fall Prevention. https://www.cdc.gov/steadi/
++
++[4] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/ng232
++
++[5] American College of Emergency Physicians Clinical Policies Subcommittee. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[6] Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-1948. https://doi.org/10.1093/eurheartj/ehy037
++
++[7] American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. https://doi.org/10.1111/jgs.18372
++
++[8] 日本老年医学会. 高齢者の安全な薬物療法ガイドライン2015. https://www.jpn-geriat-soc.or.jp/publications/other/pharmacotherapy_guideline_2015.html
++
++[9] 厚生労働省. 市町村・都道府県における高齢者虐待への対応と養護者支援について（国マニュアル）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000200478_00004.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索（添付文書、患者向医薬品ガイド等）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。NICE、World falls guideline、CDC STEADI、ACEP、ESC、日本老年医学会、厚生労働省、PMDAを確認し、図解3点を追加。
+
+codex
+記事ファイルを書き込みました。いまから、画像リンクの実在、見出し、引用番号、文字化けパターン、禁止された図解形式が混入していないかを機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\転倒高齢者を救急外来でどう評価するか.md'; Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\転倒高齢者を救急外来でどう評価するか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"縺|繧|譁|逕|蜊|荳|�|mojibake|Mermaid|mermaid|SVG|Graphviz|PlantUML|Canvas|ASCII\" 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\転倒高齢者を救急外来でどう評価するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^## |!'"\\[|\\[[0-9]+\\]\" 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\転倒高齢者を救急外来でどう評価するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 723ms:
+23:## クリニカルクエスチョン
+27:## まず結論
+29:- 高齢者の転倒は「外傷」かつ「転倒した理由を探す内科・老年医学的イベント」として扱う。NICE は包括的転倒評価に、心血管評価、臥位・立位血圧、認知・気分、視力、歩行・バランス、薬剤、住環境などを含めることを推奨している[1]。
+30:- まず ABCDE、意識、バイタル、痛み、出血、抗凝固薬・抗血小板薬、頭部打撲、頸椎痛、股関節痛を確認する。高齢者では軽微な転倒でも頭蓋内出血、頸椎損傷、大腿骨近位部骨折を見逃しやすい[4],[5]。
+31:- 「つまずいた」だけに見えても、失神、不整脈、起立性低血圧、感染、脱水、低血糖、貧血、薬剤性ふらつきを同時に探す。失神が疑われる場合は病歴、身体診察、立位血圧、12誘導心電図が初期評価の基本である[6]。
+32:- 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド、抗凝固薬は、転倒の原因・転倒後合併症の両方に関わる。AGS Beers Criteria と日本老年医学会ガイドラインは、高齢者でのベンゾジアゼピン系薬・Z-drug などを慎重に扱うよう示している[7],[8]。
+33:- 帰宅可否は「画像が陰性」だけで決めない。歩行能力、疼痛コントロール、見守り、認知機能、再転倒リスク、虐待・ネグレクト、再受診説明まで確認する[1],[2],[3],[9]。
+35:![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
+37:## 判断の型
+42:   転倒前の胸痛、動悸、息切れ、めまい、失神、発熱、食思不振、排尿症状、下痢、服薬変更、飲酒、夜間トイレ、足元環境を確認する[1],[6]。
+44:   睡眠薬・抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、血糖降下薬、オピオイド、抗凝固薬、抗血小板薬をリスト化する[7],[8],[10]。
+46:   痛み止め後も歩けない、いつものADLから落ちている、独居で見守りがない、認知症・せん妄がある、虐待・ネグレクトが疑わしい場合は、観察・入院・地域連携を検討する[1],[3],[9]。
+48:## 初期対応
+53:- **失神らしさを探す**: 前駆症状なしの突然転倒、仰臥位・労作時、動悸、胸痛、心疾患既往、心電図異常、低血圧、貧血、出血、脱水があればリスクが高い[6]。
+56:## 鑑別・見逃し
+60:| 高 | 頭蓋内出血・頭部外傷 | 頭部打撲、意識障害、嘔吐、頭痛、抗凝固薬・抗血小板薬、認知症で病歴不明 | 頭部CT適応を検討し、帰宅時は遅発性出血の説明を行う[4],[5] |
+63:| 高 | 失神・不整脈・ACS | 前駆症状なし、動悸、胸痛、労作時、心疾患既往、心電図異常 | 12誘導心電図、モニター、採血、入院・循環器相談[6] |
+64:| 中 | 起立性低血圧・脱水 | 立位でふらつく、食思不振、利尿薬、下痢、発汗、脱水所見 | 臥位・立位血圧、補液適応、薬剤見直し[1],[6] |
+66:| 中 | 薬剤性転倒 | 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド | 服薬照合、処方医への情報提供、減量・中止候補の整理[7],[8],[10] |
+67:| 中 | 虐待・ネグレクト | 説明と合わない外傷、受診遅れ、複数時期のあざ、栄養不良、不衛生、介護者の説明不一致 | 安全確保、院内相談、地域包括支援センター・市町村への相談[9] |
+69:## 検査
+75:| 12誘導心電図 | 失神、不整脈、ACS、QT延長 | 失神疑いでは基本検査。必要時モニターへ[6] |
+79:| 頭部CT | 頭蓋内出血評価 | 抗凝固薬・抗血小板薬、意識障害、頭痛、嘔吐、神経症状では閾値を下げる[4],[5] |
+82:![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
+84:## 治療・マネジメント
+86:- **外傷治療**: 出血制御、創処置、固定、鎮痛、破傷風対応、整形外科・脳神経外科相談を行う。抗凝固薬内服中で頭部外傷がある場合、画像適応と観察方針を上級医と確認する[4],[5]。
+88:- **薬剤見直し**: 睡眠薬・抗不安薬・抗精神病薬・抗コリン薬・降圧薬・利尿薬・オピオイド・血糖降下薬は、転倒リスクと継続理由を確認する[7],[8]。
+89:- **日本での注意**: 日本老年医学会の「高齢者の安全な薬物療法ガイドライン2015」は国内処方実態に即した慎重投与リストを提示している[8]。PMDAの添付文書検索で確認できるゾルピデム製剤の添付文書にも、ふらつき・眠気・転倒や高齢者の骨折例への注意が記載される[10]。救急外来単独で慢性薬を大きく変えるより、処方医・薬剤師・地域連携へ「転倒後なので見直し候補」と明確に伝える。
+90:- **帰宅支援**: 歩行再評価、トイレ動線、履物、杖・歩行器、夜間照明、家族の見守り、再受診基準を確認する。CDC STEADI は、転倒リスクを Screen、Assess、Intervene の流れで整理する実装ツールを提供している[3]。
+91:- **虐待・ネグレクト対応**: 不自然な外傷、説明不一致、受診遅れ、介護放棄が疑われる場合は、患者本人の安全を優先し、院内の医療安全・MSW・地域連携部門と相談する。厚労省マニュアルは早期発見、迅速で適切な対応、再発防止を目的としている[9]。
+93:## 図解
+95:![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
+97:![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
+99:![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
+101:## 指導医に確認するポイント
+110:## 患者説明
+117:![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
+119:## ピットフォール
+128:## 関連ノート
+133:## MOC更新候補
+140:## 参考文献
+142:[1] National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NICE guideline NG249. 2025. https://www.nice.org.uk/guidance/ng249
+144:[2] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205. https://doi.org/10.1093/ageing/afac205
+146:[3] Centers for Disease Control and Prevention. STEADI: Older Adult Fall Prevention. https://www.cdc.gov/steadi/
+148:[4] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/ng232
+150:[5] American College of Emergency Physicians Clinical Policies Subcommittee. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
+152:[6] Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-1948. https://doi.org/10.1093/eurheartj/ehy037
+154:[7] American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. https://doi.org/10.1111/jgs.18372
+156:[8] 日本老年医学会. 高齢者の安全な薬物療法ガイドライン2015. https://www.jpn-geriat-soc.or.jp/publications/other/pharmacotherapy_guideline_2015.html
+158:[9] 厚生労働省. 市町村・都道府県における高齢者虐待への対応と養護者支援について（国マニュアル）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000200478_00004.html
+160:[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索（添付文書、患者向医薬品ガイド等）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+162:## 更新ログ
+
+2026-04-27T10:46:24.158344Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.8 seconds
+Output:
+
+ exited 1 in 753ms:
+ succeeded in 874ms:
+True
+
+Name                       Length
+----                       ------
+転倒高齢者を救急外来でどう評価するか_01.png 1743635
+転倒高齢者を救急外来でどう評価するか_02.png 1533795
+転倒高齢者を救急外来でどう評価するか_03.png 1880276
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dcf86d2f415af1d83a24c8a484492974027dda7d
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+@@ -0,0 +1,164 @@
++---
++title: "転倒高齢者を救急外来でどう評価するか"
++description: "外傷だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまで同時に評価する。"
++aliases:
++  - "高齢者転倒の救急評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "転倒高齢者を救急外来でどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 転倒高齢者を救急外来でどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++転倒高齢者を救急外来で診たとき、外傷評価だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまでどう評価するか。
++
++## まず結論
++
++- 高齢者の転倒は「外傷」かつ「転倒した理由を探す内科・老年医学的イベント」として扱う。NICE は包括的転倒評価に、心血管評価、臥位・立位血圧、認知・気分、視力、歩行・バランス、薬剤、住環境などを含めることを推奨している[1]。
++- まず ABCDE、意識、バイタル、痛み、出血、抗凝固薬・抗血小板薬、頭部打撲、頸椎痛、股関節痛を確認する。高齢者では軽微な転倒でも頭蓋内出血、頸椎損傷、大腿骨近位部骨折を見逃しやすい[4],[5]。
++- 「つまずいた」だけに見えても、失神、不整脈、起立性低血圧、感染、脱水、低血糖、貧血、薬剤性ふらつきを同時に探す。失神が疑われる場合は病歴、身体診察、立位血圧、12誘導心電図が初期評価の基本である[6]。
++- 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド、抗凝固薬は、転倒の原因・転倒後合併症の両方に関わる。AGS Beers Criteria と日本老年医学会ガイドラインは、高齢者でのベンゾジアゼピン系薬・Z-drug などを慎重に扱うよう示している[7],[8]。
++- 帰宅可否は「画像が陰性」だけで決めない。歩行能力、疼痛コントロール、見守り、認知機能、再転倒リスク、虐待・ネグレクト、再受診説明まで確認する[1],[2],[3],[9]。
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++## 判断の型
++
++1. **外傷の重症度を先に切る**  
++   ABCDE、意識障害、出血、ショック、疼痛部位、神経所見を確認し、頭部・頸椎・胸腹部・骨盤・股関節を優先して評価する。
++2. **「なぜ転んだか」を同時に聞く**  
++   転倒前の胸痛、動悸、息切れ、めまい、失神、発熱、食思不振、排尿症状、下痢、服薬変更、飲酒、夜間トイレ、足元環境を確認する[1],[6]。
++3. **薬剤と基礎疾患を原因候補に入れる**  
++   睡眠薬・抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、血糖降下薬、オピオイド、抗凝固薬、抗血小板薬をリスト化する[7],[8],[10]。
++4. **歩けるか、帰れるかを最後に再評価する**  
++   痛み止め後も歩けない、いつものADLから落ちている、独居で見守りがない、認知症・せん妄がある、虐待・ネグレクトが疑わしい場合は、観察・入院・地域連携を検討する[1],[3],[9]。
++
++## 初期対応
++
++- **第一印象と ABCDE**: 気道、呼吸、循環、意識、低体温、活動性出血を確認する。高齢者は頻脈や発熱が目立たないことがあり、普段の血圧や抗凝固薬の有無も重視する。
++- **外傷部位の固定と鎮痛**: 頸椎痛、神経症状、頭部打撲、股関節痛、骨盤痛があれば、動かす前に保護する。痛みが強いとせん妄・歩行評価不能につながるため、腎機能や呼吸状態を考慮して鎮痛する。
++- **最低限の情報を早く集める**: 転倒時刻、目撃者、転倒前後の記憶、意識消失、頭部打撲、抗凝固薬、既往、普段の歩行、独居か、介護サービス、家族連絡先を確認する。
++- **失神らしさを探す**: 前駆症状なしの突然転倒、仰臥位・労作時、動悸、胸痛、心疾患既往、心電図異常、低血圧、貧血、出血、脱水があればリスクが高い[6]。
++- **感染・代謝を探す**: 発熱だけでなく、低体温、頻呼吸、食思不振、尿路症状、咳嗽、皮膚感染、低血糖、電解質異常、腎機能悪化を確認する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない病態 | 手がかり | 初期対応の方向 |
++|---|---|---|---|
++| 高 | 頭蓋内出血・頭部外傷 | 頭部打撲、意識障害、嘔吐、頭痛、抗凝固薬・抗血小板薬、認知症で病歴不明 | 頭部CT適応を検討し、帰宅時は遅発性出血の説明を行う[4],[5] |
++| 高 | 頸椎損傷 | 頸部痛、神経症状、酩酊、意識障害、痛みで評価困難 | 頸椎保護、画像検査、整形外科・脳神経外科相談 |
++| 高 | 大腿骨近位部骨折・骨盤骨折 | 股関節痛、鼠径部痛、歩行不能、外旋短縮、骨粗鬆症 | X線、必要時CT/MRI、鎮痛、整形外科相談 |
++| 高 | 失神・不整脈・ACS | 前駆症状なし、動悸、胸痛、労作時、心疾患既往、心電図異常 | 12誘導心電図、モニター、採血、入院・循環器相談[6] |
++| 中 | 起立性低血圧・脱水 | 立位でふらつく、食思不振、利尿薬、下痢、発汗、脱水所見 | 臥位・立位血圧、補液適応、薬剤見直し[1],[6] |
++| 中 | 感染症・せん妄 | 発熱または低体温、頻呼吸、急な認知変化、尿路・肺炎・皮膚感染 | 感染巣検索、せん妄誘因除去、必要時抗菌薬 |
++| 中 | 薬剤性転倒 | 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド | 服薬照合、処方医への情報提供、減量・中止候補の整理[7],[8],[10] |
++| 中 | 虐待・ネグレクト | 説明と合わない外傷、受診遅れ、複数時期のあざ、栄養不良、不衛生、介護者の説明不一致 | 安全確保、院内相談、地域包括支援センター・市町村への相談[9] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定・SpO2・体温 | 悪化、低体温、感染、ショックの拾い上げ | 初回正常でも疼痛・出血・感染で変化する |
++| 臥位・立位血圧 | 起立性低血圧、脱水、薬剤性低血圧 | 立位不能なら無理に実施しない。安全確保を優先 |
++| 12誘導心電図 | 失神、不整脈、ACS、QT延長 | 失神疑いでは基本検査。必要時モニターへ[6] |
++| 血糖 | 低血糖・高血糖 | 糖尿病薬、食事摂取低下、意識障害で優先 |
++| 血算、電解質、腎機能、肝機能 | 貧血、感染、脱水、薬剤調整 | 抗凝固薬・鎮痛薬・造影検査の判断にも関わる |
++| CRP、尿検査、胸部画像など | 感染巣検索 | 検査だけでなく症状・身体所見で絞る |
++| 頭部CT | 頭蓋内出血評価 | 抗凝固薬・抗血小板薬、意識障害、頭痛、嘔吐、神経症状では閾値を下げる[4],[5] |
++| X線・CT・MRI | 骨折、頸椎損傷、骨盤損傷 | X線陰性でも歩けない股関節痛では潜在骨折を考える |
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++## 治療・マネジメント
++
++- **外傷治療**: 出血制御、創処置、固定、鎮痛、破傷風対応、整形外科・脳神経外科相談を行う。抗凝固薬内服中で頭部外傷がある場合、画像適応と観察方針を上級医と確認する[4],[5]。
++- **原因治療**: 低血糖、脱水、感染、貧血、不整脈、ACS、起立性低血圧を見つけたら、それぞれの初期対応へ進む。転倒後の処置だけで原因を放置しない。
++- **薬剤見直し**: 睡眠薬・抗不安薬・抗精神病薬・抗コリン薬・降圧薬・利尿薬・オピオイド・血糖降下薬は、転倒リスクと継続理由を確認する[7],[8]。
++- **日本での注意**: 日本老年医学会の「高齢者の安全な薬物療法ガイドライン2015」は国内処方実態に即した慎重投与リストを提示している[8]。PMDAの添付文書検索で確認できるゾルピデム製剤の添付文書にも、ふらつき・眠気・転倒や高齢者の骨折例への注意が記載される[10]。救急外来単独で慢性薬を大きく変えるより、処方医・薬剤師・地域連携へ「転倒後なので見直し候補」と明確に伝える。
++- **帰宅支援**: 歩行再評価、トイレ動線、履物、杖・歩行器、夜間照明、家族の見守り、再受診基準を確認する。CDC STEADI は、転倒リスクを Screen、Assess、Intervene の流れで整理する実装ツールを提供している[3]。
++- **虐待・ネグレクト対応**: 不自然な外傷、説明不一致、受診遅れ、介護放棄が疑われる場合は、患者本人の安全を優先し、院内の医療安全・MSW・地域連携部門と相談する。厚労省マニュアルは早期発見、迅速で適切な対応、再発防止を目的としている[9]。
++
++## 図解
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- 頭部CT、頸椎画像、股関節CT/MRIの適応をどこまで広げるか。
++- 抗凝固薬・抗血小板薬内服中の頭部外傷で、観察入院・帰宅・再診説明をどうするか。
++- 失神疑いとして扱うべき病歴・心電図所見・入院基準は何か。
++- 歩けないがX線陰性の股関節痛を、どの時点で潜在骨折として追加画像に進めるか。
++- 睡眠薬、降圧薬、利尿薬、抗凝固薬を救急外来で変更するか、処方医へ申し送るか。
++- 虐待・ネグレクト疑いで、院内の誰に、どのタイミングで相談するか。
++
++## 患者説明
++
++- 「骨折や頭の出血がないかを確認しながら、なぜ転んだかも一緒に調べます。高齢の方では、感染、脱水、血圧、心臓、薬の影響で転ぶことがあります。」
++- 「今日は問題が見つからなくても、頭痛、嘔吐、強い眠気、会話がおかしい、片側の手足が動きにくい、歩けない痛みが出た場合は再受診してください。」
++- 「睡眠薬、血圧の薬、利尿薬、血をさらさらにする薬は、転倒や転倒後の出血に関わることがあります。自己判断で中止せず、処方医と見直しましょう。」
++- 「家の段差、照明、履物、トイレまでの動線、杖や歩行器を家族と一緒に確認してください。」
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## ピットフォール
++
++- 「本人がつまずいたと言った」だけで失神・感染・薬剤性を除外する。
++- 頭部打撲が軽そう、あるいは認知症で訴えが乏しいために、抗凝固薬や神経所見の確認を省く。
++- 股関節X線が陰性という理由だけで、歩けない疼痛を帰宅にする。
++- 鎮痛不足のまま歩行評価し、「歩けない」と判断する、または逆に痛みを過小評価する。
++- 睡眠薬・抗不安薬・降圧薬・利尿薬の最近の追加や増量を聞かない。
++- 独居、見守り不足、虐待・ネグレクト、受診遅れを医学的問題と切り離して扱う。
++
++## 関連ノート
++
++- 現時点で確認済みの関連ノートはありません。
++- 関連ノート候補: 「失神とけいれんをどう見分けるか」「高齢者の意識障害でせん妄と器質疾患をどう見分けるか」「抗凝固薬内服中の頭部外傷をどう評価するか」「大腿骨近位部骨折をどう見逃さないか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜外科・整形・皮膚.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NICE guideline NG249. 2025. https://www.nice.org.uk/guidance/ng249
++
++[2] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205. https://doi.org/10.1093/ageing/afac205
++
++[3] Centers for Disease Control and Prevention. STEADI: Older Adult Fall Prevention. https://www.cdc.gov/steadi/
++
++[4] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/ng232
++
++[5] American College of Emergency Physicians Clinical Policies Subcommittee. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[6] Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-1948. https://doi.org/10.1093/eurheartj/ehy037
++
++[7] American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. https://doi.org/10.1111/jgs.18372
++
++[8] 日本老年医学会. 高齢者の安全な薬物療法ガイドライン2015. https://www.jpn-geriat-soc.or.jp/publications/other/pharmacotherapy_guideline_2015.html
++
++[9] 厚生労働省. 市町村・都道府県における高齢者虐待への対応と養護者支援について（国マニュアル）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000200478_00004.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索（添付文書、患者向医薬品ガイド等）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。NICE、World falls guideline、CDC STEADI、ACEP、ESC、日本老年医学会、厚生労働省、PMDAを確認し、図解3点を追加。
+
+codex
+一次チェックでは、画像3ファイルの存在、禁止図解形式の混入なし、明らかな mojibake パターンなしを確認しました。仕上げに公開前チェック用 Skill の観点で、frontmatter・見出し・引用・リンクを確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 566ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ縲＾bsidian / Quartz 縺ｧ蜈ｬ髢九〒縺阪ｋ迥ｶ諷九°遒ｺ隱阪☆繧九・
+## 繝√ぉ繝・け鬆・岼
+
+- frontmatter 縺梧ｨ呎ｺ門ｽ｢蠑上°縲・- 蠢・郁ｦ句・縺励′謠・▲縺ｦ縺・ｋ縺九・- 蛹ｻ逋ょｮ牙・縺ｮ蜈崎ｲｬ繝ｻ逶ｸ隲・｡ｨ迴ｾ縺後≠繧九°縲・- 縲後∪縺夂ｵ占ｫ悶阪′縺ゅｋ縺九・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪梧欠蟆主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝医阪後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪′遨ｺ縺ｧ縺ｪ縺・°縲・- 譛ｬ譁・ｸｭ蠑慕畑縺ｨ蜿り・枚迪ｮ逡ｪ蜿ｷ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・- 蜿り・枚迪ｮ縺ｫURL縺ｾ縺溘・DOI縺後≠繧九°縲・- 譛ｪ菴懈・繝弱・繝医∈縺ｮ wikilink 縺後↑縺・°縲・- Obsidian/Quartz縺ｧ謇ｱ縺・↓縺上＞繝代せ繧・ｷｻ莉伜盾辣ｧ縺後↑縺・°縲・- 譁・ｭ怜喧縺代［ojibake縲∬ｪｭ繧√↑縺・律譛ｬ隱槭′豺ｷ蜈･縺励※縺・↑縺・°縲・- `$imagegen` 縺ｧ逕滓・縺励◆髢｢騾｣蝗ｳ隗｣縺・-3蛟九≠繧翫～content/assets/diagrams/` 驟堺ｸ九・螳溷惠繝輔ぃ繧､繝ｫ繧貞盾辣ｧ縺励※縺・ｋ縺九・- 蝗ｳ隗｣縺悟ｿ・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺ｪ縺｣縺ｦ縺・ｋ縺九・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蝗ｳ隗｣縺梧ｷｷ蜈･縺励※縺・↑縺・°縲・- 譌･譛ｬ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ蝓ｺ貅悶・蜈ｬ逧・ｳ・侭縺ｨ縲∬恭隱槫恟縺ｾ縺溘・蝗ｽ髫幄ｳ・侭縺ｮ荳｡譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺・ｋ縺九・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dcf86d2f415af1d83a24c8a484492974027dda7d
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+@@ -0,0 +1,164 @@
++---
++title: "転倒高齢者を救急外来でどう評価するか"
++description: "外傷だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまで同時に評価する。"
++aliases:
++  - "高齢者転倒の救急評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "転倒高齢者を救急外来でどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 転倒高齢者を救急外来でどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++転倒高齢者を救急外来で診たとき、外傷評価だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまでどう評価するか。
++
++## まず結論
++
++- 高齢者の転倒は「外傷」かつ「転倒した理由を探す内科・老年医学的イベント」として扱う。NICE は包括的転倒評価に、心血管評価、臥位・立位血圧、認知・気分、視力、歩行・バランス、薬剤、住環境などを含めることを推奨している[1]。
++- まず ABCDE、意識、バイタル、痛み、出血、抗凝固薬・抗血小板薬、頭部打撲、頸椎痛、股関節痛を確認する。高齢者では軽微な転倒でも頭蓋内出血、頸椎損傷、大腿骨近位部骨折を見逃しやすい[4],[5]。
++- 「つまずいた」だけに見えても、失神、不整脈、起立性低血圧、感染、脱水、低血糖、貧血、薬剤性ふらつきを同時に探す。失神が疑われる場合は病歴、身体診察、立位血圧、12誘導心電図が初期評価の基本である[6]。
++- 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド、抗凝固薬は、転倒の原因・転倒後合併症の両方に関わる。AGS Beers Criteria と日本老年医学会ガイドラインは、高齢者でのベンゾジアゼピン系薬・Z-drug などを慎重に扱うよう示している[7],[8]。
++- 帰宅可否は「画像が陰性」だけで決めない。歩行能力、疼痛コントロール、見守り、認知機能、再転倒リスク、虐待・ネグレクト、再受診説明まで確認する[1],[2],[3],[9]。
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++## 判断の型
++
++1. **外傷の重症度を先に切る**  
++   ABCDE、意識障害、出血、ショック、疼痛部位、神経所見を確認し、頭部・頸椎・胸腹部・骨盤・股関節を優先して評価する。
++2. **「なぜ転んだか」を同時に聞く**  
++   転倒前の胸痛、動悸、息切れ、めまい、失神、発熱、食思不振、排尿症状、下痢、服薬変更、飲酒、夜間トイレ、足元環境を確認する[1],[6]。
++3. **薬剤と基礎疾患を原因候補に入れる**  
++   睡眠薬・抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、血糖降下薬、オピオイド、抗凝固薬、抗血小板薬をリスト化する[7],[8],[10]。
++4. **歩けるか、帰れるかを最後に再評価する**  
++   痛み止め後も歩けない、いつものADLから落ちている、独居で見守りがない、認知症・せん妄がある、虐待・ネグレクトが疑わしい場合は、観察・入院・地域連携を検討する[1],[3],[9]。
++
++## 初期対応
++
++- **第一印象と ABCDE**: 気道、呼吸、循環、意識、低体温、活動性出血を確認する。高齢者は頻脈や発熱が目立たないことがあり、普段の血圧や抗凝固薬の有無も重視する。
++- **外傷部位の固定と鎮痛**: 頸椎痛、神経症状、頭部打撲、股関節痛、骨盤痛があれば、動かす前に保護する。痛みが強いとせん妄・歩行評価不能につながるため、腎機能や呼吸状態を考慮して鎮痛する。
++- **最低限の情報を早く集める**: 転倒時刻、目撃者、転倒前後の記憶、意識消失、頭部打撲、抗凝固薬、既往、普段の歩行、独居か、介護サービス、家族連絡先を確認する。
++- **失神らしさを探す**: 前駆症状なしの突然転倒、仰臥位・労作時、動悸、胸痛、心疾患既往、心電図異常、低血圧、貧血、出血、脱水があればリスクが高い[6]。
++- **感染・代謝を探す**: 発熱だけでなく、低体温、頻呼吸、食思不振、尿路症状、咳嗽、皮膚感染、低血糖、電解質異常、腎機能悪化を確認する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない病態 | 手がかり | 初期対応の方向 |
++|---|---|---|---|
++| 高 | 頭蓋内出血・頭部外傷 | 頭部打撲、意識障害、嘔吐、頭痛、抗凝固薬・抗血小板薬、認知症で病歴不明 | 頭部CT適応を検討し、帰宅時は遅発性出血の説明を行う[4],[5] |
++| 高 | 頸椎損傷 | 頸部痛、神経症状、酩酊、意識障害、痛みで評価困難 | 頸椎保護、画像検査、整形外科・脳神経外科相談 |
++| 高 | 大腿骨近位部骨折・骨盤骨折 | 股関節痛、鼠径部痛、歩行不能、外旋短縮、骨粗鬆症 | X線、必要時CT/MRI、鎮痛、整形外科相談 |
++| 高 | 失神・不整脈・ACS | 前駆症状なし、動悸、胸痛、労作時、心疾患既往、心電図異常 | 12誘導心電図、モニター、採血、入院・循環器相談[6] |
++| 中 | 起立性低血圧・脱水 | 立位でふらつく、食思不振、利尿薬、下痢、発汗、脱水所見 | 臥位・立位血圧、補液適応、薬剤見直し[1],[6] |
++| 中 | 感染症・せん妄 | 発熱または低体温、頻呼吸、急な認知変化、尿路・肺炎・皮膚感染 | 感染巣検索、せん妄誘因除去、必要時抗菌薬 |
++| 中 | 薬剤性転倒 | 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド | 服薬照合、処方医への情報提供、減量・中止候補の整理[7],[8],[10] |
++| 中 | 虐待・ネグレクト | 説明と合わない外傷、受診遅れ、複数時期のあざ、栄養不良、不衛生、介護者の説明不一致 | 安全確保、院内相談、地域包括支援センター・市町村への相談[9] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定・SpO2・体温 | 悪化、低体温、感染、ショックの拾い上げ | 初回正常でも疼痛・出血・感染で変化する |
++| 臥位・立位血圧 | 起立性低血圧、脱水、薬剤性低血圧 | 立位不能なら無理に実施しない。安全確保を優先 |
++| 12誘導心電図 | 失神、不整脈、ACS、QT延長 | 失神疑いでは基本検査。必要時モニターへ[6] |
++| 血糖 | 低血糖・高血糖 | 糖尿病薬、食事摂取低下、意識障害で優先 |
++| 血算、電解質、腎機能、肝機能 | 貧血、感染、脱水、薬剤調整 | 抗凝固薬・鎮痛薬・造影検査の判断にも関わる |
++| CRP、尿検査、胸部画像など | 感染巣検索 | 検査だけでなく症状・身体所見で絞る |
++| 頭部CT | 頭蓋内出血評価 | 抗凝固薬・抗血小板薬、意識障害、頭痛、嘔吐、神経症状では閾値を下げる[4],[5] |
++| X線・CT・MRI | 骨折、頸椎損傷、骨盤損傷 | X線陰性でも歩けない股関節痛では潜在骨折を考える |
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++## 治療・マネジメント
++
++- **外傷治療**: 出血制御、創処置、固定、鎮痛、破傷風対応、整形外科・脳神経外科相談を行う。抗凝固薬内服中で頭部外傷がある場合、画像適応と観察方針を上級医と確認する[4],[5]。
++- **原因治療**: 低血糖、脱水、感染、貧血、不整脈、ACS、起立性低血圧を見つけたら、それぞれの初期対応へ進む。転倒後の処置だけで原因を放置しない。
++- **薬剤見直し**: 睡眠薬・抗不安薬・抗精神病薬・抗コリン薬・降圧薬・利尿薬・オピオイド・血糖降下薬は、転倒リスクと継続理由を確認する[7],[8]。
++- **日本での注意**: 日本老年医学会の「高齢者の安全な薬物療法ガイドライン2015」は国内処方実態に即した慎重投与リストを提示している[8]。PMDAの添付文書検索で確認できるゾルピデム製剤の添付文書にも、ふらつき・眠気・転倒や高齢者の骨折例への注意が記載される[10]。救急外来単独で慢性薬を大きく変えるより、処方医・薬剤師・地域連携へ「転倒後なので見直し候補」と明確に伝える。
++- **帰宅支援**: 歩行再評価、トイレ動線、履物、杖・歩行器、夜間照明、家族の見守り、再受診基準を確認する。CDC STEADI は、転倒リスクを Screen、Assess、Intervene の流れで整理する実装ツールを提供している[3]。
++- **虐待・ネグレクト対応**: 不自然な外傷、説明不一致、受診遅れ、介護放棄が疑われる場合は、患者本人の安全を優先し、院内の医療安全・MSW・地域連携部門と相談する。厚労省マニュアルは早期発見、迅速で適切な対応、再発防止を目的としている[9]。
++
++## 図解
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- 頭部CT、頸椎画像、股関節CT/MRIの適応をどこまで広げるか。
++- 抗凝固薬・抗血小板薬内服中の頭部外傷で、観察入院・帰宅・再診説明をどうするか。
++- 失神疑いとして扱うべき病歴・心電図所見・入院基準は何か。
++- 歩けないがX線陰性の股関節痛を、どの時点で潜在骨折として追加画像に進めるか。
++- 睡眠薬、降圧薬、利尿薬、抗凝固薬を救急外来で変更するか、処方医へ申し送るか。
++- 虐待・ネグレクト疑いで、院内の誰に、どのタイミングで相談するか。
++
++## 患者説明
++
++- 「骨折や頭の出血がないかを確認しながら、なぜ転んだかも一緒に調べます。高齢の方では、感染、脱水、血圧、心臓、薬の影響で転ぶことがあります。」
++- 「今日は問題が見つからなくても、頭痛、嘔吐、強い眠気、会話がおかしい、片側の手足が動きにくい、歩けない痛みが出た場合は再受診してください。」
++- 「睡眠薬、血圧の薬、利尿薬、血をさらさらにする薬は、転倒や転倒後の出血に関わることがあります。自己判断で中止せず、処方医と見直しましょう。」
++- 「家の段差、照明、履物、トイレまでの動線、杖や歩行器を家族と一緒に確認してください。」
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## ピットフォール
++
++- 「本人がつまずいたと言った」だけで失神・感染・薬剤性を除外する。
++- 頭部打撲が軽そう、あるいは認知症で訴えが乏しいために、抗凝固薬や神経所見の確認を省く。
++- 股関節X線が陰性という理由だけで、歩けない疼痛を帰宅にする。
++- 鎮痛不足のまま歩行評価し、「歩けない」と判断する、または逆に痛みを過小評価する。
++- 睡眠薬・抗不安薬・降圧薬・利尿薬の最近の追加や増量を聞かない。
++- 独居、見守り不足、虐待・ネグレクト、受診遅れを医学的問題と切り離して扱う。
++
++## 関連ノート
++
++- 現時点で確認済みの関連ノートはありません。
++- 関連ノート候補: 「失神とけいれんをどう見分けるか」「高齢者の意識障害でせん妄と器質疾患をどう見分けるか」「抗凝固薬内服中の頭部外傷をどう評価するか」「大腿骨近位部骨折をどう見逃さないか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜外科・整形・皮膚.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NICE guideline NG249. 2025. https://www.nice.org.uk/guidance/ng249
++
++[2] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205. https://doi.org/10.1093/ageing/afac205
++
++[3] Centers for Disease Control and Prevention. STEADI: Older Adult Fall Prevention. https://www.cdc.gov/steadi/
++
++[4] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/ng232
++
++[5] American College of Emergency Physicians Clinical Policies Subcommittee. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[6] Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-1948. https://doi.org/10.1093/eurheartj/ehy037
++
++[7] American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. https://doi.org/10.1111/jgs.18372
++
++[8] 日本老年医学会. 高齢者の安全な薬物療法ガイドライン2015. https://www.jpn-geriat-soc.or.jp/publications/other/pharmacotherapy_guideline_2015.html
++
++[9] 厚生労働省. 市町村・都道府県における高齢者虐待への対応と養護者支援について（国マニュアル）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000200478_00004.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索（添付文書、患者向医薬品ガイド等）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。NICE、World falls guideline、CDC STEADI、ACEP、ESC、日本老年医学会、厚生労働省、PMDAを確認し、図解3点を追加。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\転倒高齢者を救急外来でどう評価するか.md'
+"'$md=Get-Content -LiteralPath $p -Raw
+'"'Headings:'
+("'$md -split "`n" | Where-Object { $_ -match '"'"'^## '"' })
+'Images exist:'
+[regex]::Matches("'$md,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)') | ForEach-Object { "'$rel=$_.Groups[1].Value; $base=Split-Path -Parent $p; $full=Join-Path $base $rel; "$rel => $(Test-Path -LiteralPath $full)" }
+'"'Citations in body:'
+(([regex]::Matches("'$md,'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique) -join '"',')" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\転倒高齢者を救急外来でどう評価するか.md'
+"'$md=Get-Content -LiteralPath $p -Raw
+'"'Wikilinks:'
+[regex]::Matches("'$md,'"'\\[\\[["'^'"\\]]+\\]\\]').Count
+'Reference URLs:'
+("'$md -split "`n" | Where-Object { $_ -match '"'"'^'"\\[[0-9]+\\]' -and "'$_ -match '"'https?://' }).Count
+'Image count:'
+[regex]::Matches("'$md,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)').Count" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "git status --short -- 'content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md' 'content/assets/diagrams/転倒高齢者を救急外来でどう評価するか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:46:51.763450Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.7 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 695ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1525ms:
+Wikilinks:
+0
+Reference URLs:
+10
+Image count:
+6
+
+ succeeded in 1754ms:
+Headings:
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・
+## 蛻､譁ｭ縺ｮ蝙・
+## 蛻晄悄蟇ｾ蠢・
+## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+## 謔｣閠・ｪｬ譏・
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・
+## MOC譖ｴ譁ｰ蛟呵｣・
+## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+Images exist:
+../../assets/diagrams/霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇01.png => False
+../../assets/diagrams/霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇02.png => False
+../../assets/diagrams/霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇01.png => False
+../../assets/diagrams/霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇02.png => False
+../../assets/diagrams/霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇03.png => False
+../../assets/diagrams/霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・霆｢蛟帝ｫ倬ｽ｢閠・ｒ謨第･螟匁擂縺ｧ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇03.png => False
+Citations in body:
+1,10,2,3,4,5,6,7,8,9
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dcf86d2f415af1d83a24c8a484492974027dda7d
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+@@ -0,0 +1,164 @@
++---
++title: "転倒高齢者を救急外来でどう評価するか"
++description: "外傷だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまで同時に評価する。"
++aliases:
++  - "高齢者転倒の救急評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "転倒高齢者を救急外来でどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 転倒高齢者を救急外来でどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++転倒高齢者を救急外来で診たとき、外傷評価だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまでどう評価するか。
++
++## まず結論
++
++- 高齢者の転倒は「外傷」かつ「転倒した理由を探す内科・老年医学的イベント」として扱う。NICE は包括的転倒評価に、心血管評価、臥位・立位血圧、認知・気分、視力、歩行・バランス、薬剤、住環境などを含めることを推奨している[1]。
++- まず ABCDE、意識、バイタル、痛み、出血、抗凝固薬・抗血小板薬、頭部打撲、頸椎痛、股関節痛を確認する。高齢者では軽微な転倒でも頭蓋内出血、頸椎損傷、大腿骨近位部骨折を見逃しやすい[4],[5]。
++- 「つまずいた」だけに見えても、失神、不整脈、起立性低血圧、感染、脱水、低血糖、貧血、薬剤性ふらつきを同時に探す。失神が疑われる場合は病歴、身体診察、立位血圧、12誘導心電図が初期評価の基本である[6]。
++- 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド、抗凝固薬は、転倒の原因・転倒後合併症の両方に関わる。AGS Beers Criteria と日本老年医学会ガイドラインは、高齢者でのベンゾジアゼピン系薬・Z-drug などを慎重に扱うよう示している[7],[8]。
++- 帰宅可否は「画像が陰性」だけで決めない。歩行能力、疼痛コントロール、見守り、認知機能、再転倒リスク、虐待・ネグレクト、再受診説明まで確認する[1],[2],[3],[9]。
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++## 判断の型
++
++1. **外傷の重症度を先に切る**  
++   ABCDE、意識障害、出血、ショック、疼痛部位、神経所見を確認し、頭部・頸椎・胸腹部・骨盤・股関節を優先して評価する。
++2. **「なぜ転んだか」を同時に聞く**  
++   転倒前の胸痛、動悸、息切れ、めまい、失神、発熱、食思不振、排尿症状、下痢、服薬変更、飲酒、夜間トイレ、足元環境を確認する[1],[6]。
++3. **薬剤と基礎疾患を原因候補に入れる**  
++   睡眠薬・抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、血糖降下薬、オピオイド、抗凝固薬、抗血小板薬をリスト化する[7],[8],[10]。
++4. **歩けるか、帰れるかを最後に再評価する**  
++   痛み止め後も歩けない、いつものADLから落ちている、独居で見守りがない、認知症・せん妄がある、虐待・ネグレクトが疑わしい場合は、観察・入院・地域連携を検討する[1],[3],[9]。
++
++## 初期対応
++
++- **第一印象と ABCDE**: 気道、呼吸、循環、意識、低体温、活動性出血を確認する。高齢者は頻脈や発熱が目立たないことがあり、普段の血圧や抗凝固薬の有無も重視する。
++- **外傷部位の固定と鎮痛**: 頸椎痛、神経症状、頭部打撲、股関節痛、骨盤痛があれば、動かす前に保護する。痛みが強いとせん妄・歩行評価不能につながるため、腎機能や呼吸状態を考慮して鎮痛する。
++- **最低限の情報を早く集める**: 転倒時刻、目撃者、転倒前後の記憶、意識消失、頭部打撲、抗凝固薬、既往、普段の歩行、独居か、介護サービス、家族連絡先を確認する。
++- **失神らしさを探す**: 前駆症状なしの突然転倒、仰臥位・労作時、動悸、胸痛、心疾患既往、心電図異常、低血圧、貧血、出血、脱水があればリスクが高い[6]。
++- **感染・代謝を探す**: 発熱だけでなく、低体温、頻呼吸、食思不振、尿路症状、咳嗽、皮膚感染、低血糖、電解質異常、腎機能悪化を確認する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない病態 | 手がかり | 初期対応の方向 |
++|---|---|---|---|
++| 高 | 頭蓋内出血・頭部外傷 | 頭部打撲、意識障害、嘔吐、頭痛、抗凝固薬・抗血小板薬、認知症で病歴不明 | 頭部CT適応を検討し、帰宅時は遅発性出血の説明を行う[4],[5] |
++| 高 | 頸椎損傷 | 頸部痛、神経症状、酩酊、意識障害、痛みで評価困難 | 頸椎保護、画像検査、整形外科・脳神経外科相談 |
++| 高 | 大腿骨近位部骨折・骨盤骨折 | 股関節痛、鼠径部痛、歩行不能、外旋短縮、骨粗鬆症 | X線、必要時CT/MRI、鎮痛、整形外科相談 |
++| 高 | 失神・不整脈・ACS | 前駆症状なし、動悸、胸痛、労作時、心疾患既往、心電図異常 | 12誘導心電図、モニター、採血、入院・循環器相談[6] |
++| 中 | 起立性低血圧・脱水 | 立位でふらつく、食思不振、利尿薬、下痢、発汗、脱水所見 | 臥位・立位血圧、補液適応、薬剤見直し[1],[6] |
++| 中 | 感染症・せん妄 | 発熱または低体温、頻呼吸、急な認知変化、尿路・肺炎・皮膚感染 | 感染巣検索、せん妄誘因除去、必要時抗菌薬 |
++| 中 | 薬剤性転倒 | 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド | 服薬照合、処方医への情報提供、減量・中止候補の整理[7],[8],[10] |
++| 中 | 虐待・ネグレクト | 説明と合わない外傷、受診遅れ、複数時期のあざ、栄養不良、不衛生、介護者の説明不一致 | 安全確保、院内相談、地域包括支援センター・市町村への相談[9] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定・SpO2・体温 | 悪化、低体温、感染、ショックの拾い上げ | 初回正常でも疼痛・出血・感染で変化する |
++| 臥位・立位血圧 | 起立性低血圧、脱水、薬剤性低血圧 | 立位不能なら無理に実施しない。安全確保を優先 |
++| 12誘導心電図 | 失神、不整脈、ACS、QT延長 | 失神疑いでは基本検査。必要時モニターへ[6] |
++| 血糖 | 低血糖・高血糖 | 糖尿病薬、食事摂取低下、意識障害で優先 |
++| 血算、電解質、腎機能、肝機能 | 貧血、感染、脱水、薬剤調整 | 抗凝固薬・鎮痛薬・造影検査の判断にも関わる |
++| CRP、尿検査、胸部画像など | 感染巣検索 | 検査だけでなく症状・身体所見で絞る |
++| 頭部CT | 頭蓋内出血評価 | 抗凝固薬・抗血小板薬、意識障害、頭痛、嘔吐、神経症状では閾値を下げる[4],[5] |
++| X線・CT・MRI | 骨折、頸椎損傷、骨盤損傷 | X線陰性でも歩けない股関節痛では潜在骨折を考える |
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++## 治療・マネジメント
++
++- **外傷治療**: 出血制御、創処置、固定、鎮痛、破傷風対応、整形外科・脳神経外科相談を行う。抗凝固薬内服中で頭部外傷がある場合、画像適応と観察方針を上級医と確認する[4],[5]。
++- **原因治療**: 低血糖、脱水、感染、貧血、不整脈、ACS、起立性低血圧を見つけたら、それぞれの初期対応へ進む。転倒後の処置だけで原因を放置しない。
++- **薬剤見直し**: 睡眠薬・抗不安薬・抗精神病薬・抗コリン薬・降圧薬・利尿薬・オピオイド・血糖降下薬は、転倒リスクと継続理由を確認する[7],[8]。
++- **日本での注意**: 日本老年医学会の「高齢者の安全な薬物療法ガイドライン2015」は国内処方実態に即した慎重投与リストを提示している[8]。PMDAの添付文書検索で確認できるゾルピデム製剤の添付文書にも、ふらつき・眠気・転倒や高齢者の骨折例への注意が記載される[10]。救急外来単独で慢性薬を大きく変えるより、処方医・薬剤師・地域連携へ「転倒後なので見直し候補」と明確に伝える。
++- **帰宅支援**: 歩行再評価、トイレ動線、履物、杖・歩行器、夜間照明、家族の見守り、再受診基準を確認する。CDC STEADI は、転倒リスクを Screen、Assess、Intervene の流れで整理する実装ツールを提供している[3]。
++- **虐待・ネグレクト対応**: 不自然な外傷、説明不一致、受診遅れ、介護放棄が疑われる場合は、患者本人の安全を優先し、院内の医療安全・MSW・地域連携部門と相談する。厚労省マニュアルは早期発見、迅速で適切な対応、再発防止を目的としている[9]。
++
++## 図解
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- 頭部CT、頸椎画像、股関節CT/MRIの適応をどこまで広げるか。
++- 抗凝固薬・抗血小板薬内服中の頭部外傷で、観察入院・帰宅・再診説明をどうするか。
++- 失神疑いとして扱うべき病歴・心電図所見・入院基準は何か。
++- 歩けないがX線陰性の股関節痛を、どの時点で潜在骨折として追加画像に進めるか。
++- 睡眠薬、降圧薬、利尿薬、抗凝固薬を救急外来で変更するか、処方医へ申し送るか。
++- 虐待・ネグレクト疑いで、院内の誰に、どのタイミングで相談するか。
++
++## 患者説明
++
++- 「骨折や頭の出血がないかを確認しながら、なぜ転んだかも一緒に調べます。高齢の方では、感染、脱水、血圧、心臓、薬の影響で転ぶことがあります。」
++- 「今日は問題が見つからなくても、頭痛、嘔吐、強い眠気、会話がおかしい、片側の手足が動きにくい、歩けない痛みが出た場合は再受診してください。」
++- 「睡眠薬、血圧の薬、利尿薬、血をさらさらにする薬は、転倒や転倒後の出血に関わることがあります。自己判断で中止せず、処方医と見直しましょう。」
++- 「家の段差、照明、履物、トイレまでの動線、杖や歩行器を家族と一緒に確認してください。」
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## ピットフォール
++
++- 「本人がつまずいたと言った」だけで失神・感染・薬剤性を除外する。
++- 頭部打撲が軽そう、あるいは認知症で訴えが乏しいために、抗凝固薬や神経所見の確認を省く。
++- 股関節X線が陰性という理由だけで、歩けない疼痛を帰宅にする。
++- 鎮痛不足のまま歩行評価し、「歩けない」と判断する、または逆に痛みを過小評価する。
++- 睡眠薬・抗不安薬・降圧薬・利尿薬の最近の追加や増量を聞かない。
++- 独居、見守り不足、虐待・ネグレクト、受診遅れを医学的問題と切り離して扱う。
++
++## 関連ノート
++
++- 現時点で確認済みの関連ノートはありません。
++- 関連ノート候補: 「失神とけいれんをどう見分けるか」「高齢者の意識障害でせん妄と器質疾患をどう見分けるか」「抗凝固薬内服中の頭部外傷をどう評価するか」「大腿骨近位部骨折をどう見逃さないか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜外科・整形・皮膚.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NICE guideline NG249. 2025. https://www.nice.org.uk/guidance/ng249
++
++[2] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205. https://doi.org/10.1093/ageing/afac205
++
++[3] Centers for Disease Control and Prevention. STEADI: Older Adult Fall Prevention. https://www.cdc.gov/steadi/
++
++[4] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/ng232
++
++[5] American College of Emergency Physicians Clinical Policies Subcommittee. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[6] Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-1948. https://doi.org/10.1093/eurheartj/ehy037
++
++[7] American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. https://doi.org/10.1111/jgs.18372
++
++[8] 日本老年医学会. 高齢者の安全な薬物療法ガイドライン2015. https://www.jpn-geriat-soc.or.jp/publications/other/pharmacotherapy_guideline_2015.html
++
++[9] 厚生労働省. 市町村・都道府県における高齢者虐待への対応と養護者支援について（国マニュアル）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000200478_00004.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索（添付文書、患者向医薬品ガイド等）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。NICE、World falls guideline、CDC STEADI、ACEP、ESC、日本老年医学会、厚生労働省、PMDAを確認し、図解3点を追加。
+
+codex
+PowerShell の既定読み取りが UTF-8 を誤解釈したため、検査出力だけが文字化けしていました。`-Encoding UTF8` で読み直して、実ファイルのリンクと見出しを再確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\転倒高齢者を救急外来でどう評価するか.md'
+"'$md=Get-Content -LiteralPath $p -Raw -Encoding UTF8
+'"'Headings:'
+("'$md -split "`n" | Where-Object { $_ -match '"'"'^## '"' })
+'Images exist:'
+[regex]::Matches("'$md,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)') | ForEach-Object { "'$rel=$_.Groups[1].Value; $base=Split-Path -Parent $p; $full=Join-Path $base $rel; "$rel => $(Test-Path -LiteralPath $full)" }
+'"'Citations in body:'
+(([regex]::Matches("'$md,'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique) -join '"',')" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\転倒高齢者を救急外来でどう評価するか.md'
+"'$md=Get-Content -LiteralPath $p -Raw -Encoding UTF8
+'"'Wikilinks:'
+[regex]::Matches("'$md,'"'\\[\\[["'^'"\\]]+\\]\\]').Count
+'Reference URLs:'
+("'$md -split "`n" | Where-Object { $_ -match '"'"'^'"\\[[0-9]+\\]' -and "'$_ -match '"'https?://' }).Count
+'Image count:'
+[regex]::Matches("'$md,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)').Count
+'Forbidden diagram tokens:'
+[regex]::Matches("'$md,'"'SVG|Mermaid|mermaid|Graphviz|PlantUML|Canvas|ASCII').Count" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"縺|繧|譁|逕|蜊|荳|�|mojibake\" 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\転倒高齢者を救急外来でどう評価するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:47:12.927637Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.7 seconds
+Output:
+
+ exited 1 in 683ms:
+ succeeded in 1060ms:
+Headings:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+Images exist:
+../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png => True
+../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png => True
+../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png => True
+../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png => True
+../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png => True
+../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png => True
+Citations in body:
+1,10,2,3,4,5,6,7,8,9
+
+ succeeded in 1143ms:
+Wikilinks:
+0
+Reference URLs:
+10
+Image count:
+6
+Forbidden diagram tokens:
+0
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dcf86d2f415af1d83a24c8a484492974027dda7d
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+@@ -0,0 +1,164 @@
++---
++title: "転倒高齢者を救急外来でどう評価するか"
++description: "外傷だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまで同時に評価する。"
++aliases:
++  - "高齢者転倒の救急評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "転倒高齢者を救急外来でどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 転倒高齢者を救急外来でどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++転倒高齢者を救急外来で診たとき、外傷評価だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまでどう評価するか。
++
++## まず結論
++
++- 高齢者の転倒は「外傷」かつ「転倒した理由を探す内科・老年医学的イベント」として扱う。NICE は包括的転倒評価に、心血管評価、臥位・立位血圧、認知・気分、視力、歩行・バランス、薬剤、住環境などを含めることを推奨している[1]。
++- まず ABCDE、意識、バイタル、痛み、出血、抗凝固薬・抗血小板薬、頭部打撲、頸椎痛、股関節痛を確認する。高齢者では軽微な転倒でも頭蓋内出血、頸椎損傷、大腿骨近位部骨折を見逃しやすい[4],[5]。
++- 「つまずいた」だけに見えても、失神、不整脈、起立性低血圧、感染、脱水、低血糖、貧血、薬剤性ふらつきを同時に探す。失神が疑われる場合は病歴、身体診察、立位血圧、12誘導心電図が初期評価の基本である[6]。
++- 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド、抗凝固薬は、転倒の原因・転倒後合併症の両方に関わる。AGS Beers Criteria と日本老年医学会ガイドラインは、高齢者でのベンゾジアゼピン系薬・Z-drug などを慎重に扱うよう示している[7],[8]。
++- 帰宅可否は「画像が陰性」だけで決めない。歩行能力、疼痛コントロール、見守り、認知機能、再転倒リスク、虐待・ネグレクト、再受診説明まで確認する[1],[2],[3],[9]。
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++## 判断の型
++
++1. **外傷の重症度を先に切る**  
++   ABCDE、意識障害、出血、ショック、疼痛部位、神経所見を確認し、頭部・頸椎・胸腹部・骨盤・股関節を優先して評価する。
++2. **「なぜ転んだか」を同時に聞く**  
++   転倒前の胸痛、動悸、息切れ、めまい、失神、発熱、食思不振、排尿症状、下痢、服薬変更、飲酒、夜間トイレ、足元環境を確認する[1],[6]。
++3. **薬剤と基礎疾患を原因候補に入れる**  
++   睡眠薬・抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、血糖降下薬、オピオイド、抗凝固薬、抗血小板薬をリスト化する[7],[8],[10]。
++4. **歩けるか、帰れるかを最後に再評価する**  
++   痛み止め後も歩けない、いつものADLから落ちている、独居で見守りがない、認知症・せん妄がある、虐待・ネグレクトが疑わしい場合は、観察・入院・地域連携を検討する[1],[3],[9]。
++
++## 初期対応
++
++- **第一印象と ABCDE**: 気道、呼吸、循環、意識、低体温、活動性出血を確認する。高齢者は頻脈や発熱が目立たないことがあり、普段の血圧や抗凝固薬の有無も重視する。
++- **外傷部位の固定と鎮痛**: 頸椎痛、神経症状、頭部打撲、股関節痛、骨盤痛があれば、動かす前に保護する。痛みが強いとせん妄・歩行評価不能につながるため、腎機能や呼吸状態を考慮して鎮痛する。
++- **最低限の情報を早く集める**: 転倒時刻、目撃者、転倒前後の記憶、意識消失、頭部打撲、抗凝固薬、既往、普段の歩行、独居か、介護サービス、家族連絡先を確認する。
++- **失神らしさを探す**: 前駆症状なしの突然転倒、仰臥位・労作時、動悸、胸痛、心疾患既往、心電図異常、低血圧、貧血、出血、脱水があればリスクが高い[6]。
++- **感染・代謝を探す**: 発熱だけでなく、低体温、頻呼吸、食思不振、尿路症状、咳嗽、皮膚感染、低血糖、電解質異常、腎機能悪化を確認する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない病態 | 手がかり | 初期対応の方向 |
++|---|---|---|---|
++| 高 | 頭蓋内出血・頭部外傷 | 頭部打撲、意識障害、嘔吐、頭痛、抗凝固薬・抗血小板薬、認知症で病歴不明 | 頭部CT適応を検討し、帰宅時は遅発性出血の説明を行う[4],[5] |
++| 高 | 頸椎損傷 | 頸部痛、神経症状、酩酊、意識障害、痛みで評価困難 | 頸椎保護、画像検査、整形外科・脳神経外科相談 |
++| 高 | 大腿骨近位部骨折・骨盤骨折 | 股関節痛、鼠径部痛、歩行不能、外旋短縮、骨粗鬆症 | X線、必要時CT/MRI、鎮痛、整形外科相談 |
++| 高 | 失神・不整脈・ACS | 前駆症状なし、動悸、胸痛、労作時、心疾患既往、心電図異常 | 12誘導心電図、モニター、採血、入院・循環器相談[6] |
++| 中 | 起立性低血圧・脱水 | 立位でふらつく、食思不振、利尿薬、下痢、発汗、脱水所見 | 臥位・立位血圧、補液適応、薬剤見直し[1],[6] |
++| 中 | 感染症・せん妄 | 発熱または低体温、頻呼吸、急な認知変化、尿路・肺炎・皮膚感染 | 感染巣検索、せん妄誘因除去、必要時抗菌薬 |
++| 中 | 薬剤性転倒 | 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド | 服薬照合、処方医への情報提供、減量・中止候補の整理[7],[8],[10] |
++| 中 | 虐待・ネグレクト | 説明と合わない外傷、受診遅れ、複数時期のあざ、栄養不良、不衛生、介護者の説明不一致 | 安全確保、院内相談、地域包括支援センター・市町村への相談[9] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定・SpO2・体温 | 悪化、低体温、感染、ショックの拾い上げ | 初回正常でも疼痛・出血・感染で変化する |
++| 臥位・立位血圧 | 起立性低血圧、脱水、薬剤性低血圧 | 立位不能なら無理に実施しない。安全確保を優先 |
++| 12誘導心電図 | 失神、不整脈、ACS、QT延長 | 失神疑いでは基本検査。必要時モニターへ[6] |
++| 血糖 | 低血糖・高血糖 | 糖尿病薬、食事摂取低下、意識障害で優先 |
++| 血算、電解質、腎機能、肝機能 | 貧血、感染、脱水、薬剤調整 | 抗凝固薬・鎮痛薬・造影検査の判断にも関わる |
++| CRP、尿検査、胸部画像など | 感染巣検索 | 検査だけでなく症状・身体所見で絞る |
++| 頭部CT | 頭蓋内出血評価 | 抗凝固薬・抗血小板薬、意識障害、頭痛、嘔吐、神経症状では閾値を下げる[4],[5] |
++| X線・CT・MRI | 骨折、頸椎損傷、骨盤損傷 | X線陰性でも歩けない股関節痛では潜在骨折を考える |
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++## 治療・マネジメント
++
++- **外傷治療**: 出血制御、創処置、固定、鎮痛、破傷風対応、整形外科・脳神経外科相談を行う。抗凝固薬内服中で頭部外傷がある場合、画像適応と観察方針を上級医と確認する[4],[5]。
++- **原因治療**: 低血糖、脱水、感染、貧血、不整脈、ACS、起立性低血圧を見つけたら、それぞれの初期対応へ進む。転倒後の処置だけで原因を放置しない。
++- **薬剤見直し**: 睡眠薬・抗不安薬・抗精神病薬・抗コリン薬・降圧薬・利尿薬・オピオイド・血糖降下薬は、転倒リスクと継続理由を確認する[7],[8]。
++- **日本での注意**: 日本老年医学会の「高齢者の安全な薬物療法ガイドライン2015」は国内処方実態に即した慎重投与リストを提示している[8]。PMDAの添付文書検索で確認できるゾルピデム製剤の添付文書にも、ふらつき・眠気・転倒や高齢者の骨折例への注意が記載される[10]。救急外来単独で慢性薬を大きく変えるより、処方医・薬剤師・地域連携へ「転倒後なので見直し候補」と明確に伝える。
++- **帰宅支援**: 歩行再評価、トイレ動線、履物、杖・歩行器、夜間照明、家族の見守り、再受診基準を確認する。CDC STEADI は、転倒リスクを Screen、Assess、Intervene の流れで整理する実装ツールを提供している[3]。
++- **虐待・ネグレクト対応**: 不自然な外傷、説明不一致、受診遅れ、介護放棄が疑われる場合は、患者本人の安全を優先し、院内の医療安全・MSW・地域連携部門と相談する。厚労省マニュアルは早期発見、迅速で適切な対応、再発防止を目的としている[9]。
++
++## 図解
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- 頭部CT、頸椎画像、股関節CT/MRIの適応をどこまで広げるか。
++- 抗凝固薬・抗血小板薬内服中の頭部外傷で、観察入院・帰宅・再診説明をどうするか。
++- 失神疑いとして扱うべき病歴・心電図所見・入院基準は何か。
++- 歩けないがX線陰性の股関節痛を、どの時点で潜在骨折として追加画像に進めるか。
++- 睡眠薬、降圧薬、利尿薬、抗凝固薬を救急外来で変更するか、処方医へ申し送るか。
++- 虐待・ネグレクト疑いで、院内の誰に、どのタイミングで相談するか。
++
++## 患者説明
++
++- 「骨折や頭の出血がないかを確認しながら、なぜ転んだかも一緒に調べます。高齢の方では、感染、脱水、血圧、心臓、薬の影響で転ぶことがあります。」
++- 「今日は問題が見つからなくても、頭痛、嘔吐、強い眠気、会話がおかしい、片側の手足が動きにくい、歩けない痛みが出た場合は再受診してください。」
++- 「睡眠薬、血圧の薬、利尿薬、血をさらさらにする薬は、転倒や転倒後の出血に関わることがあります。自己判断で中止せず、処方医と見直しましょう。」
++- 「家の段差、照明、履物、トイレまでの動線、杖や歩行器を家族と一緒に確認してください。」
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## ピットフォール
++
++- 「本人がつまずいたと言った」だけで失神・感染・薬剤性を除外する。
++- 頭部打撲が軽そう、あるいは認知症で訴えが乏しいために、抗凝固薬や神経所見の確認を省く。
++- 股関節X線が陰性という理由だけで、歩けない疼痛を帰宅にする。
++- 鎮痛不足のまま歩行評価し、「歩けない」と判断する、または逆に痛みを過小評価する。
++- 睡眠薬・抗不安薬・降圧薬・利尿薬の最近の追加や増量を聞かない。
++- 独居、見守り不足、虐待・ネグレクト、受診遅れを医学的問題と切り離して扱う。
++
++## 関連ノート
++
++- 現時点で確認済みの関連ノートはありません。
++- 関連ノート候補: 「失神とけいれんをどう見分けるか」「高齢者の意識障害でせん妄と器質疾患をどう見分けるか」「抗凝固薬内服中の頭部外傷をどう評価するか」「大腿骨近位部骨折をどう見逃さないか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜外科・整形・皮膚.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NICE guideline NG249. 2025. https://www.nice.org.uk/guidance/ng249
++
++[2] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205. https://doi.org/10.1093/ageing/afac205
++
++[3] Centers for Disease Control and Prevention. STEADI: Older Adult Fall Prevention. https://www.cdc.gov/steadi/
++
++[4] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/ng232
++
++[5] American College of Emergency Physicians Clinical Policies Subcommittee. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[6] Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-1948. https://doi.org/10.1093/eurheartj/ehy037
++
++[7] American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. https://doi.org/10.1111/jgs.18372
++
++[8] 日本老年医学会. 高齢者の安全な薬物療法ガイドライン2015. https://www.jpn-geriat-soc.or.jp/publications/other/pharmacotherapy_guideline_2015.html
++
++[9] 厚生労働省. 市町村・都道府県における高齢者虐待への対応と養護者支援について（国マニュアル）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000200478_00004.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索（添付文書、患者向医薬品ガイド等）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。NICE、World falls guideline、CDC STEADI、ACEP、ESC、日本老年医学会、厚生労働省、PMDAを確認し、図解3点を追加。
+
+codex
+作成しました。
+
+**記事ファイル**
+- [転倒高齢者を救急外来でどう評価するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md)
+
+**作成した図解ファイル**
+- [転倒高齢者を救急外来でどう評価するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
+- [転倒高齢者を救急外来でどう評価するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
+- [転倒高齢者を救急外来でどう評価するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
+
+**確認した日本の主要ソース**
+- 日本老年医学会「高齢者の安全な薬物療法ガイドライン2015」
+- 厚生労働省「高齢者虐待への対応と養護者支援」国マニュアル
+- PMDA 医療用医薬品情報検索・添付文書
+- 日本脳神経外傷学会「頭部外傷治療・管理のガイドライン 第4版」書誌情報
+- 厚生労働省 介護予防・転倒予防関連資料
+
+**確認した海外・国際主要ソース**
+- NICE NG249 Falls guideline
+- World guidelines for falls prevention and management
+- CDC STEADI
+- NICE NG232 Head injury
+- ACEP 2023 mild traumatic brain injury clinical policy
+- ESC 2018 syncope guideline
+- AGS Beers Criteria 2023
+
+検査では、画像リンク実在、参考文献URL 10件、引用番号対応、wikilinkなし、禁止図解形式なし、明らかな mojibake なしを確認しました。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dcf86d2f415af1d83a24c8a484492974027dda7d
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/転倒高齢者を救急外来でどう評価するか.md
+@@ -0,0 +1,164 @@
++---
++title: "転倒高齢者を救急外来でどう評価するか"
++description: "外傷だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまで同時に評価する。"
++aliases:
++  - "高齢者転倒の救急評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "転倒高齢者を救急外来でどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 転倒高齢者を救急外来でどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++転倒高齢者を救急外来で診たとき、外傷評価だけで終わらせず、失神、感染、薬剤、環境要因、虐待リスクまでどう評価するか。
++
++## まず結論
++
++- 高齢者の転倒は「外傷」かつ「転倒した理由を探す内科・老年医学的イベント」として扱う。NICE は包括的転倒評価に、心血管評価、臥位・立位血圧、認知・気分、視力、歩行・バランス、薬剤、住環境などを含めることを推奨している[1]。
++- まず ABCDE、意識、バイタル、痛み、出血、抗凝固薬・抗血小板薬、頭部打撲、頸椎痛、股関節痛を確認する。高齢者では軽微な転倒でも頭蓋内出血、頸椎損傷、大腿骨近位部骨折を見逃しやすい[4],[5]。
++- 「つまずいた」だけに見えても、失神、不整脈、起立性低血圧、感染、脱水、低血糖、貧血、薬剤性ふらつきを同時に探す。失神が疑われる場合は病歴、身体診察、立位血圧、12誘導心電図が初期評価の基本である[6]。
++- 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド、抗凝固薬は、転倒の原因・転倒後合併症の両方に関わる。AGS Beers Criteria と日本老年医学会ガイドラインは、高齢者でのベンゾジアゼピン系薬・Z-drug などを慎重に扱うよう示している[7],[8]。
++- 帰宅可否は「画像が陰性」だけで決めない。歩行能力、疼痛コントロール、見守り、認知機能、再転倒リスク、虐待・ネグレクト、再受診説明まで確認する[1],[2],[3],[9]。
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++## 判断の型
++
++1. **外傷の重症度を先に切る**  
++   ABCDE、意識障害、出血、ショック、疼痛部位、神経所見を確認し、頭部・頸椎・胸腹部・骨盤・股関節を優先して評価する。
++2. **「なぜ転んだか」を同時に聞く**  
++   転倒前の胸痛、動悸、息切れ、めまい、失神、発熱、食思不振、排尿症状、下痢、服薬変更、飲酒、夜間トイレ、足元環境を確認する[1],[6]。
++3. **薬剤と基礎疾患を原因候補に入れる**  
++   睡眠薬・抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、血糖降下薬、オピオイド、抗凝固薬、抗血小板薬をリスト化する[7],[8],[10]。
++4. **歩けるか、帰れるかを最後に再評価する**  
++   痛み止め後も歩けない、いつものADLから落ちている、独居で見守りがない、認知症・せん妄がある、虐待・ネグレクトが疑わしい場合は、観察・入院・地域連携を検討する[1],[3],[9]。
++
++## 初期対応
++
++- **第一印象と ABCDE**: 気道、呼吸、循環、意識、低体温、活動性出血を確認する。高齢者は頻脈や発熱が目立たないことがあり、普段の血圧や抗凝固薬の有無も重視する。
++- **外傷部位の固定と鎮痛**: 頸椎痛、神経症状、頭部打撲、股関節痛、骨盤痛があれば、動かす前に保護する。痛みが強いとせん妄・歩行評価不能につながるため、腎機能や呼吸状態を考慮して鎮痛する。
++- **最低限の情報を早く集める**: 転倒時刻、目撃者、転倒前後の記憶、意識消失、頭部打撲、抗凝固薬、既往、普段の歩行、独居か、介護サービス、家族連絡先を確認する。
++- **失神らしさを探す**: 前駆症状なしの突然転倒、仰臥位・労作時、動悸、胸痛、心疾患既往、心電図異常、低血圧、貧血、出血、脱水があればリスクが高い[6]。
++- **感染・代謝を探す**: 発熱だけでなく、低体温、頻呼吸、食思不振、尿路症状、咳嗽、皮膚感染、低血糖、電解質異常、腎機能悪化を確認する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない病態 | 手がかり | 初期対応の方向 |
++|---|---|---|---|
++| 高 | 頭蓋内出血・頭部外傷 | 頭部打撲、意識障害、嘔吐、頭痛、抗凝固薬・抗血小板薬、認知症で病歴不明 | 頭部CT適応を検討し、帰宅時は遅発性出血の説明を行う[4],[5] |
++| 高 | 頸椎損傷 | 頸部痛、神経症状、酩酊、意識障害、痛みで評価困難 | 頸椎保護、画像検査、整形外科・脳神経外科相談 |
++| 高 | 大腿骨近位部骨折・骨盤骨折 | 股関節痛、鼠径部痛、歩行不能、外旋短縮、骨粗鬆症 | X線、必要時CT/MRI、鎮痛、整形外科相談 |
++| 高 | 失神・不整脈・ACS | 前駆症状なし、動悸、胸痛、労作時、心疾患既往、心電図異常 | 12誘導心電図、モニター、採血、入院・循環器相談[6] |
++| 中 | 起立性低血圧・脱水 | 立位でふらつく、食思不振、利尿薬、下痢、発汗、脱水所見 | 臥位・立位血圧、補液適応、薬剤見直し[1],[6] |
++| 中 | 感染症・せん妄 | 発熱または低体温、頻呼吸、急な認知変化、尿路・肺炎・皮膚感染 | 感染巣検索、せん妄誘因除去、必要時抗菌薬 |
++| 中 | 薬剤性転倒 | 睡眠薬、抗不安薬、抗精神病薬、抗コリン薬、降圧薬、利尿薬、オピオイド | 服薬照合、処方医への情報提供、減量・中止候補の整理[7],[8],[10] |
++| 中 | 虐待・ネグレクト | 説明と合わない外傷、受診遅れ、複数時期のあざ、栄養不良、不衛生、介護者の説明不一致 | 安全確保、院内相談、地域包括支援センター・市町村への相談[9] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定・SpO2・体温 | 悪化、低体温、感染、ショックの拾い上げ | 初回正常でも疼痛・出血・感染で変化する |
++| 臥位・立位血圧 | 起立性低血圧、脱水、薬剤性低血圧 | 立位不能なら無理に実施しない。安全確保を優先 |
++| 12誘導心電図 | 失神、不整脈、ACS、QT延長 | 失神疑いでは基本検査。必要時モニターへ[6] |
++| 血糖 | 低血糖・高血糖 | 糖尿病薬、食事摂取低下、意識障害で優先 |
++| 血算、電解質、腎機能、肝機能 | 貧血、感染、脱水、薬剤調整 | 抗凝固薬・鎮痛薬・造影検査の判断にも関わる |
++| CRP、尿検査、胸部画像など | 感染巣検索 | 検査だけでなく症状・身体所見で絞る |
++| 頭部CT | 頭蓋内出血評価 | 抗凝固薬・抗血小板薬、意識障害、頭痛、嘔吐、神経症状では閾値を下げる[4],[5] |
++| X線・CT・MRI | 骨折、頸椎損傷、骨盤損傷 | X線陰性でも歩けない股関節痛では潜在骨折を考える |
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++## 治療・マネジメント
++
++- **外傷治療**: 出血制御、創処置、固定、鎮痛、破傷風対応、整形外科・脳神経外科相談を行う。抗凝固薬内服中で頭部外傷がある場合、画像適応と観察方針を上級医と確認する[4],[5]。
++- **原因治療**: 低血糖、脱水、感染、貧血、不整脈、ACS、起立性低血圧を見つけたら、それぞれの初期対応へ進む。転倒後の処置だけで原因を放置しない。
++- **薬剤見直し**: 睡眠薬・抗不安薬・抗精神病薬・抗コリン薬・降圧薬・利尿薬・オピオイド・血糖降下薬は、転倒リスクと継続理由を確認する[7],[8]。
++- **日本での注意**: 日本老年医学会の「高齢者の安全な薬物療法ガイドライン2015」は国内処方実態に即した慎重投与リストを提示している[8]。PMDAの添付文書検索で確認できるゾルピデム製剤の添付文書にも、ふらつき・眠気・転倒や高齢者の骨折例への注意が記載される[10]。救急外来単独で慢性薬を大きく変えるより、処方医・薬剤師・地域連携へ「転倒後なので見直し候補」と明確に伝える。
++- **帰宅支援**: 歩行再評価、トイレ動線、履物、杖・歩行器、夜間照明、家族の見守り、再受診基準を確認する。CDC STEADI は、転倒リスクを Screen、Assess、Intervene の流れで整理する実装ツールを提供している[3]。
++- **虐待・ネグレクト対応**: 不自然な外傷、説明不一致、受診遅れ、介護放棄が疑われる場合は、患者本人の安全を優先し、院内の医療安全・MSW・地域連携部門と相談する。厚労省マニュアルは早期発見、迅速で適切な対応、再発防止を目的としている[9]。
++
++## 図解
++
++![転倒高齢者の救急外来評価フロー](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_01.png)
++
++![見逃しを減らす初期評価アルゴリズム](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_02.png)
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- 頭部CT、頸椎画像、股関節CT/MRIの適応をどこまで広げるか。
++- 抗凝固薬・抗血小板薬内服中の頭部外傷で、観察入院・帰宅・再診説明をどうするか。
++- 失神疑いとして扱うべき病歴・心電図所見・入院基準は何か。
++- 歩けないがX線陰性の股関節痛を、どの時点で潜在骨折として追加画像に進めるか。
++- 睡眠薬、降圧薬、利尿薬、抗凝固薬を救急外来で変更するか、処方医へ申し送るか。
++- 虐待・ネグレクト疑いで、院内の誰に、どのタイミングで相談するか。
++
++## 患者説明
++
++- 「骨折や頭の出血がないかを確認しながら、なぜ転んだかも一緒に調べます。高齢の方では、感染、脱水、血圧、心臓、薬の影響で転ぶことがあります。」
++- 「今日は問題が見つからなくても、頭痛、嘔吐、強い眠気、会話がおかしい、片側の手足が動きにくい、歩けない痛みが出た場合は再受診してください。」
++- 「睡眠薬、血圧の薬、利尿薬、血をさらさらにする薬は、転倒や転倒後の出血に関わることがあります。自己判断で中止せず、処方医と見直しましょう。」
++- 「家の段差、照明、履物、トイレまでの動線、杖や歩行器を家族と一緒に確認してください。」
++
++![再転倒を防ぐ薬剤・環境・説明チェック](../../assets/diagrams/転倒高齢者を救急外来でどう評価するか/転倒高齢者を救急外来でどう評価するか_03.png)
++
++## ピットフォール
++
++- 「本人がつまずいたと言った」だけで失神・感染・薬剤性を除外する。
++- 頭部打撲が軽そう、あるいは認知症で訴えが乏しいために、抗凝固薬や神経所見の確認を省く。
++- 股関節X線が陰性という理由だけで、歩けない疼痛を帰宅にする。
++- 鎮痛不足のまま歩行評価し、「歩けない」と判断する、または逆に痛みを過小評価する。
++- 睡眠薬・抗不安薬・降圧薬・利尿薬の最近の追加や増量を聞かない。
++- 独居、見守り不足、虐待・ネグレクト、受診遅れを医学的問題と切り離して扱う。
++
++## 関連ノート
++
++- 現時点で確認済みの関連ノートはありません。
++- 関連ノート候補: 「失神とけいれんをどう見分けるか」「高齢者の意識障害でせん妄と器質疾患をどう見分けるか」「抗凝固薬内服中の頭部外傷をどう評価するか」「大腿骨近位部骨折をどう見逃さないか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜外科・整形・皮膚.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NICE guideline NG249. 2025. https://www.nice.org.uk/guidance/ng249
++
++[2] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205. https://doi.org/10.1093/ageing/afac205
++
++[3] Centers for Disease Control and Prevention. STEADI: Older Adult Fall Prevention. https://www.cdc.gov/steadi/
++
++[4] National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023. https://www.nice.org.uk/guidance/ng232
++
++[5] American College of Emergency Physicians Clinical Policies Subcommittee. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-e105. https://doi.org/10.1016/j.annemergmed.2023.01.014
++
++[6] Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-1948. https://doi.org/10.1093/eurheartj/ehy037
++
++[7] American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. https://doi.org/10.1111/jgs.18372
++
++[8] 日本老年医学会. 高齢者の安全な薬物療法ガイドライン2015. https://www.jpn-geriat-soc.or.jp/publications/other/pharmacotherapy_guideline_2015.html
++
++[9] 厚生労働省. 市町村・都道府県における高齢者虐待への対応と養護者支援について（国マニュアル）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000200478_00004.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索（添付文書、患者向医薬品ガイド等）. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。NICE、World falls guideline、CDC STEADI、ACEP、ESC、日本老年医学会、厚生労働省、PMDAを確認し、図解3点を追加。
+
+2026-04-27T10:47:33.916345Z ERROR codex_core::session: failed to record rollout items: thread 019dce80-7a64-70a2-be40-c2faab98ffe4 not found
+tokens used
+286,200
+

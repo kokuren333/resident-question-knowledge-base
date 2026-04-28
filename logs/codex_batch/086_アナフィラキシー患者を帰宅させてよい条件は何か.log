@@ -1,0 +1,2396 @@
+[START] 2026-04-27 19:45:28
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: アナフィラキシー患者を帰宅させてよい条件は何か
+- 実タイトル: アナフィラキシー患者を帰宅させてよい条件は何か
+- 説明: 症状消失、観察時間、再発リスク、エピペン処方、再診指示を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/アナフィラキシー
+- 記事ファイル: content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+- 図解保存先: content/assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か
+- 図解ファイル接頭辞: アナフィラキシー患者を帰宅させてよい条件は何か
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `アナフィラキシー患者を帰宅させてよい条件は何か_01.png`, `アナフィラキシー患者を帰宅させてよい条件は何か_02.png`, `アナフィラキシー患者を帰宅させてよい条件は何か_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。公開前チェック相当で、標準見出し、引用番号対応、画像実体、禁止図解形式の未混入、文字化けパターンなしを確認済みです。
+
+**作成ファイル**
+- [アナフィラキシー患者を帰宅させてよい条件は何か.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキー/アナフィラキシー患者を帰宅させてよい条件は何か.md)
+
+**作成した図解**
+- `content/assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png`
+- `content/assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png`
+- `content/assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png`
+
+**確認した日本の主要ソース**
+- 日本アレルギー学会「アナフィラキシーガイドライン2022」
+- 厚生労働省/PMDA「重篤副作用疾患別対応マニュアル アナフィラキシー」
+- PMDA「エピペン注射液0.15mg/0.3mg」添付文書・医薬品情報
+
+**確認した海外・国際主要ソース**
+- WAO Anaphylaxis Guidance 2020
+- Resuscitation Council UK 2021 anaphylaxis guideline
+- NICE CG134
+- AAAAI/ACAAI 2020 practice parameter update
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce8b-4d72-7960-897b-eab79378de51
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: アナフィラキシー患者を帰宅させてよい条件は何か
+- 実タイトル: アナフィラキシー患者を帰宅させてよい条件は何か
+- 説明: 症状消失、観察時間、再発リスク、エピペン処方、再診指示を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/アナフィラキシー
+- 記事ファイル: content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+- 図解保存先: content/assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か
+- 図解ファイル接頭辞: アナフィラキシー患者を帰宅させてよい条件は何か
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `アナフィラキシー患者を帰宅させてよい条件は何か_01.png`, `アナフィラキシー患者を帰宅させてよい条件は何か_02.png`, `アナフィラキシー患者を帰宅させてよい条件は何か_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:45:29.307121Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用するスキルは、臨床根拠の整理に `clinical-evidence-curator`、記事作成に `resident-clinical-question-writer`、図解生成に `imagegen` です。まずテンプレートと既存記事の形式、必要な国内外ソースを確認してから本文と画像を保存します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\content\\80_テンプレート\\Template｜クリニカルクエスチョン.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg --files content | rg 'アナフィラキシー|救急|Template|MOC'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 930ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 967ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 977ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 1005ms:
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template?????.md
+content\80_??????\Template????????????.md
+content\80_??????\Template?MOC.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC?????????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC?????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC???.md
+content\00_MOC\MOC????????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC???????.md
+
+codex
+テンプレート自体の一部が端末表示で文字化けしているため、ファイル内容の扱いは UTF-8 前提で慎重に確認します。本文には読めない文字列を引き継がず、ユーザー指定の標準見出しで整えます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); Get-Content -LiteralPath '"'content\\80_テンプレート\\Template｜クリニカルクエスチョン.md' -Encoding UTF8 -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); Get-ChildItem -LiteralPath '"'content\\00_MOC' | Select-Object -ExpandProperty Name" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); if (Test-Path '"'content\\01_救急・初期対応') { Get-ChildItem -LiteralPath 'content\\01_救急・初期対応' -Recurse -File | Select-Object -First 20 -ExpandProperty FullName }" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:45:56.261454Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 983ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1028ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+
+ succeeded in 1119ms:
+MOC｜内分泌・代謝.md
+MOC｜医療安全・法律・倫理.md
+MOC｜呼吸器.md
+MOC｜外科・整形・皮膚.md
+MOC｜小児・産婦人科.md
+MOC｜心電図・循環器.md
+MOC｜感染症・抗菌薬.md
+MOC｜救急・初期対応.md
+MOC｜未分類・インボックス.md
+MOC｜検査・画像・手技.md
+MOC｜消化器.md
+MOC｜病棟管理・退院支援.md
+MOC｜研修医の働き方・学習法.md
+MOC｜神経.md
+MOC｜精神・せん妄・睡眠.md
+MOC｜総合入口.md
+MOC｜腎臓・泌尿器.md
+MOC｜膠原病・免疫・アレルギー.md
+MOC｜薬剤・処方・副作用.md
+MOC｜血液・腫瘍・輸血.md
+MOC｜輸液・電解質・酸塩基.md
+
+ succeeded in 1141ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md
+
+web search: 
+web search: anaphylaxis observation time discharge criteria biphasic reaction guideline 2021 Resuscitation Council UK PDF
+web search: 
+web search: Resuscitation Council UK emergency treatment of anaphylaxis guideline observation 2 hours 6 hours 12 hours discharge PDF 2021
+web search: 
+web search: NICE CG134 anaphylaxis 2026 final recommendations observe 2 hours 6 hours 12 hours
+web search: 
+web search: 日本アレルギー学会 アナフィラキシーガイドライン 2022 PDF エピペン 観察
+web search: 
+web search: https://imis.igaku-shoin.co.jp/contents/journal/09143491/97/5/091434910970050248/
+web search: 
+web search: '観察' in https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+web search: 
+web search: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/671450_2451402G2020_4_07
+web search: 
+web search: 'fast-track discharge' in https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf
+web search: 
+web search: Grunau observation detecting biphasic reaction anaphylaxis meta-analysis 2019 1 hour 6 hours 95% negative predictive value
+web search: 
+web search: 厚生労働省 アナフィラキシー エピペン 学校 生活管理指導表
+web search: 
+web search: 
+web search: 
+web search: https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+web search: 
+web search: 'アナフィラキシー[2.10MB]' in https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+web search: 
+web search: https://www.pmda.go.jp/files/000279383.pdf
+codex
+根拠は、日本アレルギー学会 2022、厚労省/PMDA の 2026 年改定マニュアルとエピペン添付文書、海外は RCUK/NICE/WAO/AAAAI 系を軸にします。観察時間は「一律何時間」ではなく、症状消失後の再発リスクで 2・6・12 時間以上に層別化する形で書きます。
+codex
+図解 3 枚の生成は完了しました。表示上の日本語は大きな破綻がないため、これから生成ファイルをプロジェクト内の指定ディレクトリへコピーし、本文リンクは実在確認後に入れます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); Get-ChildItem -LiteralPath $env:USERPROFILE'"\\.codex -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); Get-Content -LiteralPath '"'content\\01_救急・初期対応\\ショック・循環不全\\アナフィラキシーによるショックをどう見抜き対応するか.md' -Encoding UTF8 -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); if (Test-Path '"'content\\01_救急・初期対応\\アナフィラキシー') { Get-ChildItem -LiteralPath 'content\\01_救急・初期対応\\アナフィラキシー' -Force | Select-Object Name,Length,LastWriteTime } else { 'missing' }" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 751ms:
+---
+title: "アナフィラキシーによるショックをどう見抜き対応するか"
+description: "皮膚症状が乏しいアナフィラキシーショックも想定し、アドレナリン筋注を遅らせない初期判断を整理する。"
+aliases:
+  - "アナフィラキシーショック"
+tags:
+  - 領域/救急・初期対応
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "アナフィラキシーによるショックをどう見抜き対応するか"
+clinical_area: "救急・初期対応"
+audience: "研修医"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# アナフィラキシーによるショックをどう見抜き対応するか
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+皮膚症状が目立たない、または主訴が低血圧・呼吸困難・失神だけに見える患者で、アナフィラキシーによるショックをどう疑い、アドレナリン筋注を遅らせずに対応するか。
+
+## まず結論
+
+- アナフィラキシーは「急な発症」「誘因への曝露」「気道・呼吸・循環・消化器・皮膚粘膜症状の組み合わせ」で臨床診断する。皮膚症状がないことだけで除外しない。[1],[4]
+- 低血圧、失神、意識変容、喘鳴、嗄声、咽頭違和感、持続する強い腹痛・反復嘔吐が急に出たら、まずアナフィラキシーショックを鑑別の上位に置く。[1],[2]
+- 診断した、または強く疑う場合の第一選択はアドレナリン筋注であり、抗ヒスタミン薬・ステロイド・検査を先にして筋注を遅らせない。[1],[4],[6]
+- 日本アレルギー学会ガイドライン2022では、0.1%アドレナリン 1 mg/mLを大腿部中央前外側へ 0.01 mg/kg、最大成人0.5 mg・小児0.3 mgを直ちに筋注する整理である。[1]
+- 酸素、仰臥位または呼吸状態に応じた体位、大量輸液、原因曝露の中止、モニター、再評価、上級医・救急・ICUへの早期相談を同時並行で行う。[1],[4]
+- トリプターゼ、心電図、画像、感染・出血検索は重要だが、治療開始後に「診断の補助」「鑑別の除外」「経過記録」の目的で行う。[1],[5]
+
+![アナフィラキシーショック初期対応の全体フロー](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_01.png)
+
+## 判断の型
+
+1. **時間軸を見る**  
+   数分から数時間以内に、食品、薬剤、造影剤、蜂刺傷、ラテックス、運動、処置、輸血などの後で悪化していないかを確認する。[1],[4]
+
+2. **皮膚ではなくABCで重症度を見る**  
+   蕁麻疹・紅斑が乏しくても、嗄声、吸気性喘鳴、喘鳴、SpO2低下、低血圧、末梢冷感、失神、意識変容があればショックとして扱う。[1],[2]
+
+3. **迷ったら「治療してから詰める」**  
+   アナフィラキシーが強く疑われ、循環または呼吸が崩れている場面では、検査結果を待たずにアドレナリン筋注を優先する。[1],[4],[6]
+
+4. **鑑別は並行して潰す**  
+   敗血症、出血、心筋梗塞・不整脈、肺塞栓、気胸、血管迷走神経反射、喘息発作、異物・喉頭浮腫を同時に評価する。[1],[5]
+
+5. **反応を時間で再評価する**  
+   アドレナリン筋注後も呼吸・循環が改善しない、または悪化する場合は、5-15分ごとの再投与、輸液、昇圧薬、気道確保、ICU管理を上級医と検討する。[1],[4]
+
+## 初期対応
+
+- 応援を呼び、救急カート、酸素、吸引、バッグバルブマスク、挿管準備、モニター、静脈路を確保する。
+- 原因薬剤・輸液・造影剤・輸血・食物摂取を可能な範囲で中止し、蜂針など除去できる誘因は処置する。[1],[4]
+- ABCDEで、気道狭窄、呼吸仕事量、SpO2、血圧、脈拍、意識、皮膚温、尿量を確認する。
+- 低血圧や失神があれば仰臥位を基本にし、下肢挙上を検討する。嘔吐や呼吸困難が強い場合は誤嚥・換気を優先して体位を調整する。[1],[4]
+- アナフィラキシーと診断または強く疑う場合は、0.1%アドレナリン 1 mg/mLを大腿部中央前外側へ筋注する。国内ガイドラインの目安は 0.01 mg/kg、最大成人0.5 mg・小児0.3 mgである。[1]
+- 酸素投与、等張晶質液の急速投与、気管支攣縮への吸入β2刺激薬、上気道浮腫への気道確保準備を並行する。[1],[4]
+- 心停止または心停止に近い状態を除き、初回対応としてのアドレナリン静注ボーラスは不整脈・高血圧などの有害事象リスクがあるため避け、必要時は監視下で経験者が希釈・持続投与を扱う。[1],[4]
+
+## 鑑別・見逃し
+
+- **皮膚症状がないアナフィラキシー**  
+  急な低血圧、気管支攣縮、上気道閉塞、強い消化器症状では、典型的な蕁麻疹がなくても疑う。[1],[4]
+
+- **血管迷走神経反射**  
+  徐脈、冷汗、顔面蒼白、仰臥位で速やかに改善する経過は示唆的。ただし曝露後の呼吸器症状や持続する低血圧があればアナフィラキシーを優先する。
+
+- **敗血症・出血・心原性ショック**  
+  発熱、感染巣、出血、胸痛、心電図異常、心エコー所見を確認する。アナフィラキシーとして処置しながら、矛盾する所見が出たら診断を更新する。
+
+- **喘息発作・COPD急性増悪**  
+  喘鳴だけに見えても、食物・薬剤・蜂毒・造影剤後の急な全身症状、低血圧、皮膚粘膜症状、腹痛・嘔吐があればアナフィラキシーを考える。
+
+- **ACE阻害薬関連血管性浮腫・遺伝性血管性浮腫**  
+  蕁麻疹を伴わない顔面・舌・喉頭浮腫では鑑別に入れる。気道評価と耳鼻科・麻酔科相談を遅らせない。
+
+![アナフィラキシーショックを見逃さない鑑別と治療の流れ](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_02.png)
+
+## 検査
+
+- **検査は治療を遅らせない**  
+  アナフィラキシーは臨床診断で初期治療を開始する。採血や画像のためにアドレナリン筋注を待たない。[1],[4]
+
+- **トリプターゼ**  
+  診断補助として有用なことがあるが、陰性でも除外できない。可能なら急性期と後日のベースラインを比較できる形で採血を検討する。[4],[5]
+
+- **ショック鑑別のための検査**  
+  血算、電解質、腎肝機能、血糖、血液ガス、乳酸、心電図、胸部X線、心エコー、感染・出血検索は、経過と矛盾があるときや反応不十分なときに特に重要。
+
+- **誘因同定のための情報**  
+  発症時刻、摂取物、処方薬、注射薬、造影剤、消毒薬、ラテックス、蜂刺傷、運動、月経、飲酒、NSAIDs、β遮断薬・ACE阻害薬の内服を記録する。[1],[4]
+
+## 治療・マネジメント
+
+- **第一選択はアドレナリン筋注**  
+  国内ガイドラインは、診断または強く疑う場合に大腿部中央前外側へ 0.01 mg/kg、最大成人0.5 mg・小児0.3 mgの筋注を推奨している。[1]
+
+- **再投与と難治例**  
+  効果が短時間で減弱するため、反応不十分なら5-15分ごとの再投与を検討する。複数回筋注を要する、低血圧が遷延する、気道狭窄が進む場合は、救急・ICU・麻酔科と持続アドレナリン、昇圧薬、気道確保を相談する。[1],[4]
+
+- **補助療法の位置づけ**  
+  抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発・二相性反応への期待として使われることがあるが、急性期の呼吸・循環破綻を速やかに改善する主治療ではない。これらでアドレナリンを置き換えない。[6]
+
+- **観察と二相性反応**  
+  重症例、アドレナリン複数回投与、喘息・心血管疾患、原因不明、遠方帰宅、再燃リスクが高い場合は長めの観察や入院を検討する。米国系practice parameterでは、重症または反復アドレナリンが二相性反応のリスク因子とされる。[6]
+
+- **日本での注意**  
+  医薬品関連では、厚生労働省/PMDAの重篤副作用疾患別対応マニュアルも、初期症状への早期対応と医療者向け鑑別・治療整理を確認する資料になる。[2],[3]  
+  エピペンは日本の添付文書上、蜂毒・食物・薬物などによるアナフィラキシー反応への「補助治療剤」であり、使用後も医療機関での評価・観察が必要である。[8]  
+  また、アドレナリン製剤の添付文書には抗精神病薬・α遮断薬などとの禁忌記載があるが、アナフィラキシーショックの救急治療時は例外とされる記載がある。現場では添付文書、施設手順、上級医判断を確認する。[7],[9]
+
+![アナフィラキシーショックの薬剤注意と患者説明](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_03.png)
+
+## 図解
+
+![アナフィラキシーショック初期対応の全体フロー](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_01.png)
+
+![アナフィラキシーショックを見逃さない鑑別と治療の流れ](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_02.png)
+
+![アナフィラキシーショックの薬剤注意と患者説明](../../assets/diagrams/アナフィラキシーによるショックをどう見抜き対応するか/アナフィラキシーによるショックをどう見抜き対応するか_03.png)
+
+## 指導医に確認するポイント
+
+- この患者でアナフィラキシーを最も疑う根拠と、同時に除外すべきショック鑑別は何か。
+- アドレナリン筋注量、再投与間隔、使用製剤、投与部位が施設手順と合っているか。
+- 気道確保、ICU入室、麻酔科・耳鼻科・救急科・アレルギー専門科相談のタイミング。
+- 原因薬剤・造影剤・食品・蜂毒の記録、禁忌登録、紹介状、再発時行動計画をどう残すか。
+- β遮断薬内服、妊娠、高齢、冠動脈疾患、喘息合併などで注意すべき点。
+
+## 患者説明
+
+- 「急なアレルギー反応で、呼吸や血圧に影響して命に関わることがあります。皮膚の発疹が目立たない場合でも起こります」と説明する。
+- 「最初に効く治療はアドレナリンの筋肉注射で、抗アレルギー薬やステロイドは補助的に使います」と伝える。
+- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する。
+- 「原因候補、発症時刻、食べた物、使った薬、蜂刺され、造影剤、運動などを一緒に確認します」と共有する。
+- 帰宅時は再発時の受診行動、エピペン処方・使用指導の要否、アレルギー専門外来フォローを上級医と相談する。[4],[8]
+
+## ピットフォール
+
+- 蕁麻疹がないために、低血圧・喘鳴・失神を別疾患だけで説明してしまう。
+- 抗ヒスタミン薬やステロイドを先に投与し、アドレナリン筋注が遅れる。
+- 採血、CT、心電図、胸部X線をそろえるまで治療開始を待つ。
+- アドレナリンの濃度、投与経路、投与量を取り違える。筋注は 1 mg/mL製剤を大腿部中央前外側へ行う整理をチームで確認する。[1],[4]
+- 改善後に観察・原因記録・再発時説明・専門外来フォローを省略する。
+- 「アドレナリンは危険」という不安だけで、ショックに対する第一選択薬を控える。過量投与や静注ボーラスは危険だが、適切な筋注を遅らせることも危険である。[1],[4]
+
+## 関連ノート
+
+現時点では未作成ノートへのリンクは張らない。
+
+関連ノート候補:
+
+- アナフィラキシーを疑ったらアドレナリンをいつ打つか
+- アナフィラキシーでアドレナリン筋注後は何を観察するか
+- アナフィラキシーと血管迷走神経反射をどう見分けるか
+- β遮断薬内服中のアナフィラキシーでは何に注意するか
+- ショック患者を見たら最初に何をするか
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜救急・初期対応.md`
+- `content/00_MOC/MOC｜ショック・循環不全.md`
+- `content/00_MOC/MOC｜アレルギー.md`
+
+## 参考文献
+
+[1] 日本アレルギー学会Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+
+[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
+
+[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+
+[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
+
+[5] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
+
+[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
+
+[7] PMDA. ボスミン注1mg 医療用医薬品情報. 2026年3月改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
+
+[8] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 医療用医薬品情報. 2026年3月改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
+
+[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」 医療用医薬品情報. 2026年3月改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+
+## 更新ログ
+
+- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン2022、厚生労働省/PMDA資料、WAO/EAACI/AAAAI-ACAAI系資料、PMDA添付文書を確認。
+
+
+ succeeded in 822ms:
+2026-04-27T10:51:49.026478Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2.2 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3f8177988191a15...
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3f76924c8191a8e...
+C:\Users\mtmoi\.codex\cache\codex_apps_tools\3d3f66e430ed3f66ffd87568795327ea441a17ac.json                             
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-51-30-019dce90-d2ff-7611-91bf-a8b3ce75101e.jsonl       
+C:\Users\mtmoi\.codex\logs_2.sqlite                                                                                    
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\tmp\arg0\codex-arg0LJmfqH\applypatch.bat                                                         
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:78
++ ... ng]::new(); Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recur ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 2219ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3f8177988191a15...
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3f76924c8191a8e...
+C:\Users\mtmoi\.codex\cache\codex_apps_tools\3d3f66e430ed3f66ffd87568795327ea441a17ac.json                             
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-51-30-019dce90-d2ff-7611-91bf-a8b3ce75101e.jsonl       
+C:\Users\mtmoi\.codex\logs_2.sqlite                                                                                    
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\tmp\arg0\codex-arg0LJmfqH\applypatch.bat                                                         
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:78
++ ... ng]::new(); Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recur ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); Get-ChildItem -LiteralPath '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-4d72-7960-897b-eab79378de51' -File | Sort-Object LastWriteTime | Select-Object FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); Get-ChildItem -LiteralPath '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8f-1692-7822-920f-8fd406a92eae' -File | Sort-Object LastWriteTime | Select-Object FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 896ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eb44a4c8191ad1...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eef2944819181b...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3f76924c8191a8e...
+
+
+
+ succeeded in 912ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3f8177988191a15...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); Get-ChildItem -LiteralPath '"'C:\\Users\\mtmoi\\.codex\\generated_images' -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 3 -ExpandProperty FullName | ForEach-Object { Get-ChildItem -LiteralPath "'$_ -File | Sort-Object LastWriteTime | ForEach-Object { $_.FullName + '"'|' + "'$_.LastWriteTime.ToString('"'o') + '|' + "'$_.Length } }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 841ms:
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3eb0ac9c8191aa14d618e6291fca.png|2026-04-27T19:48:20.7440429+09:00|1595126
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3ef5a164819182183df431bd798d.png|2026-04-27T19:50:52.7998155+09:00|1344102
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3f8cd6a881918c936aa587858925.png|2026-04-27T19:52:03.2631239+09:00|1389423
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3f6ccaac81919d1b70cdcb8cea81.png|2026-04-27T19:51:53.1320733+09:00|1116742
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f105448819191f6bc8388088d28.png|2026-04-27T19:49:49.7789689+09:00|1440201
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f4eb1bc8191a0fe0f2d6f59394a.png|2026-04-27T19:50:49.7627216+09:00|1142245
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f8ab74881918665de424a8e8c0a.png|2026-04-27T19:51:50.0035965+09:00|1403866
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); foreach ($d in @('"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-4d72-7960-897b-eab79378de51','C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8f-1692-7822-920f-8fd406a92eae')) { if (Test-Path "'$d) { '"'DIR ' + "'$d; Get-ChildItem -LiteralPath $d -File | Sort-Object LastWriteTime | ForEach-Object { $_.FullName + '"'|' + "'$_.LastWriteTime.ToString('"'o') + '|' + "'$_.Length } } }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 719ms:
+DIR C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eb44a4c8191ad12e246d42d4062.png|2026-04-27T19:48:13.5730449+09:00|1308777
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eef2944819181b7e1f42de04936.png|2026-04-27T19:50:29.6139156+09:00|1393919
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3f76924c8191a8e6d7cb456708cd.png|2026-04-27T19:51:37.5925111+09:00|1328954
+DIR C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3f8177988191a15bbe11359fe296.png|2026-04-27T19:51:43.0871247+09:00|1587077
+
+codex
+これから記事と画像を指定パスに配置します。既存の関連ノートは参照しましたが、MOC本体は並列実行に配慮して更新せず、記事末尾の候補に留めます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); New-Item -ItemType Directory -Force -LiteralPath '"'content\\01_救急・初期対応\\アナフィラキシー' | Out-Null; New-Item -ItemType Directory -Force -LiteralPath 'content\\assets\\diagrams\\アナフィラキシー患者を帰宅させてよい条件は何か' | Out-Null; Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-4d72-7960-897b-eab79378de51\\ig_086401af29e741000169ef3eb44a4c8191ad12e246d42d4062.png' -Destination 'content\\assets\\diagrams\\アナフィラキシー患者を帰宅させてよい条件は何か\\アナフィラキシー患者を帰宅させてよい条件は何か_01.png' -Force; Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-4d72-7960-897b-eab79378de51\\ig_086401af29e741000169ef3eef2944819181b7e1f42de04936.png' -Destination 'content\\assets\\diagrams\\アナフィラキシー患者を帰宅させてよい条件は何か\\アナフィラキシー患者を帰宅させてよい条件は何か_02.png' -Force; Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-4d72-7960-897b-eab79378de51\\ig_086401af29e741000169ef3f76924c8191a8e6d7cb456708cd.png' -Destination 'content\\assets\\diagrams\\アナフィラキシー患者を帰宅させてよい条件は何か\\アナフィラキシー患者を帰宅させてよい条件は何か_03.png' -Force; Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\アナフィラキシー患者を帰宅させてよい条件は何か' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 868ms:
+
+Name                            Length
+----                            ------
+アナフィラキシー患者を帰宅させてよい条件は何か_01.png 1308777
+アナフィラキシー患者を帰宅させてよい条件は何か_02.png 1393919
+アナフィラキシー患者を帰宅させてよい条件は何か_03.png 1328954
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:114
++ ... ing]::new(); New-Item -ItemType Directory -Force -LiteralPath 'conten ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:205
++ ...  | Out-Null; New-Item -ItemType Directory -Force -LiteralPath 'conten ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+web search: 
+web search: PMDA エピペン注射液 0.15mg 0.3mg 添付文書 2026 PDF 2451402G3026
+web search: 
+web search: RCUK anaphylaxis guideline May 2021 observation fast-track discharge 2 hours 6 hours 12 hours PDF
+web search: 
+web search: NICE CG134 anaphylaxis assessment and referral after emergency treatment adrenaline auto-injector action plan specialist allergy service discharge
+web search: 
+web search: 日本アレルギー学会 アナフィラキシーガイドライン2022 PDF アドレナリン 0.01 mg/kg 最大 成人 0.5 小児 0.3
+web search: 
+web search: PMDA 重篤副作用疾患別対応マニュアル アナフィラキシー 2026 改定 初期症状
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..08679c56c344b3aa4643e86296309e5f467ef442
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+@@ -0,0 +1,182 @@
++---
++title: "アナフィラキシー患者を帰宅させてよい条件は何か"
++description: "症状消失、観察時間、再発リスク、エピペン処方、再診指示をそろえて、アナフィラキシー後の帰宅可否を安全側に判断する。"
++aliases:
++  - "アナフィラキシー帰宅判断"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アナフィラキシー患者を帰宅させてよい条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アナフィラキシー患者を帰宅させてよい条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++アナフィラキシーの急性期治療後に症状が消失した患者を、どの条件がそろえば帰宅可と考え、どの条件なら観察延長・入院を検討するか。
++
++## まず結論
++
++- 帰宅判断は「症状が消えた」だけで決めない。気道・呼吸・循環・消化器・皮膚粘膜症状が完全に寛解し、バイタルが安定し、再燃リスクに応じた観察時間を終え、再発時対応とフォローが整っていることを確認する。[1],[3],[4]
++- 低リスクでも、症状消失後すぐの帰宅は避ける。RCUK 2021は、良好な反応、完全寛解、自己注射薬と使用訓練、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できるとしている。[4]
++- 2回のアドレナリン筋注を要した、または二相性反応の既往がある場合は、症状消失後6時間以上の観察が目安になる。[4]
++- 3回以上のアドレナリン、重症喘息、重い呼吸障害、持続吸収が疑われる薬剤・食物、夜間発症、搬送困難地域、帰宅後の見守り不足では、症状消失後12時間以上の観察または入院を検討する。[4]
++- 帰宅前には、エピペンなどアドレナリン自己注射薬の処方・手技確認、再発時は使用後に救急要請する説明、原因回避、アレルギー専門外来への紹介をセットで行う。[3],[4],[5],[8]
++- 日本では、エピペンは「アナフィラキシー反応に対する補助治療剤」であり、使用後も医療機関での治療・観察が必要である。海外資料の「2本携帯」推奨は参考にしつつ、国内添付文書、施設運用、処方可能性を確認する。[1],[5],[8]
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++## 判断の型
++
++1. **まず「帰宅可能な状態」かを確認する**  
++   気道違和感、嗄声、喘鳴、息苦しさ、低血圧、ふらつき、反復嘔吐、強い腹痛、全身蕁麻疹の増悪が残る場合は帰宅判断に進まない。[1],[2]
++
++2. **治療反応で観察時間を層別化する**  
++   単回アドレナリンで早期に改善した低リスクか、複数回投与・呼吸循環障害・重症喘息などの高リスクかを分ける。[3],[4],[6]
++
++3. **帰宅後に悪化した時の安全網を作る**  
++   自己注射薬、使用練習、119番指示、同伴者・見守り、帰宅手段、救急再受診しやすさ、専門外来フォローを確認する。[3],[5]
++
++4. **迷う条件は入院側に倒す**  
++   二相性反応は完全には予測できない。重症度、再発リスク、夜間、独居、遠方、理解度、原因不明が重なる場合は、上級医と観察延長・入院を検討する。[4],[6]
++
++## 初期対応
++
++- 帰宅判断の前提として、急性期にはアナフィラキシーを臨床診断し、必要時に大腿部中央前外側へアドレナリン筋注を遅らせない。[1],[3]
++- 日本アレルギー学会ガイドライン2022では、0.1%アドレナリン 1 mg/mLを0.01 mg/kg、最大成人0.5 mg・小児0.3 mgで筋注し、反応不十分なら5-15分ごとの再投与を検討する。[1]
++- 酸素、体位、モニター、静脈路、等張晶質液、原因曝露の中止、気道確保準備を並行する。[1],[3]
++- 抗ヒスタミン薬やステロイドは補助療法であり、呼吸・循環障害の初期治療としてアドレナリンを置き換えない。[3],[6]
++- 急性期の処置が終わったら、発症時刻、原因候補、アドレナリン投与時刻・回数、症状消失時刻を記録する。観察時間は「来院時刻」ではなく、少なくとも症状消失後の時間軸で考える。[4]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道浮腫の再燃 | 突然の窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、唾液嚥下困難 |
++| 高 | 気管支攣縮・喘息増悪 | 二相性反応や呼吸不全のリスク | 喘鳴、SpO2低下、呼吸仕事量増加、重症喘息既往 |
++| 高 | 遷延性ショック | 帰宅後の急変につながる | 低血圧、頻脈、末梢冷感、起立時ふらつき |
++| 中 | 二相性アナフィラキシー | 完全には予測できず、数時間後に再発しうる | 重症初発、アドレナリン複数回、二相性既往 |
++| 中 | 血管迷走神経反射 | 過大診断・過小診断の両方が起こる | 徐脈、顔面蒼白、仰臥位で改善、皮膚呼吸器症状なし |
++| 中 | 食物依存性運動誘発・薬剤誘発 | 帰宅後の再曝露で再燃する | 食事、運動、NSAIDs、飲酒、造影剤、抗菌薬 |
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再評価 | 帰宅可能な安定性を確認する | 安静時だけでなく起立・歩行で悪化しないか確認する |
++| SpO2・呼吸状態 | 気管支攣縮や上気道症状の残存を拾う | 喘息既往・呼吸器症状例では長めに見る |
++| 血糖・心電図・血液ガスなど | 鑑別疾患やアドレナリン後の合併症を評価する |  routineではなく病態に応じて選ぶ |
++| 血清トリプターゼ | 診断補助、後日の専門評価に使う | 治療を遅らせない。NICEは急性期開始後早期と発症1-2時間、遅くとも4時間以内の採血を示す。[5] |
++| 原因評価の情報整理 | 再発予防と紹介状作成 | 食物、薬剤、造影剤、蜂刺傷、運動、飲酒、NSAIDs、β遮断薬などを記録する |
++
++## 治療・マネジメント
++
++- **帰宅可の最低条件**  
++  気道・呼吸・循環が安定し、皮膚・消化器症状も再燃せず、起立・歩行で悪化せず、観察中に追加治療を要していないことを確認する。[1],[4]
++
++- **低リスクで短時間観察を検討できる条件**  
++  RCUK 2021では、発症後30分以内に投与された単回アドレナリンへ5-10分で良好に反応し、症状が完全に消失し、未使用のアドレナリン自己注射薬を持ち使用訓練済みで、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できる。[4]
++
++- **6時間以上観察を考える条件**  
++  2回のアドレナリン筋注を要した場合、または二相性反応の既往がある場合は、症状消失後6時間以上の観察を目安にする。[4]
++
++- **12時間以上観察または入院を考える条件**  
++  3回以上のアドレナリンを要した、重症喘息がある、反応が重い呼吸障害を伴った、徐放薬・大量摂取など持続吸収が疑われる、夜間で悪化時の対応が難しい、救急医療へのアクセスが悪い場合は、12時間以上の観察または入院を検討する。[4]
++
++- **二相性反応の説明**  
++  二相性反応は完全寛解後に再曝露なしで症状が再発する状態で、NICEでは72時間以内の再発として説明される。重症初発反応や複数回アドレナリンはリスク因子として扱われる。[5],[6]
++
++- **エピペン処方と手技確認**  
++  帰宅前に自己注射薬が必要かを上級医と確認し、処方する場合は太もも前外側への使用方法、使用後に119番すること、横になって急に立ち上がらないこと、期限・保管・携帯を説明する。[5],[8]
++
++- **日本での注意**  
++  エピペンの国内添付文書では、通常アドレナリン0.01 mg/kgが推奨用量で、体重を考慮して0.15 mgまたは0.3 mgを筋肉内注射する。0.3 mg製剤は通常30 kg以上、0.15 mg製剤は15 kg以上30 kg未満が目安である。[8]  
++  エピペンは救急搬送前の補助治療であり、使用後に医療機関での治療・観察が必要である。国内の処方運用、講習、院内採用、保険・在庫状況は施設で確認する。[8]  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルは、薬剤性アナフィラキシーの初期症状、早期対応、鑑別、治療を確認する国内資料として参照する。[2],[7]
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 図解
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は低リスク、6時間観察、12時間以上観察・入院のどこに入るか。
++- 「完全寛解」と判断してよいか。嗄声、喘鳴、低血圧、腹痛、嘔吐、起立時ふらつきが残っていないか。
++- アドレナリン筋注の回数、投与時刻、反応時間、症状消失時刻は記録されているか。
++- エピペン処方、手技指導、2本携帯の要否、紹介先、院内の薬剤師説明フローはどうするか。
++- 原因薬剤・食品・造影剤を電子カルテのアレルギー欄、紹介状、患者説明書にどう残すか。
++- 小児、妊娠、高齢、独居、遠方、夜間、重症喘息、β遮断薬内服などで帰宅判断を変えるべき点はあるか。
++
++## 患者説明
++
++- 「症状が一度消えても、数時間後に再び息苦しさ、ふらつき、腹痛、じんましんなどが出ることがあります」と説明する。
++- 「息苦しさ、声がれ、のどの腫れ、ふらつき、強い腹痛、繰り返す嘔吐が出たら、様子を見ずに救急要請してください」と伝える。[2]
++- 「エピペンを使った場合も、それで終わりではありません。使ったら119番し、医療機関で評価を受けてください」と説明する。[5],[8]
++- 「疑わしい食品・薬・造影剤・蜂刺されなどは、専門外来で評価するまで避けてください。自己判断で再摂取・再使用しないでください」と伝える。
++- 「帰宅後は一人で過ごさず、可能なら家族・同居者に症状と対応を共有してください」と確認する。
++
++## ピットフォール
++
++- 「蕁麻疹が消えた」だけで帰宅可にして、呼吸・循環・消化器症状の残存を見逃す。
++- 観察時間を来院時刻から数えてしまい、症状消失後の再発リスクを見ていない。
++- アドレナリン2回以上、重症喘息、重い呼吸障害、夜間、遠方、独居などのリスクを軽く扱う。
++- エピペン処方だけ行い、使用練習、使用後119番、横になること、再受診基準を説明しない。
++- 原因候補をカルテ・紹介状・患者説明に残さず、再曝露を防げない。
++- 抗ヒスタミン薬やステロイド内服を出したことで安全網ができたと誤解する。これらは再発時の救命対応を置き換えない。[3],[6]
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++
++関連ノート候補:
++
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- アナフィラキシー患者にエピペンをどう説明するか
++- アナフィラキシーと血管迷走神経反射をどう見分けるか
++- 薬剤性アナフィラキシー後の再投与禁忌をどう記録するか
++- 食物依存性運動誘発アナフィラキシーをどう疑うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[4] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. May 2021. https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf
++
++[5] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Published 2011, last updated 24 August 2020, minor update December 2021. https://www.nice.org.uk/guidance/cg134/chapter/1-recommendations
++
++[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
++
++[7] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[8] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 医療用医薬品情報. 添付文書 2026年3月31日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン2022、厚生労働省/PMDA資料、PMDAエピペン添付文書、WAO、RCUK、NICE、AAAAI/ACAAI practice parameterを確認。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..08679c56c344b3aa4643e86296309e5f467ef442
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+@@ -0,0 +1,182 @@
++---
++title: "アナフィラキシー患者を帰宅させてよい条件は何か"
++description: "症状消失、観察時間、再発リスク、エピペン処方、再診指示をそろえて、アナフィラキシー後の帰宅可否を安全側に判断する。"
++aliases:
++  - "アナフィラキシー帰宅判断"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アナフィラキシー患者を帰宅させてよい条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アナフィラキシー患者を帰宅させてよい条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++アナフィラキシーの急性期治療後に症状が消失した患者を、どの条件がそろえば帰宅可と考え、どの条件なら観察延長・入院を検討するか。
++
++## まず結論
++
++- 帰宅判断は「症状が消えた」だけで決めない。気道・呼吸・循環・消化器・皮膚粘膜症状が完全に寛解し、バイタルが安定し、再燃リスクに応じた観察時間を終え、再発時対応とフォローが整っていることを確認する。[1],[3],[4]
++- 低リスクでも、症状消失後すぐの帰宅は避ける。RCUK 2021は、良好な反応、完全寛解、自己注射薬と使用訓練、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できるとしている。[4]
++- 2回のアドレナリン筋注を要した、または二相性反応の既往がある場合は、症状消失後6時間以上の観察が目安になる。[4]
++- 3回以上のアドレナリン、重症喘息、重い呼吸障害、持続吸収が疑われる薬剤・食物、夜間発症、搬送困難地域、帰宅後の見守り不足では、症状消失後12時間以上の観察または入院を検討する。[4]
++- 帰宅前には、エピペンなどアドレナリン自己注射薬の処方・手技確認、再発時は使用後に救急要請する説明、原因回避、アレルギー専門外来への紹介をセットで行う。[3],[4],[5],[8]
++- 日本では、エピペンは「アナフィラキシー反応に対する補助治療剤」であり、使用後も医療機関での治療・観察が必要である。海外資料の「2本携帯」推奨は参考にしつつ、国内添付文書、施設運用、処方可能性を確認する。[1],[5],[8]
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++## 判断の型
++
++1. **まず「帰宅可能な状態」かを確認する**  
++   気道違和感、嗄声、喘鳴、息苦しさ、低血圧、ふらつき、反復嘔吐、強い腹痛、全身蕁麻疹の増悪が残る場合は帰宅判断に進まない。[1],[2]
++
++2. **治療反応で観察時間を層別化する**  
++   単回アドレナリンで早期に改善した低リスクか、複数回投与・呼吸循環障害・重症喘息などの高リスクかを分ける。[3],[4],[6]
++
++3. **帰宅後に悪化した時の安全網を作る**  
++   自己注射薬、使用練習、119番指示、同伴者・見守り、帰宅手段、救急再受診しやすさ、専門外来フォローを確認する。[3],[5]
++
++4. **迷う条件は入院側に倒す**  
++   二相性反応は完全には予測できない。重症度、再発リスク、夜間、独居、遠方、理解度、原因不明が重なる場合は、上級医と観察延長・入院を検討する。[4],[6]
++
++## 初期対応
++
++- 帰宅判断の前提として、急性期にはアナフィラキシーを臨床診断し、必要時に大腿部中央前外側へアドレナリン筋注を遅らせない。[1],[3]
++- 日本アレルギー学会ガイドライン2022では、0.1%アドレナリン 1 mg/mLを0.01 mg/kg、最大成人0.5 mg・小児0.3 mgで筋注し、反応不十分なら5-15分ごとの再投与を検討する。[1]
++- 酸素、体位、モニター、静脈路、等張晶質液、原因曝露の中止、気道確保準備を並行する。[1],[3]
++- 抗ヒスタミン薬やステロイドは補助療法であり、呼吸・循環障害の初期治療としてアドレナリンを置き換えない。[3],[6]
++- 急性期の処置が終わったら、発症時刻、原因候補、アドレナリン投与時刻・回数、症状消失時刻を記録する。観察時間は「来院時刻」ではなく、少なくとも症状消失後の時間軸で考える。[4]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道浮腫の再燃 | 突然の窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、唾液嚥下困難 |
++| 高 | 気管支攣縮・喘息増悪 | 二相性反応や呼吸不全のリスク | 喘鳴、SpO2低下、呼吸仕事量増加、重症喘息既往 |
++| 高 | 遷延性ショック | 帰宅後の急変につながる | 低血圧、頻脈、末梢冷感、起立時ふらつき |
++| 中 | 二相性アナフィラキシー | 完全には予測できず、数時間後に再発しうる | 重症初発、アドレナリン複数回、二相性既往 |
++| 中 | 血管迷走神経反射 | 過大診断・過小診断の両方が起こる | 徐脈、顔面蒼白、仰臥位で改善、皮膚呼吸器症状なし |
++| 中 | 食物依存性運動誘発・薬剤誘発 | 帰宅後の再曝露で再燃する | 食事、運動、NSAIDs、飲酒、造影剤、抗菌薬 |
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再評価 | 帰宅可能な安定性を確認する | 安静時だけでなく起立・歩行で悪化しないか確認する |
++| SpO2・呼吸状態 | 気管支攣縮や上気道症状の残存を拾う | 喘息既往・呼吸器症状例では長めに見る |
++| 血糖・心電図・血液ガスなど | 鑑別疾患やアドレナリン後の合併症を評価する |  routineではなく病態に応じて選ぶ |
++| 血清トリプターゼ | 診断補助、後日の専門評価に使う | 治療を遅らせない。NICEは急性期開始後早期と発症1-2時間、遅くとも4時間以内の採血を示す。[5] |
++| 原因評価の情報整理 | 再発予防と紹介状作成 | 食物、薬剤、造影剤、蜂刺傷、運動、飲酒、NSAIDs、β遮断薬などを記録する |
++
++## 治療・マネジメント
++
++- **帰宅可の最低条件**  
++  気道・呼吸・循環が安定し、皮膚・消化器症状も再燃せず、起立・歩行で悪化せず、観察中に追加治療を要していないことを確認する。[1],[4]
++
++- **低リスクで短時間観察を検討できる条件**  
++  RCUK 2021では、発症後30分以内に投与された単回アドレナリンへ5-10分で良好に反応し、症状が完全に消失し、未使用のアドレナリン自己注射薬を持ち使用訓練済みで、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できる。[4]
++
++- **6時間以上観察を考える条件**  
++  2回のアドレナリン筋注を要した場合、または二相性反応の既往がある場合は、症状消失後6時間以上の観察を目安にする。[4]
++
++- **12時間以上観察または入院を考える条件**  
++  3回以上のアドレナリンを要した、重症喘息がある、反応が重い呼吸障害を伴った、徐放薬・大量摂取など持続吸収が疑われる、夜間で悪化時の対応が難しい、救急医療へのアクセスが悪い場合は、12時間以上の観察または入院を検討する。[4]
++
++- **二相性反応の説明**  
++  二相性反応は完全寛解後に再曝露なしで症状が再発する状態で、NICEでは72時間以内の再発として説明される。重症初発反応や複数回アドレナリンはリスク因子として扱われる。[5],[6]
++
++- **エピペン処方と手技確認**  
++  帰宅前に自己注射薬が必要かを上級医と確認し、処方する場合は太もも前外側への使用方法、使用後に119番すること、横になって急に立ち上がらないこと、期限・保管・携帯を説明する。[5],[8]
++
++- **日本での注意**  
++  エピペンの国内添付文書では、通常アドレナリン0.01 mg/kgが推奨用量で、体重を考慮して0.15 mgまたは0.3 mgを筋肉内注射する。0.3 mg製剤は通常30 kg以上、0.15 mg製剤は15 kg以上30 kg未満が目安である。[8]  
++  エピペンは救急搬送前の補助治療であり、使用後に医療機関での治療・観察が必要である。国内の処方運用、講習、院内採用、保険・在庫状況は施設で確認する。[8]  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルは、薬剤性アナフィラキシーの初期症状、早期対応、鑑別、治療を確認する国内資料として参照する。[2],[7]
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 図解
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は低リスク、6時間観察、12時間以上観察・入院のどこに入るか。
++- 「完全寛解」と判断してよいか。嗄声、喘鳴、低血圧、腹痛、嘔吐、起立時ふらつきが残っていないか。
++- アドレナリン筋注の回数、投与時刻、反応時間、症状消失時刻は記録されているか。
++- エピペン処方、手技指導、2本携帯の要否、紹介先、院内の薬剤師説明フローはどうするか。
++- 原因薬剤・食品・造影剤を電子カルテのアレルギー欄、紹介状、患者説明書にどう残すか。
++- 小児、妊娠、高齢、独居、遠方、夜間、重症喘息、β遮断薬内服などで帰宅判断を変えるべき点はあるか。
++
++## 患者説明
++
++- 「症状が一度消えても、数時間後に再び息苦しさ、ふらつき、腹痛、じんましんなどが出ることがあります」と説明する。
++- 「息苦しさ、声がれ、のどの腫れ、ふらつき、強い腹痛、繰り返す嘔吐が出たら、様子を見ずに救急要請してください」と伝える。[2]
++- 「エピペンを使った場合も、それで終わりではありません。使ったら119番し、医療機関で評価を受けてください」と説明する。[5],[8]
++- 「疑わしい食品・薬・造影剤・蜂刺されなどは、専門外来で評価するまで避けてください。自己判断で再摂取・再使用しないでください」と伝える。
++- 「帰宅後は一人で過ごさず、可能なら家族・同居者に症状と対応を共有してください」と確認する。
++
++## ピットフォール
++
++- 「蕁麻疹が消えた」だけで帰宅可にして、呼吸・循環・消化器症状の残存を見逃す。
++- 観察時間を来院時刻から数えてしまい、症状消失後の再発リスクを見ていない。
++- アドレナリン2回以上、重症喘息、重い呼吸障害、夜間、遠方、独居などのリスクを軽く扱う。
++- エピペン処方だけ行い、使用練習、使用後119番、横になること、再受診基準を説明しない。
++- 原因候補をカルテ・紹介状・患者説明に残さず、再曝露を防げない。
++- 抗ヒスタミン薬やステロイド内服を出したことで安全網ができたと誤解する。これらは再発時の救命対応を置き換えない。[3],[6]
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++
++関連ノート候補:
++
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- アナフィラキシー患者にエピペンをどう説明するか
++- アナフィラキシーと血管迷走神経反射をどう見分けるか
++- 薬剤性アナフィラキシー後の再投与禁忌をどう記録するか
++- 食物依存性運動誘発アナフィラキシーをどう疑うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[4] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. May 2021. https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf
++
++[5] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Published 2011, last updated 24 August 2020, minor update December 2021. https://www.nice.org.uk/guidance/cg134/chapter/1-recommendations
++
++[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
++
++[7] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[8] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 医療用医薬品情報. 添付文書 2026年3月31日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン2022、厚生労働省/PMDA資料、PMDAエピペン添付文書、WAO、RCUK、NICE、AAAAI/ACAAI practice parameterを確認。
+
+codex
+記事ファイルを作成しました。最後に、標準見出し、画像リンク実在、禁止図解形式の混入、文字化けらしき断片がないかを機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); $p='"'content\\01_救急・初期対応\\アナフィラキシー\\アナフィラキシー患者を帰宅させてよい条件は何か.md'; Get-Content -LiteralPath "'$p -Encoding UTF8 | Select-String -Pattern '"'"'^## '"' | ForEach-Object { "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); Get-ChildItem -LiteralPath '"'content\\assets\\diagrams\\アナフィラキシー患者を帰宅させてよい条件は何か' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); $p='"'content\\01_救急・初期対応\\アナフィラキシー\\アナフィラキシー患者を帰宅させてよい条件は何か.md'; rg -n '�|縺|繧|蜿|譁|逶|SVG|Mermaid|Graphviz|PlantUML|Canvas|ASCII|HTML/CSS|routine' "'$p' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); $p='"'content\\01_救急・初期対応\\アナフィラキシー\\アナフィラキシー患者を帰宅させてよい条件は何か.md'; "'$content=Get-Content -LiteralPath $p -Encoding UTF8 -Raw; [regex]::Matches($content,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)') | ForEach-Object { "'$rel=$_.Groups[1].Value; $base=Split-Path -Parent $p; $full=Join-Path $base $rel; if(Test-Path $full){'"'OK '+"'$rel}else{'"'MISSING '+"'$rel} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1026ms:
+79:| 血糖・心電図・血液ガスなど | 鑑別疾患やアドレナリン後の合併症を評価する |  routineではなく病態に応じて選ぶ |
+
+ succeeded in 1145ms:
+
+Name                            Length
+----                            ------
+アナフィラキシー患者を帰宅させてよい条件は何か_01.png 1308777
+アナフィラキシー患者を帰宅させてよい条件は何か_02.png 1393919
+アナフィラキシー患者を帰宅させてよい条件は何か_03.png 1328954
+
+
+
+ succeeded in 1165ms:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+ succeeded in 1172ms:
+OK ../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png
+OK ../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png
+OK ../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png
+OK ../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png
+OK ../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png
+OK ../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..08679c56c344b3aa4643e86296309e5f467ef442
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+@@ -0,0 +1,182 @@
++---
++title: "アナフィラキシー患者を帰宅させてよい条件は何か"
++description: "症状消失、観察時間、再発リスク、エピペン処方、再診指示をそろえて、アナフィラキシー後の帰宅可否を安全側に判断する。"
++aliases:
++  - "アナフィラキシー帰宅判断"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アナフィラキシー患者を帰宅させてよい条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アナフィラキシー患者を帰宅させてよい条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++アナフィラキシーの急性期治療後に症状が消失した患者を、どの条件がそろえば帰宅可と考え、どの条件なら観察延長・入院を検討するか。
++
++## まず結論
++
++- 帰宅判断は「症状が消えた」だけで決めない。気道・呼吸・循環・消化器・皮膚粘膜症状が完全に寛解し、バイタルが安定し、再燃リスクに応じた観察時間を終え、再発時対応とフォローが整っていることを確認する。[1],[3],[4]
++- 低リスクでも、症状消失後すぐの帰宅は避ける。RCUK 2021は、良好な反応、完全寛解、自己注射薬と使用訓練、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できるとしている。[4]
++- 2回のアドレナリン筋注を要した、または二相性反応の既往がある場合は、症状消失後6時間以上の観察が目安になる。[4]
++- 3回以上のアドレナリン、重症喘息、重い呼吸障害、持続吸収が疑われる薬剤・食物、夜間発症、搬送困難地域、帰宅後の見守り不足では、症状消失後12時間以上の観察または入院を検討する。[4]
++- 帰宅前には、エピペンなどアドレナリン自己注射薬の処方・手技確認、再発時は使用後に救急要請する説明、原因回避、アレルギー専門外来への紹介をセットで行う。[3],[4],[5],[8]
++- 日本では、エピペンは「アナフィラキシー反応に対する補助治療剤」であり、使用後も医療機関での治療・観察が必要である。海外資料の「2本携帯」推奨は参考にしつつ、国内添付文書、施設運用、処方可能性を確認する。[1],[5],[8]
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++## 判断の型
++
++1. **まず「帰宅可能な状態」かを確認する**  
++   気道違和感、嗄声、喘鳴、息苦しさ、低血圧、ふらつき、反復嘔吐、強い腹痛、全身蕁麻疹の増悪が残る場合は帰宅判断に進まない。[1],[2]
++
++2. **治療反応で観察時間を層別化する**  
++   単回アドレナリンで早期に改善した低リスクか、複数回投与・呼吸循環障害・重症喘息などの高リスクかを分ける。[3],[4],[6]
++
++3. **帰宅後に悪化した時の安全網を作る**  
++   自己注射薬、使用練習、119番指示、同伴者・見守り、帰宅手段、救急再受診しやすさ、専門外来フォローを確認する。[3],[5]
++
++4. **迷う条件は入院側に倒す**  
++   二相性反応は完全には予測できない。重症度、再発リスク、夜間、独居、遠方、理解度、原因不明が重なる場合は、上級医と観察延長・入院を検討する。[4],[6]
++
++## 初期対応
++
++- 帰宅判断の前提として、急性期にはアナフィラキシーを臨床診断し、必要時に大腿部中央前外側へアドレナリン筋注を遅らせない。[1],[3]
++- 日本アレルギー学会ガイドライン2022では、0.1%アドレナリン 1 mg/mLを0.01 mg/kg、最大成人0.5 mg・小児0.3 mgで筋注し、反応不十分なら5-15分ごとの再投与を検討する。[1]
++- 酸素、体位、モニター、静脈路、等張晶質液、原因曝露の中止、気道確保準備を並行する。[1],[3]
++- 抗ヒスタミン薬やステロイドは補助療法であり、呼吸・循環障害の初期治療としてアドレナリンを置き換えない。[3],[6]
++- 急性期の処置が終わったら、発症時刻、原因候補、アドレナリン投与時刻・回数、症状消失時刻を記録する。観察時間は「来院時刻」ではなく、少なくとも症状消失後の時間軸で考える。[4]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道浮腫の再燃 | 突然の窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、唾液嚥下困難 |
++| 高 | 気管支攣縮・喘息増悪 | 二相性反応や呼吸不全のリスク | 喘鳴、SpO2低下、呼吸仕事量増加、重症喘息既往 |
++| 高 | 遷延性ショック | 帰宅後の急変につながる | 低血圧、頻脈、末梢冷感、起立時ふらつき |
++| 中 | 二相性アナフィラキシー | 完全には予測できず、数時間後に再発しうる | 重症初発、アドレナリン複数回、二相性既往 |
++| 中 | 血管迷走神経反射 | 過大診断・過小診断の両方が起こる | 徐脈、顔面蒼白、仰臥位で改善、皮膚呼吸器症状なし |
++| 中 | 食物依存性運動誘発・薬剤誘発 | 帰宅後の再曝露で再燃する | 食事、運動、NSAIDs、飲酒、造影剤、抗菌薬 |
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再評価 | 帰宅可能な安定性を確認する | 安静時だけでなく起立・歩行で悪化しないか確認する |
++| SpO2・呼吸状態 | 気管支攣縮や上気道症状の残存を拾う | 喘息既往・呼吸器症状例では長めに見る |
++| 血糖・心電図・血液ガスなど | 鑑別疾患やアドレナリン後の合併症を評価する |  routineではなく病態に応じて選ぶ |
++| 血清トリプターゼ | 診断補助、後日の専門評価に使う | 治療を遅らせない。NICEは急性期開始後早期と発症1-2時間、遅くとも4時間以内の採血を示す。[5] |
++| 原因評価の情報整理 | 再発予防と紹介状作成 | 食物、薬剤、造影剤、蜂刺傷、運動、飲酒、NSAIDs、β遮断薬などを記録する |
++
++## 治療・マネジメント
++
++- **帰宅可の最低条件**  
++  気道・呼吸・循環が安定し、皮膚・消化器症状も再燃せず、起立・歩行で悪化せず、観察中に追加治療を要していないことを確認する。[1],[4]
++
++- **低リスクで短時間観察を検討できる条件**  
++  RCUK 2021では、発症後30分以内に投与された単回アドレナリンへ5-10分で良好に反応し、症状が完全に消失し、未使用のアドレナリン自己注射薬を持ち使用訓練済みで、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できる。[4]
++
++- **6時間以上観察を考える条件**  
++  2回のアドレナリン筋注を要した場合、または二相性反応の既往がある場合は、症状消失後6時間以上の観察を目安にする。[4]
++
++- **12時間以上観察または入院を考える条件**  
++  3回以上のアドレナリンを要した、重症喘息がある、反応が重い呼吸障害を伴った、徐放薬・大量摂取など持続吸収が疑われる、夜間で悪化時の対応が難しい、救急医療へのアクセスが悪い場合は、12時間以上の観察または入院を検討する。[4]
++
++- **二相性反応の説明**  
++  二相性反応は完全寛解後に再曝露なしで症状が再発する状態で、NICEでは72時間以内の再発として説明される。重症初発反応や複数回アドレナリンはリスク因子として扱われる。[5],[6]
++
++- **エピペン処方と手技確認**  
++  帰宅前に自己注射薬が必要かを上級医と確認し、処方する場合は太もも前外側への使用方法、使用後に119番すること、横になって急に立ち上がらないこと、期限・保管・携帯を説明する。[5],[8]
++
++- **日本での注意**  
++  エピペンの国内添付文書では、通常アドレナリン0.01 mg/kgが推奨用量で、体重を考慮して0.15 mgまたは0.3 mgを筋肉内注射する。0.3 mg製剤は通常30 kg以上、0.15 mg製剤は15 kg以上30 kg未満が目安である。[8]  
++  エピペンは救急搬送前の補助治療であり、使用後に医療機関での治療・観察が必要である。国内の処方運用、講習、院内採用、保険・在庫状況は施設で確認する。[8]  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルは、薬剤性アナフィラキシーの初期症状、早期対応、鑑別、治療を確認する国内資料として参照する。[2],[7]
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 図解
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は低リスク、6時間観察、12時間以上観察・入院のどこに入るか。
++- 「完全寛解」と判断してよいか。嗄声、喘鳴、低血圧、腹痛、嘔吐、起立時ふらつきが残っていないか。
++- アドレナリン筋注の回数、投与時刻、反応時間、症状消失時刻は記録されているか。
++- エピペン処方、手技指導、2本携帯の要否、紹介先、院内の薬剤師説明フローはどうするか。
++- 原因薬剤・食品・造影剤を電子カルテのアレルギー欄、紹介状、患者説明書にどう残すか。
++- 小児、妊娠、高齢、独居、遠方、夜間、重症喘息、β遮断薬内服などで帰宅判断を変えるべき点はあるか。
++
++## 患者説明
++
++- 「症状が一度消えても、数時間後に再び息苦しさ、ふらつき、腹痛、じんましんなどが出ることがあります」と説明する。
++- 「息苦しさ、声がれ、のどの腫れ、ふらつき、強い腹痛、繰り返す嘔吐が出たら、様子を見ずに救急要請してください」と伝える。[2]
++- 「エピペンを使った場合も、それで終わりではありません。使ったら119番し、医療機関で評価を受けてください」と説明する。[5],[8]
++- 「疑わしい食品・薬・造影剤・蜂刺されなどは、専門外来で評価するまで避けてください。自己判断で再摂取・再使用しないでください」と伝える。
++- 「帰宅後は一人で過ごさず、可能なら家族・同居者に症状と対応を共有してください」と確認する。
++
++## ピットフォール
++
++- 「蕁麻疹が消えた」だけで帰宅可にして、呼吸・循環・消化器症状の残存を見逃す。
++- 観察時間を来院時刻から数えてしまい、症状消失後の再発リスクを見ていない。
++- アドレナリン2回以上、重症喘息、重い呼吸障害、夜間、遠方、独居などのリスクを軽く扱う。
++- エピペン処方だけ行い、使用練習、使用後119番、横になること、再受診基準を説明しない。
++- 原因候補をカルテ・紹介状・患者説明に残さず、再曝露を防げない。
++- 抗ヒスタミン薬やステロイド内服を出したことで安全網ができたと誤解する。これらは再発時の救命対応を置き換えない。[3],[6]
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++
++関連ノート候補:
++
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- アナフィラキシー患者にエピペンをどう説明するか
++- アナフィラキシーと血管迷走神経反射をどう見分けるか
++- 薬剤性アナフィラキシー後の再投与禁忌をどう記録するか
++- 食物依存性運動誘発アナフィラキシーをどう疑うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[4] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. May 2021. https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf
++
++[5] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Published 2011, last updated 24 August 2020, minor update December 2021. https://www.nice.org.uk/guidance/cg134/chapter/1-recommendations
++
++[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
++
++[7] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[8] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 医療用医薬品情報. 添付文書 2026年3月31日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン2022、厚生労働省/PMDA資料、PMDAエピペン添付文書、WAO、RCUK、NICE、AAAAI/ACAAI practice parameterを確認。
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\アナフィラキシー\アナフィラキシー患者を帰宅させてよい条件は何か.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..47e5d2783aeb6093b18f3fd229628eb16592834f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+@@ -0,0 +1,182 @@
++---
++title: "アナフィラキシー患者を帰宅させてよい条件は何か"
++description: "症状消失、観察時間、再発リスク、エピペン処方、再診指示をそろえて、アナフィラキシー後の帰宅可否を安全側に判断する。"
++aliases:
++  - "アナフィラキシー帰宅判断"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アナフィラキシー患者を帰宅させてよい条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アナフィラキシー患者を帰宅させてよい条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++アナフィラキシーの急性期治療後に症状が消失した患者を、どの条件がそろえば帰宅可と考え、どの条件なら観察延長・入院を検討するか。
++
++## まず結論
++
++- 帰宅判断は「症状が消えた」だけで決めない。気道・呼吸・循環・消化器・皮膚粘膜症状が完全に寛解し、バイタルが安定し、再燃リスクに応じた観察時間を終え、再発時対応とフォローが整っていることを確認する。[1],[3],[4]
++- 低リスクでも、症状消失後すぐの帰宅は避ける。RCUK 2021は、良好な反応、完全寛解、自己注射薬と使用訓練、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できるとしている。[4]
++- 2回のアドレナリン筋注を要した、または二相性反応の既往がある場合は、症状消失後6時間以上の観察が目安になる。[4]
++- 3回以上のアドレナリン、重症喘息、重い呼吸障害、持続吸収が疑われる薬剤・食物、夜間発症、搬送困難地域、帰宅後の見守り不足では、症状消失後12時間以上の観察または入院を検討する。[4]
++- 帰宅前には、エピペンなどアドレナリン自己注射薬の処方・手技確認、再発時は使用後に救急要請する説明、原因回避、アレルギー専門外来への紹介をセットで行う。[3],[4],[5],[8]
++- 日本では、エピペンは「アナフィラキシー反応に対する補助治療剤」であり、使用後も医療機関での治療・観察が必要である。海外資料の「2本携帯」推奨は参考にしつつ、国内添付文書、施設運用、処方可能性を確認する。[1],[5],[8]
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++## 判断の型
++
++1. **まず「帰宅可能な状態」かを確認する**  
++   気道違和感、嗄声、喘鳴、息苦しさ、低血圧、ふらつき、反復嘔吐、強い腹痛、全身蕁麻疹の増悪が残る場合は帰宅判断に進まない。[1],[2]
++
++2. **治療反応で観察時間を層別化する**  
++   単回アドレナリンで早期に改善した低リスクか、複数回投与・呼吸循環障害・重症喘息などの高リスクかを分ける。[3],[4],[6]
++
++3. **帰宅後に悪化した時の安全網を作る**  
++   自己注射薬、使用練習、119番指示、同伴者・見守り、帰宅手段、救急再受診しやすさ、専門外来フォローを確認する。[3],[5]
++
++4. **迷う条件は入院側に倒す**  
++   二相性反応は完全には予測できない。重症度、再発リスク、夜間、独居、遠方、理解度、原因不明が重なる場合は、上級医と観察延長・入院を検討する。[4],[6]
++
++## 初期対応
++
++- 帰宅判断の前提として、急性期にはアナフィラキシーを臨床診断し、必要時に大腿部中央前外側へアドレナリン筋注を遅らせない。[1],[3]
++- 日本アレルギー学会ガイドライン2022では、0.1%アドレナリン 1 mg/mLを0.01 mg/kg、最大成人0.5 mg・小児0.3 mgで筋注し、反応不十分なら5-15分ごとの再投与を検討する。[1]
++- 酸素、体位、モニター、静脈路、等張晶質液、原因曝露の中止、気道確保準備を並行する。[1],[3]
++- 抗ヒスタミン薬やステロイドは補助療法であり、呼吸・循環障害の初期治療としてアドレナリンを置き換えない。[3],[6]
++- 急性期の処置が終わったら、発症時刻、原因候補、アドレナリン投与時刻・回数、症状消失時刻を記録する。観察時間は「来院時刻」ではなく、少なくとも症状消失後の時間軸で考える。[4]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道浮腫の再燃 | 突然の窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、唾液嚥下困難 |
++| 高 | 気管支攣縮・喘息増悪 | 二相性反応や呼吸不全のリスク | 喘鳴、SpO2低下、呼吸仕事量増加、重症喘息既往 |
++| 高 | 遷延性ショック | 帰宅後の急変につながる | 低血圧、頻脈、末梢冷感、起立時ふらつき |
++| 中 | 二相性アナフィラキシー | 完全には予測できず、数時間後に再発しうる | 重症初発、アドレナリン複数回、二相性既往 |
++| 中 | 血管迷走神経反射 | 過大診断・過小診断の両方が起こる | 徐脈、顔面蒼白、仰臥位で改善、皮膚呼吸器症状なし |
++| 中 | 食物依存性運動誘発・薬剤誘発 | 帰宅後の再曝露で再燃する | 食事、運動、NSAIDs、飲酒、造影剤、抗菌薬 |
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再評価 | 帰宅可能な安定性を確認する | 安静時だけでなく起立・歩行で悪化しないか確認する |
++| SpO2・呼吸状態 | 気管支攣縮や上気道症状の残存を拾う | 喘息既往・呼吸器症状例では長めに見る |
++| 血糖・心電図・血液ガスなど | 鑑別疾患やアドレナリン後の合併症を評価する | 一律ではなく病態に応じて選ぶ |
++| 血清トリプターゼ | 診断補助、後日の専門評価に使う | 治療を遅らせない。NICEは急性期開始後早期と発症1-2時間、遅くとも4時間以内の採血を示す。[5] |
++| 原因評価の情報整理 | 再発予防と紹介状作成 | 食物、薬剤、造影剤、蜂刺傷、運動、飲酒、NSAIDs、β遮断薬などを記録する |
++
++## 治療・マネジメント
++
++- **帰宅可の最低条件**  
++  気道・呼吸・循環が安定し、皮膚・消化器症状も再燃せず、起立・歩行で悪化せず、観察中に追加治療を要していないことを確認する。[1],[4]
++
++- **低リスクで短時間観察を検討できる条件**  
++  RCUK 2021では、発症後30分以内に投与された単回アドレナリンへ5-10分で良好に反応し、症状が完全に消失し、未使用のアドレナリン自己注射薬を持ち使用訓練済みで、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できる。[4]
++
++- **6時間以上観察を考える条件**  
++  2回のアドレナリン筋注を要した場合、または二相性反応の既往がある場合は、症状消失後6時間以上の観察を目安にする。[4]
++
++- **12時間以上観察または入院を考える条件**  
++  3回以上のアドレナリンを要した、重症喘息がある、反応が重い呼吸障害を伴った、徐放薬・大量摂取など持続吸収が疑われる、夜間で悪化時の対応が難しい、救急医療へのアクセスが悪い場合は、12時間以上の観察または入院を検討する。[4]
++
++- **二相性反応の説明**  
++  二相性反応は完全寛解後に再曝露なしで症状が再発する状態で、NICEでは72時間以内の再発として説明される。重症初発反応や複数回アドレナリンはリスク因子として扱われる。[5],[6]
++
++- **エピペン処方と手技確認**  
++  帰宅前に自己注射薬が必要かを上級医と確認し、処方する場合は太もも前外側への使用方法、使用後に119番すること、横になって急に立ち上がらないこと、期限・保管・携帯を説明する。[5],[8]
++
++- **日本での注意**  
++  エピペンの国内添付文書では、通常アドレナリン0.01 mg/kgが推奨用量で、体重を考慮して0.15 mgまたは0.3 mgを筋肉内注射する。0.3 mg製剤は通常30 kg以上、0.15 mg製剤は15 kg以上30 kg未満が目安である。[8]  
++  エピペンは救急搬送前の補助治療であり、使用後に医療機関での治療・観察が必要である。国内の処方運用、講習、院内採用、保険・在庫状況は施設で確認する。[8]  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルは、薬剤性アナフィラキシーの初期症状、早期対応、鑑別、治療を確認する国内資料として参照する。[2],[7]
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 図解
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は低リスク、6時間観察、12時間以上観察・入院のどこに入るか。
++- 「完全寛解」と判断してよいか。嗄声、喘鳴、低血圧、腹痛、嘔吐、起立時ふらつきが残っていないか。
++- アドレナリン筋注の回数、投与時刻、反応時間、症状消失時刻は記録されているか。
++- エピペン処方、手技指導、2本携帯の要否、紹介先、院内の薬剤師説明フローはどうするか。
++- 原因薬剤・食品・造影剤を電子カルテのアレルギー欄、紹介状、患者説明書にどう残すか。
++- 小児、妊娠、高齢、独居、遠方、夜間、重症喘息、β遮断薬内服などで帰宅判断を変えるべき点はあるか。
++
++## 患者説明
++
++- 「症状が一度消えても、数時間後に再び息苦しさ、ふらつき、腹痛、じんましんなどが出ることがあります」と説明する。
++- 「息苦しさ、声がれ、のどの腫れ、ふらつき、強い腹痛、繰り返す嘔吐が出たら、様子を見ずに救急要請してください」と伝える。[2]
++- 「エピペンを使った場合も、それで終わりではありません。使ったら119番し、医療機関で評価を受けてください」と説明する。[5],[8]
++- 「疑わしい食品・薬・造影剤・蜂刺されなどは、専門外来で評価するまで避けてください。自己判断で再摂取・再使用しないでください」と伝える。
++- 「帰宅後は一人で過ごさず、可能なら家族・同居者に症状と対応を共有してください」と確認する。
++
++## ピットフォール
++
++- 「蕁麻疹が消えた」だけで帰宅可にして、呼吸・循環・消化器症状の残存を見逃す。
++- 観察時間を来院時刻から数えてしまい、症状消失後の再発リスクを見ていない。
++- アドレナリン2回以上、重症喘息、重い呼吸障害、夜間、遠方、独居などのリスクを軽く扱う。
++- エピペン処方だけ行い、使用練習、使用後119番、横になること、再受診基準を説明しない。
++- 原因候補をカルテ・紹介状・患者説明に残さず、再曝露を防げない。
++- 抗ヒスタミン薬やステロイド内服を出したことで安全網ができたと誤解する。これらは再発時の救命対応を置き換えない。[3],[6]
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++
++関連ノート候補:
++
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- アナフィラキシー患者にエピペンをどう説明するか
++- アナフィラキシーと血管迷走神経反射をどう見分けるか
++- 薬剤性アナフィラキシー後の再投与禁忌をどう記録するか
++- 食物依存性運動誘発アナフィラキシーをどう疑うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[4] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. May 2021. https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf
++
++[5] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Published 2011, last updated 24 August 2020, minor update December 2021. https://www.nice.org.uk/guidance/cg134/chapter/1-recommendations
++
++[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
++
++[7] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[8] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 医療用医薬品情報. 添付文書 2026年3月31日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン2022、厚生労働省/PMDA資料、PMDAエピペン添付文書、WAO、RCUK、NICE、AAAAI/ACAAI practice parameterを確認。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..47e5d2783aeb6093b18f3fd229628eb16592834f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+@@ -0,0 +1,182 @@
++---
++title: "アナフィラキシー患者を帰宅させてよい条件は何か"
++description: "症状消失、観察時間、再発リスク、エピペン処方、再診指示をそろえて、アナフィラキシー後の帰宅可否を安全側に判断する。"
++aliases:
++  - "アナフィラキシー帰宅判断"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アナフィラキシー患者を帰宅させてよい条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アナフィラキシー患者を帰宅させてよい条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++アナフィラキシーの急性期治療後に症状が消失した患者を、どの条件がそろえば帰宅可と考え、どの条件なら観察延長・入院を検討するか。
++
++## まず結論
++
++- 帰宅判断は「症状が消えた」だけで決めない。気道・呼吸・循環・消化器・皮膚粘膜症状が完全に寛解し、バイタルが安定し、再燃リスクに応じた観察時間を終え、再発時対応とフォローが整っていることを確認する。[1],[3],[4]
++- 低リスクでも、症状消失後すぐの帰宅は避ける。RCUK 2021は、良好な反応、完全寛解、自己注射薬と使用訓練、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できるとしている。[4]
++- 2回のアドレナリン筋注を要した、または二相性反応の既往がある場合は、症状消失後6時間以上の観察が目安になる。[4]
++- 3回以上のアドレナリン、重症喘息、重い呼吸障害、持続吸収が疑われる薬剤・食物、夜間発症、搬送困難地域、帰宅後の見守り不足では、症状消失後12時間以上の観察または入院を検討する。[4]
++- 帰宅前には、エピペンなどアドレナリン自己注射薬の処方・手技確認、再発時は使用後に救急要請する説明、原因回避、アレルギー専門外来への紹介をセットで行う。[3],[4],[5],[8]
++- 日本では、エピペンは「アナフィラキシー反応に対する補助治療剤」であり、使用後も医療機関での治療・観察が必要である。海外資料の「2本携帯」推奨は参考にしつつ、国内添付文書、施設運用、処方可能性を確認する。[1],[5],[8]
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++## 判断の型
++
++1. **まず「帰宅可能な状態」かを確認する**  
++   気道違和感、嗄声、喘鳴、息苦しさ、低血圧、ふらつき、反復嘔吐、強い腹痛、全身蕁麻疹の増悪が残る場合は帰宅判断に進まない。[1],[2]
++
++2. **治療反応で観察時間を層別化する**  
++   単回アドレナリンで早期に改善した低リスクか、複数回投与・呼吸循環障害・重症喘息などの高リスクかを分ける。[3],[4],[6]
++
++3. **帰宅後に悪化した時の安全網を作る**  
++   自己注射薬、使用練習、119番指示、同伴者・見守り、帰宅手段、救急再受診しやすさ、専門外来フォローを確認する。[3],[5]
++
++4. **迷う条件は入院側に倒す**  
++   二相性反応は完全には予測できない。重症度、再発リスク、夜間、独居、遠方、理解度、原因不明が重なる場合は、上級医と観察延長・入院を検討する。[4],[6]
++
++## 初期対応
++
++- 帰宅判断の前提として、急性期にはアナフィラキシーを臨床診断し、必要時に大腿部中央前外側へアドレナリン筋注を遅らせない。[1],[3]
++- 日本アレルギー学会ガイドライン2022では、0.1%アドレナリン 1 mg/mLを0.01 mg/kg、最大成人0.5 mg・小児0.3 mgで筋注し、反応不十分なら5-15分ごとの再投与を検討する。[1]
++- 酸素、体位、モニター、静脈路、等張晶質液、原因曝露の中止、気道確保準備を並行する。[1],[3]
++- 抗ヒスタミン薬やステロイドは補助療法であり、呼吸・循環障害の初期治療としてアドレナリンを置き換えない。[3],[6]
++- 急性期の処置が終わったら、発症時刻、原因候補、アドレナリン投与時刻・回数、症状消失時刻を記録する。観察時間は「来院時刻」ではなく、少なくとも症状消失後の時間軸で考える。[4]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道浮腫の再燃 | 突然の窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、唾液嚥下困難 |
++| 高 | 気管支攣縮・喘息増悪 | 二相性反応や呼吸不全のリスク | 喘鳴、SpO2低下、呼吸仕事量増加、重症喘息既往 |
++| 高 | 遷延性ショック | 帰宅後の急変につながる | 低血圧、頻脈、末梢冷感、起立時ふらつき |
++| 中 | 二相性アナフィラキシー | 完全には予測できず、数時間後に再発しうる | 重症初発、アドレナリン複数回、二相性既往 |
++| 中 | 血管迷走神経反射 | 過大診断・過小診断の両方が起こる | 徐脈、顔面蒼白、仰臥位で改善、皮膚呼吸器症状なし |
++| 中 | 食物依存性運動誘発・薬剤誘発 | 帰宅後の再曝露で再燃する | 食事、運動、NSAIDs、飲酒、造影剤、抗菌薬 |
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再評価 | 帰宅可能な安定性を確認する | 安静時だけでなく起立・歩行で悪化しないか確認する |
++| SpO2・呼吸状態 | 気管支攣縮や上気道症状の残存を拾う | 喘息既往・呼吸器症状例では長めに見る |
++| 血糖・心電図・血液ガスなど | 鑑別疾患やアドレナリン後の合併症を評価する | 一律ではなく病態に応じて選ぶ |
++| 血清トリプターゼ | 診断補助、後日の専門評価に使う | 治療を遅らせない。NICEは急性期開始後早期と発症1-2時間、遅くとも4時間以内の採血を示す。[5] |
++| 原因評価の情報整理 | 再発予防と紹介状作成 | 食物、薬剤、造影剤、蜂刺傷、運動、飲酒、NSAIDs、β遮断薬などを記録する |
++
++## 治療・マネジメント
++
++- **帰宅可の最低条件**  
++  気道・呼吸・循環が安定し、皮膚・消化器症状も再燃せず、起立・歩行で悪化せず、観察中に追加治療を要していないことを確認する。[1],[4]
++
++- **低リスクで短時間観察を検討できる条件**  
++  RCUK 2021では、発症後30分以内に投与された単回アドレナリンへ5-10分で良好に反応し、症状が完全に消失し、未使用のアドレナリン自己注射薬を持ち使用訓練済みで、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できる。[4]
++
++- **6時間以上観察を考える条件**  
++  2回のアドレナリン筋注を要した場合、または二相性反応の既往がある場合は、症状消失後6時間以上の観察を目安にする。[4]
++
++- **12時間以上観察または入院を考える条件**  
++  3回以上のアドレナリンを要した、重症喘息がある、反応が重い呼吸障害を伴った、徐放薬・大量摂取など持続吸収が疑われる、夜間で悪化時の対応が難しい、救急医療へのアクセスが悪い場合は、12時間以上の観察または入院を検討する。[4]
++
++- **二相性反応の説明**  
++  二相性反応は完全寛解後に再曝露なしで症状が再発する状態で、NICEでは72時間以内の再発として説明される。重症初発反応や複数回アドレナリンはリスク因子として扱われる。[5],[6]
++
++- **エピペン処方と手技確認**  
++  帰宅前に自己注射薬が必要かを上級医と確認し、処方する場合は太もも前外側への使用方法、使用後に119番すること、横になって急に立ち上がらないこと、期限・保管・携帯を説明する。[5],[8]
++
++- **日本での注意**  
++  エピペンの国内添付文書では、通常アドレナリン0.01 mg/kgが推奨用量で、体重を考慮して0.15 mgまたは0.3 mgを筋肉内注射する。0.3 mg製剤は通常30 kg以上、0.15 mg製剤は15 kg以上30 kg未満が目安である。[8]  
++  エピペンは救急搬送前の補助治療であり、使用後に医療機関での治療・観察が必要である。国内の処方運用、講習、院内採用、保険・在庫状況は施設で確認する。[8]  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルは、薬剤性アナフィラキシーの初期症状、早期対応、鑑別、治療を確認する国内資料として参照する。[2],[7]
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 図解
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は低リスク、6時間観察、12時間以上観察・入院のどこに入るか。
++- 「完全寛解」と判断してよいか。嗄声、喘鳴、低血圧、腹痛、嘔吐、起立時ふらつきが残っていないか。
++- アドレナリン筋注の回数、投与時刻、反応時間、症状消失時刻は記録されているか。
++- エピペン処方、手技指導、2本携帯の要否、紹介先、院内の薬剤師説明フローはどうするか。
++- 原因薬剤・食品・造影剤を電子カルテのアレルギー欄、紹介状、患者説明書にどう残すか。
++- 小児、妊娠、高齢、独居、遠方、夜間、重症喘息、β遮断薬内服などで帰宅判断を変えるべき点はあるか。
++
++## 患者説明
++
++- 「症状が一度消えても、数時間後に再び息苦しさ、ふらつき、腹痛、じんましんなどが出ることがあります」と説明する。
++- 「息苦しさ、声がれ、のどの腫れ、ふらつき、強い腹痛、繰り返す嘔吐が出たら、様子を見ずに救急要請してください」と伝える。[2]
++- 「エピペンを使った場合も、それで終わりではありません。使ったら119番し、医療機関で評価を受けてください」と説明する。[5],[8]
++- 「疑わしい食品・薬・造影剤・蜂刺されなどは、専門外来で評価するまで避けてください。自己判断で再摂取・再使用しないでください」と伝える。
++- 「帰宅後は一人で過ごさず、可能なら家族・同居者に症状と対応を共有してください」と確認する。
++
++## ピットフォール
++
++- 「蕁麻疹が消えた」だけで帰宅可にして、呼吸・循環・消化器症状の残存を見逃す。
++- 観察時間を来院時刻から数えてしまい、症状消失後の再発リスクを見ていない。
++- アドレナリン2回以上、重症喘息、重い呼吸障害、夜間、遠方、独居などのリスクを軽く扱う。
++- エピペン処方だけ行い、使用練習、使用後119番、横になること、再受診基準を説明しない。
++- 原因候補をカルテ・紹介状・患者説明に残さず、再曝露を防げない。
++- 抗ヒスタミン薬やステロイド内服を出したことで安全網ができたと誤解する。これらは再発時の救命対応を置き換えない。[3],[6]
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++
++関連ノート候補:
++
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- アナフィラキシー患者にエピペンをどう説明するか
++- アナフィラキシーと血管迷走神経反射をどう見分けるか
++- 薬剤性アナフィラキシー後の再投与禁忌をどう記録するか
++- 食物依存性運動誘発アナフィラキシーをどう疑うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[4] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. May 2021. https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf
++
++[5] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Published 2011, last updated 24 August 2020, minor update December 2021. https://www.nice.org.uk/guidance/cg134/chapter/1-recommendations
++
++[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
++
++[7] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[8] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 医療用医薬品情報. 添付文書 2026年3月31日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン2022、厚生労働省/PMDA資料、PMDAエピペン添付文書、WAO、RCUK、NICE、AAAAI/ACAAI practice parameterを確認。
+
+codex
+本文の機械チェックで英語の混入が1か所見つかったため、日本語に直しました。続けて公開前チェック相当として、frontmatter・引用番号・参考文献・画像実体を再確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); $p='"'content\\01_救急・初期対応\\アナフィラキシー\\アナフィラキシー患者を帰宅させてよい条件は何か.md'; rg -n '�|縺|繧|蜿|譁|逶|SVG|Mermaid|Graphviz|PlantUML|Canvas|ASCII|HTML/CSS|routine' "'$p; if($LASTEXITCODE -eq 1){'"'no forbidden/mojibake patterns'}" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); $p='"'content\\01_救急・初期対応\\アナフィラキシー\\アナフィラキシー患者を帰宅させてよい条件は何か.md'; "'$content=Get-Content -LiteralPath $p -Encoding UTF8 -Raw; '"'refs=' + ([regex]::Matches("'$content,'"'(?m)"'^'"\\[[0-9]+\\]')).Count; 'citation_nums=' + (([regex]::Matches("'$content,'"'\\[([0-9]+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique) -join '"','); 'image_links=' + ([regex]::Matches("'$content,'"'"'!'"\\[')).Count" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$OutputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); $p='"'content\\01_救急・初期対応\\アナフィラキシー\\アナフィラキシー患者を帰宅させてよい条件は何か.md'; Get-Content -LiteralPath "'$p -Encoding UTF8 -TotalCount 30' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1248ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ縲＾bsidian / Quartz 縺ｧ蜈ｬ髢九〒縺阪ｋ迥ｶ諷九°遒ｺ隱阪☆繧九・
+## 繝√ぉ繝・け鬆・岼
+
+- frontmatter 縺梧ｨ呎ｺ門ｽ｢蠑上°縲・- 蠢・郁ｦ句・縺励′謠・▲縺ｦ縺・ｋ縺九・- 蛹ｻ逋ょｮ牙・縺ｮ蜈崎ｲｬ繝ｻ逶ｸ隲・｡ｨ迴ｾ縺後≠繧九°縲・- 縲後∪縺夂ｵ占ｫ悶阪′縺ゅｋ縺九・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪梧欠蟆主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝医阪後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪′遨ｺ縺ｧ縺ｪ縺・°縲・- 譛ｬ譁・ｸｭ蠑慕畑縺ｨ蜿り・枚迪ｮ逡ｪ蜿ｷ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・- 蜿り・枚迪ｮ縺ｫURL縺ｾ縺溘・DOI縺後≠繧九°縲・- 譛ｪ菴懈・繝弱・繝医∈縺ｮ wikilink 縺後↑縺・°縲・- Obsidian/Quartz縺ｧ謇ｱ縺・↓縺上＞繝代せ繧・ｷｻ莉伜盾辣ｧ縺後↑縺・°縲・- 譁・ｭ怜喧縺代［ojibake縲∬ｪｭ繧√↑縺・律譛ｬ隱槭′豺ｷ蜈･縺励※縺・↑縺・°縲・- `$imagegen` 縺ｧ逕滓・縺励◆髢｢騾｣蝗ｳ隗｣縺・-3蛟九≠繧翫～content/assets/diagrams/` 驟堺ｸ九・螳溷惠繝輔ぃ繧､繝ｫ繧貞盾辣ｧ縺励※縺・ｋ縺九・- 蝗ｳ隗｣縺悟ｿ・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺ｪ縺｣縺ｦ縺・ｋ縺九・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蝗ｳ隗｣縺梧ｷｷ蜈･縺励※縺・↑縺・°縲・- 譌･譛ｬ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ蝓ｺ貅悶・蜈ｬ逧・ｳ・侭縺ｨ縲∬恭隱槫恟縺ｾ縺溘・蝗ｽ髫幄ｳ・侭縺ｮ荳｡譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺・ｋ縺九・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+ succeeded in 1352ms:
+no forbidden/mojibake patterns
+
+ succeeded in 1606ms:
+---
+title: "アナフィラキシー患者を帰宅させてよい条件は何か"
+description: "症状消失、観察時間、再発リスク、エピペン処方、再診指示をそろえて、アナフィラキシー後の帰宅可否を安全側に判断する。"
+aliases:
+  - "アナフィラキシー帰宅判断"
+tags:
+  - 領域/救急・初期対応
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "アナフィラキシー患者を帰宅させてよい条件は何か"
+clinical_area: "救急・初期対応"
+audience: "研修医"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# アナフィラキシー患者を帰宅させてよい条件は何か
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+アナフィラキシーの急性期治療後に症状が消失した患者を、どの条件がそろえば帰宅可と考え、どの条件なら観察延長・入院を検討するか。
+
+## まず結論
+
+- 帰宅判断は「症状が消えた」だけで決めない。気道・呼吸・循環・消化器・皮膚粘膜症状が完全に寛解し、バイタルが安定し、再燃リスクに応じた観察時間を終え、再発時対応とフォローが整っていることを確認する。[1],[3],[4]
+- 低リスクでも、症状消失後すぐの帰宅は避ける。RCUK 2021は、良好な反応、完全寛解、自己注射薬と使用訓練、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できるとしている。[4]
+
+ succeeded in 1782ms:
+refs=8
+citation_nums=1,2,3,4,5,6,7,8
+image_links=6
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..47e5d2783aeb6093b18f3fd229628eb16592834f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+@@ -0,0 +1,182 @@
++---
++title: "アナフィラキシー患者を帰宅させてよい条件は何か"
++description: "症状消失、観察時間、再発リスク、エピペン処方、再診指示をそろえて、アナフィラキシー後の帰宅可否を安全側に判断する。"
++aliases:
++  - "アナフィラキシー帰宅判断"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アナフィラキシー患者を帰宅させてよい条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アナフィラキシー患者を帰宅させてよい条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++アナフィラキシーの急性期治療後に症状が消失した患者を、どの条件がそろえば帰宅可と考え、どの条件なら観察延長・入院を検討するか。
++
++## まず結論
++
++- 帰宅判断は「症状が消えた」だけで決めない。気道・呼吸・循環・消化器・皮膚粘膜症状が完全に寛解し、バイタルが安定し、再燃リスクに応じた観察時間を終え、再発時対応とフォローが整っていることを確認する。[1],[3],[4]
++- 低リスクでも、症状消失後すぐの帰宅は避ける。RCUK 2021は、良好な反応、完全寛解、自己注射薬と使用訓練、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できるとしている。[4]
++- 2回のアドレナリン筋注を要した、または二相性反応の既往がある場合は、症状消失後6時間以上の観察が目安になる。[4]
++- 3回以上のアドレナリン、重症喘息、重い呼吸障害、持続吸収が疑われる薬剤・食物、夜間発症、搬送困難地域、帰宅後の見守り不足では、症状消失後12時間以上の観察または入院を検討する。[4]
++- 帰宅前には、エピペンなどアドレナリン自己注射薬の処方・手技確認、再発時は使用後に救急要請する説明、原因回避、アレルギー専門外来への紹介をセットで行う。[3],[4],[5],[8]
++- 日本では、エピペンは「アナフィラキシー反応に対する補助治療剤」であり、使用後も医療機関での治療・観察が必要である。海外資料の「2本携帯」推奨は参考にしつつ、国内添付文書、施設運用、処方可能性を確認する。[1],[5],[8]
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++## 判断の型
++
++1. **まず「帰宅可能な状態」かを確認する**  
++   気道違和感、嗄声、喘鳴、息苦しさ、低血圧、ふらつき、反復嘔吐、強い腹痛、全身蕁麻疹の増悪が残る場合は帰宅判断に進まない。[1],[2]
++
++2. **治療反応で観察時間を層別化する**  
++   単回アドレナリンで早期に改善した低リスクか、複数回投与・呼吸循環障害・重症喘息などの高リスクかを分ける。[3],[4],[6]
++
++3. **帰宅後に悪化した時の安全網を作る**  
++   自己注射薬、使用練習、119番指示、同伴者・見守り、帰宅手段、救急再受診しやすさ、専門外来フォローを確認する。[3],[5]
++
++4. **迷う条件は入院側に倒す**  
++   二相性反応は完全には予測できない。重症度、再発リスク、夜間、独居、遠方、理解度、原因不明が重なる場合は、上級医と観察延長・入院を検討する。[4],[6]
++
++## 初期対応
++
++- 帰宅判断の前提として、急性期にはアナフィラキシーを臨床診断し、必要時に大腿部中央前外側へアドレナリン筋注を遅らせない。[1],[3]
++- 日本アレルギー学会ガイドライン2022では、0.1%アドレナリン 1 mg/mLを0.01 mg/kg、最大成人0.5 mg・小児0.3 mgで筋注し、反応不十分なら5-15分ごとの再投与を検討する。[1]
++- 酸素、体位、モニター、静脈路、等張晶質液、原因曝露の中止、気道確保準備を並行する。[1],[3]
++- 抗ヒスタミン薬やステロイドは補助療法であり、呼吸・循環障害の初期治療としてアドレナリンを置き換えない。[3],[6]
++- 急性期の処置が終わったら、発症時刻、原因候補、アドレナリン投与時刻・回数、症状消失時刻を記録する。観察時間は「来院時刻」ではなく、少なくとも症状消失後の時間軸で考える。[4]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道浮腫の再燃 | 突然の窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、唾液嚥下困難 |
++| 高 | 気管支攣縮・喘息増悪 | 二相性反応や呼吸不全のリスク | 喘鳴、SpO2低下、呼吸仕事量増加、重症喘息既往 |
++| 高 | 遷延性ショック | 帰宅後の急変につながる | 低血圧、頻脈、末梢冷感、起立時ふらつき |
++| 中 | 二相性アナフィラキシー | 完全には予測できず、数時間後に再発しうる | 重症初発、アドレナリン複数回、二相性既往 |
++| 中 | 血管迷走神経反射 | 過大診断・過小診断の両方が起こる | 徐脈、顔面蒼白、仰臥位で改善、皮膚呼吸器症状なし |
++| 中 | 食物依存性運動誘発・薬剤誘発 | 帰宅後の再曝露で再燃する | 食事、運動、NSAIDs、飲酒、造影剤、抗菌薬 |
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再評価 | 帰宅可能な安定性を確認する | 安静時だけでなく起立・歩行で悪化しないか確認する |
++| SpO2・呼吸状態 | 気管支攣縮や上気道症状の残存を拾う | 喘息既往・呼吸器症状例では長めに見る |
++| 血糖・心電図・血液ガスなど | 鑑別疾患やアドレナリン後の合併症を評価する | 一律ではなく病態に応じて選ぶ |
++| 血清トリプターゼ | 診断補助、後日の専門評価に使う | 治療を遅らせない。NICEは急性期開始後早期と発症1-2時間、遅くとも4時間以内の採血を示す。[5] |
++| 原因評価の情報整理 | 再発予防と紹介状作成 | 食物、薬剤、造影剤、蜂刺傷、運動、飲酒、NSAIDs、β遮断薬などを記録する |
++
++## 治療・マネジメント
++
++- **帰宅可の最低条件**  
++  気道・呼吸・循環が安定し、皮膚・消化器症状も再燃せず、起立・歩行で悪化せず、観察中に追加治療を要していないことを確認する。[1],[4]
++
++- **低リスクで短時間観察を検討できる条件**  
++  RCUK 2021では、発症後30分以内に投与された単回アドレナリンへ5-10分で良好に反応し、症状が完全に消失し、未使用のアドレナリン自己注射薬を持ち使用訓練済みで、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できる。[4]
++
++- **6時間以上観察を考える条件**  
++  2回のアドレナリン筋注を要した場合、または二相性反応の既往がある場合は、症状消失後6時間以上の観察を目安にする。[4]
++
++- **12時間以上観察または入院を考える条件**  
++  3回以上のアドレナリンを要した、重症喘息がある、反応が重い呼吸障害を伴った、徐放薬・大量摂取など持続吸収が疑われる、夜間で悪化時の対応が難しい、救急医療へのアクセスが悪い場合は、12時間以上の観察または入院を検討する。[4]
++
++- **二相性反応の説明**  
++  二相性反応は完全寛解後に再曝露なしで症状が再発する状態で、NICEでは72時間以内の再発として説明される。重症初発反応や複数回アドレナリンはリスク因子として扱われる。[5],[6]
++
++- **エピペン処方と手技確認**  
++  帰宅前に自己注射薬が必要かを上級医と確認し、処方する場合は太もも前外側への使用方法、使用後に119番すること、横になって急に立ち上がらないこと、期限・保管・携帯を説明する。[5],[8]
++
++- **日本での注意**  
++  エピペンの国内添付文書では、通常アドレナリン0.01 mg/kgが推奨用量で、体重を考慮して0.15 mgまたは0.3 mgを筋肉内注射する。0.3 mg製剤は通常30 kg以上、0.15 mg製剤は15 kg以上30 kg未満が目安である。[8]  
++  エピペンは救急搬送前の補助治療であり、使用後に医療機関での治療・観察が必要である。国内の処方運用、講習、院内採用、保険・在庫状況は施設で確認する。[8]  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルは、薬剤性アナフィラキシーの初期症状、早期対応、鑑別、治療を確認する国内資料として参照する。[2],[7]
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 図解
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は低リスク、6時間観察、12時間以上観察・入院のどこに入るか。
++- 「完全寛解」と判断してよいか。嗄声、喘鳴、低血圧、腹痛、嘔吐、起立時ふらつきが残っていないか。
++- アドレナリン筋注の回数、投与時刻、反応時間、症状消失時刻は記録されているか。
++- エピペン処方、手技指導、2本携帯の要否、紹介先、院内の薬剤師説明フローはどうするか。
++- 原因薬剤・食品・造影剤を電子カルテのアレルギー欄、紹介状、患者説明書にどう残すか。
++- 小児、妊娠、高齢、独居、遠方、夜間、重症喘息、β遮断薬内服などで帰宅判断を変えるべき点はあるか。
++
++## 患者説明
++
++- 「症状が一度消えても、数時間後に再び息苦しさ、ふらつき、腹痛、じんましんなどが出ることがあります」と説明する。
++- 「息苦しさ、声がれ、のどの腫れ、ふらつき、強い腹痛、繰り返す嘔吐が出たら、様子を見ずに救急要請してください」と伝える。[2]
++- 「エピペンを使った場合も、それで終わりではありません。使ったら119番し、医療機関で評価を受けてください」と説明する。[5],[8]
++- 「疑わしい食品・薬・造影剤・蜂刺されなどは、専門外来で評価するまで避けてください。自己判断で再摂取・再使用しないでください」と伝える。
++- 「帰宅後は一人で過ごさず、可能なら家族・同居者に症状と対応を共有してください」と確認する。
++
++## ピットフォール
++
++- 「蕁麻疹が消えた」だけで帰宅可にして、呼吸・循環・消化器症状の残存を見逃す。
++- 観察時間を来院時刻から数えてしまい、症状消失後の再発リスクを見ていない。
++- アドレナリン2回以上、重症喘息、重い呼吸障害、夜間、遠方、独居などのリスクを軽く扱う。
++- エピペン処方だけ行い、使用練習、使用後119番、横になること、再受診基準を説明しない。
++- 原因候補をカルテ・紹介状・患者説明に残さず、再曝露を防げない。
++- 抗ヒスタミン薬やステロイド内服を出したことで安全網ができたと誤解する。これらは再発時の救命対応を置き換えない。[3],[6]
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++
++関連ノート候補:
++
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- アナフィラキシー患者にエピペンをどう説明するか
++- アナフィラキシーと血管迷走神経反射をどう見分けるか
++- 薬剤性アナフィラキシー後の再投与禁忌をどう記録するか
++- 食物依存性運動誘発アナフィラキシーをどう疑うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[4] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. May 2021. https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf
++
++[5] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Published 2011, last updated 24 August 2020, minor update December 2021. https://www.nice.org.uk/guidance/cg134/chapter/1-recommendations
++
++[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
++
++[7] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[8] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 医療用医薬品情報. 添付文書 2026年3月31日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン2022、厚生労働省/PMDA資料、PMDAエピペン添付文書、WAO、RCUK、NICE、AAAAI/ACAAI practice parameterを確認。
+
+codex
+作成しました。公開前チェック相当で、標準見出し、引用番号対応、画像実体、禁止図解形式の未混入、文字化けパターンなしを確認済みです。
+
+**作成ファイル**
+- [アナフィラキシー患者を帰宅させてよい条件は何か.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキー/アナフィラキシー患者を帰宅させてよい条件は何か.md)
+
+**作成した図解**
+- `content/assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png`
+- `content/assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png`
+- `content/assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png`
+
+**確認した日本の主要ソース**
+- 日本アレルギー学会「アナフィラキシーガイドライン2022」
+- 厚生労働省/PMDA「重篤副作用疾患別対応マニュアル アナフィラキシー」
+- PMDA「エピペン注射液0.15mg/0.3mg」添付文書・医薬品情報
+
+**確認した海外・国際主要ソース**
+- WAO Anaphylaxis Guidance 2020
+- Resuscitation Council UK 2021 anaphylaxis guideline
+- NICE CG134
+- AAAAI/ACAAI 2020 practice parameter update
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..47e5d2783aeb6093b18f3fd229628eb16592834f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md
+@@ -0,0 +1,182 @@
++---
++title: "アナフィラキシー患者を帰宅させてよい条件は何か"
++description: "症状消失、観察時間、再発リスク、エピペン処方、再診指示をそろえて、アナフィラキシー後の帰宅可否を安全側に判断する。"
++aliases:
++  - "アナフィラキシー帰宅判断"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "アナフィラキシー患者を帰宅させてよい条件は何か"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# アナフィラキシー患者を帰宅させてよい条件は何か
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++アナフィラキシーの急性期治療後に症状が消失した患者を、どの条件がそろえば帰宅可と考え、どの条件なら観察延長・入院を検討するか。
++
++## まず結論
++
++- 帰宅判断は「症状が消えた」だけで決めない。気道・呼吸・循環・消化器・皮膚粘膜症状が完全に寛解し、バイタルが安定し、再燃リスクに応じた観察時間を終え、再発時対応とフォローが整っていることを確認する。[1],[3],[4]
++- 低リスクでも、症状消失後すぐの帰宅は避ける。RCUK 2021は、良好な反応、完全寛解、自己注射薬と使用訓練、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できるとしている。[4]
++- 2回のアドレナリン筋注を要した、または二相性反応の既往がある場合は、症状消失後6時間以上の観察が目安になる。[4]
++- 3回以上のアドレナリン、重症喘息、重い呼吸障害、持続吸収が疑われる薬剤・食物、夜間発症、搬送困難地域、帰宅後の見守り不足では、症状消失後12時間以上の観察または入院を検討する。[4]
++- 帰宅前には、エピペンなどアドレナリン自己注射薬の処方・手技確認、再発時は使用後に救急要請する説明、原因回避、アレルギー専門外来への紹介をセットで行う。[3],[4],[5],[8]
++- 日本では、エピペンは「アナフィラキシー反応に対する補助治療剤」であり、使用後も医療機関での治療・観察が必要である。海外資料の「2本携帯」推奨は参考にしつつ、国内添付文書、施設運用、処方可能性を確認する。[1],[5],[8]
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++## 判断の型
++
++1. **まず「帰宅可能な状態」かを確認する**  
++   気道違和感、嗄声、喘鳴、息苦しさ、低血圧、ふらつき、反復嘔吐、強い腹痛、全身蕁麻疹の増悪が残る場合は帰宅判断に進まない。[1],[2]
++
++2. **治療反応で観察時間を層別化する**  
++   単回アドレナリンで早期に改善した低リスクか、複数回投与・呼吸循環障害・重症喘息などの高リスクかを分ける。[3],[4],[6]
++
++3. **帰宅後に悪化した時の安全網を作る**  
++   自己注射薬、使用練習、119番指示、同伴者・見守り、帰宅手段、救急再受診しやすさ、専門外来フォローを確認する。[3],[5]
++
++4. **迷う条件は入院側に倒す**  
++   二相性反応は完全には予測できない。重症度、再発リスク、夜間、独居、遠方、理解度、原因不明が重なる場合は、上級医と観察延長・入院を検討する。[4],[6]
++
++## 初期対応
++
++- 帰宅判断の前提として、急性期にはアナフィラキシーを臨床診断し、必要時に大腿部中央前外側へアドレナリン筋注を遅らせない。[1],[3]
++- 日本アレルギー学会ガイドライン2022では、0.1%アドレナリン 1 mg/mLを0.01 mg/kg、最大成人0.5 mg・小児0.3 mgで筋注し、反応不十分なら5-15分ごとの再投与を検討する。[1]
++- 酸素、体位、モニター、静脈路、等張晶質液、原因曝露の中止、気道確保準備を並行する。[1],[3]
++- 抗ヒスタミン薬やステロイドは補助療法であり、呼吸・循環障害の初期治療としてアドレナリンを置き換えない。[3],[6]
++- 急性期の処置が終わったら、発症時刻、原因候補、アドレナリン投与時刻・回数、症状消失時刻を記録する。観察時間は「来院時刻」ではなく、少なくとも症状消失後の時間軸で考える。[4]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道浮腫の再燃 | 突然の窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、唾液嚥下困難 |
++| 高 | 気管支攣縮・喘息増悪 | 二相性反応や呼吸不全のリスク | 喘鳴、SpO2低下、呼吸仕事量増加、重症喘息既往 |
++| 高 | 遷延性ショック | 帰宅後の急変につながる | 低血圧、頻脈、末梢冷感、起立時ふらつき |
++| 中 | 二相性アナフィラキシー | 完全には予測できず、数時間後に再発しうる | 重症初発、アドレナリン複数回、二相性既往 |
++| 中 | 血管迷走神経反射 | 過大診断・過小診断の両方が起こる | 徐脈、顔面蒼白、仰臥位で改善、皮膚呼吸器症状なし |
++| 中 | 食物依存性運動誘発・薬剤誘発 | 帰宅後の再曝露で再燃する | 食事、運動、NSAIDs、飲酒、造影剤、抗菌薬 |
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再評価 | 帰宅可能な安定性を確認する | 安静時だけでなく起立・歩行で悪化しないか確認する |
++| SpO2・呼吸状態 | 気管支攣縮や上気道症状の残存を拾う | 喘息既往・呼吸器症状例では長めに見る |
++| 血糖・心電図・血液ガスなど | 鑑別疾患やアドレナリン後の合併症を評価する | 一律ではなく病態に応じて選ぶ |
++| 血清トリプターゼ | 診断補助、後日の専門評価に使う | 治療を遅らせない。NICEは急性期開始後早期と発症1-2時間、遅くとも4時間以内の採血を示す。[5] |
++| 原因評価の情報整理 | 再発予防と紹介状作成 | 食物、薬剤、造影剤、蜂刺傷、運動、飲酒、NSAIDs、β遮断薬などを記録する |
++
++## 治療・マネジメント
++
++- **帰宅可の最低条件**  
++  気道・呼吸・循環が安定し、皮膚・消化器症状も再燃せず、起立・歩行で悪化せず、観察中に追加治療を要していないことを確認する。[1],[4]
++
++- **低リスクで短時間観察を検討できる条件**  
++  RCUK 2021では、発症後30分以内に投与された単回アドレナリンへ5-10分で良好に反応し、症状が完全に消失し、未使用のアドレナリン自己注射薬を持ち使用訓練済みで、帰宅後の見守りがある場合に、症状消失後2時間の短時間観察を検討できる。[4]
++
++- **6時間以上観察を考える条件**  
++  2回のアドレナリン筋注を要した場合、または二相性反応の既往がある場合は、症状消失後6時間以上の観察を目安にする。[4]
++
++- **12時間以上観察または入院を考える条件**  
++  3回以上のアドレナリンを要した、重症喘息がある、反応が重い呼吸障害を伴った、徐放薬・大量摂取など持続吸収が疑われる、夜間で悪化時の対応が難しい、救急医療へのアクセスが悪い場合は、12時間以上の観察または入院を検討する。[4]
++
++- **二相性反応の説明**  
++  二相性反応は完全寛解後に再曝露なしで症状が再発する状態で、NICEでは72時間以内の再発として説明される。重症初発反応や複数回アドレナリンはリスク因子として扱われる。[5],[6]
++
++- **エピペン処方と手技確認**  
++  帰宅前に自己注射薬が必要かを上級医と確認し、処方する場合は太もも前外側への使用方法、使用後に119番すること、横になって急に立ち上がらないこと、期限・保管・携帯を説明する。[5],[8]
++
++- **日本での注意**  
++  エピペンの国内添付文書では、通常アドレナリン0.01 mg/kgが推奨用量で、体重を考慮して0.15 mgまたは0.3 mgを筋肉内注射する。0.3 mg製剤は通常30 kg以上、0.15 mg製剤は15 kg以上30 kg未満が目安である。[8]  
++  エピペンは救急搬送前の補助治療であり、使用後に医療機関での治療・観察が必要である。国内の処方運用、講習、院内採用、保険・在庫状況は施設で確認する。[8]  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルは、薬剤性アナフィラキシーの初期症状、早期対応、鑑別、治療を確認する国内資料として参照する。[2],[7]
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 図解
++
++![アナフィラキシー帰宅判断フロー](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_01.png)
++
++![再発リスクで観察時間を決める](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_02.png)
++
++![帰宅前に必ず確認する4点](../../assets/diagrams/アナフィラキシー患者を帰宅させてよい条件は何か/アナフィラキシー患者を帰宅させてよい条件は何か_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は低リスク、6時間観察、12時間以上観察・入院のどこに入るか。
++- 「完全寛解」と判断してよいか。嗄声、喘鳴、低血圧、腹痛、嘔吐、起立時ふらつきが残っていないか。
++- アドレナリン筋注の回数、投与時刻、反応時間、症状消失時刻は記録されているか。
++- エピペン処方、手技指導、2本携帯の要否、紹介先、院内の薬剤師説明フローはどうするか。
++- 原因薬剤・食品・造影剤を電子カルテのアレルギー欄、紹介状、患者説明書にどう残すか。
++- 小児、妊娠、高齢、独居、遠方、夜間、重症喘息、β遮断薬内服などで帰宅判断を変えるべき点はあるか。
++
++## 患者説明
++
++- 「症状が一度消えても、数時間後に再び息苦しさ、ふらつき、腹痛、じんましんなどが出ることがあります」と説明する。
++- 「息苦しさ、声がれ、のどの腫れ、ふらつき、強い腹痛、繰り返す嘔吐が出たら、様子を見ずに救急要請してください」と伝える。[2]
++- 「エピペンを使った場合も、それで終わりではありません。使ったら119番し、医療機関で評価を受けてください」と説明する。[5],[8]
++- 「疑わしい食品・薬・造影剤・蜂刺されなどは、専門外来で評価するまで避けてください。自己判断で再摂取・再使用しないでください」と伝える。
++- 「帰宅後は一人で過ごさず、可能なら家族・同居者に症状と対応を共有してください」と確認する。
++
++## ピットフォール
++
++- 「蕁麻疹が消えた」だけで帰宅可にして、呼吸・循環・消化器症状の残存を見逃す。
++- 観察時間を来院時刻から数えてしまい、症状消失後の再発リスクを見ていない。
++- アドレナリン2回以上、重症喘息、重い呼吸障害、夜間、遠方、独居などのリスクを軽く扱う。
++- エピペン処方だけ行い、使用練習、使用後119番、横になること、再受診基準を説明しない。
++- 原因候補をカルテ・紹介状・患者説明に残さず、再曝露を防げない。
++- 抗ヒスタミン薬やステロイド内服を出したことで安全網ができたと誤解する。これらは再発時の救命対応を置き換えない。[3],[6]
++
++## 関連ノート
++
++- [[アナフィラキシーによるショックをどう見抜き対応するか]]
++
++関連ノート候補:
++
++- アナフィラキシーでアドレナリン筋注後は何を観察するか
++- アナフィラキシー患者にエピペンをどう説明するか
++- アナフィラキシーと血管迷走神経反射をどう見分けるか
++- 薬剤性アナフィラキシー後の再投与禁忌をどう記録するか
++- 食物依存性運動誘発アナフィラキシーをどう疑うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜膠原病・免疫・アレルギー.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本アレルギー学会Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[4] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. May 2021. https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf
++
++[5] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Published 2011, last updated 24 August 2020, minor update December 2021. https://www.nice.org.uk/guidance/cg134/chapter/1-recommendations
++
++[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
++
++[7] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[8] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 医療用医薬品情報. 添付文書 2026年3月31日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン2022、厚生労働省/PMDA資料、PMDAエピペン添付文書、WAO、RCUK、NICE、AAAAI/ACAAI practice parameterを確認。
+
+2026-04-27T10:57:07.317811Z ERROR codex_core::session: failed to record rollout items: thread 019dce8b-4d72-7960-897b-eab79378de51 not found
+tokens used
+239,238
+

@@ -1,0 +1,3330 @@
+[START] 2026-04-27 19:41:40
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 動物咬傷・刺傷では何を確認するか
+- 実タイトル: 動物咬傷・刺傷では何を確認するか
+- 説明: 創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+- 図解保存先: content/assets/diagrams/動物咬傷・刺傷では何を確認するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/動物咬傷・刺傷では何を確認するか
+- 図解ファイル接頭辞: 動物咬傷・刺傷では何を確認するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `動物咬傷・刺傷では何を確認するか_01.png`, `動物咬傷・刺傷では何を確認するか_02.png`, `動物咬傷・刺傷では何を確認するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成完了しました。新規記事は正常な日本語 UTF-8 で作成し、画像リンク先の実在確認と mojibake パターンチェックも済ませています。
+
+**作成ファイル**
+- [動物咬傷・刺傷では何を確認するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md)
+
+**作成した図解**
+- [動物咬傷・刺傷では何を確認するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
+- [動物咬傷・刺傷では何を確認するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
+- [動物咬傷・刺傷では何を確認するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
+
+**確認した日本の主要ソース**
+- 厚生労働省: 狂犬病Q&A
+- PMDA: ラビピュール、破傷風トキソイド、テタノブリン、オーグメンチン、スルバシリン、まむし・はぶ抗毒素
+- 日本アレルギー学会: アナフィラキシーガイドライン2022
+
+**確認した海外・国際主要ソース**
+- NICE NG184: Human and animal bites
+- IDSA SSTI guideline 2014
+- CDC: tetanus wound management
+- WHO: rabies vaccines position paper 2018
+
+検証結果: 画像リンクは全件実在、引用番号は `[1]`〜`[10]`、新規記事内の mojibake 検出はありませんでした。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce87-d409-75e3-aea8-62301166cf51
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 動物咬傷・刺傷では何を確認するか
+- 実タイトル: 動物咬傷・刺傷では何を確認するか
+- 説明: 創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+- 図解保存先: content/assets/diagrams/動物咬傷・刺傷では何を確認するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/動物咬傷・刺傷では何を確認するか
+- 図解ファイル接頭辞: 動物咬傷・刺傷では何を確認するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `動物咬傷・刺傷では何を確認するか_01.png`, `動物咬傷・刺傷では何を確認するか_02.png`, `動物咬傷・刺傷では何を確認するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:41:41.610800Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用するスキルは `clinical-evidence-curator`、`resident-clinical-question-writer`、`imagegen` です。まずテンプレートと既存記事の書式を確認し、並行して主要ソースを集めます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\80_テンプレート\\Template｜クリニカルクエスチョン.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\.codex\\skills\\.system\\imagegen\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1168ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 1277ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for normal image generation, editing, and simple transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for the CLI/API/model path, or after the user explicitly confirms a true model-native transparency fallback with `gpt-image-1.5`. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- If the user explicitly asks for a transparent image/background, stay on built-in `image_gen` first: prompt for a flat removable chroma-key background, then remove it locally with the installed helper at `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`. Treat this as a model/path downgrade and ask the user before doing it, unless the user has already explicitly requested `gpt-image-1.5`, `scripts/image_gen.py`, or CLI fallback.
+- If a transparent request appears too complex for clean chroma-key removal, asks for true/native transparency, or local removal fails validation, explain that true transparency requires CLI `gpt-image-1.5 --background transparent --output-format png` because `gpt-image-2` does not support `background=transparent`, then ask whether to proceed. Run the CLI fallback only after the user confirms.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+Local post-processing helper:
+- `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`: removes a flat chroma-key background from a generated image and writes a PNG/WebP with alpha. Prefer auto-key sampling, soft matte, and despill for antialiased edges.
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including simple transparent-output requests; fallback CLI only if explicitly requested or after the user explicitly confirms a transparent-output fallback.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, follow the transparent image guidance below: generate with built-in `image_gen` on a flat chroma-key background, copy the selected output into the workspace or `tmp/imagegen/`, run the installed `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py` helper, and validate the alpha result before using it. If this path looks unsuitable or fails, ask before switching to CLI `gpt-image-1.5`.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Transparent-image requests still use built-in `image_gen` first. Because the built-in tool does not expose a true transparent-background control, create a removable chroma-key source image and then convert the key color to alpha locally.
+
+Default sequence:
+1. Use built-in `image_gen` to generate the requested subject on a perfectly flat solid chroma-key background.
+2. Choose a key color that is unlikely to appear in the subject: default `#00ff00`, use `#ff00ff` for green subjects, and avoid `#0000ff` for blue subjects.
+3. After generation, move or copy the selected source image from `$CODEX_HOME/generated_images/...` into the workspace or `tmp/imagegen/`.
+4. Run the installed helper path, not a project-relative script path:
+   ```bash
+   python "${CODEX_HOME:-$HOME/.codex}/skills/.system/imagegen/scripts/remove_chroma_key.py" \
+     --input <source> \
+     --out <final.png> \
+     --auto-key border \
+     --soft-matte \
+     --transparent-threshold 12 \
+     --opaque-threshold 220 \
+     --despill
+   ```
+5. Validate that the output has an alpha channel, transparent corners, plausible subject coverage, and no obvious key-color fringe. If a thin fringe remains, retry once with `--edge-contract 1`; use `--edge-feather 0.25` only when the edge is visibly stair-stepped and the subject is not shiny or reflective.
+6. Save the final alpha PNG/WebP in the project if the asset is project-bound. Never leave a project-referenced transparent asset only under `$CODEX_HOME/*`.
+
+Prompt transparent requests like this:
+
+```text
+Create the requested subject on a perfectly flat solid #00ff00 chroma-key background for background removal.
+The background must be one uniform color with no shadows, gradients, texture, reflections, floor plane, or lighting variation.
+Keep the subject fully separated from the background with crisp edges and generous padding.
+Do not use #00ff00 anywhere in the subject.
+No cast shadow, no contact shadow, no reflection, no watermark, and no text unless explicitly requested.
+```
+
+Do not automatically use CLI `gpt-image-1.5 --background transparent --output-format png` instead of chroma keying. Ask the user first when the user asks for true/native transparency, when local removal fails validation, or when the requested image is complex: hair, fur, feathers, smoke, glass, liquids, translucent materials, reflective objects, soft shadows, realistic product grounding, or subject colors that conflict with all practical key colors.
+
+Use a concise confirmation like:
+
+```text
+This likely needs true native transparency. The default built-in path uses a chroma-key background plus local removal, but true transparency requires the CLI fallback with gpt-image-1.5 because gpt-image-2 does not support background=transparent. It also requires OPENAI_API_KEY. Should I proceed with that CLI fallback?
+```
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural 窶・candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup 窶・product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup 窶・app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram 窶・diagrams/infographics with structured layout and text.
+- scientific-educational 窶・classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing 窶・campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual 窶・slide, chart, workflow, and data-heavy business visuals.
+- logo-brand 窶・logo/mark exploration, vector-friendly.
+- illustration-story 窶・comics, children窶冱 book art, narrative scenes.
+- stylized-concept 窶・style-driven concept art, 3D/stylized renders.
+- historical-scene 窶・period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization 窶・translate/replace in-image text, preserve layout.
+- identity-preserve 窶・try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit 窶・remove/replace a specific element (including interior swaps).
+- lighting-weather 窶・time-of-day/season/atmosphere changes only.
+- background-extraction 窶・transparent background / clean cutout. Use built-in `image_gen` with chroma-key removal first for simple opaque subjects; ask before using CLI true transparency for complex subjects.
+- style-transfer 窶・apply reference style while changing subject/scene.
+- compositing 窶・multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render 窶・drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, use the built-in-first chroma-key workflow unless the request is complex enough to need true CLI transparency; ask before switching to CLI `gpt-image-1.5`.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the request needs true model-native transparent output.
+- If a transparent request may need CLI fallback, ask before using `gpt-image-1.5` unless the user already explicitly requested `gpt-image-1.5`, `scripts/image_gen.py`, or CLI fallback. Explain that the built-in chroma-key path is the default, but true transparency requires `gpt-image-1.5` because `gpt-image-2` does not support `background=transparent`.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Required for local chroma-key removal and optional downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Do not load or use it unless the user explicitly chooses CLI mode or explicitly confirms a transparent request's true CLI transparency fallback.
+- `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`: local post-processing helper for built-in transparent-image requests.
+
+
+ succeeded in 1291ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 1291ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+codex
+テンプレートファイル自体に mojibake が含まれているため、ユーザー指定の標準ヘッダーとテンプレートの構造を合わせつつ、本文は正常な日本語 UTF-8 で作成します。既存ノートから frontmatter の実運用も確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | Select-Object -First 30' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒' -Force | Select-Object -First 20 | Format-Table Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:42:12.147987Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.8 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 804ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+2026-04-27T10:42:12.223647Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_03.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_02.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_01.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_02.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_01.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_03.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_02.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_01.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_03.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_02.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_01.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_03.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_02.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_01.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_03.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_02.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_01.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_03.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_02.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_01.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_03.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_02.png
+
+ exited 1 in 882ms:
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_03.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_02.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_01.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_02.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_01.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_03.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_02.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_01.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_03.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_02.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_01.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_03.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_02.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_01.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_03.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_02.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_01.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_03.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_02.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_01.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_03.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_02.png
+
+ succeeded in 944ms:
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\呼吸困難患者を見たら最初に何をするか.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応' -Recurse -Filter '*.md' | Select-Object -First 20 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1177ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md
+
+2026-04-27T10:42:18.927734Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.2 seconds
+Output:
+Get-Content : パス 'content\01_救急・初期対応\呼吸困難患者を見たら最初に何をするか.md' が存在しないため検出できません。
+発生場所 行:2 文字:1
++ Get-Content -LiteralPath 'content\01_救急・初期対応\呼吸困難患者を見たら最初に何をするか.md' - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (content\01_救急・初期対応\呼吸困難患者を見たら最初に何をするか.md:String) [Get-Content], ItemNot 
+   FoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+ exited 1 in 1191ms:
+Get-Content : パス 'content\01_救急・初期対応\呼吸困難患者を見たら最初に何をするか.md' が存在しないため検出できません。
+発生場所 行:2 文字:1
++ Get-Content -LiteralPath 'content\01_救急・初期対応\呼吸困難患者を見たら最初に何をするか.md' - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (content\01_救急・初期対応\呼吸困難患者を見たら最初に何をするか.md:String) [Get-Content], ItemNot 
+   FoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\ABCDE・一次評価\\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒' -Force -ErrorAction SilentlyContinue | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1037ms:
+---
+title: "謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°"
+description: "鬆ｻ閼医・菴手｡蝨ｧ繝ｻ菴朱・邏繝ｻ逋ｺ辭ｱ繝ｻ諢剰ｭ倬囿螳ｳ繧堤ｵｱ蜷医＠縲∵舞諤･螟匁擂縺ｧ邱頑･蠎ｦ繧貞愛譁ｭ縺吶ｋ縺溘ａ縺ｮ荳谺｡隧穂ｾ｡縺ｮ蝙九・
+aliases:
+  - "繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ縺ｮ荳谺｡隧穂ｾ｡"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°"
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・縲∽ｸ顔ｴ壼現繝ｻ蟆る摩遘代・謨第･繝√・繝縺ｫ譌ｩ譛溘↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂縺ｧ鬆ｻ閼医∽ｽ手｡蝨ｧ縲∽ｽ朱・邏縲∫匱辭ｱ縲∵э隴倬囿螳ｳ縺ｪ縺ｩ縺ｮ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺阪∽ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪＠縲√←縺ｮ繧医≧縺ｫ邱頑･蠎ｦ繧貞愛譁ｭ縺吶ｋ縺九・
+## 縺ｾ縺夂ｵ占ｫ・
+- 繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ繧定ｦ九◆繧峨√∪縺壹梧ｸｬ螳壹お繝ｩ繝ｼ縺九阪ｈ繧雁・縺ｫ縲梧ぅ閠・′莉雁ｴｩ繧後※縺・ｋ縺九阪ｒ逶ｴ謗･隕九↓陦後￥縲ょ他蜷ｸ莉穂ｺ矩㍼縲・｡碑牡縲∝・豎励∵忰譴｢蜀ｷ諢溘∽ｼ夊ｩｱ縲∵э隴倥∝ｰｿ驥上∫坩閹壽園隕九ｒ蜷梧凾縺ｫ遒ｺ隱阪☆繧九・- 蜊倅ｸ縺ｮ謨ｰ蛟､縺ｧ蛻､譁ｭ縺帙★縲、BCDE縲∫′豬√・・邏蛹悶∵э隴倥∽ｽ捺ｸｩ縲∫ｵ梧凾螟牙喧繧堤ｵｱ蜷医☆繧九・EWS2繧ЙTAS縺ｮ繧医≧縺ｪ隍・焚繝代Λ繝｡繝ｼ繧ｿ隧穂ｾ｡縺ｯ縲∵･諤ｧ謔ｪ蛹悶ｒ諡ｾ縺・ｸ翫￡繧玖｣懷勧縺ｫ縺ｪ繧擬1,2]縲・- 菴手｡蝨ｧ縲∽ｽ朱・邏縲∝他蜷ｸ謨ｰ逡ｰ蟶ｸ縲∵э隴倬囿螳ｳ縲∝・豎励・譛ｫ譴｢蜀ｷ諢溘∽ｹｳ驟ｸ荳頑・縺ｯ縲∵ｸｬ繧顔峩縺励ｒ蠕・◆縺壹↓蠢懈抄隕∬ｫ九→蛻晄悄莉句・繧剃ｸｦ陦後☆繧九し繧､繝ｳ縺ｧ縺ゅｋ[2,3]縲・- 逋ｺ辭ｱ縺ｨ鬆ｻ閼医□縺代〒縲梧─譟鍋裸縲阪→豎ｺ繧√↑縺・よ風陦逞・∝・陦縲、CS縲∽ｸ肴紛閼医∬ぜ蝪樊薙∫ｷ雁ｼｵ諤ｧ豌苓・縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縲∽ｽ手｡邉悶∬┻蜊剃ｸｭ繧貞酔譎ゅ↓髯､螟悶☆繧九・- 譌･譛ｬ縺ｧ縺ｯJ-SSCG2024繝舌Φ繝峨Ν縲゛RC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ縲゛TAS2023縲￣MDA豺ｻ莉俶枚譖ｸ縲・劼蜀・・繝ｭ繝医さ繝ｫ繧堤｢ｺ隱阪＠縲∬脈蜑､繝ｻ逕ｨ驥上・謚穂ｸ守ｵ瑚ｷｯ繝ｻ菫晞匱驕狗畑繧呈ｵｷ螟冶ｳ・侭縺九ｉ縺昴・縺ｾ縺ｾ謖√■霎ｼ縺ｾ縺ｪ縺Ъ3-6]縲・
+![繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ繧堤ｵｱ蜷医＠縺ｦ蛻晄悄蟇ｾ蠢懊∈騾ｲ繧讎ょｿｵ蝗ｳ](../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_01.png)
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. **貂ｬ螳壼､繧定ｦ九◆迸ｬ髢薙↓謔｣閠・ｒ逶ｴ謗･隕九ｋ**  
+   繝｢繝九ち繝ｼ縺縺代〒縺ｪ縺上∝他蜷ｸ縺ｮ蜉ｪ蜉帙∽ｼ夊ｩｱ縺ｮ蜿ｯ蜷ｦ縲√メ繧｢繝弱・繧ｼ縲∝・豎励∵忰譴｢蜀ｷ諢溘∫ｶｲ迥ｶ逧ｮ譁代，RT蟒ｶ髟ｷ縲∝ｰｿ驥上∝ｧｿ蜍｢縲∬協謔ｶ陦ｨ諠・ｒ遒ｺ隱阪☆繧九・ICE CG50縺ｯ縲∝ｿ・牛謨ｰ縲∝他蜷ｸ謨ｰ縲∝庶邵ｮ譛溯｡蝨ｧ縲∵э隴倥・・邏鬟ｽ蜥悟ｺｦ縲∽ｽ捺ｸｩ繧呈怙菴朱剞縺ｮ逕溽炊蟄ｦ逧・ｦｳ蟇滄・岼縺ｨ縺励※縺・ｋ[2]縲・
+2. **ABCDE縺ｧ縲御ｻ翫☆縺蝉ｻ句・縺吶ｋ蟠ｩ繧後阪ｒ謗｢縺・*  
+   A: 豌鈴％髢牙｡槭。: 菴朱・邏繝ｻ蜻ｼ蜷ｸ謨ｰ逡ｰ蟶ｸ繝ｻ蜻ｼ蜷ｸ莉穂ｺ矩㍼縲，: 菴手｡蝨ｧ繝ｻ鬆ｻ閼医・譛ｫ譴｢蠕ｪ迺ｰ荳榊・繝ｻ蜃ｺ陦縲．: 諢剰ｭ倬囿螳ｳ繝ｻ縺代＞繧後ｓ繝ｻ菴手｡邉悶・: 鬮倡・/菴惹ｽ捺ｸｩ繝ｻ逋ｺ逍ｹ繝ｻ螟門す繝ｻ逧ｮ閹壽園隕九ｒ鬆・↓隕九ｋ縲・RC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ縺ｯ縲∵･螟画凾縺ｫBLS/ALS縺ｮ譫邨・∩縺ｧ霑・溘↑隱崎ｭ倥→莉句・繧帝㍾隕悶☆繧擬4]縲・
+3. **襍､譌励↑繧峨∬ｩ穂ｾ｡縺ｨ莉句・繧貞酔譎るｲ陦後↓縺吶ｋ**  
+   SpO2菴惹ｸ九∝他蜷ｸ謨ｰ蠅怜刈縺ｾ縺溘・菴惹ｸ九∝庶邵ｮ譛溯｡蝨ｧ菴惹ｸ九√す繝ｧ繝・け謇隕九；CS菴惹ｸ・譁ｰ縺溘↑骭ｯ荵ｱ縲∽ｹｳ驟ｸ荳頑・縲∵戟邯壹☆繧玖・逞帙√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ謇隕九〒縺ｯ縲・・邏縲√Δ繝九ち繝ｼ縲・撕閼郁ｷｯ縲∵治陦縲∬｡豸ｲ繧ｬ繧ｹ縲∝ｿ・崕蝗ｳ縲∽ｸ顔ｴ壼現繧ｳ繝ｼ繝ｫ繧剃ｸｦ陦後☆繧擬2,7]縲・
+4. **縲悟次蝗讀懃ｴ｢縲阪ｈ繧雁・縺ｫ縲梧ｭｻ縺ｫ縺・ｋ蜿ｯ騾・羅諷九阪ｒ螟悶☆**  
+   蜃ｺ陦縲∵風陦逞・、CS/閾ｴ豁ｻ逧・ｸ肴紛閼医∬ぜ蝪樊薙∫ｷ雁ｼｵ諤ｧ豌苓・縲∝ｿ・ち繝ｳ繝昴リ繝ｼ繝・√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縲∽ｽ手｡邉悶√が繝斐が繧､繝・荳ｭ豈偵∬┻蜊剃ｸｭ縺ｯ縲∝・譛滓ｮｵ髫弱°繧牙呵｣懊↓鄂ｮ縺上・
+5. **蜀崎ｩ穂ｾ｡縺ｮ譎ょ綾繧呈ｱｺ繧√ｋ**  
+   蛻晄悄莉句・蠕後↓縲∝他蜷ｸ謨ｰ縲ヾpO2縲∬｡蝨ｧ縲∝ｿ・牛謨ｰ縲∵э隴倥∝ｰｿ驥上∫坩閹壽園隕九∽ｹｳ驟ｸ/陦豸ｲ繧ｬ繧ｹ繧貞・隧穂ｾ｡縺吶ｋ縲ゆｻ句・縺ｫ蜿榊ｿ懊＠縺ｪ縺・ｴ蜷医・縲∬ｨｺ逋ょｴ謇縺ｮ蠑輔″荳翫￡縲∝ｰる摩遘代！CU/謨第･繝√・繝逶ｸ隲・ｒ讀懆ｨ弱☆繧擬2,3]縲・
+## 蛻晄悄蟇ｾ蠢・
+- **蠢懈抄隕∬ｫ・*: 縲御ｽ手｡蝨ｧ縺ｨ諢剰ｭ倬囿螳ｳ縲阪御ｽ朱・邏縺ｨ蜻ｼ蜷ｸ莉穂ｺ矩㍼蠅怜刈縲阪檎匱辭ｱ縺ｨ繧ｷ繝ｧ繝・け謇隕九阪↑縺ｩ縲∝腰荳險ｺ譁ｭ縺ｧ縺ｯ縺ｪ縺丞些髯ｺ縺ｪ邨・∩蜷医ｏ縺帙ｒ遏ｭ縺丞・譛峨☆繧九・- **蜀肴ｸｬ螳・*: 繧ｫ繝輔し繧､繧ｺ縲∽ｽ灘虚縲∵忰譴｢蜀ｷ諢溘∵ｸｬ螳夐Κ菴阪ヾpO2豕｢蠖｢縲・・邏謚穂ｸ朱㍼縲∽ｽ捺ｸｩ貂ｬ螳夐Κ菴阪ｒ遒ｺ隱阪☆繧九ゅ◆縺縺励∽ｽ朱・邏繝ｻ菴手｡蝨ｧ繝ｻ諢剰ｭ倬囿螳ｳ縺ｧ縺ｯ蜀肴ｸｬ螳壹□縺代〒蠕・◆縺ｪ縺・・- **繝｢繝九ち繝ｼ**: 蠢・崕蝗ｳ縲ヾpO2縲・撼隕ｳ陦陦蝨ｧ繧定｣・捩縺励∝他蜷ｸ謨ｰ縺ｯ謇九〒謨ｰ縺医ｋ縲・EWS2縺ｯ蜻ｼ蜷ｸ謨ｰ縲・・邏鬟ｽ蜥悟ｺｦ縲∝庶邵ｮ譛溯｡蝨ｧ縲∬ц諡阪∵э隴・譁ｰ隕城険荵ｱ縲∽ｽ捺ｸｩ繧堤ｵ・∩蜷医ｏ縺帙ｋ[1]縲・- **驟ｸ邏**: 菴朱・邏縺ｾ縺溘・繧ｷ繝ｧ繝・け縺ｧ縺ｯ驟ｸ邏謚穂ｸ弱ｒ髢句ｧ九＠縲，OPD縺ｪ縺ｩ鬮呂O2陦逞・Μ繧ｹ繧ｯ縺後≠繧後・逶ｮ讓儡pO2繧貞句挨縺ｫ險ｭ螳壹☆繧九・TS縺ｯ諤･諤ｧ譛滄・邏繧偵檎岼讓儡pO2遽・峇縺ｫ蜷医ｏ縺帙※蜃ｦ譁ｹ繝ｻ隱ｿ謨ｴ縺吶ｋ阮ｬ蜑､縲阪→縺励※謇ｱ縺・％縺ｨ繧呈耳螂ｨ縺励※縺・ｋ[7]縲・- **髱呵ц霍ｯ繝ｻ謗｡陦**: 螟ｪ縺・撕閼郁ｷｯ繧堤｢ｺ菫昴＠縲∬｡邂励∫函蛹門ｭｦ縲∝・蝗ｺ縲∬｡邉悶∬｡豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ縲∝ｿ・ｦ∵凾縺ｫ陦豸ｲ蝓ｹ鬢翫ｒ謠仙・縺吶ｋ縲よ─譟薙→閾灘勣髫懷ｮｳ縺檎桝繧上ｌ繧句ｴ蜷医゛-SSCG2024繝舌Φ繝峨Ν縺ｯSOFA隧穂ｾ｡縲∽ｹｳ驟ｸ貂ｬ螳壹∬｡豸ｲ蝓ｹ鬢翫∵蒲闖瑚脈縲∵─譟灘ｷ｣讀懃ｴ｢縲∝・譛溯ｼｸ豸ｲ縲∽ｽ手｡蝨ｧ譎ゅ・繝弱Ν繧｢繝峨Ξ繝翫Μ繝ｳ繧堤､ｺ縺励※縺・ｋ[3]縲・- **蠢・崕蝗ｳ繝ｻ逕ｻ蜒上・POCUS**: 閭ｸ逞帙∝他蜷ｸ蝗ｰ髮｣縲√す繝ｧ繝・け縲∵э隴倬囿螳ｳ縲・崕隗｣雉ｪ逡ｰ蟶ｸ逍代＞縺ｧ縺ｯ12隱伜ｰ主ｿ・崕蝗ｳ繧呈掠譛溘↓蜿悶ｋ縲１OCUS縺ｯ蠢・ｩ溯・縲∝承螳､雋闕ｷ縲！VC縲∬ぜ繧ｨ繧ｳ繝ｼ縲∬・閻泌・豸ｲ菴薙∝､ｧ蜍戊ц縺ｪ縺ｩ繧偵・繝・ラ繧ｵ繧､繝峨〒遒ｺ隱阪☆繧玖｣懷勧縺ｫ縺ｪ繧九・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＠繧・☆縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 謨苓｡逞・謨苓｡逞・ｧ繧ｷ繝ｧ繝・け | 逋ｺ辭ｱ縺後↑縺・√・縺励ｍ菴惹ｽ捺ｸｩ縲・ｫ倬ｽ｢閠・〒逞・憾縺御ｹ上＠縺・| 諢滓沒逍代＞縲；CS菴惹ｸ九ヽR 22莉･荳翫ヾBP 100莉･荳九∽ｹｳ驟ｸ荳頑・縲∽ｹ丞ｰｿ[3] |
+| 鬮・| 蜃ｺ陦/蠕ｪ迺ｰ陦豸ｲ驥乗ｸ帛ｰ・| 闍･蟷ｴ閠・〒縺ｯ陦蝨ｧ縺御ｿ昴◆繧後ｋ | 鬆ｻ閼医∝・豎励∵忰譴｢蜀ｷ諢溘∬ｵｷ遶区ｧ螟牙喧縲？b菴惹ｸ九∬・逞帙・ｻ定牡萓ｿ縲∝､門す |
+| 鬮・| ACS/閾ｴ豁ｻ逧・ｸ肴紛閼・| 閭ｸ逞帙′縺ｪ縺・∝他蜷ｸ蝗ｰ髮｣繧・､ｱ逾槭□縺代〒譚･繧・| 蠢・崕蝗ｳ螟牙喧縲√ヨ繝ｭ繝昴ル繝ｳ縲∽ｽ手｡蝨ｧ縲∬ぜ縺・▲陦縲∝ｾ占ц/鬆ｻ閼・|
+| 鬮・| 閧ｺ蝪樊・邱雁ｼｵ諤ｧ豌苓・ | SpO2菴惹ｸ九′霆ｽ縺・％縺ｨ縺後≠繧・| 蜻ｼ蜷ｸ謨ｰ蠅怜刈縲∬・逞帙∝､ｱ逾槭∝承螳､雋闕ｷ縲∫援蛛ｴ蜻ｼ蜷ｸ髻ｳ菴惹ｸ・|
+| 鬮・| 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ | 逧ｮ逍ｹ縺檎岼遶九◆縺ｪ縺・％縺ｨ縺後≠繧・| 諤･縺ｪ菴手｡蝨ｧ縲∝迄魑ｴ縲∝朕鬆ｭ驕募柱諢溘∵ｶ亥喧蝎ｨ逞・憾縲∵屎髴ｲ豁ｴ |
+| 鬮・| 菴手｡邉・荳ｭ豈・閼ｳ蜊剃ｸｭ | 諢剰ｭ倬囿螳ｳ繧偵後○繧灘ｦ・阪→隱､繧・| 陦邉悶∫楜蟄斐∫･樒ｵ悟ｱ蝨ｨ縲∬脈蜑､豁ｴ縲∫匱逞・凾蛻ｻ |
+
+![繧ｷ繝ｧ繝・け繧・ｾｪ迺ｰ荳榊・繧定ｦ九◆縺ｨ縺阪↓隕矩・＠繧呈ｸ帙ｉ縺吝・譛溘い繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_02.png)
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 陦邉・| 諢剰ｭ倬囿螳ｳ縲√￠縺・ｌ繧薙∝・豎励・蜊ｳ譎る勁螟・| 菴手｡邉悶・豐ｻ逋ょ庄閭ｽ縺ｪ諢剰ｭ倬囿螳ｳ縺ｨ縺励※譛蜆ｪ蜈・|
+| 陦豸ｲ繧ｬ繧ｹ繝ｻ荵ｳ驟ｸ | 謠帶ｰ励・・蝪ｩ蝓ｺ縲∫ｵ・ｹ比ｽ守′豬√・隧穂ｾ｡ | 荵ｳ驟ｸ縺ｯ繧ｷ繝ｧ繝・け莉･螟悶〒繧ゆｸ翫′繧九◆繧∫ｵ梧凾螟牙喧縺ｨ譁・ц縺ｧ隗｣驥医☆繧擬3,8] |
+| 12隱伜ｰ主ｿ・崕蝗ｳ | ACS縲∽ｸ肴紛閼医・ｫ婁陦逞・↑縺ｩ | 菴手｡蝨ｧ縲∬・逞帙∝他蜷ｸ蝗ｰ髮｣縲∝､ｱ逾槭〒縺ｯ譌ｩ譛溘↓陦後≧ |
+| 謗｡陦 | 雋ｧ陦縲∵─譟薙∬・閧晄ｩ溯・縲・崕隗｣雉ｪ縲∝・蝗ｺ | 邨先棡蠕・■縺ｧ蛻晄悄莉句・繧帝≦繧峨○縺ｪ縺・|
+| 陦豸ｲ蝓ｹ鬢・| 謨苓｡逞・桝縺・〒謚苓曙阮ｬ蜑阪↓蜴溷屏闖梧､懃ｴ｢ | 謗｡蜿悶〒謚苓曙阮ｬ縺悟､ｧ縺阪￥驕・ｌ繧句ｴ蜷医・荳顔ｴ壼現縺ｨ蛻､譁ｭ |
+| 閭ｸ驛ｨX邱・CT | 閧ｺ轤弱∵ｰ苓・縲∝ｿ・ｸ榊・縲∝・陦縲∬ぜ蝪樊薙↑縺ｩ | 荳榊ｮ牙ｮ壽ぅ閠・・遘ｻ蜍輔Μ繧ｹ繧ｯ繧定ｩ穂ｾ｡縺励√・繝・ラ繧ｵ繧､繝画､懈渊繧貞━蜈・|
+| POCUS | 繧ｷ繝ｧ繝・け蛻・｡槭→蜴溷屏讀懃ｴ｢ | POCUS髯ｰ諤ｧ縺縺代〒驥咲裸逍ｾ謔｣繧帝勁螟悶＠縺ｪ縺・|
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **菴朱・邏**: 驟ｸ邏謚穂ｸ弱∵ｰ鈴％遒ｺ菫昴∵鋤豌苓｣懷勧縺ｮ隕∝凄繧定ｩ穂ｾ｡縺吶ｋ縲４pO2縺縺代〒縺ｪ縺丞他蜷ｸ謨ｰ縲∝他蜷ｸ莉穂ｺ矩㍼縲∵э隴倥，O2雋ｯ逡吶Μ繧ｹ繧ｯ繧定ｦ九ｋ[7]縲・- **菴手｡蝨ｧ/繧ｷ繝ｧ繝・け**: 蜃ｺ陦縲∵風陦逞・∝ｿ・次諤ｧ縲・哩蝪樊ｧ縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧貞酔譎ゅ↓閠・∴繧九りｼｸ豸ｲ蜿榊ｿ懈ｧ縲∬ぜ縺・▲陦縲∝ｿ・ｩ溯・繧定ｦ九↑縺後ｉ蛻晄悄霈ｸ豸ｲ繧定｡後＞縲∝渚蠢應ｸ榊香蛻・↑繧我ｸ顔ｴ壼現縺ｨ譏・悸阮ｬ縲！CU逶ｸ隲・ｒ諤･縺深3,8]縲・- **謨苓｡逞・桝縺・*: J-SSCG2024繝舌Φ繝峨Ν縺ｫ豐ｿ縺・∽ｹｳ驟ｸ縲ヾOFA縲∬｡豸ｲ蝓ｹ鬢翫∵蒲闖瑚脈縲∵─譟灘ｷ｣讀懃ｴ｢/繧ｳ繝ｳ繝医Ο繝ｼ繝ｫ縲∝・譛溯ｼｸ豸ｲ繧剃ｸｦ陦後☆繧九４SC2021繧よ風陦逞・謨苓｡逞・ｧ繧ｷ繝ｧ繝・け繧貞現逋らｷ頑･莠区・縺ｨ縺励※縲∵ｲｻ逋ゅ→陂・函繧堤峩縺｡縺ｫ髢句ｧ九☆繧九％縺ｨ繧呈耳螂ｨ縺励※縺・ｋ[3,8]縲・- **鬆ｻ閼・*: 逞帙∩縲∫匱辭ｱ縲∽ｽ朱・邏縲∬┳豌ｴ縲∝・陦縲∽ｸ榊ｮ峨□縺代〒隱ｬ譏弱＠縺ｪ縺・ょｺ・＞QRS鬆ｻ諡阪∽ｸ肴紛閼医∬ぜ蝪樊薙∫抜迥ｶ閻ｺ繧ｯ繝ｪ繝ｼ繧ｼ縲∬脈迚ｩ縲∽ｸｭ豈偵ｂ遒ｺ隱阪☆繧九・- **逋ｺ辭ｱ**: 菴捺ｸｩ縺ｮ鬮倥＆縺縺代〒邱頑･蠎ｦ繧呈ｱｺ繧√↑縺・よэ隴倬囿螳ｳ縲∽ｽ手｡蝨ｧ縲∝他蜷ｸ謨ｰ蠅怜刈縲∫坩逍ｹ縲・・Κ遑ｬ逶ｴ縲∝・逍ｫ荳榊・縲∵蒲縺後ｓ阮ｬ縲∝ｦ雁ｨ縲∬｡灘ｾ後√ョ繝舌う繧ｹ諢滓沒繧堤ｵ・∩蜷医ｏ縺帙※蛻､譁ｭ縺吶ｋ縲・- **諢剰ｭ倬囿螳ｳ**: 陦邉悶・・邏蛹悶∵鋤豌励∝ｾｪ迺ｰ縲∽ｽ捺ｸｩ縲∬脈蜑､/荳ｭ豈偵∫･樒ｵ悟ｱ蝨ｨ繧貞酔譎ゅ↓隕九ｋ縲・CS菴惹ｸ九ｄ譁ｰ隕城険荵ｱ縺ｯNEWS2縺ｧ繧る㍾隕√↑謔ｪ蛹悶し繧､繝ｳ縺ｧ縺ゅｋ[1]縲・
+### 譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・
+- **繝医Μ繧｢繝ｼ繧ｸ驕狗畑**: 譌･譛ｬ縺ｧ縺ｯJTAS2023縺碁劼蜀・ヨ繝ｪ繧｢繝ｼ繧ｸ縺ｮ讓呎ｺ也噪縺ｪ蜿ら・雉・侭縺ｨ縺励※菴ｿ繧上ｌ繧区命險ｭ縺後≠繧九ょ字逕溷感蜒咲怐縺ｮ謨第･蛹ｻ逋よ命遲悶・險ｺ逋ょｱ驟ｬ縺ｧ縺ｯ縲∵舞諤･螟匁擂縺ｧ邱頑･蠎ｦ縺ｫ蠢懊§縺溷━蜈磯・ｽ堺ｻ倥￠繧定｡後≧驕狗畑縺悟宛蠎ｦ髱｢縺ｧ繧よ桶繧上ｌ繧擬5,9]縲・- **謨苓｡逞・*: 譌･譛ｬ縺ｧ縺ｯJ-SSCG2024縺ｨ譁ｽ險ｭ繝舌Φ繝峨Ν繧貞━蜈医＠縺ｦ遒ｺ隱阪☆繧九よｵｷ螟悶・SSC2021縺ｨ螟ｧ譫縺ｯ霑代＞縺後∝嵜蜀・・蛻ｩ逕ｨ蜿ｯ閭ｽ阮ｬ縲．IC險ｺ逋ゅ・寔荳ｭ豐ｻ逋ゆｽ灘宛縲∵蒲闖瑚脈謗｡逕ｨ蜩∫岼縺ｯ譁ｽ險ｭ蟾ｮ縺後≠繧擬3,8]縲・- **譏・悸阮ｬ**: 繝弱Ν繧｢繝峨Ξ繝翫Μ繝ｳ縺ｯPMDA豺ｻ莉俶枚譖ｸ荳翫∝推遞ｮ繧ｷ繝ｧ繝・け譎ゅ・諤･諤ｧ菴手｡蝨ｧ縺ｮ陬懷勧豐ｻ逋ゅ→縺励※菴咲ｽｮ縺･縺代ｉ繧後ｋ縲よ兜荳取ｿ・ｺｦ縲∵忰譴｢謚穂ｸ主庄蜷ｦ縲∽ｸｭ蠢・撕閼郁ｷｯ縲∵ｼ丞・蟇ｾ蠢懊・髯｢蜀・焔鬆・ｒ遒ｺ隱阪☆繧擬6]縲・- **驟ｸ邏**: BTS縺ｮ逶ｮ讓儡pO2縺ｮ閠・∴譁ｹ縺ｯ螳溯ｷｵ逧・□縺後∵律譛ｬ縺ｧ縺ｯ驟ｸ邏謚穂ｸ弱・險倬鹸縲√ョ繝舌う繧ｹ縲∵ｵ・㍼縲∫岼讓吝､縲∝現蟶ｫ謖・､ｺ縺ｮ謇ｱ縺・ｒ髯｢蜀・ｦ丞ｮ壹↓蜷医ｏ縺帙ｋ[7]縲・
+## 蝗ｳ隗｣
+
+![繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ繧堤ｵｱ蜷医＠縺ｦ蛻晄悄蟇ｾ蠢懊∈騾ｲ繧讎ょｿｵ蝗ｳ](../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_01.png)
+
+![繧ｷ繝ｧ繝・け繧・ｾｪ迺ｰ荳榊・繧定ｦ九◆縺ｨ縺阪↓隕矩・＠繧呈ｸ帙ｉ縺吝・譛溘い繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_02.png)
+
+![譌･譛ｬ縺ｧ縺ｮ豕ｨ諢上→隱ｬ譏弱・險倬鹸縺ｮ蝙犠(../../assets/diagrams/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°/謨第･螟匁擂縺ｧ繝舌う繧ｿ繝ｫ繧ｵ繧､繝ｳ逡ｰ蟶ｸ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ蜆ｪ蜈医＠縺ｦ遒ｺ隱阪☆繧九°_03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 縺薙・謔｣閠・・縲御ｻ翫☆縺占・逕溘・蜃ｦ鄂ｮ繝ｻICU逶ｸ隲・′蠢・ｦ√↑迥ｶ諷九阪°縲√檎洒譎る俣縺ｧ蜀崎ｩ穂ｾ｡縺励↑縺後ｉ蜴溷屏讀懃ｴ｢縺ｧ縺阪ｋ迥ｶ諷九阪°縲・- 菴手｡蝨ｧ縺ｮ荳ｻ逞・・縺ｯ縲∝・陦諤ｧ縲∵風陦逞・ｧ縲∝ｿ・次諤ｧ縲・哩蝪樊ｧ縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ諤ｧ縺ｮ縺ｩ繧後ｒ譛繧ら桝縺・°縲・- 驟ｸ邏逶ｮ讓吶∬ｼｸ豸ｲ驥上∵・蝨ｧ阮ｬ髢句ｧ九∵蒲闖瑚脈髢句ｧ九∫判蜒乗､懈渊縺ｸ縺ｮ遘ｻ蜍募庄蜷ｦ繧偵←縺・ｱｺ繧√ｋ縺九・- 縺ｩ縺ｮ譎らせ縺ｧ謨第･遘代・寔荳ｭ豐ｻ逋ゅ∝ｾｪ迺ｰ蝎ｨ縲∝他蜷ｸ蝎ｨ縲∝､也ｧ代∬┻蜊剃ｸｭ繝√・繝縺ｫ逶ｸ隲・☆繧九°縲・- 謔｣閠・・螳ｶ譌上↓縲∫樟蝨ｨ縺ｮ蜊ｱ髯ｺ蠎ｦ縺ｨ谺｡縺ｮ讀懈渊繝ｻ蜃ｦ鄂ｮ繧偵←縺ｮ險闡峨〒隱ｬ譏弱☆繧九°縲・
+## 謔｣閠・ｪｬ譏・
+- 縲御ｻ翫∬｡蝨ｧ繝ｻ驟ｸ邏繝ｻ諢剰ｭ倥↑縺ｩ縺ｫ蜊ｱ髯ｺ縺ｪ螟牙喧縺後↑縺・°繧貞━蜈医＠縺ｦ遒ｺ隱阪＠縺ｦ縺・∪縺吶ゅ・- 縲悟次蝗繧剃ｸ縺､縺ｫ豎ｺ繧√ｋ蜑阪↓縲∝他蜷ｸ縺ｨ蠕ｪ迺ｰ繧呈髪縺医ｋ蜃ｦ鄂ｮ縺ｨ縲∝ｿ・崕蝗ｳ繝ｻ陦豸ｲ讀懈渊繝ｻ逕ｻ蜒乗､懈渊繧貞酔譎ゅ↓騾ｲ繧√∪縺吶ゅ・- 縲檎憾諷九′諤･縺ｫ螟峨ｏ繧句庄閭ｽ諤ｧ縺後≠繧九◆繧√∽ｸ顔ｴ壼現繧・ｰる摩遘代↓繧よ掠繧√↓逶ｸ隲・＠縺ｾ縺吶ゅ・- 縲梧､懈渊邨先棡縺後◎繧阪≧蜑阪〒繧ゅ∝多縺ｫ髢｢繧上ｋ蜿ｯ閭ｽ諤ｧ縺碁ｫ倥＞蝣ｴ蜷医・縲・・邏縲∫せ貊ｴ縲∵蒲闖瑚脈縲∵ｭ｢陦縲∵・蝨ｧ阮ｬ縺ｪ縺ｩ繧貞・縺ｫ蟋九ａ繧九％縺ｨ縺後≠繧翫∪縺吶ゅ・
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- SpO2縺梧ｭ｣蟶ｸ縺縺九ｉ蜻ｼ蜷ｸ荳榊・縺ｧ縺ｯ縺ｪ縺・√→閠・∴繧九る・邏謚穂ｸ惹ｸｭ縲・ｫ呂O2陦逞・∬ｲｧ陦縲√す繝ｧ繝・け縺ｧ縺ｯSpO2縺縺代〒縺ｯ荳榊香蛻・〒縺ゅｋ[7]縲・- 陦蝨ｧ縺御ｿ昴◆繧後※縺・ｋ縺九ｉ繧ｷ繝ｧ繝・け縺ｧ縺ｯ縺ｪ縺・√→閠・∴繧九るｻ閼医∝・豎励，RT蟒ｶ髟ｷ縲∽ｹｳ驟ｸ荳頑・縲∵э隴伜､牙喧縲∽ｹ丞ｰｿ縺ｯ莉｣蜆滓ｧ繧ｷ繝ｧ繝・け縺ｮ謇九′縺九ｊ縺ｫ縺ｪ繧擬3,8]縲・- 逋ｺ辭ｱ縺ｨ鬆ｻ閼医□縺代〒諢滓沒逞・→豎ｺ繧√▽縺代∬ぜ蝪樊薙∝・陦縲、CS縲∬脈蜑､諤ｧ縲∫抜迥ｶ閻ｺ繧ｯ繝ｪ繝ｼ繧ｼ繧定ｦ玖誠縺ｨ縺吶・- 菴手｡蝨ｧ縺ｫ霈ｸ豸ｲ縺縺代ｒ郢ｰ繧願ｿ斐＠縲∝ｿ・次諤ｧ/髢牙｡樊ｧ繧ｷ繝ｧ繝・け繧・ぜ豌ｴ閻ｫ繧呈が蛹悶＆縺帙ｋ縲・- 繧ｹ繧ｳ繧｢繧定ｨ育ｮ励＠縺ｦ螳牙ｿ・☆繧九・EWS2縲〈SOFA縲゛TAS縺ｯ陬懷勧縺ｧ縺ゅｊ縲∬・蠎顔噪諛ｸ蠢ｵ縺後≠繧後・繧ｹ繧ｳ繧｢縺ｫ髢｢繧上ｉ縺壻ｸ顔ｴ壼現縺ｸ逶ｸ隲・☆繧擬1,2,8]縲・- 蜀崎ｩ穂ｾ｡譎ょ綾繧呈ｱｺ繧√↑縺・ゅヰ繧､繧ｿ繝ｫ逡ｰ蟶ｸ縺ｯ縲御ｻ句・蠕後↓縺ｩ縺・､峨ｏ縺｣縺溘°縲阪′險ｺ譁ｭ縺ｨ驥咲裸蠎ｦ蛻､譁ｭ縺ｮ荳ｭ譬ｸ縺ｫ縺ｪ繧九・
+## 髢｢騾｣繝弱・繝・
+- 髢｢騾｣繝弱・繝亥呵｣・ 繧ｷ繝ｧ繝・け繧堤桝縺｣縺溘→縺肴怙蛻昴↓菴輔ｒ縺吶ｋ縺・- 髢｢騾｣繝弱・繝亥呵｣・ 諢剰ｭ倬囿螳ｳ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ髯､螟悶☆繧九°
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md` 縺ｫ譛ｬ險倅ｺ九∈縺ｮ繝ｪ繝ｳ繧ｯ繧定ｿｽ蜉蛟呵｣懊・- `content/00_MOC/MOC・懈─譟鍋裸繝ｻ謚苓曙阮ｬ.md` 縺ｮ謨苓｡逞・・譛溷ｯｾ蠢懊そ繧ｯ繧ｷ繝ｧ繝ｳ縺ｫ髢｢騾｣繝ｪ繝ｳ繧ｯ縺ｨ縺励※霑ｽ蜉蛟呵｣懊・- `content/00_MOC/MOC・懷ｿ・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ.md` 縺ｮ繧ｷ繝ｧ繝・け/荳肴紛閼郁ｩ穂ｾ｡繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ縺ｫ髢｢騾｣繝ｪ繝ｳ繧ｯ縺ｨ縺励※霑ｽ蜉蛟呵｣懊・
+## 蜿り・枚迪ｮ
+
+[1] Royal College of Physicians. National Early Warning Score (NEWS) 2. Updated report of a working party. 2017. https://www.rcplondon.ac.uk/improving-care/resources/national-early-warning-score-news-2/
+
+[2] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. 2007, reviewed 2020. https://www.nice.org.uk/guidance/CG50/chapter/recommendations
+
+[3] 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨・ 譌･譛ｬ謨第･蛹ｻ蟄ｦ莨・ 譌･譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2024迚ｹ蛻･蟋泌藤莨・ 譌･譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2024・・-SSCG2024・画悽邱ｨ繝ｻ繝舌Φ繝峨Ν. 2024. https://www.jaam.jp/info/2024/info-20241118.html
+
+[4] 譌･譛ｬ陂・函蜊碑ｭｰ莨・ JRC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ2020. 2021. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[5] 譌･譛ｬ謨第･蛹ｻ蟄ｦ莨・ 譌･譛ｬ謨第･逵玖ｭｷ蟄ｦ莨・ 譌･譛ｬ蟆丞・謨第･蛹ｻ蟄ｦ莨・ 譌･譛ｬ閾ｨ蠎頑舞諤･蛹ｻ蟄ｦ莨・ 譌･譛ｬ蝨ｨ螳・舞諤･蛹ｻ蟄ｦ莨・逶｣菫ｮ. 邱頑･蠎ｦ蛻､螳壽髪謠ｴ繧ｷ繧ｹ繝・Β JTAS2023繧ｬ繧､繝峨ヶ繝・け 隨ｬ3迚・ 縺ｸ繧九☆蜃ｺ迚・ 2023. https://www.herusu-shuppan.co.jp/062-2/
+
+[6] 蛹ｻ阮ｬ蜩∝現逋よｩ溷勣邱丞粋讖滓ｧ具ｼ・MDA・・ 繝弱Ν繧｢繝峨Μ繝翫Μ繝ｳ豕ｨ1mg 豺ｻ莉俶枚譖ｸ. 2024蟷ｴ5譛域隼險・ https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
+
+[7] O'Driscoll BR, Howard LS, Earis J, Mak V, on behalf of the British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. https://doi.org/10.1136/thoraxjnl-2016-209729
+
+[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. https://doi.org/10.1007/s00134-021-06506-y
+
+[9] 蜴夂函蜉ｴ蜒咲怐. 謨第･蛹ｻ逋・ https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲よ律闍ｱ縺ｮ荳ｻ隕√ぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲￣MDA豺ｻ莉俶枚譖ｸ繧堤｢ｺ隱阪＠縲（magegen逕ｱ譚･縺ｮ繝ｩ繧ｹ繧ｿ繝ｼ蝗ｳ隗｣3譫壹ｒ豺ｻ莉倥・
+
+ succeeded in 1217ms:
+web search: 
+web search: 厚生労働省 狂犬病 動物 咬傷 曝露後 ワクチン 狂犬病 破傷風 動物咬傷
+web search: 
+web search: CDC animal bites wound management antibiotic prophylaxis amoxicillin clavulanate tetanus rabies
+web search: 
+web search: 厚生労働省 破傷風 予防接種 創傷 免疫グロブリン 添付文書 PMDA テタノブリン
+web search: 
+web search: JAID JSC 感染症治療ガイド ライン 動物咬傷 2019 PDF
+web search: 
+web search: PMDA オーグメンチン 配合錠 添付文書 用法 用量
+web search: 
+web search: CDC rabies postexposure prophylaxis wound washing HRIG vaccine schedule 2025
+codex
+根拠は「創処置・破傷風・狂犬病・抗菌薬・毒性生物」の5本柱で整理します。画像は `$imagegen` の組み込み生成を使い、生成後にプロジェクト配下へコピーしてから Markdown にリンクします。
+codex
+図解3枚は生成済みで、表示上の日本語は読める状態です。次に既定保存先からプロジェクト内の `content/assets/diagrams/...` に実体を配置します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath $env:USERPROFILE'"\\.codex -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath $env:USERPROFILE'"\\.codex\\generated_images -Recurse -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 940ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e58dc9c81918da...
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3e23b6348191aa1...
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3dedf0688191b71...
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e394f408191b43...
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e12b0ec81918f9...
+C:\Users\mtmoi\.codex\generated_images\019dce89-415a-74c3-81e6-68d8840c4f57\ig_0298d5df389822170169ef3e084a7c8191974...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3dbe8ee481918f6...
+C:\Users\mtmoi\.codex\generated_images\019dce82-6dda-7ae1-8586-a42a4400650e\ig_0c947ea2e94171360169ef3da8eed88191805...
+C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128\ig_05b47f29e900233b0169ef3dddb7688191bd8...
+C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3db894688191b29...
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3dcca84881918a9...
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3dbefd8081918da...
+
+
+
+2026-04-27T10:47:08.728764Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2.3 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e58dc9c81918da...
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3e23b6348191aa1...
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\state_5.sqlite                                                                                   
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3dedf0688191b71...
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e394f408191b43...
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-46-03-019dce8b-d446-71d0-a060-e1f5fbb1b5be.jsonl       
+C:\Users\mtmoi\.codex\cache\codex_apps_tools\3d3f66e430ed3f66ffd87568795327ea441a17ac.json                             
+C:\Users\mtmoi\.codex\logs_2.sqlite                                                                                    
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recurse -File -In ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 2327ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e58dc9c81918da...
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3e23b6348191aa1...
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\state_5.sqlite                                                                                   
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3dedf0688191b71...
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e394f408191b43...
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-46-03-019dce8b-d446-71d0-a060-e1f5fbb1b5be.jsonl       
+C:\Users\mtmoi\.codex\cache\codex_apps_tools\3d3f66e430ed3f66ffd87568795327ea441a17ac.json                             
+C:\Users\mtmoi\.codex\logs_2.sqlite                                                                                    
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recurse -File -In ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath $env:USERPROFILE'"\\.codex\\generated_images -Recurse -File -Filter '*.png' -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 6 | ForEach-Object { "'$_.FullName + '"'|' + "'$_.LastWriteTime.ToString('"'s') + '|' + "'$_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 937ms:
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e58dc9c81918daea773ed41e8d3.png|2026-04-27T19:47:00|1443700
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3e23b6348191aa1d111b2d3a4fd5.png|2026-04-27T19:46:43|1800301
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3dedf0688191b7160f99386ff85a.png|2026-04-27T19:46:27|1441828
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e394f408191b436987b938b097e.png|2026-04-27T19:46:18|1629073
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e12b0ec81918f9c1d78de57f4e8.png|2026-04-27T19:45:44|1433162
+C:\Users\mtmoi\.codex\generated_images\019dce89-415a-74c3-81e6-68d8840c4f57\ig_0298d5df389822170169ef3e084a7c8191974cbccd006ba9e3.png|2026-04-27T19:45:35|1365281
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath $env:USERPROFILE'"\\.codex\\generated_images -Recurse -File -Filter '*.png' -ErrorAction SilentlyContinue | Where-Object { "'$_.LastWriteTime -gt (Get-Date '"'2026-04-27T19:40:00') } | Sort-Object LastWriteTime -Descending | ForEach-Object { "'$_.FullName + '"'|' + "'$_.LastWriteTime.ToString('"'s') + '|' + "'$_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 890ms:
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3e73eb7c81919f29bfc3588d17fb.png|2026-04-27T19:47:37|1496357
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e7b308c81918446be3dd5d5955c.png|2026-04-27T19:47:28|1311784
+C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128\ig_05b47f29e900233b0169ef3e2f5e948191b4b8fa683818cd6b.png|2026-04-27T19:47:22|1491129
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e58dc9c81918daea773ed41e8d3.png|2026-04-27T19:47:00|1443700
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3e23b6348191aa1d111b2d3a4fd5.png|2026-04-27T19:46:43|1800301
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3dedf0688191b7160f99386ff85a.png|2026-04-27T19:46:27|1441828
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e394f408191b436987b938b097e.png|2026-04-27T19:46:18|1629073
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e12b0ec81918f9c1d78de57f4e8.png|2026-04-27T19:45:44|1433162
+C:\Users\mtmoi\.codex\generated_images\019dce89-415a-74c3-81e6-68d8840c4f57\ig_0298d5df389822170169ef3e084a7c8191974cbccd006ba9e3.png|2026-04-27T19:45:35|1365281
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3dbe8ee481918f630ada36dc8e87.png|2026-04-27T19:45:28|1441171
+C:\Users\mtmoi\.codex\generated_images\019dce82-6dda-7ae1-8586-a42a4400650e\ig_0c947ea2e94171360169ef3da8eed8819180538df5e161dd9a.png|2026-04-27T19:45:17|1710792
+C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128\ig_05b47f29e900233b0169ef3dddb7688191bd860c335efb098d.png|2026-04-27T19:45:02|1551878
+C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3db894688191b29d80a8b64afc3f.png|2026-04-27T19:44:45|1903383
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3dcca84881918a94095d067c5276.png|2026-04-27T19:44:34|1672347
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3dbefd8081918dac253e359c3b5f.png|2026-04-27T19:44:14|1437770
+C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3dbec84c81919da36af7fdb878e5.png|2026-04-27T19:44:08|1051855
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3d4777d08191982e31b6be66b4f5.png|2026-04-27T19:43:38|1690491
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3d8b44bc8191a417c8cf84fa486e.png|2026-04-27T19:43:10|1295137
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3d7959008191822c2c7fa2409a26.png|2026-04-27T19:43:09|1439393
+C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3d785e308191b710335309d1e272.png|2026-04-27T19:43:09|1060578
+C:\Users\mtmoi\.codex\generated_images\019dce82-6dda-7ae1-8586-a42a4400650e\ig_0c947ea2e94171360169ef3d00cf208191b4f38a2f7f968356.png|2026-04-27T19:42:48|1538954
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3d473cb08191ac2f641e2f5a49d8.png|2026-04-27T19:42:21|1405636
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3d4b24508191aefa35318f410cc3.png|2026-04-27T19:42:18|1300408
+C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3d2d31088191af7b026fb5f28297.png|2026-04-27T19:41:59|1497729
+C:\Users\mtmoi\.codex\generated_images\019dce80-240f-7711-83a5-083d6459575d\ig_0cbc1acefefcfd120169ef3d3f60688191b41cac592154dfeb.png|2026-04-27T19:41:59|1082733
+C:\Users\mtmoi\.codex\generated_images\019dce81-ac63-7a30-b00f-460001ab3de5\ig_00cab23281773c890169ef3cd4cf748191bbd31ad802d8d203.png|2026-04-27T19:41:50|1457485
+C:\Users\mtmoi\.codex\generated_images\019dce83-838c-74a0-9752-0b221b94ac9e\ig_02b8392ff036320f0169ef3d1c167c81919648a4dde7aa18a4.png|2026-04-27T19:41:28|1065126
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3cebe49c8191b1cb199cef8370a2.png|2026-04-27T19:41:10|1651607
+C:\Users\mtmoi\.codex\generated_images\019dce7c-2f4d-7e81-b44e-987e77756cde\ig_01968cbeb3e5a6210169ef3cc9f4fc8191b46443f01000c353.png|2026-04-27T19:40:44|1577837
+C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3cc7e5ac8191a3e15e05a32dd456.png|2026-04-27T19:40:38|1750147
+C:\Users\mtmoi\.codex\generated_images\019dce7e-3c3d-74b1-a376-9790f6de38ed\ig_0686e8769a5185870169ef3cd11354819181112e6a77ebf5ed.png|2026-04-27T19:40:37|1521424
+C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3ce65c708191a93218a7f0645585.png|2026-04-27T19:40:31|1228212
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3cd59a04819195676b88fb60f7b5.png|2026-04-27T19:40:28|1318576
+C:\Users\mtmoi\.codex\generated_images\019dce83-838c-74a0-9752-0b221b94ac9e\ig_02b8392ff036320f0169ef3cde244c8191a31d2006fc5556f1.png|2026-04-27T19:40:27|1281243
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3c68ad8c81919d92b9fe31edfd96.png|2026-04-27T19:40:10|1483880
+
+web search: 
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+web search: 
+web search: MHLW rabies Japan animal bite post exposure prophylaxis rabies vaccine Japan
+web search: 
+web search: IDSA skin soft tissue infection guideline animal bite amoxicillin clavulanate 3-5 days prophylaxis
+web search: 
+web search: PMDA ラビピュール 筋注用 添付文書 狂犬病 曝露後 0 3 7 14 28
+web search: 
+web search: ラビピュール筋注用 添付文書 0 3 7 14 28 PMDA
+web search: 
+web search: PMDA 乾燥まむしウマ抗毒素 添付文書 まむし咬傷
+web search: 
+web search: 日本アレルギー学会 アナフィラキシーガイドライン 2022 アドレナリン 筋注 大腿前外側
+codex
+本文に入れる画像は、生成物の中から今回のテーマと合う3枚を選別しました。これから指定ディレクトリを作成し、ファイル名を固定してコピーします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content\\assets\\diagrams\\動物咬傷・刺傷では何を確認するか'
+New-Item -ItemType Directory -Force -LiteralPath "'$dest | Out-Null
+Copy-Item -LiteralPath '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce87-d409-75e3-aea8-62301166cf51\\ig_0dd99c299326308a0169ef3dcca84881918a94095d067c5276.png' -Destination (Join-Path "'$dest '"'動物咬傷・刺傷では何を確認するか_01.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce87-d409-75e3-aea8-62301166cf51\\ig_0dd99c299326308a0169ef3e12b0ec81918f9c1d78de57f4e8.png' -Destination (Join-Path "'$dest '"'動物咬傷・刺傷では何を確認するか_02.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce87-d409-75e3-aea8-62301166cf51\\ig_0dd99c299326308a0169ef3e58dc9c81918daea773ed41e8d3.png' -Destination (Join-Path "'$dest '"'動物咬傷・刺傷では何を確認するか_03.png') -Force
+Get-ChildItem -LiteralPath "'$dest | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 948ms:
+
+Name                     Length
+----                     ------
+動物咬傷・刺傷では何を確認するか_01.png 1672347
+動物咬傷・刺傷では何を確認するか_02.png 1433162
+動物咬傷・刺傷では何を確認するか_03.png 1443700
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:3 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath $dest | Out-Null
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+web search: 
+web search: site:cdc.gov tetanus wound management animal bites dirty wounds TIG vaccine
+web search: 
+web search: site:idsociety.org animal bite wounds skin soft tissue infections guideline 2014 amoxicillin-clavulanate
+web search: 
+web search: site:mhlw.go.jp 狂犬病 予防 啓発 咬まれた ワクチン 曝露後
+web search: 
+web search: site:pmda.go.jp ラビピュール筋注用 添付文書 曝露後免疫 0 3 7 14 28
+web search: 
+web search: PMDA 沈降破傷風トキソイド 医療用医薬品 添付文書
+web search: 
+web search: PMDA 乾燥まむしウマ抗毒素 医療用医薬品 添付文書
+web search: 
+web search: 日本アレルギー学会 アナフィラキシーガイドライン 2022 PDF アドレナリン 大腿前外側
+web search: 
+web search: WHO rabies vaccines position paper April 2018 WER exposure category immunoglobulin wound washing
+web search: 
+web search: PMDA オーグメンチン 配合錠 医療用医薬品情報 アモキシシリン クラブラン酸
+codex
+記事本文を作成します。引用番号は最大10件に収め、日本での添付文書・制度上の注意と、海外ガイドラインの違いが分かる形にします。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\動物咬傷・刺傷では何を確認するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7b3fc7fd2b83f0c6f05b384743fae1e5e564c558
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。CDCも、未接種者のPEPを創洗浄、HRIG、ワクチンで構成している[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7b3fc7fd2b83f0c6f05b384743fae1e5e564c558
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。CDCも、未接種者のPEPを創洗浄、HRIG、ワクチンで構成している[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+web search: 
+web search: https://www.nice.org.uk/guidance/ng184
+web search: 
+web search: https://www.cdc.gov/rabies/hcp/prevention-recommendations/post-exposure-prophylaxis.html
+web search: 
+web search: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
+web search: 
+web search: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
+codex
+記事と画像の実体確認、Markdownリンクの存在確認、mojibakeの混入チェックを行います。テンプレート由来の既存ファイルには文字化けがありますが、新規記事側だけを対象に検証します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\動物咬傷・刺傷では何を確認するか.md'; Test-Path -LiteralPath "'$note; Get-Item -LiteralPath $note | Select-Object FullName,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\動物咬傷・刺傷では何を確認するか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\動物咬傷・刺傷では何を確認するか.md'; Select-String -LiteralPath "'$note -Pattern '"'縺|繧|譁|逕|蜿|鬆|�|mojibake|TODO|{{|}}' -AllMatches" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\動物咬傷・刺傷では何を確認するか.md'; Select-String -LiteralPath "'$note -Pattern '"'"'^## '"' | ForEach-Object { "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1047ms:
+ succeeded in 1113ms:
+True
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+
+
+
+ succeeded in 1113ms:
+
+Name                     Length
+----                     ------
+動物咬傷・刺傷では何を確認するか_01.png 1672347
+動物咬傷・刺傷では何を確認するか_02.png 1433162
+動物咬傷・刺傷では何を確認するか_03.png 1443700
+
+
+
+ succeeded in 1129ms:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7b3fc7fd2b83f0c6f05b384743fae1e5e564c558
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。CDCも、未接種者のPEPを創洗浄、HRIG、ワクチンで構成している[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$notePath = Resolve-Path -LiteralPath '"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\動物咬傷・刺傷では何を確認するか.md'
+"'$noteDir = Split-Path $notePath
+$content = Get-Content -LiteralPath $notePath -Raw
+$matches = [regex]::Matches($content, '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)')
+foreach ("'$m in $matches) {
+  $rel = $m.Groups[1].Value -replace '"'/', [IO.Path]::DirectorySeparatorChar
+  "'$full = [IO.Path]::GetFullPath((Join-Path $noteDir $rel))
+  [pscustomobject]@{ Link=$m.Groups[1].Value; Exists=(Test-Path -LiteralPath $full); FullPath=$full }
+}' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 746ms:
+
+Link                                                                                   Exists FullPath                 
+----                                                                                   ------ --------                 
+../../assets/diagrams/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°_01.png  False C:\Users\mtmoi\Desktop...
+../../assets/diagrams/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°_02.png  False C:\Users\mtmoi\Desktop...
+../../assets/diagrams/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°_01.png  False C:\Users\mtmoi\Desktop...
+../../assets/diagrams/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°_02.png  False C:\Users\mtmoi\Desktop...
+../../assets/diagrams/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°/蜍慕黄蜥ｬ蛯ｷ繝ｻ蛻ｺ蛯ｷ縺ｧ縺ｯ菴輔ｒ遒ｺ隱阪☆繧九°_03.png  False C:\Users\mtmoi\Desktop...
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7b3fc7fd2b83f0c6f05b384743fae1e5e564c558
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。CDCも、未接種者のPEPを創洗浄、HRIG、ワクチンで構成している[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$notePath = Resolve-Path -LiteralPath '"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\動物咬傷・刺傷では何を確認するか.md'
+"'$noteDir = Split-Path $notePath
+$content = Get-Content -LiteralPath $notePath -Raw -Encoding UTF8
+$matches = [regex]::Matches($content, '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)')
+foreach ("'$m in $matches) {
+  $rel = $m.Groups[1].Value -replace '"'/', [IO.Path]::DirectorySeparatorChar
+  "'$full = [IO.Path]::GetFullPath((Join-Path $noteDir $rel))
+  [pscustomobject]@{ Link=$m.Groups[1].Value; Exists=(Test-Path -LiteralPath $full); FullPath=$full }
+}' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 641ms:
+
+Link                                                           Exists FullPath                                         
+----                                                           ------ --------                                         
+../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png   True C:\Users\mtmoi\Desktop\evidence-note-generater...
+../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png   True C:\Users\mtmoi\Desktop\evidence-note-generater...
+../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png   True C:\Users\mtmoi\Desktop\evidence-note-generater...
+../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png   True C:\Users\mtmoi\Desktop\evidence-note-generater...
+../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png   True C:\Users\mtmoi\Desktop\evidence-note-generater...
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7b3fc7fd2b83f0c6f05b384743fae1e5e564c558
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。CDCも、未接種者のPEPを創洗浄、HRIG、ワクチンで構成している[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\動物咬傷・刺傷では何を確認するか.md'; Select-String -LiteralPath "'$note -Encoding UTF8 -Pattern '"'縺|繧|譁|逕|蜿|鬆|�|mojibake|TODO|{{|}}' -AllMatches" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 642ms:
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7b3fc7fd2b83f0c6f05b384743fae1e5e564c558
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。CDCも、未接種者のPEPを創洗浄、HRIG、ワクチンで構成している[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\動物咬傷・刺傷では何を確認するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a3e4f6dd134baee544a3cc476a3bf147023a2d33
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a3e4f6dd134baee544a3cc476a3bf147023a2d33
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+codex
+引用と画像リンクの最終確認をします。日本語本文は UTF-8 指定で読み直し、リンク先実在と mojibake パターンなしを確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\動物咬傷・刺傷では何を確認するか.md'; Select-String -LiteralPath "'$note -Encoding UTF8 -Pattern '"'\\[[0-9]+\\]' -AllMatches | ForEach-Object { "'$_.Matches.Value } | Sort-Object -Unique' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\動物咬傷・刺傷では何を確認するか.md'; Select-String -LiteralPath "'$note -Encoding UTF8 -Pattern '"'縺|繧|譁|逕|蜿|鬆|�|mojibake|TODO|{{|}}' -AllMatches" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$notePath = Resolve-Path -LiteralPath '"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\動物咬傷・刺傷では何を確認するか.md'; "'$noteDir = Split-Path $notePath; $content = Get-Content -LiteralPath $notePath -Raw -Encoding UTF8; [regex]::Matches($content, '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)') | ForEach-Object { "'$rel=$_.Groups[1].Value -replace '"'/', [IO.Path]::DirectorySeparatorChar; "'$full=[IO.Path]::GetFullPath((Join-Path $noteDir $rel)); if (!(Test-Path -LiteralPath $full)) { '"'MISSING ' + "'$_.Groups[1].Value } }; '"'done'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\動物咬傷・刺傷では何を確認するか' -File | ForEach-Object { "'$_.Name + '"'|' + "'$_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 997ms:
+[1]
+[10]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+
+ succeeded in 1044ms:
+done
+
+ succeeded in 1056ms:
+ succeeded in 1067ms:
+動物咬傷・刺傷では何を確認するか_01.png|1672347
+動物咬傷・刺傷では何を確認するか_02.png|1433162
+動物咬傷・刺傷では何を確認するか_03.png|1443700
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a3e4f6dd134baee544a3cc476a3bf147023a2d33
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+codex
+作成完了しました。新規記事は正常な日本語 UTF-8 で作成し、画像リンク先の実在確認と mojibake パターンチェックも済ませています。
+
+**作成ファイル**
+- [動物咬傷・刺傷では何を確認するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md)
+
+**作成した図解**
+- [動物咬傷・刺傷では何を確認するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
+- [動物咬傷・刺傷では何を確認するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
+- [動物咬傷・刺傷では何を確認するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
+
+**確認した日本の主要ソース**
+- 厚生労働省: 狂犬病Q&A
+- PMDA: ラビピュール、破傷風トキソイド、テタノブリン、オーグメンチン、スルバシリン、まむし・はぶ抗毒素
+- 日本アレルギー学会: アナフィラキシーガイドライン2022
+
+**確認した海外・国際主要ソース**
+- NICE NG184: Human and animal bites
+- IDSA SSTI guideline 2014
+- CDC: tetanus wound management
+- WHO: rabies vaccines position paper 2018
+
+検証結果: 画像リンクは全件実在、引用番号は `[1]`〜`[10]`、新規記事内の mojibake 検出はありませんでした。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a3e4f6dd134baee544a3cc476a3bf147023a2d33
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md
+@@ -0,0 +1,192 @@
++---
++title: "動物咬傷・刺傷では何を確認するか"
++description: "動物咬傷・刺傷で、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応を初期診療で整理する。"
++aliases:
++  - "動物咬傷・刺傷の初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "動物咬傷・刺傷では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 動物咬傷・刺傷では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症例、手・顔・関節近傍の創、毒性生物、狂犬病リスク、判断に迷う場合は、上級医・外科・感染症科・救急科・保健所などへ早めに相談してください。
++
++## クリニカルクエスチョン
++
++動物咬傷・刺傷を診たとき、創処置、破傷風、狂犬病リスク、抗菌薬、毒性生物への対応をどの順番で確認するか。
++
++## まず結論
++
++- 最初に見るのは「動物名」ではなく、ABCDE、出血、アナフィラキシー、神経血管・腱損傷、コンパートメント症候群の有無である。蜂刺傷や抗毒素製剤投与後は、皮膚症状だけでなく呼吸・循環・消化器症状を見てアナフィラキシーを拾う[9]。
++- 咬傷は、まず大量の洗浄、異物除去、壊死組織の処置を行う。犬猫咬傷では深さ、部位、手・顔・関節近傍、骨・腱・関節包への到達、感染徴候を確認する[1,2]。
++- 破傷風は「汚染創」として扱う。動物・ヒト咬傷は唾液で汚染されるため、接種歴が不明・不完全ならワクチンと抗破傷風人免疫グロブリンの要否を確認する[3,4]。
++- 狂犬病は日本国内の通常診療では頻度が低いが、海外曝露、輸入動物、コウモリ、野生哺乳類、観察不能な動物では見逃してはいけない。曝露後予防は創洗浄、ワクチン、必要時の免疫グロブリンで構成される[5,6,7]。
++- 抗菌薬は全例ではなく、感染創、猫咬傷、手・顔・足・陰部、深部損傷、免疫不全、肝疾患、無脾、浮腫、関節・骨到達疑いなどで考える。海外ガイドラインではアモキシシリン・クラブラン酸が第一選択だが、日本では適応・用量・院内採用を確認する[1,2,8]。
++- 毒性生物では「毒の種類」より先に、全身症状、局所腫脹の進行、凝固異常、横紋筋融解、腎障害、神経症状を追う。マムシ・ハブでは抗毒素の保有、投与適応、アナフィラキシー対応を早めに相談する[10]。
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++## 判断の型
++
++1. **今すぐ危ない病態を拾う**  
++   気道・呼吸・循環、止血、意識、疼痛、アナフィラキシー、毒による急速な全身症状を確認する。蜂刺傷で皮膚症状が軽くても、喘鳴、嗄声、低血圧、反復嘔吐、意識障害があれば治療を優先する[9]。
++2. **曝露情報を具体化する**  
++   動物・昆虫・海洋生物の種類、飼育動物か野生か、接種状況、観察可能か、受傷地、海外渡航歴、時刻、創の洗浄開始までの時間を聞く[1,5]。
++3. **創のリスクを層別化する**  
++   手、顔、足、関節近傍、深い穿刺、挫滅、異物、骨折、腱・神経・血管損傷、免疫不全、糖尿病、肝硬変、無脾、遅れて受診した創を高リスクとして扱う[1,2]。
++4. **感染予防と発症予防を分けて考える**  
++   抗菌薬は細菌感染予防・治療、破傷風ワクチンと免疫グロブリンは破傷風予防、狂犬病ワクチンと免疫グロブリンは狂犬病発症予防であり、目的が違う[3,6]。
++5. **閉創は急がない**  
++   顔面など整容面の理由が強い部位を除き、動物咬傷の一次閉鎖は慎重にする。特に手の咬傷、猫咬傷、深い穿刺、汚染が強い創では、洗浄・デブリードマン・外科相談を優先する[2]。
++
++## 初期対応
++
++- **ABCDEと止血**: 大量出血、ショック、気道浮腫、喘鳴、低酸素、意識障害を先に処置する。
++- **創洗浄**: 可能な範囲で流水または生理食塩水で十分に洗浄し、異物と壊死組織を除く。狂犬病リスクがある曝露では石けんと水による洗浄が特に重要である[5,6]。
++- **疼痛管理と写真記録**: 腫脹や発赤の進行を見るため、創部写真、腫脹範囲のマーキング、時刻を記録する。
++- **破傷風確認**: 最終接種時期、基礎免疫完了、母子手帳・ワクチン記録を確認する。動物咬傷は汚染創として扱う[3]。
++- **狂犬病確認**: 国内か海外か、国・地域、犬猫以外の哺乳類、コウモリ、動物の観察可否、現地でPEPを開始したかを聞く[5,6]。
++- **毒性生物確認**: マムシ・ハブ、蜂、ムカデ、クラゲ、オニダルマオコゼ、エイ、ウニなどを疑う場合は、全身症状と局所腫脹の進行を繰り返し評価する。
++
++## 鑑別・見逃し
++
++| 優先度 | 病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 喘鳴、嗄声、低血圧、失神、反復嘔吐、急速な進行[9] |
++| 高 | 腱・神経・血管損傷 | 小さな咬創でも深部に届く | 手指運動、感覚、毛細血管再充満、拍動、腱走行上の痛み |
++| 高 | 関節・骨到達、骨折、異物 | 猫咬傷・穿刺創では入口が小さい | 関節近傍、深い疼痛、可動域制限、X線・エコーで異物 |
++| 高 | 深部感染・壊死性軟部組織感染 | 初期は発赤が軽い | 痛みが強い、急速進行、発熱、ショック、皮下気腫 |
++| 中 | Capnocytophaga感染 | 初期は非特異的 | 犬咬傷、無脾、アルコール多飲、肝疾患、免疫不全[2] |
++| 中 | Pasteurella感染 | 犬猫咬傷後に早く悪化 | 受傷後24時間以内の発赤・腫脹・疼痛、猫咬傷[1,2] |
++| 中 | マムシ・ハブ咬傷 | 歯痕が不明瞭なことがある | 腫脹進行、疼痛、皮下出血、CK上昇、腎障害、凝固異常[10] |
++| 中 | 海洋生物刺傷 | 種類が分からない | 海水・岩場・釣り・ダイビング、毒棘、激痛、遺残棘 |
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| X線 | 骨折、歯牙・棘・異物、関節近傍損傷 | 手、関節近傍、深い創、異物疑いで低閾値に行う |
++| エコー | 異物、膿瘍、腱周囲液、血管評価 | 陰性でも深部損傷を除外しきれない |
++| 血算・CRP | 感染のベースライン | 初期陰性でも感染を否定しない |
++| 腎機能・電解質・CK | マムシ、ハブ、強い腫脹、横紋筋融解疑い | 腫脹進行例では経時的に再検する |
++| 凝固系 | ハブ咬傷、重症毒蛇咬傷、出血傾向 | 地域・毒種で出方が異なるため専門相談する |
++| 創培養 | 感染創の抗菌薬調整 | 非感染の予防投与前ルーチン培養は有用性が低い[1] |
++| 狂犬病関連 | 曝露リスク評価 | 患者検査で早期除外するより、曝露状況と公衆衛生相談が重要[5,6] |
++
++## 治療・マネジメント
++
++### 創処置
++
++- 大量洗浄、異物除去、壊死組織のデブリードマンを行う。深部損傷、手、顔、関節近傍、骨・腱・神経血管損傷疑いでは外科へ早期相談する[1,2]。
++- 一次閉鎖は感染リスクと整容面を天秤にかける。IDSAは、顔面創を除き動物咬傷の一次閉鎖を原則推奨していない[2]。
++
++### 破傷風
++
++- 動物・ヒト咬傷、穿刺創、壊死組織を含む創は「汚染創・重症創」として扱う。CDCは、最終接種から5年以上の汚染創ではブースターを、接種歴不明・未完了などではTIGも検討すると整理している[3]。
++- 日本で使える製剤は、沈降破傷風トキソイド、抗破傷風人免疫グロブリン製剤などで、製品添付文書と院内手順を確認する[4]。
++
++### 狂犬病
++
++- 日本では犬の登録と年1回の狂犬病予防注射が法的に運用され、国内発生は長く抑えられているが、世界では流行地域が多い。海外で犬などに咬まれた場合は、直ちに洗浄し、現地医療機関で創処置とワクチン接種を受け、帰国時に検疫所へ相談するよう厚生労働省が案内している[5]。
++- WHOは曝露をカテゴリーIからIIIに分け、カテゴリーII以上では創洗浄とワクチン、カテゴリーIIIでは免疫グロブリンを推奨する[6]。
++- **日本での注意**: 国内流通ワクチンはラビピュール筋注用などで、添付文書上の接種法、曝露前接種歴、海外で開始済みのレジメン、免疫不全の有無により運用が変わる。迷う場合は感染症科、渡航外来、検疫所、保健所へ相談する[5,7]。
++
++### 抗菌薬
++
++- 高リスク咬傷では予防投与を検討する。IDSAは免疫不全、無脾、進行肝疾患、浮腫、手・顔の中等度以上損傷、骨膜・関節包到達疑いで3〜5日間の早期抗菌薬を推奨している[2]。
++- 感染創では好気性菌・嫌気性菌の両方をカバーする。IDSAとNICEはいずれもアモキシシリン・クラブラン酸を主要選択肢に置く[1,2]。
++- **日本での注意**: オーグメンチン、スルバクタム/アンピシリンなどの国内添付文書は、海外ガイドラインの「咬傷」レジメンと効能・用量が完全には一致しない場合がある。保険適用、用量、腎機能、妊娠、アレルギー、院内採用、AST/感染症科方針を確認する[8]。
++
++### 毒性生物
++
++- 蜂刺傷はアナフィラキシーを最優先で評価する。アドレナリン筋注、酸素、輸液、モニタリング、二相性反応への観察を施設手順に沿って行う[9]。
++- マムシ・ハブ咬傷では、咬傷部位を安静にし、腫脹範囲、疼痛、CK、腎機能、凝固系を追う。抗毒素はウマ由来製剤でアナフィラキシーに備える必要があるため、投与適応と投与場所を上級医・救急科・中毒情報センターなどへ早めに相談する[10]。
++- 海洋生物では、クラゲ、魚毒、エイ、ウニなどで応急処置が異なる。毒棘の遺残、熱による毒素失活が期待できる種、酢を避けるべき種があり、種が不明なら地域の救急・中毒情報に相談する。
++
++### 日本での注意
++
++- 狂犬病は国内頻度だけで安心しない。海外曝露、コウモリ、輸入動物、観察不能な哺乳類ではPEPの相談を遅らせない[5,6]。
++- 国内の狂犬病ワクチン、破傷風トキソイド、抗破傷風人免疫グロブリン、抗毒素、アドレナリンは添付文書と院内採用に依存する。海外の用量表をそのままオーダーにしない[4,7,8,9,10]。
++- マムシ・ハブ抗毒素は保有施設が限られることがある。搬送・取り寄せ・投与場所を早期に調整する[10]。
++
++## 図解
++
++![動物咬傷・刺傷の初期確認フロー](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_01.png)
++
++![咬傷・刺傷の見逃し防止アルゴリズム](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_02.png)
++
++![日本での注意：ワクチン・抗菌薬・毒性生物](../../assets/diagrams/動物咬傷・刺傷では何を確認するか/動物咬傷・刺傷では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 手・顔・関節近傍・深部創で、外科相談、画像検査、閉創方針をどうするか。
++- 破傷風接種歴が不明または不完全なとき、ワクチンと免疫グロブリンの適応をどう判断するか。
++- 狂犬病リスクがある曝露で、保健所・検疫所・感染症科へいつ相談するか。
++- 抗菌薬を予防投与するか、感染治療として開始するか。国内添付文書、保険適用、院内採用、腎機能で調整が必要か。
++- マムシ・ハブ、蜂、海洋生物で、観察時間、抗毒素、アドレナリン、搬送先をどう決めるか。
++
++## 患者説明
++
++- 「傷は小さく見えても、動物の歯や棘は深く入り、細菌、異物、腱や関節の損傷が隠れることがあります。」
++- 「今日は傷をよく洗い、破傷風、狂犬病、抗菌薬が必要かを確認します。海外や野生動物が関係する場合は、追加で専門機関に相談します。」
++- 「赤みや腫れが広がる、痛みが強くなる、発熱、指が動かしにくい、しびれ、息苦しさ、めまい、嘔吐があれば、早めに再受診してください。」
++- 「蜂や抗毒素では、いったん良くなっても再び症状が出ることがあります。帰宅可否と観察時間は医師が状態を見て判断します。」
++
++## ピットフォール
++
++- 「国内の犬猫だから狂犬病は完全に考えなくてよい」と決めつける。海外曝露、コウモリ、野生動物、輸入動物では別問題である[5,6]。
++- 猫咬傷を浅い創として扱う。猫の歯は深い穿刺になりやすく、Pasteurellaなどの早期感染に注意する[1,2]。
++- 抗菌薬で破傷風を予防できると考える。破傷風予防は創処置、ワクチン、必要時の免疫グロブリンで考える[3]。
++- 手の咬傷を安易に一次閉鎖する。腱・関節・神経血管損傷と深部感染を見逃しやすい[2]。
++- 蜂刺傷で皮疹だけを見る。呼吸・循環・消化器・神経症状を含めてアナフィラキシーを判断する[9]。
++- マムシ・ハブ咬傷で局所所見だけを追う。腫脹進行、CK、腎機能、凝固異常、抗毒素投与時のアナフィラキシー対応を同時に考える[10]。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーを疑ったとき最初に何をするか`
++- 関連ノート候補: `破傷風予防は創傷でどう判断するか`
++- 関連ノート候補: `手外傷では何を確認するか`
++- 関連ノート候補: `海外渡航後の感染症リスクをどう確認するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` の外傷・中毒セクションに本記事へのリンクを追加候補。
++- `content/00_MOC/MOC・感染症・抗菌薬.md` の皮膚軟部組織感染または曝露後予防セクションに追加候補。
++- `content/00_MOC/MOC・外科・整形・皮膚.md` の手外傷・創傷処置セクションに追加候補。
++
++## 参考文献
++
++[1] National Institute for Health and Care Excellence. Human and animal bites: antimicrobial prescribing. NICE guideline NG184. 2020. https://www.nice.org.uk/guidance/ng184
++
++[2] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2014;59(2):e10-e52. https://doi.org/10.1093/cid/ciu296
++
++[3] Centers for Disease Control and Prevention. Clinical Guidance for Wound Management to Prevent Tetanus. Updated 2025. https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
++
++[4] 医薬品医療機器総合機構（PMDA）. 沈降破傷風トキソイド「生研」／テタノブリンIH静注・テタノブリン筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6322400X2048?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6343433A2031?user=1
++
++[5] 厚生労働省. 狂犬病に関するQ&Aについて. https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html
++
++[6] World Health Organization. Rabies vaccines: WHO position paper - April 2018. Weekly Epidemiological Record. 2018;93:201-220. https://www.who.int/publications/i/item/who-wer9316
++
++[7] 医薬品医療機器総合機構（PMDA）. ラビピュール筋注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6313400E1025?user=1
++
++[8] 医薬品医療機器総合機構（PMDA）. オーグメンチン配合錠／スルバシリン静注用 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139100F2044?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6139504F2088?user=1
++
++[9] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[10] 医薬品医療機器総合機構（PMDA）. 乾燥まむし抗毒素「KMB」／乾燥はぶ抗毒素「KMB」 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331412X1078?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/6331410X1036?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本の厚生労働省・PMDA・日本アレルギー学会資料と、NICE、IDSA、CDC、WHO資料を確認し、`$imagegen` 由来のラスター図解3枚を添付。
+
+2026-04-27T11:09:17.819618Z ERROR codex_core::session: failed to record rollout items: thread 019dce87-d409-75e3-aea8-62301166cf51 not found
+tokens used
+251,586
+

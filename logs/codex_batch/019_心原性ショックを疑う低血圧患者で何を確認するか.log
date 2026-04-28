@@ -1,0 +1,2161 @@
+[START] 2026-04-27 18:54:34
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 心原性ショックを疑う低血圧患者で何を確認するか
+- 実タイトル: 心原性ショックを疑う低血圧患者で何を確認するか
+- 説明: 心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/ショック・循環不全
+- 記事ファイル: content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+- 図解保存先: content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか
+- 図解ファイル接頭辞: 心原性ショックを疑う低血圧患者で何を確認するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `心原性ショックを疑う低血圧患者で何を確認するか_01.png`, `心原性ショックを疑う低血圧患者で何を確認するか_02.png`, `心原性ショックを疑う低血圧患者で何を確認するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+記事ファイル:
+[心原性ショックを疑う低血圧患者で何を確認するか.md](</C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md>)
+
+作成した図解ファイル:
+- [心原性ショックを疑う低血圧患者で何を確認するか_01.png](</C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png>)
+- [心原性ショックを疑う低血圧患者で何を確認するか_02.png](</C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png>)
+- [心原性ショックを疑う低血圧患者で何を確認するか_03.png](</C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png>)
+
+確認した日本の主要ソース:
+JCS/JHFS 2025 心不全ガイドライン、J4CS 2025 cardiogenic shock expert consensus、JCS 2023 MCS focused update、PMDA添付文書、厚生労働省 循環器病対策推進基本計画。
+
+確認した海外・国際主要ソース:
+2025 ACC/AHA ACS guideline、AHA cardiogenic shock scientific statement、SCAI SHOCK分類、SHOCK trial、ECLS-SHOCK、DanGer Shock。
+
+公開前チェック:
+標準frontmatter・見出し、本文引用 `[1]`-`[10]` と参考文献対応、PNG画像3件の実在、mojibake・SVG/Mermaid等の禁止図解形式なしを確認済みです。なお、このフォルダは git repository ではなかったため `git status` は確認できませんでした。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce5c-b9ec-7410-9616-60766bcd7d9d
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 心原性ショックを疑う低血圧患者で何を確認するか
+- 実タイトル: 心原性ショックを疑う低血圧患者で何を確認するか
+- 説明: 心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/ショック・循環不全
+- 記事ファイル: content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+- 図解保存先: content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか
+- 図解ファイル接頭辞: 心原性ショックを疑う低血圧患者で何を確認するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `心原性ショックを疑う低血圧患者で何を確認するか_01.png`, `心原性ショックを疑う低血圧患者で何を確認するか_02.png`, `心原性ショックを疑う低血圧患者で何を確認するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T09:54:39.665921Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用する Skills は、臨床エビデンス評価、研修医クリニカルクエスチョン作成、Quartz公開前チェック、imagegen です。まずテンプレートと既存記事の書式、関連ノートの有無を確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath '.agents/skills/臨床エビデンス評価/SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath '.agents/skills/Quartz公開前チェック/SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath '.agents/skills/研修医クリニカルクエスチョン作成/SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/80_テンプレート/Template｜クリニカルクエスチョン.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 11332ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 目的
+
+研修医向けクリニカルクエスチョンノートを、Obsidian / Quartz で公開できる状態か確認する。
+
+## チェック項目
+
+- frontmatter が標準形式か。
+- 必須見出しが揃っているか。
+- 医療安全の免責・相談表現があるか。
+- 「まず結論」があるか。
+- 「鑑別・見逃し」「指導医に確認するポイント」「ピットフォール」が空でないか。
+- 本文中引用と参考文献番号が対応しているか。
+- 参考文献にURLまたはDOIがあるか。
+- 未作成ノートへの wikilink がないか。
+- Obsidian/Quartzで扱いにくいパスや添付参照がないか。
+- 文字化け、mojibake、読めない日本語が混入していないか。
+- `$imagegen` で生成した関連図解が2-3個あり、`content/assets/diagrams/` 配下の実在ファイルを参照しているか。
+- 図解が必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像になっているか。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、その他コードネイティブ/ベクター図解が混入していないか。
+- 日本のガイドライン・基準・公的資料と、英語圏または国際資料の両方を確認しているか。
+
+## 出力形式
+
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+ succeeded in 14413ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 目的
+
+研修医向けクリニカルクエスチョンの前工程として、使うべき根拠を選び、本文に入れる主張と引用番号を整理する。
+
+文字化けを避ける。検索語、引用、文献名、ログ、Markdownには UTF-8 で読める日本語・英語だけを残し、mojibake が見えた場合は一次情報に戻って修正する。
+
+## ソース優先順位
+
+1. 日本の診療ガイドライン、国内学会声明、厚生労働省、PMDA、医薬品添付文書
+2. 英語圏・国際ガイドライン、WHO、CDC、NICE、IDSA、AHA/ACC、ESCなどの公的資料
+3. システマティックレビュー、メタ解析
+4. 大規模RCT、重要な観察研究
+5. 主要レビュー、教科書的総説
+6. FDA/EMAなどの海外規制当局情報
+7. 主要原著論文
+
+## 評価軸
+
+- その根拠が何の臨床判断を支えるか。
+- 対象患者が研修医の現場と近いか。
+- 効果だけでなく害、禁忌、限界が分かるか。
+- 推奨の強さとエビデンスの質が明示されているか。
+- DOI URL または公式URLを確認できるか。
+- 日本の研修医が使う際に、国内適応、用量、製剤、制度、保険、施設運用の差が問題にならないか。
+
+## 出力形式
+
+```markdown
+## Evidence brief
+
+- 中心CQ:
+- 対象読者:
+- 重要な安全論点:
+- 確立している点:
+- 議論中の点:
+- 避けるべき断定:
+- 日本の資料:
+- 海外の資料:
+- 日本と海外の違い:
+
+## Claim-evidence table
+
+| citation_no | section | 主張 | 根拠 | ソース種別 | 確信度 | 注意点 |
+|---|---|---|---|---|---|---|
+| [1] | まず結論 |  |  | guideline/review/original | 高/中/低 |  |
+
+## 参考文献
+
+[1] 著者または組織. (年). タイトル. URL
+```
+
+## 医療安全
+
+根拠が不十分な介入、施設差の大きい運用、専門科判断が必要な内容は、本文では「上級医・専門科に相談」と明示する。
+
+2026-04-27T09:55:09.011553Z ERROR codex_core::tools::router: error=Exit code: 124
+Wall time: 15.9 seconds
+Output:
+command timed out after 15864 milliseconds
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+
+ exited 124 in 15864ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+
+2026-04-27T09:55:09.221156Z ERROR codex_core::tools::router: error=Exit code: 124
+Wall time: 16.1 seconds
+Output:
+command timed out after 16064 milliseconds
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+ exited 124 in 16064ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+codex
+テンプレートは標準frontmatterと見出しが確認できました。次に、同カテゴリや循環器系の記事から引用・関連ノートの作り方を合わせます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/80_テンプレート/Template｜クリニカルクエスチョン.md' -Encoding UTF8 | Select-Object -Skip 20" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | rg "(ショック|低血圧|心原性|心不全|心電図|循環)"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/01_救急・初期対応/ショック・循環不全' -Force | Select-Object Name" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 731ms:
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+ succeeded in 743ms:
+ exited 1 in 747ms:
+2026-04-27T09:55:23.926274Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.7 seconds
+Output:
+
+web search: 
+web search: JCS JHFS guideline acute and chronic heart failure 2025 cardiogenic shock PDF
+web search: 
+web search: site:j-circ.or.jp guideline JCS2017_tsutsui_h.pdf 心不全
+web search: 
+web search: https://www.j-circ.or.jp/cms/wp-content/uploads/2023/03/JCS2023_nishimura.pdf
+web search: 
+web search: 日本循環器学会 急性冠症候群 ガイドライン 2025 心原性ショック
+web search: 
+web search: https://jintensivecare.biomedcentral.com/articles/10.1186/s40560-025-00791-1
+web search: 
+web search: JCS/JHFS 2025 Guideline Diagnosis Treatment Heart Failure cardiogenic shock norepinephrine dobutamine rapid fluid loading
+web search: 
+web search: PMDA ドブタミン塩酸塩 添付文書 効能 効果 心原性ショック
+web search: 
+web search: site:pmda.go.jp ResultDataSetPDF ノルアドレナリン注1mg 添付文書 2026
+web search: 
+web search: SCAI clinical expert consensus statement classification cardiogenic shock 2019 DOI
+codex
+根拠は、日本の JCS/JHFS 2025 心不全ガイドライン、J4CS 2025 expert consensus、PMDA添付文書、JCS 2023 MCS フォーカスアップデートを軸にし、海外は AHA scientific statement、ACC/AHA 2025 ACS、SCAI分類、主要RCTで補います。記事本文を先に作り、最後に画像ファイルの実在確認と公開前チェックをします。
+codex
+図解3枚の生成は完了しています。これから `$CODEX_HOME` 配下の生成物をプロジェクトの `content/assets/diagrams/...` にコピーし、実ファイルを確認してから本文リンクを入れます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content' -Recurse -Filter '*.md' | Select-String -Pattern '心不全|心電図|ショック|循環不全|肺塞栓|ACS|急性冠症候群' | Select-Object -First 40 Path,LineNumber,Line" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 770ms:
+
+Path                                                                                                                   
+----                                                                                                                   
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+
+
+
+ succeeded in 791ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b9ec-7410-9616-60766bcd7d9d\ig_06941b8c0b68c9780169ef3428c3808191bdd...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef341a47208191825...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef3410cfb88191884...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef33ed8fd08191ac6...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b76d-7f32-b7f5-5493bf4cb46a\ig_049829cea206727b0169ef33cf52a48191b6b...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b730-7aa2-8eb3-58e78569e902\ig_017287a22e38fa690169ef339efd488191999...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b6ca-7791-8835-bbb49428abd7\ig_0a301ce7a4574eb50169ef339fc3a88191994...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b90f-7980-a301-d7713f73173a\ig_0b2cb9ea1fcd2b770169ef33e89a108191b9d...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe3-7b71-b624-e868c6639e8e\ig_09d49859a545235d0169ef33d315e88191af2...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b9ec-7410-9616-60766bcd7d9d\ig_06941b8c0b68c9780169ef338dbcb88191a57...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 3 | ForEach-Object { "'$_.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content/01_救急・初期対応 content/04_心電図・循環器 content/00_MOC | rg "(ショック|心不全|急性冠|心電図|循環|肺塞栓|MOC)"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 673ms:
+content/00_MOC\MOC???????????.md
+content/00_MOC\MOC?????????.md
+content/00_MOC\MOC??????????.md
+content/00_MOC\MOC?????????????.md
+content/00_MOC\MOC???????.md
+content/00_MOC\MOC?????.md
+content/00_MOC\MOC??????????.md
+content/00_MOC\MOC???.md
+content/00_MOC\MOC????????????.md
+content/00_MOC\MOC??????????.md
+content/00_MOC\MOC????.md
+content/00_MOC\MOC?????????.md
+content/00_MOC\MOC???????????.md
+content/00_MOC\MOC????????.md
+content/00_MOC\MOC????????.md
+content/00_MOC\MOC????????.md
+content/00_MOC\MOC????????.md
+content/00_MOC\MOC?????????.md
+content/00_MOC\MOC????.md
+content/00_MOC\MOC???????????.md
+content/00_MOC\MOC???????.md
+
+ succeeded in 750ms:
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c6-7ee2-aa44-b1551aee54a5\ig_008d594e9591c4570169ef34045c048191b739733d9037fcf1.png
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b9ec-7410-9616-60766bcd7d9d\ig_06941b8c0b68c9780169ef3428c3808191bdd09f649fa81e42.png
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef341a47208191825588d5d84ef087.png
+
+2026-04-27T10:04:18.931895Z ERROR codex_core::tools::router: error=unable to locate image at `C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef3410cfb88191884d3aaf8020e7ed.png`: 指定されたファイルが見つかりません。 (os error 2)
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 8 | ForEach-Object { [Console]::WriteLine("'$_.FullName) }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 791ms:
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe1-7fc0-9191-94d895d90919\ig_04c8215de818d1650169ef345070bc8191b94ca70e539e2ff8.png
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c6-7ee2-aa44-b1551aee54a5\ig_008d594e9591c4570169ef34045c048191b739733d9037fcf1.png
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b9ec-7410-9616-60766bcd7d9d\ig_06941b8c0b68c9780169ef3428c3808191bdd09f649fa81e42.png
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef341a47208191825588d5d84ef087.png
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef3410cfb881918840be2bea57bbf3.png
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef33ed8fd08191ac6dbb5f97d8f655.png
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b76d-7f32-b7f5-5493bf4cb46a\ig_049829cea206727b0169ef33cf52a48191b6b8565fdd2a397b.png
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b730-7aa2-8eb3-58e78569e902\ig_017287a22e38fa690169ef339efd48819199921c3e92d0bbef.png
+
+codex
+2枚は心原性ショックに十分合っていますが、1枚が汎用救急寄りだったため、指定方針の2枚目として使いやすい心原性ショック専用アルゴリズムを1枚追加生成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか'; New-Item -ItemType Directory -Force -LiteralPath "'$dest | Out-Null; $sources = @(
+'"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce5c-b9ec-7410-9616-60766bcd7d9d\\ig_06941b8c0b68c9780169ef3428c3808191bdd09f649fa81e42.png',
+(Get-ChildItem -LiteralPath \""'$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 1).FullName,
+'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce5c-c4c6-7ee2-aa44-b1551aee54a5\\ig_008d594e9591c4570169ef34045c048191b739733d9037fcf1.png'
+); for ("'$i=0; $i -lt $sources.Count; $i++) { $target = Join-Path $dest ("心原性ショックを疑う低血圧患者で何を確認するか_{0:D2}.png" -f ($i+1)); Copy-Item -LiteralPath $sources[$i] -Destination $target -Force; }; Get-ChildItem -LiteralPath $dest | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1194ms:
+
+Name                            Length
+----                            ------
+心原性ショックを疑う低血圧患者で何を確認するか_01.png 1645372
+心原性ショックを疑う低血圧患者で何を確認するか_02.png 1847353
+心原性ショックを疑う低血圧患者で何を確認するか_03.png 1703249
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:96
++ ... 患者で何を確認するか'; New-Item -ItemType Directory -Force -LiteralPath $dest | ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+web search: 
+web search: JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure Circulation Journal CJ-24-0839
+web search: 
+web search: Japanese expert consensus on cardiogenic shock management J4CS 2025 DOI
+web search: 
+web search: 2025 ACC AHA ACS guideline cardiogenic shock emergency revascularization norepinephrine dobutamine
+web search: 
+web search: 2019 SCAI clinical expert consensus statement classification cardiogenic shock DOI
+web search: 
+web search: AHA scientific statement contemporary management cardiogenic shock 2017 DOI Circulation van Diepen
+web search: 
+web search: SHOCK trial early revascularization cardiogenic shock NEJM 1999 DOI
+web search: 
+web search: ドブタミン 添付文書 PMDA PDF 2025
+web search: 
+web search: JCS 2023 Focused Update on Indication and Management of Mechanical Circulatory Support Devices DOI
+codex
+記事本文を作成します。引用は最大10件に収め、薬剤は具体的な投与指示に踏み込みすぎず、日本の添付文書・施設プロトコル確認を明記します。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..51609bdbc479abdd237e5ebbe79ba1b925a571cc
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+@@ -0,0 +1,153 @@
++---
++title: "心原性ショックを疑う低血圧患者で何を確認するか"
++description: "心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。"
++aliases:
++  - "心原性ショックの確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心原性ショックを疑う低血圧患者で何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心原性ショックを疑う低血圧患者で何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心原性ショックを疑う低血圧患者で何を確認するか。
++
++## まず結論
++
++- 低血圧だけで心原性ショックとは判断しない。低灌流（意識変化、冷汗、末梢冷感、尿量低下、乳酸上昇）と、心原性を示す所見（心電図異常、心エコー異常、肺うっ血、頸静脈怒張など）を同時に確認する [1,2]。
++- 最初の数分は「心電図」「心エコー」「肺うっ血」「末梢冷感」を並行して見る。ST変化・新規脚ブロック・致死性不整脈、左室/右室機能低下、急性弁膜症、心嚢液貯留、B-lineや胸水があれば心原性・閉塞性を強く疑う [1,2,5]。
++- うっ血がある低血圧に漫然と大量輸液を行うと、肺水腫と酸素化を悪化させる可能性がある。輸液反応性が不明な場合は、少量で再評価し、昇圧薬・強心薬・利尿・再灌流・MCSの要否を上級医、循環器、ICUと早期に相談する [1,2,5]。
++- 急性冠症候群による心原性ショックでは、早期再灌流が予後改善に直結する重要介入である [4,7]。ただし、敗血症、出血、肺塞栓、心タンポナーデ、緊張性気胸などは並行して除外する [2,6]。
++- 日本で使用する昇圧薬・強心薬・MCSは、薬剤添付文書、施設プロトコル、実施可能な循環器/ICU体制に依存する。投与量やデバイス選択は研修医単独で決めず、施設手順に沿って確認する [3,9]。
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++## 判断の型
++
++1. ショックか：低血圧に加えて、低灌流のサインを探す。血圧値だけでなく、意識、皮膚、尿量、乳酸、腎機能、肝胆道系酵素、末梢冷感の変化を見る [1,6]。
++2. 心臓が原因か：12誘導心電図、ベッドサイド心エコー、肺エコー/胸部X線、頸静脈怒張、ラ音、末梢冷感を組み合わせる。左室・右室・弁・心嚢液の異常を短時間で拾う [1,2,5]。
++3. うっ血があるか：肺B-line、胸水、ラ音、低酸素、頸静脈怒張があれば、大量輸液よりも循環器・ICUへの早期エスカレーションを優先する [1,2]。
++4. 原因治療に直結する病態か：ACS、不整脈、機械的合併症、重症弁膜症、心筋炎、右室梗塞、肺塞栓、心タンポナーデを探す [2,4,5]。
++5. 重症度を共有するか：SCAI SHOCK分類のA-Eは、悪化速度とエスカレーションの必要性をチーム内で共有する言語として有用である [6]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、心電図モニター、血圧、SpO2、静脈路、採血、動脈血/静脈血ガス、乳酸を同時に進める [1,5]。
++- 12誘導心電図を早期に取り、ST上昇/低下、新規脚ブロック、徐脈、頻拍、心室性不整脈、ペーシング不全を確認する [4,5]。
++- ベッドサイド心エコーで、左室収縮、右室拡大/収縮低下、局所壁運動、重症弁膜症、乳頭筋断裂を示唆する僧帽弁逆流、心嚢液、下大静脈を確認する [1,5]。
++- 肺うっ血を、ラ音、低酸素、肺エコーB-line、胸部X線で見る。肺うっ血が強い場合、低血圧でも大量輸液は危険になり得る [1,2]。
++- 心原性が疑わしい時点で、上級医、循環器、ICU、カテーテル室、必要時は心臓血管外科へ早めに共有する。搬送・転院が必要な施設では、遅らせない [2,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群による心原性ショック | 早期再灌流が予後に関わる | 胸痛、ST変化、新規脚ブロック、壁運動異常、トロポニン上昇 [4,7] |
++| 高 | 致死性不整脈・徐脈 | 除細動、ペーシング、薬物治療で急変を止められる可能性 | wide QRS頻拍、VT/VF、完全房室ブロック、徐脈性ショック [5] |
++| 高 | 右室梗塞 | 硝酸薬や過剰利尿で悪化し得る | 下壁梗塞、右側胸部誘導、右室拡大、頸静脈怒張、肺うっ血が乏しい低血圧 [5] |
++| 高 | 心タンポナーデ | 心原性に見えて閉塞性ショックであり、治療が異なる | 心嚢液、右房/右室虚脱、頸静脈怒張、奇脈 [5,6] |
++| 高 | 肺塞栓 | 右室不全・低酸素・ショックの原因になる | 右室拡大、D-shaped LV、低酸素、Dダイマー、リスク因子 [6] |
++| 中 | 急性弁膜症・機械的合併症 | ACS後の急性MR、VSD、自由壁破裂は緊急対応が必要 | 新規雑音、急性肺水腫、局所壁運動異常、心エコー異常 [4,5] |
++| 中 | 敗血症・出血との混合ショック | 心原性所見があっても血管拡張や低容量が重なる | 発熱、感染巣、出血、Hb低下、温かい皮膚、広い脈圧 [2,6] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 12誘導心電図 | ACS、不整脈、伝導障害を拾う | 初回正常でも経時変化があり得るため再検する [4] |
++| ベッドサイド心エコー | LV/RV機能、壁運動、弁膜症、心嚢液、下大静脈を評価する | 画像が不十分なら心エコー可能な医師・技師に早期相談する [1,5] |
++| 肺エコー・胸部X線 | 肺うっ血、胸水、肺炎、気胸を評価する | 低血圧で肺うっ血があれば輸液方針を見直す [1,2] |
++| 血液ガス・乳酸 | 低灌流、酸塩基、呼吸不全の評価 | 乳酸上昇は心原性に限らず重症度のサインとして扱う [6] |
++| トロポニン、BNP/NT-proBNP | 心筋傷害、心不全を補助評価する | BNP高値だけで心原性とは断定しない。腎機能や慢性心不全で上がる [1,6] |
++| 採血一般、凝固、腎肝機能 | 臓器障害、出血、感染、薬剤調整を評価する | 昇圧薬、造影、MCSのリスク評価にも関わる [2,3] |
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- 原則は「低灌流を改善しながら、原因治療へつなぐ」。ACSでは再灌流、不整脈では除細動・ペーシング・抗不整脈、機械的合併症や重症弁膜症では循環器・心臓血管外科の判断が必要になる [4,5,7]。
++- うっ血が強い場合は、輸液を自動的に反復しない。少量投与で反応を見ても改善しない、または酸素化・肺うっ血が悪化する場合は方針を切り替える [1,2]。
++- 昇圧薬は冠灌流圧と臓器灌流を保つために検討される。AHA statementではノルエピネフリンが多くの心原性ショックで選択肢になり得ると整理されているが、日本では添付文書、施設手順、投与経路、末梢漏出対策を確認する [5,9]。
++- 強心薬は低心拍出が主体のときに検討されるが、頻脈、不整脈、虚血悪化のリスクがある。ドブタミン、ドパミンなどの使用は、添付文書と施設プロトコルに沿い、上級医・循環器・ICUと決める [1,5,9]。
++- 薬剤で灌流が保てない、急速に悪化する、酸素化不良が重なる場合はMCSを検討する。日本ではPCPS/ECMO/IMPELLAの適応と運用は施設経験、デバイス利用条件、チーム体制に依存する [2,3]。
++- ECLS-SHOCKでは急性MI関連ショックに対する routine ECLS の30日死亡改善は示されず、DanGer Shockでは選択されたSTEMI関連ショックでmicroaxial flow pumpが6か月死亡を下げた一方、合併症が増えた。MCSは「早く入れればよい」ではなく、対象選択、挿入・抜去、合併症管理まで含めたチーム判断が必要である [3,8]。
++
++## 図解
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 心原性、閉塞性、敗血症性、出血性のどれを最も疑うか。混合ショックとして扱うべきか。
++- 追加輸液をしてよい状況か。肺うっ血、右室梗塞、心タンポナーデ、出血の評価は十分か。
++- どの時点で循環器、ICU、カテーテル室、心臓血管外科、転院先へ連絡するか。
++- 昇圧薬・強心薬の選択、投与経路、モニタリング、末梢投与時の漏出対策、中心静脈路の要否。
++- 再灌流、除細動/ペーシング、IABP、PCPS/ECMO、IMPELLAなどの適応を検討する段階か [3,4]。
++
++## 患者説明
++
++- 「血圧が低いだけでなく、心臓のポンプ機能が落ちて全身の血流が足りない可能性があります。」
++- 「心電図、心臓の超音波、肺に水がたまっていないか、手足の冷たさや尿量を見て、心臓が原因かを急いで確認します。」
++- 「肺に水がたまっている場合、点滴を増やすと息苦しさが悪くなることがあります。血圧を支える薬や心臓の治療を専門チームと相談します。」
++- 「心筋梗塞や重い不整脈が原因なら、カテーテル治療や電気的治療が必要になることがあります。」
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## ピットフォール
++
++- 血圧値だけを見て「脱水」と決め、肺うっ血を確認しないまま輸液を反復する。
++- 心電図を1回だけ見て終わる。ACSや不整脈は経時的に変化する。
++- 心エコーで左室だけを見る。右室梗塞、肺塞栓、心タンポナーデ、急性弁膜症を見落とす。
++- 冷汗・末梢冷感・尿量低下・意識変化を「なんとなく重そう」で終わらせ、低灌流として共有しない。
++- 昇圧薬・強心薬の開始が目的化し、原因治療や転院・MCS検討が遅れる。
++- 海外ガイドラインの薬剤・デバイス記載を、そのまま日本の用量・保険・施設運用に当てはめる。
++
++## 関連ノート
++
++- 関連ノート候補: 「ショック患者の初期対応」「敗血症性ショックで最初に何をするか」「急性冠症候群を疑う胸痛で何を確認するか」「肺塞栓を疑うショックで何を確認するか」「ベッドサイド心エコーでショックをどう見るか」
++- 内部リンク化は、既存ノートの実在確認後に行う。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜循環器.md`
++
++## 参考文献
++
++[1] Kitai T, Kohsaka S, Kato T, et al. JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure. Circulation Journal. 2025;89(8):1278-1444. https://doi.org/10.1253/circj.CJ-25-0002
++
++[2] Nakashima T, Kondo T, Nakata J, et al. Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock Using a Delphi Method Approach: A Report of the Japan Critical Care Cardiology Committee (J4CS). Circulation Journal. 2025;89(7):998-1011. https://doi.org/10.1253/circj.CJ-25-0192
++
++[3] Nishimura T, Hirata Y, Ise T, et al. JCS/JSCVS/JCC/CVIT 2023 Guideline Focused Update on Indication and Operation of PCPS/ECMO/IMPELLA. Circulation Journal. 2024;88(6):1010-1046. https://doi.org/10.1253/circj.CJ-23-0698
++
++[4] Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Journal of the American College of Cardiology. 2025;85(22):2135-2237. https://doi.org/10.1016/j.jacc.2024.11.009
++
++[5] van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation. 2017;136(16):e232-e268. https://doi.org/10.1161/CIR.0000000000000525
++
++[6] Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies. Journal of the American College of Cardiology. 2022;79(9):933-946. https://doi.org/10.1016/j.jacc.2022.01.018
++
++[7] Hochman JS, Sleeper LA, Webb JG, et al. Early Revascularization in Acute Myocardial Infarction Complicated by Cardiogenic Shock. New England Journal of Medicine. 1999;341(9):625-634. https://doi.org/10.1056/NEJM199908263410901
++
++[8] Thiele H, Zeymer U, Akin I, et al. Extracorporeal Life Support in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2023;389:1286-1297. https://doi.org/10.1056/NEJMoa2307227 / Moller JE, Engstrom T, Jensen LO, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2024;390:1382-1393. https://doi.org/10.1056/NEJMoa2312572
++
++[9] PMDA. 医療用医薬品情報: ノルアドリナリン注1mg、ドブタミン塩酸塩製剤、イノバン注100mg. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119404A1026?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119402A1299?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..51609bdbc479abdd237e5ebbe79ba1b925a571cc
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+@@ -0,0 +1,153 @@
++---
++title: "心原性ショックを疑う低血圧患者で何を確認するか"
++description: "心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。"
++aliases:
++  - "心原性ショックの確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心原性ショックを疑う低血圧患者で何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心原性ショックを疑う低血圧患者で何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心原性ショックを疑う低血圧患者で何を確認するか。
++
++## まず結論
++
++- 低血圧だけで心原性ショックとは判断しない。低灌流（意識変化、冷汗、末梢冷感、尿量低下、乳酸上昇）と、心原性を示す所見（心電図異常、心エコー異常、肺うっ血、頸静脈怒張など）を同時に確認する [1,2]。
++- 最初の数分は「心電図」「心エコー」「肺うっ血」「末梢冷感」を並行して見る。ST変化・新規脚ブロック・致死性不整脈、左室/右室機能低下、急性弁膜症、心嚢液貯留、B-lineや胸水があれば心原性・閉塞性を強く疑う [1,2,5]。
++- うっ血がある低血圧に漫然と大量輸液を行うと、肺水腫と酸素化を悪化させる可能性がある。輸液反応性が不明な場合は、少量で再評価し、昇圧薬・強心薬・利尿・再灌流・MCSの要否を上級医、循環器、ICUと早期に相談する [1,2,5]。
++- 急性冠症候群による心原性ショックでは、早期再灌流が予後改善に直結する重要介入である [4,7]。ただし、敗血症、出血、肺塞栓、心タンポナーデ、緊張性気胸などは並行して除外する [2,6]。
++- 日本で使用する昇圧薬・強心薬・MCSは、薬剤添付文書、施設プロトコル、実施可能な循環器/ICU体制に依存する。投与量やデバイス選択は研修医単独で決めず、施設手順に沿って確認する [3,9]。
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++## 判断の型
++
++1. ショックか：低血圧に加えて、低灌流のサインを探す。血圧値だけでなく、意識、皮膚、尿量、乳酸、腎機能、肝胆道系酵素、末梢冷感の変化を見る [1,6]。
++2. 心臓が原因か：12誘導心電図、ベッドサイド心エコー、肺エコー/胸部X線、頸静脈怒張、ラ音、末梢冷感を組み合わせる。左室・右室・弁・心嚢液の異常を短時間で拾う [1,2,5]。
++3. うっ血があるか：肺B-line、胸水、ラ音、低酸素、頸静脈怒張があれば、大量輸液よりも循環器・ICUへの早期エスカレーションを優先する [1,2]。
++4. 原因治療に直結する病態か：ACS、不整脈、機械的合併症、重症弁膜症、心筋炎、右室梗塞、肺塞栓、心タンポナーデを探す [2,4,5]。
++5. 重症度を共有するか：SCAI SHOCK分類のA-Eは、悪化速度とエスカレーションの必要性をチーム内で共有する言語として有用である [6]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、心電図モニター、血圧、SpO2、静脈路、採血、動脈血/静脈血ガス、乳酸を同時に進める [1,5]。
++- 12誘導心電図を早期に取り、ST上昇/低下、新規脚ブロック、徐脈、頻拍、心室性不整脈、ペーシング不全を確認する [4,5]。
++- ベッドサイド心エコーで、左室収縮、右室拡大/収縮低下、局所壁運動、重症弁膜症、乳頭筋断裂を示唆する僧帽弁逆流、心嚢液、下大静脈を確認する [1,5]。
++- 肺うっ血を、ラ音、低酸素、肺エコーB-line、胸部X線で見る。肺うっ血が強い場合、低血圧でも大量輸液は危険になり得る [1,2]。
++- 心原性が疑わしい時点で、上級医、循環器、ICU、カテーテル室、必要時は心臓血管外科へ早めに共有する。搬送・転院が必要な施設では、遅らせない [2,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群による心原性ショック | 早期再灌流が予後に関わる | 胸痛、ST変化、新規脚ブロック、壁運動異常、トロポニン上昇 [4,7] |
++| 高 | 致死性不整脈・徐脈 | 除細動、ペーシング、薬物治療で急変を止められる可能性 | wide QRS頻拍、VT/VF、完全房室ブロック、徐脈性ショック [5] |
++| 高 | 右室梗塞 | 硝酸薬や過剰利尿で悪化し得る | 下壁梗塞、右側胸部誘導、右室拡大、頸静脈怒張、肺うっ血が乏しい低血圧 [5] |
++| 高 | 心タンポナーデ | 心原性に見えて閉塞性ショックであり、治療が異なる | 心嚢液、右房/右室虚脱、頸静脈怒張、奇脈 [5,6] |
++| 高 | 肺塞栓 | 右室不全・低酸素・ショックの原因になる | 右室拡大、D-shaped LV、低酸素、Dダイマー、リスク因子 [6] |
++| 中 | 急性弁膜症・機械的合併症 | ACS後の急性MR、VSD、自由壁破裂は緊急対応が必要 | 新規雑音、急性肺水腫、局所壁運動異常、心エコー異常 [4,5] |
++| 中 | 敗血症・出血との混合ショック | 心原性所見があっても血管拡張や低容量が重なる | 発熱、感染巣、出血、Hb低下、温かい皮膚、広い脈圧 [2,6] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 12誘導心電図 | ACS、不整脈、伝導障害を拾う | 初回正常でも経時変化があり得るため再検する [4] |
++| ベッドサイド心エコー | LV/RV機能、壁運動、弁膜症、心嚢液、下大静脈を評価する | 画像が不十分なら心エコー可能な医師・技師に早期相談する [1,5] |
++| 肺エコー・胸部X線 | 肺うっ血、胸水、肺炎、気胸を評価する | 低血圧で肺うっ血があれば輸液方針を見直す [1,2] |
++| 血液ガス・乳酸 | 低灌流、酸塩基、呼吸不全の評価 | 乳酸上昇は心原性に限らず重症度のサインとして扱う [6] |
++| トロポニン、BNP/NT-proBNP | 心筋傷害、心不全を補助評価する | BNP高値だけで心原性とは断定しない。腎機能や慢性心不全で上がる [1,6] |
++| 採血一般、凝固、腎肝機能 | 臓器障害、出血、感染、薬剤調整を評価する | 昇圧薬、造影、MCSのリスク評価にも関わる [2,3] |
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- 原則は「低灌流を改善しながら、原因治療へつなぐ」。ACSでは再灌流、不整脈では除細動・ペーシング・抗不整脈、機械的合併症や重症弁膜症では循環器・心臓血管外科の判断が必要になる [4,5,7]。
++- うっ血が強い場合は、輸液を自動的に反復しない。少量投与で反応を見ても改善しない、または酸素化・肺うっ血が悪化する場合は方針を切り替える [1,2]。
++- 昇圧薬は冠灌流圧と臓器灌流を保つために検討される。AHA statementではノルエピネフリンが多くの心原性ショックで選択肢になり得ると整理されているが、日本では添付文書、施設手順、投与経路、末梢漏出対策を確認する [5,9]。
++- 強心薬は低心拍出が主体のときに検討されるが、頻脈、不整脈、虚血悪化のリスクがある。ドブタミン、ドパミンなどの使用は、添付文書と施設プロトコルに沿い、上級医・循環器・ICUと決める [1,5,9]。
++- 薬剤で灌流が保てない、急速に悪化する、酸素化不良が重なる場合はMCSを検討する。日本ではPCPS/ECMO/IMPELLAの適応と運用は施設経験、デバイス利用条件、チーム体制に依存する [2,3]。
++- ECLS-SHOCKでは急性MI関連ショックに対する routine ECLS の30日死亡改善は示されず、DanGer Shockでは選択されたSTEMI関連ショックでmicroaxial flow pumpが6か月死亡を下げた一方、合併症が増えた。MCSは「早く入れればよい」ではなく、対象選択、挿入・抜去、合併症管理まで含めたチーム判断が必要である [3,8]。
++
++## 図解
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 心原性、閉塞性、敗血症性、出血性のどれを最も疑うか。混合ショックとして扱うべきか。
++- 追加輸液をしてよい状況か。肺うっ血、右室梗塞、心タンポナーデ、出血の評価は十分か。
++- どの時点で循環器、ICU、カテーテル室、心臓血管外科、転院先へ連絡するか。
++- 昇圧薬・強心薬の選択、投与経路、モニタリング、末梢投与時の漏出対策、中心静脈路の要否。
++- 再灌流、除細動/ペーシング、IABP、PCPS/ECMO、IMPELLAなどの適応を検討する段階か [3,4]。
++
++## 患者説明
++
++- 「血圧が低いだけでなく、心臓のポンプ機能が落ちて全身の血流が足りない可能性があります。」
++- 「心電図、心臓の超音波、肺に水がたまっていないか、手足の冷たさや尿量を見て、心臓が原因かを急いで確認します。」
++- 「肺に水がたまっている場合、点滴を増やすと息苦しさが悪くなることがあります。血圧を支える薬や心臓の治療を専門チームと相談します。」
++- 「心筋梗塞や重い不整脈が原因なら、カテーテル治療や電気的治療が必要になることがあります。」
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## ピットフォール
++
++- 血圧値だけを見て「脱水」と決め、肺うっ血を確認しないまま輸液を反復する。
++- 心電図を1回だけ見て終わる。ACSや不整脈は経時的に変化する。
++- 心エコーで左室だけを見る。右室梗塞、肺塞栓、心タンポナーデ、急性弁膜症を見落とす。
++- 冷汗・末梢冷感・尿量低下・意識変化を「なんとなく重そう」で終わらせ、低灌流として共有しない。
++- 昇圧薬・強心薬の開始が目的化し、原因治療や転院・MCS検討が遅れる。
++- 海外ガイドラインの薬剤・デバイス記載を、そのまま日本の用量・保険・施設運用に当てはめる。
++
++## 関連ノート
++
++- 関連ノート候補: 「ショック患者の初期対応」「敗血症性ショックで最初に何をするか」「急性冠症候群を疑う胸痛で何を確認するか」「肺塞栓を疑うショックで何を確認するか」「ベッドサイド心エコーでショックをどう見るか」
++- 内部リンク化は、既存ノートの実在確認後に行う。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜循環器.md`
++
++## 参考文献
++
++[1] Kitai T, Kohsaka S, Kato T, et al. JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure. Circulation Journal. 2025;89(8):1278-1444. https://doi.org/10.1253/circj.CJ-25-0002
++
++[2] Nakashima T, Kondo T, Nakata J, et al. Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock Using a Delphi Method Approach: A Report of the Japan Critical Care Cardiology Committee (J4CS). Circulation Journal. 2025;89(7):998-1011. https://doi.org/10.1253/circj.CJ-25-0192
++
++[3] Nishimura T, Hirata Y, Ise T, et al. JCS/JSCVS/JCC/CVIT 2023 Guideline Focused Update on Indication and Operation of PCPS/ECMO/IMPELLA. Circulation Journal. 2024;88(6):1010-1046. https://doi.org/10.1253/circj.CJ-23-0698
++
++[4] Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Journal of the American College of Cardiology. 2025;85(22):2135-2237. https://doi.org/10.1016/j.jacc.2024.11.009
++
++[5] van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation. 2017;136(16):e232-e268. https://doi.org/10.1161/CIR.0000000000000525
++
++[6] Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies. Journal of the American College of Cardiology. 2022;79(9):933-946. https://doi.org/10.1016/j.jacc.2022.01.018
++
++[7] Hochman JS, Sleeper LA, Webb JG, et al. Early Revascularization in Acute Myocardial Infarction Complicated by Cardiogenic Shock. New England Journal of Medicine. 1999;341(9):625-634. https://doi.org/10.1056/NEJM199908263410901
++
++[8] Thiele H, Zeymer U, Akin I, et al. Extracorporeal Life Support in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2023;389:1286-1297. https://doi.org/10.1056/NEJMoa2307227 / Moller JE, Engstrom T, Jensen LO, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2024;390:1382-1393. https://doi.org/10.1056/NEJMoa2312572
++
++[9] PMDA. 医療用医薬品情報: ノルアドリナリン注1mg、ドブタミン塩酸塩製剤、イノバン注100mg. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119404A1026?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119402A1299?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+web search: 
+web search: "JCS/JHFS 2025 Guideline" "CJ-25-0002"
+web search: 
+web search: "Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock" "CJ-25-0192"
+web search: 
+web search: "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline" "10.1016/j.jacc.2024.11.009"
+web search: 
+web search: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1
+web search: 
+web search: "Microaxial Flow Pump or Standard Care" "10.1056/NEJMoa2312572"
+codex
+本文と画像配置まで入りました。ここから公開前チェックとして、標準見出し、引用番号、画像実体、禁止形式、文字化けパターンを機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md'; Select-String -LiteralPath "'$note -Pattern '"'"'^## '"' | ForEach-Object { "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md'; Select-String -LiteralPath "'$note -Pattern '"'\\[[0-9]+\\]' -AllMatches | ForEach-Object { "'$_.Matches.Value } | Sort-Object -Unique' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dir='"'content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか'; 1..3 | ForEach-Object { "'$p = Join-Path $dir ("心原性ショックを疑う低血圧患者で何を確認するか_{0:D2}.png" -f $_); "$p`t$(Test-Path $p)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md'; Select-String -LiteralPath "'$note -Pattern '"'�|Ã|Â|縺|譁|螟|mermaid|svg|canvas|graphviz|plantuml|ASCII' -CaseSensitive" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1113ms:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+ succeeded in 1110ms:
+ succeeded in 1149ms:
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+
+ succeeded in 1159ms:
+content\assets\diagrams\心原性ショックを疑う低血圧患者で何を確認するか\心原性ショックを疑う低血圧患者で何を確認するか_01.png	True
+content\assets\diagrams\心原性ショックを疑う低血圧患者で何を確認するか\心原性ショックを疑う低血圧患者で何を確認するか_02.png	True
+content\assets\diagrams\心原性ショックを疑う低血圧患者で何を確認するか\心原性ショックを疑う低血圧患者で何を確認するか_03.png	True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..51609bdbc479abdd237e5ebbe79ba1b925a571cc
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+@@ -0,0 +1,153 @@
++---
++title: "心原性ショックを疑う低血圧患者で何を確認するか"
++description: "心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。"
++aliases:
++  - "心原性ショックの確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心原性ショックを疑う低血圧患者で何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心原性ショックを疑う低血圧患者で何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心原性ショックを疑う低血圧患者で何を確認するか。
++
++## まず結論
++
++- 低血圧だけで心原性ショックとは判断しない。低灌流（意識変化、冷汗、末梢冷感、尿量低下、乳酸上昇）と、心原性を示す所見（心電図異常、心エコー異常、肺うっ血、頸静脈怒張など）を同時に確認する [1,2]。
++- 最初の数分は「心電図」「心エコー」「肺うっ血」「末梢冷感」を並行して見る。ST変化・新規脚ブロック・致死性不整脈、左室/右室機能低下、急性弁膜症、心嚢液貯留、B-lineや胸水があれば心原性・閉塞性を強く疑う [1,2,5]。
++- うっ血がある低血圧に漫然と大量輸液を行うと、肺水腫と酸素化を悪化させる可能性がある。輸液反応性が不明な場合は、少量で再評価し、昇圧薬・強心薬・利尿・再灌流・MCSの要否を上級医、循環器、ICUと早期に相談する [1,2,5]。
++- 急性冠症候群による心原性ショックでは、早期再灌流が予後改善に直結する重要介入である [4,7]。ただし、敗血症、出血、肺塞栓、心タンポナーデ、緊張性気胸などは並行して除外する [2,6]。
++- 日本で使用する昇圧薬・強心薬・MCSは、薬剤添付文書、施設プロトコル、実施可能な循環器/ICU体制に依存する。投与量やデバイス選択は研修医単独で決めず、施設手順に沿って確認する [3,9]。
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++## 判断の型
++
++1. ショックか：低血圧に加えて、低灌流のサインを探す。血圧値だけでなく、意識、皮膚、尿量、乳酸、腎機能、肝胆道系酵素、末梢冷感の変化を見る [1,6]。
++2. 心臓が原因か：12誘導心電図、ベッドサイド心エコー、肺エコー/胸部X線、頸静脈怒張、ラ音、末梢冷感を組み合わせる。左室・右室・弁・心嚢液の異常を短時間で拾う [1,2,5]。
++3. うっ血があるか：肺B-line、胸水、ラ音、低酸素、頸静脈怒張があれば、大量輸液よりも循環器・ICUへの早期エスカレーションを優先する [1,2]。
++4. 原因治療に直結する病態か：ACS、不整脈、機械的合併症、重症弁膜症、心筋炎、右室梗塞、肺塞栓、心タンポナーデを探す [2,4,5]。
++5. 重症度を共有するか：SCAI SHOCK分類のA-Eは、悪化速度とエスカレーションの必要性をチーム内で共有する言語として有用である [6]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、心電図モニター、血圧、SpO2、静脈路、採血、動脈血/静脈血ガス、乳酸を同時に進める [1,5]。
++- 12誘導心電図を早期に取り、ST上昇/低下、新規脚ブロック、徐脈、頻拍、心室性不整脈、ペーシング不全を確認する [4,5]。
++- ベッドサイド心エコーで、左室収縮、右室拡大/収縮低下、局所壁運動、重症弁膜症、乳頭筋断裂を示唆する僧帽弁逆流、心嚢液、下大静脈を確認する [1,5]。
++- 肺うっ血を、ラ音、低酸素、肺エコーB-line、胸部X線で見る。肺うっ血が強い場合、低血圧でも大量輸液は危険になり得る [1,2]。
++- 心原性が疑わしい時点で、上級医、循環器、ICU、カテーテル室、必要時は心臓血管外科へ早めに共有する。搬送・転院が必要な施設では、遅らせない [2,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群による心原性ショック | 早期再灌流が予後に関わる | 胸痛、ST変化、新規脚ブロック、壁運動異常、トロポニン上昇 [4,7] |
++| 高 | 致死性不整脈・徐脈 | 除細動、ペーシング、薬物治療で急変を止められる可能性 | wide QRS頻拍、VT/VF、完全房室ブロック、徐脈性ショック [5] |
++| 高 | 右室梗塞 | 硝酸薬や過剰利尿で悪化し得る | 下壁梗塞、右側胸部誘導、右室拡大、頸静脈怒張、肺うっ血が乏しい低血圧 [5] |
++| 高 | 心タンポナーデ | 心原性に見えて閉塞性ショックであり、治療が異なる | 心嚢液、右房/右室虚脱、頸静脈怒張、奇脈 [5,6] |
++| 高 | 肺塞栓 | 右室不全・低酸素・ショックの原因になる | 右室拡大、D-shaped LV、低酸素、Dダイマー、リスク因子 [6] |
++| 中 | 急性弁膜症・機械的合併症 | ACS後の急性MR、VSD、自由壁破裂は緊急対応が必要 | 新規雑音、急性肺水腫、局所壁運動異常、心エコー異常 [4,5] |
++| 中 | 敗血症・出血との混合ショック | 心原性所見があっても血管拡張や低容量が重なる | 発熱、感染巣、出血、Hb低下、温かい皮膚、広い脈圧 [2,6] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 12誘導心電図 | ACS、不整脈、伝導障害を拾う | 初回正常でも経時変化があり得るため再検する [4] |
++| ベッドサイド心エコー | LV/RV機能、壁運動、弁膜症、心嚢液、下大静脈を評価する | 画像が不十分なら心エコー可能な医師・技師に早期相談する [1,5] |
++| 肺エコー・胸部X線 | 肺うっ血、胸水、肺炎、気胸を評価する | 低血圧で肺うっ血があれば輸液方針を見直す [1,2] |
++| 血液ガス・乳酸 | 低灌流、酸塩基、呼吸不全の評価 | 乳酸上昇は心原性に限らず重症度のサインとして扱う [6] |
++| トロポニン、BNP/NT-proBNP | 心筋傷害、心不全を補助評価する | BNP高値だけで心原性とは断定しない。腎機能や慢性心不全で上がる [1,6] |
++| 採血一般、凝固、腎肝機能 | 臓器障害、出血、感染、薬剤調整を評価する | 昇圧薬、造影、MCSのリスク評価にも関わる [2,3] |
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- 原則は「低灌流を改善しながら、原因治療へつなぐ」。ACSでは再灌流、不整脈では除細動・ペーシング・抗不整脈、機械的合併症や重症弁膜症では循環器・心臓血管外科の判断が必要になる [4,5,7]。
++- うっ血が強い場合は、輸液を自動的に反復しない。少量投与で反応を見ても改善しない、または酸素化・肺うっ血が悪化する場合は方針を切り替える [1,2]。
++- 昇圧薬は冠灌流圧と臓器灌流を保つために検討される。AHA statementではノルエピネフリンが多くの心原性ショックで選択肢になり得ると整理されているが、日本では添付文書、施設手順、投与経路、末梢漏出対策を確認する [5,9]。
++- 強心薬は低心拍出が主体のときに検討されるが、頻脈、不整脈、虚血悪化のリスクがある。ドブタミン、ドパミンなどの使用は、添付文書と施設プロトコルに沿い、上級医・循環器・ICUと決める [1,5,9]。
++- 薬剤で灌流が保てない、急速に悪化する、酸素化不良が重なる場合はMCSを検討する。日本ではPCPS/ECMO/IMPELLAの適応と運用は施設経験、デバイス利用条件、チーム体制に依存する [2,3]。
++- ECLS-SHOCKでは急性MI関連ショックに対する routine ECLS の30日死亡改善は示されず、DanGer Shockでは選択されたSTEMI関連ショックでmicroaxial flow pumpが6か月死亡を下げた一方、合併症が増えた。MCSは「早く入れればよい」ではなく、対象選択、挿入・抜去、合併症管理まで含めたチーム判断が必要である [3,8]。
++
++## 図解
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 心原性、閉塞性、敗血症性、出血性のどれを最も疑うか。混合ショックとして扱うべきか。
++- 追加輸液をしてよい状況か。肺うっ血、右室梗塞、心タンポナーデ、出血の評価は十分か。
++- どの時点で循環器、ICU、カテーテル室、心臓血管外科、転院先へ連絡するか。
++- 昇圧薬・強心薬の選択、投与経路、モニタリング、末梢投与時の漏出対策、中心静脈路の要否。
++- 再灌流、除細動/ペーシング、IABP、PCPS/ECMO、IMPELLAなどの適応を検討する段階か [3,4]。
++
++## 患者説明
++
++- 「血圧が低いだけでなく、心臓のポンプ機能が落ちて全身の血流が足りない可能性があります。」
++- 「心電図、心臓の超音波、肺に水がたまっていないか、手足の冷たさや尿量を見て、心臓が原因かを急いで確認します。」
++- 「肺に水がたまっている場合、点滴を増やすと息苦しさが悪くなることがあります。血圧を支える薬や心臓の治療を専門チームと相談します。」
++- 「心筋梗塞や重い不整脈が原因なら、カテーテル治療や電気的治療が必要になることがあります。」
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## ピットフォール
++
++- 血圧値だけを見て「脱水」と決め、肺うっ血を確認しないまま輸液を反復する。
++- 心電図を1回だけ見て終わる。ACSや不整脈は経時的に変化する。
++- 心エコーで左室だけを見る。右室梗塞、肺塞栓、心タンポナーデ、急性弁膜症を見落とす。
++- 冷汗・末梢冷感・尿量低下・意識変化を「なんとなく重そう」で終わらせ、低灌流として共有しない。
++- 昇圧薬・強心薬の開始が目的化し、原因治療や転院・MCS検討が遅れる。
++- 海外ガイドラインの薬剤・デバイス記載を、そのまま日本の用量・保険・施設運用に当てはめる。
++
++## 関連ノート
++
++- 関連ノート候補: 「ショック患者の初期対応」「敗血症性ショックで最初に何をするか」「急性冠症候群を疑う胸痛で何を確認するか」「肺塞栓を疑うショックで何を確認するか」「ベッドサイド心エコーでショックをどう見るか」
++- 内部リンク化は、既存ノートの実在確認後に行う。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜循環器.md`
++
++## 参考文献
++
++[1] Kitai T, Kohsaka S, Kato T, et al. JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure. Circulation Journal. 2025;89(8):1278-1444. https://doi.org/10.1253/circj.CJ-25-0002
++
++[2] Nakashima T, Kondo T, Nakata J, et al. Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock Using a Delphi Method Approach: A Report of the Japan Critical Care Cardiology Committee (J4CS). Circulation Journal. 2025;89(7):998-1011. https://doi.org/10.1253/circj.CJ-25-0192
++
++[3] Nishimura T, Hirata Y, Ise T, et al. JCS/JSCVS/JCC/CVIT 2023 Guideline Focused Update on Indication and Operation of PCPS/ECMO/IMPELLA. Circulation Journal. 2024;88(6):1010-1046. https://doi.org/10.1253/circj.CJ-23-0698
++
++[4] Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Journal of the American College of Cardiology. 2025;85(22):2135-2237. https://doi.org/10.1016/j.jacc.2024.11.009
++
++[5] van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation. 2017;136(16):e232-e268. https://doi.org/10.1161/CIR.0000000000000525
++
++[6] Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies. Journal of the American College of Cardiology. 2022;79(9):933-946. https://doi.org/10.1016/j.jacc.2022.01.018
++
++[7] Hochman JS, Sleeper LA, Webb JG, et al. Early Revascularization in Acute Myocardial Infarction Complicated by Cardiogenic Shock. New England Journal of Medicine. 1999;341(9):625-634. https://doi.org/10.1056/NEJM199908263410901
++
++[8] Thiele H, Zeymer U, Akin I, et al. Extracorporeal Life Support in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2023;389:1286-1297. https://doi.org/10.1056/NEJMoa2307227 / Moller JE, Engstrom T, Jensen LO, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2024;390:1382-1393. https://doi.org/10.1056/NEJMoa2312572
++
++[9] PMDA. 医療用医薬品情報: ノルアドリナリン注1mg、ドブタミン塩酸塩製剤、イノバン注100mg. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119404A1026?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119402A1299?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+web search: 
+web search: 厚生労働省 心原性ショック 急性心筋梗塞 ガイドライン
+web search: 
+web search: https://doi.org/10.1253/circj.CJ-25-0002
+web search: 
+web search: "10.1253/circj.CJ-25-0192"
+web search: 
+web search: "Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock"
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..94ec9da33ac9016a0ab7b8996367cca932d8b5bd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "心原性ショックを疑う低血圧患者で何を確認するか"
++description: "心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。"
++aliases:
++  - "心原性ショックの確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心原性ショックを疑う低血圧患者で何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心原性ショックを疑う低血圧患者で何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心原性ショックを疑う低血圧患者で何を確認するか。
++
++## まず結論
++
++- 低血圧だけで心原性ショックとは判断しない。低灌流（意識変化、冷汗、末梢冷感、尿量低下、乳酸上昇）と、心原性を示す所見（心電図異常、心エコー異常、肺うっ血、頸静脈怒張など）を同時に確認する [1,2]。
++- 最初の数分は「心電図」「心エコー」「肺うっ血」「末梢冷感」を並行して見る。ST変化・新規脚ブロック・致死性不整脈、左室/右室機能低下、急性弁膜症、心嚢液貯留、B-lineや胸水があれば心原性・閉塞性を強く疑う [1,2,5]。
++- うっ血がある低血圧に漫然と大量輸液を行うと、肺水腫と酸素化を悪化させる可能性がある。輸液反応性が不明な場合は、少量で再評価し、昇圧薬・強心薬・利尿・再灌流・MCSの要否を上級医、循環器、ICUと早期に相談する [1,2,5]。
++- 急性冠症候群による心原性ショックでは、早期再灌流が予後改善に直結する重要介入である [4,7]。ただし、敗血症、出血、肺塞栓、心タンポナーデ、緊張性気胸などは並行して除外する [2,6]。
++- 日本で使用する昇圧薬・強心薬・MCSは、薬剤添付文書、施設プロトコル、実施可能な循環器/ICU体制に依存する。投与量やデバイス選択は研修医単独で決めず、施設手順に沿って確認する [3,9,10]。
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++## 判断の型
++
++1. ショックか：低血圧に加えて、低灌流のサインを探す。血圧値だけでなく、意識、皮膚、尿量、乳酸、腎機能、肝胆道系酵素、末梢冷感の変化を見る [1,6]。
++2. 心臓が原因か：12誘導心電図、ベッドサイド心エコー、肺エコー/胸部X線、頸静脈怒張、ラ音、末梢冷感を組み合わせる。左室・右室・弁・心嚢液の異常を短時間で拾う [1,2,5]。
++3. うっ血があるか：肺B-line、胸水、ラ音、低酸素、頸静脈怒張があれば、大量輸液よりも循環器・ICUへの早期エスカレーションを優先する [1,2]。
++4. 原因治療に直結する病態か：ACS、不整脈、機械的合併症、重症弁膜症、心筋炎、右室梗塞、肺塞栓、心タンポナーデを探す [2,4,5]。
++5. 重症度を共有するか：SCAI SHOCK分類のA-Eは、悪化速度とエスカレーションの必要性をチーム内で共有する言語として有用である [6]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、心電図モニター、血圧、SpO2、静脈路、採血、動脈血/静脈血ガス、乳酸を同時に進める [1,5]。
++- 12誘導心電図を早期に取り、ST上昇/低下、新規脚ブロック、徐脈、頻拍、心室性不整脈、ペーシング不全を確認する [4,5]。
++- ベッドサイド心エコーで、左室収縮、右室拡大/収縮低下、局所壁運動、重症弁膜症、乳頭筋断裂を示唆する僧帽弁逆流、心嚢液、下大静脈を確認する [1,5]。
++- 肺うっ血を、ラ音、低酸素、肺エコーB-line、胸部X線で見る。肺うっ血が強い場合、低血圧でも大量輸液は危険になり得る [1,2]。
++- 心原性が疑わしい時点で、上級医、循環器、ICU、カテーテル室、必要時は心臓血管外科へ早めに共有する。搬送・転院が必要な施設では、遅らせない [2,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群による心原性ショック | 早期再灌流が予後に関わる | 胸痛、ST変化、新規脚ブロック、壁運動異常、トロポニン上昇 [4,7] |
++| 高 | 致死性不整脈・徐脈 | 除細動、ペーシング、薬物治療で急変を止められる可能性 | wide QRS頻拍、VT/VF、完全房室ブロック、徐脈性ショック [5] |
++| 高 | 右室梗塞 | 硝酸薬や過剰利尿で悪化し得る | 下壁梗塞、右側胸部誘導、右室拡大、頸静脈怒張、肺うっ血が乏しい低血圧 [5] |
++| 高 | 心タンポナーデ | 心原性に見えて閉塞性ショックであり、治療が異なる | 心嚢液、右房/右室虚脱、頸静脈怒張、奇脈 [5,6] |
++| 高 | 肺塞栓 | 右室不全・低酸素・ショックの原因になる | 右室拡大、D-shaped LV、低酸素、Dダイマー、リスク因子 [6] |
++| 中 | 急性弁膜症・機械的合併症 | ACS後の急性MR、VSD、自由壁破裂は緊急対応が必要 | 新規雑音、急性肺水腫、局所壁運動異常、心エコー異常 [4,5] |
++| 中 | 敗血症・出血との混合ショック | 心原性所見があっても血管拡張や低容量が重なる | 発熱、感染巣、出血、Hb低下、温かい皮膚、広い脈圧 [2,6] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 12誘導心電図 | ACS、不整脈、伝導障害を拾う | 初回正常でも経時変化があり得るため再検する [4] |
++| ベッドサイド心エコー | LV/RV機能、壁運動、弁膜症、心嚢液、下大静脈を評価する | 画像が不十分なら心エコー可能な医師・技師に早期相談する [1,5] |
++| 肺エコー・胸部X線 | 肺うっ血、胸水、肺炎、気胸を評価する | 低血圧で肺うっ血があれば輸液方針を見直す [1,2] |
++| 血液ガス・乳酸 | 低灌流、酸塩基、呼吸不全の評価 | 乳酸上昇は心原性に限らず重症度のサインとして扱う [6] |
++| トロポニン、BNP/NT-proBNP | 心筋傷害、心不全を補助評価する | BNP高値だけで心原性とは断定しない。腎機能や慢性心不全で上がる [1,6] |
++| 採血一般、凝固、腎肝機能 | 臓器障害、出血、感染、薬剤調整を評価する | 昇圧薬、造影、MCSのリスク評価にも関わる [2,3] |
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- 原則は「低灌流を改善しながら、原因治療へつなぐ」。ACSでは再灌流、不整脈では除細動・ペーシング・抗不整脈、機械的合併症や重症弁膜症では循環器・心臓血管外科の判断が必要になる [4,5,7]。
++- うっ血が強い場合は、輸液を自動的に反復しない。少量投与で反応を見ても改善しない、または酸素化・肺うっ血が悪化する場合は方針を切り替える [1,2]。
++- 昇圧薬は冠灌流圧と臓器灌流を保つために検討される。AHA statementではノルエピネフリンが多くの心原性ショックで選択肢になり得ると整理されているが、日本では添付文書、施設手順、投与経路、末梢漏出対策を確認する [5,9]。
++- 強心薬は低心拍出が主体のときに検討されるが、頻脈、不整脈、虚血悪化のリスクがある。ドブタミン、ドパミンなどの使用は、添付文書と施設プロトコルに沿い、上級医・循環器・ICUと決める [1,5,9]。
++- 薬剤で灌流が保てない、急速に悪化する、酸素化不良が重なる場合はMCSを検討する。日本ではPCPS/ECMO/IMPELLAの適応と運用は施設経験、デバイス利用条件、チーム体制に依存する [2,3]。
++- ECLS-SHOCKでは急性MI関連ショックに対する routine ECLS の30日死亡改善は示されず、DanGer Shockでは選択されたSTEMI関連ショックでmicroaxial flow pumpが6か月死亡を下げた一方、合併症が増えた。MCSは「早く入れればよい」ではなく、対象選択、挿入・抜去、合併症管理まで含めたチーム判断が必要である [3,8]。
++
++日本での注意:
++
++- 海外文献の vasopressor/inotrope、shock team、advanced shock center、MCS の記載は、そのまま日本の薬剤名、用量、適応、保険、デバイス運用に置き換えない。PMDA添付文書、JCS/J4CS文書、施設プロトコル、地域の循環器救急体制を確認する [2,3,9,10]。
++- 厚生労働省の循環器病対策推進基本計画は、心疾患を含む循環器病の医療提供体制整備を政策課題として位置づけている。現場では、自施設で完結できる治療と、早期転院・搬送調整が必要な治療を最初から分けて考える [10]。
++
++## 図解
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 心原性、閉塞性、敗血症性、出血性のどれを最も疑うか。混合ショックとして扱うべきか。
++- 追加輸液をしてよい状況か。肺うっ血、右室梗塞、心タンポナーデ、出血の評価は十分か。
++- どの時点で循環器、ICU、カテーテル室、心臓血管外科、転院先へ連絡するか。
++- 昇圧薬・強心薬の選択、投与経路、モニタリング、末梢投与時の漏出対策、中心静脈路の要否。
++- 再灌流、除細動/ペーシング、IABP、PCPS/ECMO、IMPELLAなどの適応を検討する段階か [3,4]。
++
++## 患者説明
++
++- 「血圧が低いだけでなく、心臓のポンプ機能が落ちて全身の血流が足りない可能性があります。」
++- 「心電図、心臓の超音波、肺に水がたまっていないか、手足の冷たさや尿量を見て、心臓が原因かを急いで確認します。」
++- 「肺に水がたまっている場合、点滴を増やすと息苦しさが悪くなることがあります。血圧を支える薬や心臓の治療を専門チームと相談します。」
++- 「心筋梗塞や重い不整脈が原因なら、カテーテル治療や電気的治療が必要になることがあります。」
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## ピットフォール
++
++- 血圧値だけを見て「脱水」と決め、肺うっ血を確認しないまま輸液を反復する。
++- 心電図を1回だけ見て終わる。ACSや不整脈は経時的に変化する。
++- 心エコーで左室だけを見る。右室梗塞、肺塞栓、心タンポナーデ、急性弁膜症を見落とす。
++- 冷汗・末梢冷感・尿量低下・意識変化を「なんとなく重そう」で終わらせ、低灌流として共有しない。
++- 昇圧薬・強心薬の開始が目的化し、原因治療や転院・MCS検討が遅れる。
++- 海外ガイドラインの薬剤・デバイス記載を、そのまま日本の用量・保険・施設運用に当てはめる。
++
++## 関連ノート
++
++- 関連ノート候補: 「ショック患者の初期対応」「敗血症性ショックで最初に何をするか」「急性冠症候群を疑う胸痛で何を確認するか」「肺塞栓を疑うショックで何を確認するか」「ベッドサイド心エコーでショックをどう見るか」
++- 内部リンク化は、既存ノートの実在確認後に行う。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜循環器.md`
++
++## 参考文献
++
++[1] Kitai T, Kohsaka S, Kato T, et al. JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure. Circulation Journal. 2025;89(8):1278-1444. https://doi.org/10.1253/circj.CJ-25-0002
++
++[2] Nakashima T, Kondo T, Nakata J, et al. Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock Using a Delphi Method Approach: A Report of the Japan Critical Care Cardiology Committee (J4CS). Circulation Journal. 2025;89(7):998-1011. https://doi.org/10.1253/circj.CJ-25-0192
++
++[3] Nishimura T, Hirata Y, Ise T, et al. JCS/JSCVS/JCC/CVIT 2023 Guideline Focused Update on Indication and Operation of PCPS/ECMO/IMPELLA. Circulation Journal. 2024;88(6):1010-1046. https://doi.org/10.1253/circj.CJ-23-0698
++
++[4] Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Journal of the American College of Cardiology. 2025;85(22):2135-2237. https://doi.org/10.1016/j.jacc.2024.11.009
++
++[5] van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation. 2017;136(16):e232-e268. https://doi.org/10.1161/CIR.0000000000000525
++
++[6] Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies. Journal of the American College of Cardiology. 2022;79(9):933-946. https://doi.org/10.1016/j.jacc.2022.01.018
++
++[7] Hochman JS, Sleeper LA, Webb JG, et al. Early Revascularization in Acute Myocardial Infarction Complicated by Cardiogenic Shock. New England Journal of Medicine. 1999;341(9):625-634. https://doi.org/10.1056/NEJM199908263410901
++
++[8] Thiele H, Zeymer U, Akin I, et al. Extracorporeal Life Support in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2023;389:1286-1297. https://doi.org/10.1056/NEJMoa2307227 / Moller JE, Engstrom T, Jensen LO, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2024;390:1382-1393. https://doi.org/10.1056/NEJMoa2312572
++
++[9] PMDA. 医療用医薬品情報: ノルアドリナリン注1mg、ドブタミン塩酸塩製剤、イノバン注100mg. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119404A1026?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119402A1299?user=1
++
++[10] 厚生労働省. 循環器病対策推進基本計画（第2期）. 2023. https://www.mhlw.go.jp/stf/newpage_31654.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..94ec9da33ac9016a0ab7b8996367cca932d8b5bd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "心原性ショックを疑う低血圧患者で何を確認するか"
++description: "心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。"
++aliases:
++  - "心原性ショックの確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心原性ショックを疑う低血圧患者で何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心原性ショックを疑う低血圧患者で何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心原性ショックを疑う低血圧患者で何を確認するか。
++
++## まず結論
++
++- 低血圧だけで心原性ショックとは判断しない。低灌流（意識変化、冷汗、末梢冷感、尿量低下、乳酸上昇）と、心原性を示す所見（心電図異常、心エコー異常、肺うっ血、頸静脈怒張など）を同時に確認する [1,2]。
++- 最初の数分は「心電図」「心エコー」「肺うっ血」「末梢冷感」を並行して見る。ST変化・新規脚ブロック・致死性不整脈、左室/右室機能低下、急性弁膜症、心嚢液貯留、B-lineや胸水があれば心原性・閉塞性を強く疑う [1,2,5]。
++- うっ血がある低血圧に漫然と大量輸液を行うと、肺水腫と酸素化を悪化させる可能性がある。輸液反応性が不明な場合は、少量で再評価し、昇圧薬・強心薬・利尿・再灌流・MCSの要否を上級医、循環器、ICUと早期に相談する [1,2,5]。
++- 急性冠症候群による心原性ショックでは、早期再灌流が予後改善に直結する重要介入である [4,7]。ただし、敗血症、出血、肺塞栓、心タンポナーデ、緊張性気胸などは並行して除外する [2,6]。
++- 日本で使用する昇圧薬・強心薬・MCSは、薬剤添付文書、施設プロトコル、実施可能な循環器/ICU体制に依存する。投与量やデバイス選択は研修医単独で決めず、施設手順に沿って確認する [3,9,10]。
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++## 判断の型
++
++1. ショックか：低血圧に加えて、低灌流のサインを探す。血圧値だけでなく、意識、皮膚、尿量、乳酸、腎機能、肝胆道系酵素、末梢冷感の変化を見る [1,6]。
++2. 心臓が原因か：12誘導心電図、ベッドサイド心エコー、肺エコー/胸部X線、頸静脈怒張、ラ音、末梢冷感を組み合わせる。左室・右室・弁・心嚢液の異常を短時間で拾う [1,2,5]。
++3. うっ血があるか：肺B-line、胸水、ラ音、低酸素、頸静脈怒張があれば、大量輸液よりも循環器・ICUへの早期エスカレーションを優先する [1,2]。
++4. 原因治療に直結する病態か：ACS、不整脈、機械的合併症、重症弁膜症、心筋炎、右室梗塞、肺塞栓、心タンポナーデを探す [2,4,5]。
++5. 重症度を共有するか：SCAI SHOCK分類のA-Eは、悪化速度とエスカレーションの必要性をチーム内で共有する言語として有用である [6]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、心電図モニター、血圧、SpO2、静脈路、採血、動脈血/静脈血ガス、乳酸を同時に進める [1,5]。
++- 12誘導心電図を早期に取り、ST上昇/低下、新規脚ブロック、徐脈、頻拍、心室性不整脈、ペーシング不全を確認する [4,5]。
++- ベッドサイド心エコーで、左室収縮、右室拡大/収縮低下、局所壁運動、重症弁膜症、乳頭筋断裂を示唆する僧帽弁逆流、心嚢液、下大静脈を確認する [1,5]。
++- 肺うっ血を、ラ音、低酸素、肺エコーB-line、胸部X線で見る。肺うっ血が強い場合、低血圧でも大量輸液は危険になり得る [1,2]。
++- 心原性が疑わしい時点で、上級医、循環器、ICU、カテーテル室、必要時は心臓血管外科へ早めに共有する。搬送・転院が必要な施設では、遅らせない [2,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群による心原性ショック | 早期再灌流が予後に関わる | 胸痛、ST変化、新規脚ブロック、壁運動異常、トロポニン上昇 [4,7] |
++| 高 | 致死性不整脈・徐脈 | 除細動、ペーシング、薬物治療で急変を止められる可能性 | wide QRS頻拍、VT/VF、完全房室ブロック、徐脈性ショック [5] |
++| 高 | 右室梗塞 | 硝酸薬や過剰利尿で悪化し得る | 下壁梗塞、右側胸部誘導、右室拡大、頸静脈怒張、肺うっ血が乏しい低血圧 [5] |
++| 高 | 心タンポナーデ | 心原性に見えて閉塞性ショックであり、治療が異なる | 心嚢液、右房/右室虚脱、頸静脈怒張、奇脈 [5,6] |
++| 高 | 肺塞栓 | 右室不全・低酸素・ショックの原因になる | 右室拡大、D-shaped LV、低酸素、Dダイマー、リスク因子 [6] |
++| 中 | 急性弁膜症・機械的合併症 | ACS後の急性MR、VSD、自由壁破裂は緊急対応が必要 | 新規雑音、急性肺水腫、局所壁運動異常、心エコー異常 [4,5] |
++| 中 | 敗血症・出血との混合ショック | 心原性所見があっても血管拡張や低容量が重なる | 発熱、感染巣、出血、Hb低下、温かい皮膚、広い脈圧 [2,6] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 12誘導心電図 | ACS、不整脈、伝導障害を拾う | 初回正常でも経時変化があり得るため再検する [4] |
++| ベッドサイド心エコー | LV/RV機能、壁運動、弁膜症、心嚢液、下大静脈を評価する | 画像が不十分なら心エコー可能な医師・技師に早期相談する [1,5] |
++| 肺エコー・胸部X線 | 肺うっ血、胸水、肺炎、気胸を評価する | 低血圧で肺うっ血があれば輸液方針を見直す [1,2] |
++| 血液ガス・乳酸 | 低灌流、酸塩基、呼吸不全の評価 | 乳酸上昇は心原性に限らず重症度のサインとして扱う [6] |
++| トロポニン、BNP/NT-proBNP | 心筋傷害、心不全を補助評価する | BNP高値だけで心原性とは断定しない。腎機能や慢性心不全で上がる [1,6] |
++| 採血一般、凝固、腎肝機能 | 臓器障害、出血、感染、薬剤調整を評価する | 昇圧薬、造影、MCSのリスク評価にも関わる [2,3] |
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- 原則は「低灌流を改善しながら、原因治療へつなぐ」。ACSでは再灌流、不整脈では除細動・ペーシング・抗不整脈、機械的合併症や重症弁膜症では循環器・心臓血管外科の判断が必要になる [4,5,7]。
++- うっ血が強い場合は、輸液を自動的に反復しない。少量投与で反応を見ても改善しない、または酸素化・肺うっ血が悪化する場合は方針を切り替える [1,2]。
++- 昇圧薬は冠灌流圧と臓器灌流を保つために検討される。AHA statementではノルエピネフリンが多くの心原性ショックで選択肢になり得ると整理されているが、日本では添付文書、施設手順、投与経路、末梢漏出対策を確認する [5,9]。
++- 強心薬は低心拍出が主体のときに検討されるが、頻脈、不整脈、虚血悪化のリスクがある。ドブタミン、ドパミンなどの使用は、添付文書と施設プロトコルに沿い、上級医・循環器・ICUと決める [1,5,9]。
++- 薬剤で灌流が保てない、急速に悪化する、酸素化不良が重なる場合はMCSを検討する。日本ではPCPS/ECMO/IMPELLAの適応と運用は施設経験、デバイス利用条件、チーム体制に依存する [2,3]。
++- ECLS-SHOCKでは急性MI関連ショックに対する routine ECLS の30日死亡改善は示されず、DanGer Shockでは選択されたSTEMI関連ショックでmicroaxial flow pumpが6か月死亡を下げた一方、合併症が増えた。MCSは「早く入れればよい」ではなく、対象選択、挿入・抜去、合併症管理まで含めたチーム判断が必要である [3,8]。
++
++日本での注意:
++
++- 海外文献の vasopressor/inotrope、shock team、advanced shock center、MCS の記載は、そのまま日本の薬剤名、用量、適応、保険、デバイス運用に置き換えない。PMDA添付文書、JCS/J4CS文書、施設プロトコル、地域の循環器救急体制を確認する [2,3,9,10]。
++- 厚生労働省の循環器病対策推進基本計画は、心疾患を含む循環器病の医療提供体制整備を政策課題として位置づけている。現場では、自施設で完結できる治療と、早期転院・搬送調整が必要な治療を最初から分けて考える [10]。
++
++## 図解
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 心原性、閉塞性、敗血症性、出血性のどれを最も疑うか。混合ショックとして扱うべきか。
++- 追加輸液をしてよい状況か。肺うっ血、右室梗塞、心タンポナーデ、出血の評価は十分か。
++- どの時点で循環器、ICU、カテーテル室、心臓血管外科、転院先へ連絡するか。
++- 昇圧薬・強心薬の選択、投与経路、モニタリング、末梢投与時の漏出対策、中心静脈路の要否。
++- 再灌流、除細動/ペーシング、IABP、PCPS/ECMO、IMPELLAなどの適応を検討する段階か [3,4]。
++
++## 患者説明
++
++- 「血圧が低いだけでなく、心臓のポンプ機能が落ちて全身の血流が足りない可能性があります。」
++- 「心電図、心臓の超音波、肺に水がたまっていないか、手足の冷たさや尿量を見て、心臓が原因かを急いで確認します。」
++- 「肺に水がたまっている場合、点滴を増やすと息苦しさが悪くなることがあります。血圧を支える薬や心臓の治療を専門チームと相談します。」
++- 「心筋梗塞や重い不整脈が原因なら、カテーテル治療や電気的治療が必要になることがあります。」
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## ピットフォール
++
++- 血圧値だけを見て「脱水」と決め、肺うっ血を確認しないまま輸液を反復する。
++- 心電図を1回だけ見て終わる。ACSや不整脈は経時的に変化する。
++- 心エコーで左室だけを見る。右室梗塞、肺塞栓、心タンポナーデ、急性弁膜症を見落とす。
++- 冷汗・末梢冷感・尿量低下・意識変化を「なんとなく重そう」で終わらせ、低灌流として共有しない。
++- 昇圧薬・強心薬の開始が目的化し、原因治療や転院・MCS検討が遅れる。
++- 海外ガイドラインの薬剤・デバイス記載を、そのまま日本の用量・保険・施設運用に当てはめる。
++
++## 関連ノート
++
++- 関連ノート候補: 「ショック患者の初期対応」「敗血症性ショックで最初に何をするか」「急性冠症候群を疑う胸痛で何を確認するか」「肺塞栓を疑うショックで何を確認するか」「ベッドサイド心エコーでショックをどう見るか」
++- 内部リンク化は、既存ノートの実在確認後に行う。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜循環器.md`
++
++## 参考文献
++
++[1] Kitai T, Kohsaka S, Kato T, et al. JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure. Circulation Journal. 2025;89(8):1278-1444. https://doi.org/10.1253/circj.CJ-25-0002
++
++[2] Nakashima T, Kondo T, Nakata J, et al. Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock Using a Delphi Method Approach: A Report of the Japan Critical Care Cardiology Committee (J4CS). Circulation Journal. 2025;89(7):998-1011. https://doi.org/10.1253/circj.CJ-25-0192
++
++[3] Nishimura T, Hirata Y, Ise T, et al. JCS/JSCVS/JCC/CVIT 2023 Guideline Focused Update on Indication and Operation of PCPS/ECMO/IMPELLA. Circulation Journal. 2024;88(6):1010-1046. https://doi.org/10.1253/circj.CJ-23-0698
++
++[4] Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Journal of the American College of Cardiology. 2025;85(22):2135-2237. https://doi.org/10.1016/j.jacc.2024.11.009
++
++[5] van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation. 2017;136(16):e232-e268. https://doi.org/10.1161/CIR.0000000000000525
++
++[6] Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies. Journal of the American College of Cardiology. 2022;79(9):933-946. https://doi.org/10.1016/j.jacc.2022.01.018
++
++[7] Hochman JS, Sleeper LA, Webb JG, et al. Early Revascularization in Acute Myocardial Infarction Complicated by Cardiogenic Shock. New England Journal of Medicine. 1999;341(9):625-634. https://doi.org/10.1056/NEJM199908263410901
++
++[8] Thiele H, Zeymer U, Akin I, et al. Extracorporeal Life Support in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2023;389:1286-1297. https://doi.org/10.1056/NEJMoa2307227 / Moller JE, Engstrom T, Jensen LO, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2024;390:1382-1393. https://doi.org/10.1056/NEJMoa2312572
++
++[9] PMDA. 医療用医薬品情報: ノルアドリナリン注1mg、ドブタミン塩酸塩製剤、イノバン注100mg. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119404A1026?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119402A1299?user=1
++
++[10] 厚生労働省. 循環器病対策推進基本計画（第2期）. 2023. https://www.mhlw.go.jp/stf/newpage_31654.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md'; Select-String -LiteralPath "'$note -Pattern '"'\\[[0-9]+\\]' -AllMatches | ForEach-Object { "'$_.Matches.Value } | Sort-Object -Unique' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md'; Select-String -LiteralPath "'$note -Pattern '"'�|Ã|Â|縺|譁|螟|mermaid|svg|canvas|graphviz|plantuml|ASCII' -CaseSensitive" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md'; (Select-String -LiteralPath "'$note -Pattern '"'"'^'"\\[[0-9]+\\]' | Measure-Object).Count" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md'; Select-String -LiteralPath "'$note -Pattern '"'"'!'"\\[' | ForEach-Object { "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1356ms:
+ succeeded in 1425ms:
+![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
+![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
+![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
+![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
+![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
+![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
+
+ succeeded in 1430ms:
+10
+
+ succeeded in 1517ms:
+[1]
+[10]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..94ec9da33ac9016a0ab7b8996367cca932d8b5bd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "心原性ショックを疑う低血圧患者で何を確認するか"
++description: "心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。"
++aliases:
++  - "心原性ショックの確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心原性ショックを疑う低血圧患者で何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心原性ショックを疑う低血圧患者で何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心原性ショックを疑う低血圧患者で何を確認するか。
++
++## まず結論
++
++- 低血圧だけで心原性ショックとは判断しない。低灌流（意識変化、冷汗、末梢冷感、尿量低下、乳酸上昇）と、心原性を示す所見（心電図異常、心エコー異常、肺うっ血、頸静脈怒張など）を同時に確認する [1,2]。
++- 最初の数分は「心電図」「心エコー」「肺うっ血」「末梢冷感」を並行して見る。ST変化・新規脚ブロック・致死性不整脈、左室/右室機能低下、急性弁膜症、心嚢液貯留、B-lineや胸水があれば心原性・閉塞性を強く疑う [1,2,5]。
++- うっ血がある低血圧に漫然と大量輸液を行うと、肺水腫と酸素化を悪化させる可能性がある。輸液反応性が不明な場合は、少量で再評価し、昇圧薬・強心薬・利尿・再灌流・MCSの要否を上級医、循環器、ICUと早期に相談する [1,2,5]。
++- 急性冠症候群による心原性ショックでは、早期再灌流が予後改善に直結する重要介入である [4,7]。ただし、敗血症、出血、肺塞栓、心タンポナーデ、緊張性気胸などは並行して除外する [2,6]。
++- 日本で使用する昇圧薬・強心薬・MCSは、薬剤添付文書、施設プロトコル、実施可能な循環器/ICU体制に依存する。投与量やデバイス選択は研修医単独で決めず、施設手順に沿って確認する [3,9,10]。
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++## 判断の型
++
++1. ショックか：低血圧に加えて、低灌流のサインを探す。血圧値だけでなく、意識、皮膚、尿量、乳酸、腎機能、肝胆道系酵素、末梢冷感の変化を見る [1,6]。
++2. 心臓が原因か：12誘導心電図、ベッドサイド心エコー、肺エコー/胸部X線、頸静脈怒張、ラ音、末梢冷感を組み合わせる。左室・右室・弁・心嚢液の異常を短時間で拾う [1,2,5]。
++3. うっ血があるか：肺B-line、胸水、ラ音、低酸素、頸静脈怒張があれば、大量輸液よりも循環器・ICUへの早期エスカレーションを優先する [1,2]。
++4. 原因治療に直結する病態か：ACS、不整脈、機械的合併症、重症弁膜症、心筋炎、右室梗塞、肺塞栓、心タンポナーデを探す [2,4,5]。
++5. 重症度を共有するか：SCAI SHOCK分類のA-Eは、悪化速度とエスカレーションの必要性をチーム内で共有する言語として有用である [6]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、心電図モニター、血圧、SpO2、静脈路、採血、動脈血/静脈血ガス、乳酸を同時に進める [1,5]。
++- 12誘導心電図を早期に取り、ST上昇/低下、新規脚ブロック、徐脈、頻拍、心室性不整脈、ペーシング不全を確認する [4,5]。
++- ベッドサイド心エコーで、左室収縮、右室拡大/収縮低下、局所壁運動、重症弁膜症、乳頭筋断裂を示唆する僧帽弁逆流、心嚢液、下大静脈を確認する [1,5]。
++- 肺うっ血を、ラ音、低酸素、肺エコーB-line、胸部X線で見る。肺うっ血が強い場合、低血圧でも大量輸液は危険になり得る [1,2]。
++- 心原性が疑わしい時点で、上級医、循環器、ICU、カテーテル室、必要時は心臓血管外科へ早めに共有する。搬送・転院が必要な施設では、遅らせない [2,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群による心原性ショック | 早期再灌流が予後に関わる | 胸痛、ST変化、新規脚ブロック、壁運動異常、トロポニン上昇 [4,7] |
++| 高 | 致死性不整脈・徐脈 | 除細動、ペーシング、薬物治療で急変を止められる可能性 | wide QRS頻拍、VT/VF、完全房室ブロック、徐脈性ショック [5] |
++| 高 | 右室梗塞 | 硝酸薬や過剰利尿で悪化し得る | 下壁梗塞、右側胸部誘導、右室拡大、頸静脈怒張、肺うっ血が乏しい低血圧 [5] |
++| 高 | 心タンポナーデ | 心原性に見えて閉塞性ショックであり、治療が異なる | 心嚢液、右房/右室虚脱、頸静脈怒張、奇脈 [5,6] |
++| 高 | 肺塞栓 | 右室不全・低酸素・ショックの原因になる | 右室拡大、D-shaped LV、低酸素、Dダイマー、リスク因子 [6] |
++| 中 | 急性弁膜症・機械的合併症 | ACS後の急性MR、VSD、自由壁破裂は緊急対応が必要 | 新規雑音、急性肺水腫、局所壁運動異常、心エコー異常 [4,5] |
++| 中 | 敗血症・出血との混合ショック | 心原性所見があっても血管拡張や低容量が重なる | 発熱、感染巣、出血、Hb低下、温かい皮膚、広い脈圧 [2,6] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 12誘導心電図 | ACS、不整脈、伝導障害を拾う | 初回正常でも経時変化があり得るため再検する [4] |
++| ベッドサイド心エコー | LV/RV機能、壁運動、弁膜症、心嚢液、下大静脈を評価する | 画像が不十分なら心エコー可能な医師・技師に早期相談する [1,5] |
++| 肺エコー・胸部X線 | 肺うっ血、胸水、肺炎、気胸を評価する | 低血圧で肺うっ血があれば輸液方針を見直す [1,2] |
++| 血液ガス・乳酸 | 低灌流、酸塩基、呼吸不全の評価 | 乳酸上昇は心原性に限らず重症度のサインとして扱う [6] |
++| トロポニン、BNP/NT-proBNP | 心筋傷害、心不全を補助評価する | BNP高値だけで心原性とは断定しない。腎機能や慢性心不全で上がる [1,6] |
++| 採血一般、凝固、腎肝機能 | 臓器障害、出血、感染、薬剤調整を評価する | 昇圧薬、造影、MCSのリスク評価にも関わる [2,3] |
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- 原則は「低灌流を改善しながら、原因治療へつなぐ」。ACSでは再灌流、不整脈では除細動・ペーシング・抗不整脈、機械的合併症や重症弁膜症では循環器・心臓血管外科の判断が必要になる [4,5,7]。
++- うっ血が強い場合は、輸液を自動的に反復しない。少量投与で反応を見ても改善しない、または酸素化・肺うっ血が悪化する場合は方針を切り替える [1,2]。
++- 昇圧薬は冠灌流圧と臓器灌流を保つために検討される。AHA statementではノルエピネフリンが多くの心原性ショックで選択肢になり得ると整理されているが、日本では添付文書、施設手順、投与経路、末梢漏出対策を確認する [5,9]。
++- 強心薬は低心拍出が主体のときに検討されるが、頻脈、不整脈、虚血悪化のリスクがある。ドブタミン、ドパミンなどの使用は、添付文書と施設プロトコルに沿い、上級医・循環器・ICUと決める [1,5,9]。
++- 薬剤で灌流が保てない、急速に悪化する、酸素化不良が重なる場合はMCSを検討する。日本ではPCPS/ECMO/IMPELLAの適応と運用は施設経験、デバイス利用条件、チーム体制に依存する [2,3]。
++- ECLS-SHOCKでは急性MI関連ショックに対する routine ECLS の30日死亡改善は示されず、DanGer Shockでは選択されたSTEMI関連ショックでmicroaxial flow pumpが6か月死亡を下げた一方、合併症が増えた。MCSは「早く入れればよい」ではなく、対象選択、挿入・抜去、合併症管理まで含めたチーム判断が必要である [3,8]。
++
++日本での注意:
++
++- 海外文献の vasopressor/inotrope、shock team、advanced shock center、MCS の記載は、そのまま日本の薬剤名、用量、適応、保険、デバイス運用に置き換えない。PMDA添付文書、JCS/J4CS文書、施設プロトコル、地域の循環器救急体制を確認する [2,3,9,10]。
++- 厚生労働省の循環器病対策推進基本計画は、心疾患を含む循環器病の医療提供体制整備を政策課題として位置づけている。現場では、自施設で完結できる治療と、早期転院・搬送調整が必要な治療を最初から分けて考える [10]。
++
++## 図解
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 心原性、閉塞性、敗血症性、出血性のどれを最も疑うか。混合ショックとして扱うべきか。
++- 追加輸液をしてよい状況か。肺うっ血、右室梗塞、心タンポナーデ、出血の評価は十分か。
++- どの時点で循環器、ICU、カテーテル室、心臓血管外科、転院先へ連絡するか。
++- 昇圧薬・強心薬の選択、投与経路、モニタリング、末梢投与時の漏出対策、中心静脈路の要否。
++- 再灌流、除細動/ペーシング、IABP、PCPS/ECMO、IMPELLAなどの適応を検討する段階か [3,4]。
++
++## 患者説明
++
++- 「血圧が低いだけでなく、心臓のポンプ機能が落ちて全身の血流が足りない可能性があります。」
++- 「心電図、心臓の超音波、肺に水がたまっていないか、手足の冷たさや尿量を見て、心臓が原因かを急いで確認します。」
++- 「肺に水がたまっている場合、点滴を増やすと息苦しさが悪くなることがあります。血圧を支える薬や心臓の治療を専門チームと相談します。」
++- 「心筋梗塞や重い不整脈が原因なら、カテーテル治療や電気的治療が必要になることがあります。」
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## ピットフォール
++
++- 血圧値だけを見て「脱水」と決め、肺うっ血を確認しないまま輸液を反復する。
++- 心電図を1回だけ見て終わる。ACSや不整脈は経時的に変化する。
++- 心エコーで左室だけを見る。右室梗塞、肺塞栓、心タンポナーデ、急性弁膜症を見落とす。
++- 冷汗・末梢冷感・尿量低下・意識変化を「なんとなく重そう」で終わらせ、低灌流として共有しない。
++- 昇圧薬・強心薬の開始が目的化し、原因治療や転院・MCS検討が遅れる。
++- 海外ガイドラインの薬剤・デバイス記載を、そのまま日本の用量・保険・施設運用に当てはめる。
++
++## 関連ノート
++
++- 関連ノート候補: 「ショック患者の初期対応」「敗血症性ショックで最初に何をするか」「急性冠症候群を疑う胸痛で何を確認するか」「肺塞栓を疑うショックで何を確認するか」「ベッドサイド心エコーでショックをどう見るか」
++- 内部リンク化は、既存ノートの実在確認後に行う。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜循環器.md`
++
++## 参考文献
++
++[1] Kitai T, Kohsaka S, Kato T, et al. JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure. Circulation Journal. 2025;89(8):1278-1444. https://doi.org/10.1253/circj.CJ-25-0002
++
++[2] Nakashima T, Kondo T, Nakata J, et al. Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock Using a Delphi Method Approach: A Report of the Japan Critical Care Cardiology Committee (J4CS). Circulation Journal. 2025;89(7):998-1011. https://doi.org/10.1253/circj.CJ-25-0192
++
++[3] Nishimura T, Hirata Y, Ise T, et al. JCS/JSCVS/JCC/CVIT 2023 Guideline Focused Update on Indication and Operation of PCPS/ECMO/IMPELLA. Circulation Journal. 2024;88(6):1010-1046. https://doi.org/10.1253/circj.CJ-23-0698
++
++[4] Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Journal of the American College of Cardiology. 2025;85(22):2135-2237. https://doi.org/10.1016/j.jacc.2024.11.009
++
++[5] van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation. 2017;136(16):e232-e268. https://doi.org/10.1161/CIR.0000000000000525
++
++[6] Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies. Journal of the American College of Cardiology. 2022;79(9):933-946. https://doi.org/10.1016/j.jacc.2022.01.018
++
++[7] Hochman JS, Sleeper LA, Webb JG, et al. Early Revascularization in Acute Myocardial Infarction Complicated by Cardiogenic Shock. New England Journal of Medicine. 1999;341(9):625-634. https://doi.org/10.1056/NEJM199908263410901
++
++[8] Thiele H, Zeymer U, Akin I, et al. Extracorporeal Life Support in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2023;389:1286-1297. https://doi.org/10.1056/NEJMoa2307227 / Moller JE, Engstrom T, Jensen LO, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2024;390:1382-1393. https://doi.org/10.1056/NEJMoa2312572
++
++[9] PMDA. 医療用医薬品情報: ノルアドリナリン注1mg、ドブタミン塩酸塩製剤、イノバン注100mg. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119404A1026?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119402A1299?user=1
++
++[10] 厚生労働省. 循環器病対策推進基本計画（第2期）. 2023. https://www.mhlw.go.jp/stf/newpage_31654.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+公開前チェックでは、標準見出し、引用番号1-10、PNG画像3ファイルの実在、mojibake・禁止図解形式の混入なしを確認しました。最後に変更ファイル一覧を確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:16:36.704993Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.6 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 593ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..94ec9da33ac9016a0ab7b8996367cca932d8b5bd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "心原性ショックを疑う低血圧患者で何を確認するか"
++description: "心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。"
++aliases:
++  - "心原性ショックの確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心原性ショックを疑う低血圧患者で何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心原性ショックを疑う低血圧患者で何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心原性ショックを疑う低血圧患者で何を確認するか。
++
++## まず結論
++
++- 低血圧だけで心原性ショックとは判断しない。低灌流（意識変化、冷汗、末梢冷感、尿量低下、乳酸上昇）と、心原性を示す所見（心電図異常、心エコー異常、肺うっ血、頸静脈怒張など）を同時に確認する [1,2]。
++- 最初の数分は「心電図」「心エコー」「肺うっ血」「末梢冷感」を並行して見る。ST変化・新規脚ブロック・致死性不整脈、左室/右室機能低下、急性弁膜症、心嚢液貯留、B-lineや胸水があれば心原性・閉塞性を強く疑う [1,2,5]。
++- うっ血がある低血圧に漫然と大量輸液を行うと、肺水腫と酸素化を悪化させる可能性がある。輸液反応性が不明な場合は、少量で再評価し、昇圧薬・強心薬・利尿・再灌流・MCSの要否を上級医、循環器、ICUと早期に相談する [1,2,5]。
++- 急性冠症候群による心原性ショックでは、早期再灌流が予後改善に直結する重要介入である [4,7]。ただし、敗血症、出血、肺塞栓、心タンポナーデ、緊張性気胸などは並行して除外する [2,6]。
++- 日本で使用する昇圧薬・強心薬・MCSは、薬剤添付文書、施設プロトコル、実施可能な循環器/ICU体制に依存する。投与量やデバイス選択は研修医単独で決めず、施設手順に沿って確認する [3,9,10]。
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++## 判断の型
++
++1. ショックか：低血圧に加えて、低灌流のサインを探す。血圧値だけでなく、意識、皮膚、尿量、乳酸、腎機能、肝胆道系酵素、末梢冷感の変化を見る [1,6]。
++2. 心臓が原因か：12誘導心電図、ベッドサイド心エコー、肺エコー/胸部X線、頸静脈怒張、ラ音、末梢冷感を組み合わせる。左室・右室・弁・心嚢液の異常を短時間で拾う [1,2,5]。
++3. うっ血があるか：肺B-line、胸水、ラ音、低酸素、頸静脈怒張があれば、大量輸液よりも循環器・ICUへの早期エスカレーションを優先する [1,2]。
++4. 原因治療に直結する病態か：ACS、不整脈、機械的合併症、重症弁膜症、心筋炎、右室梗塞、肺塞栓、心タンポナーデを探す [2,4,5]。
++5. 重症度を共有するか：SCAI SHOCK分類のA-Eは、悪化速度とエスカレーションの必要性をチーム内で共有する言語として有用である [6]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、心電図モニター、血圧、SpO2、静脈路、採血、動脈血/静脈血ガス、乳酸を同時に進める [1,5]。
++- 12誘導心電図を早期に取り、ST上昇/低下、新規脚ブロック、徐脈、頻拍、心室性不整脈、ペーシング不全を確認する [4,5]。
++- ベッドサイド心エコーで、左室収縮、右室拡大/収縮低下、局所壁運動、重症弁膜症、乳頭筋断裂を示唆する僧帽弁逆流、心嚢液、下大静脈を確認する [1,5]。
++- 肺うっ血を、ラ音、低酸素、肺エコーB-line、胸部X線で見る。肺うっ血が強い場合、低血圧でも大量輸液は危険になり得る [1,2]。
++- 心原性が疑わしい時点で、上級医、循環器、ICU、カテーテル室、必要時は心臓血管外科へ早めに共有する。搬送・転院が必要な施設では、遅らせない [2,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群による心原性ショック | 早期再灌流が予後に関わる | 胸痛、ST変化、新規脚ブロック、壁運動異常、トロポニン上昇 [4,7] |
++| 高 | 致死性不整脈・徐脈 | 除細動、ペーシング、薬物治療で急変を止められる可能性 | wide QRS頻拍、VT/VF、完全房室ブロック、徐脈性ショック [5] |
++| 高 | 右室梗塞 | 硝酸薬や過剰利尿で悪化し得る | 下壁梗塞、右側胸部誘導、右室拡大、頸静脈怒張、肺うっ血が乏しい低血圧 [5] |
++| 高 | 心タンポナーデ | 心原性に見えて閉塞性ショックであり、治療が異なる | 心嚢液、右房/右室虚脱、頸静脈怒張、奇脈 [5,6] |
++| 高 | 肺塞栓 | 右室不全・低酸素・ショックの原因になる | 右室拡大、D-shaped LV、低酸素、Dダイマー、リスク因子 [6] |
++| 中 | 急性弁膜症・機械的合併症 | ACS後の急性MR、VSD、自由壁破裂は緊急対応が必要 | 新規雑音、急性肺水腫、局所壁運動異常、心エコー異常 [4,5] |
++| 中 | 敗血症・出血との混合ショック | 心原性所見があっても血管拡張や低容量が重なる | 発熱、感染巣、出血、Hb低下、温かい皮膚、広い脈圧 [2,6] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 12誘導心電図 | ACS、不整脈、伝導障害を拾う | 初回正常でも経時変化があり得るため再検する [4] |
++| ベッドサイド心エコー | LV/RV機能、壁運動、弁膜症、心嚢液、下大静脈を評価する | 画像が不十分なら心エコー可能な医師・技師に早期相談する [1,5] |
++| 肺エコー・胸部X線 | 肺うっ血、胸水、肺炎、気胸を評価する | 低血圧で肺うっ血があれば輸液方針を見直す [1,2] |
++| 血液ガス・乳酸 | 低灌流、酸塩基、呼吸不全の評価 | 乳酸上昇は心原性に限らず重症度のサインとして扱う [6] |
++| トロポニン、BNP/NT-proBNP | 心筋傷害、心不全を補助評価する | BNP高値だけで心原性とは断定しない。腎機能や慢性心不全で上がる [1,6] |
++| 採血一般、凝固、腎肝機能 | 臓器障害、出血、感染、薬剤調整を評価する | 昇圧薬、造影、MCSのリスク評価にも関わる [2,3] |
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- 原則は「低灌流を改善しながら、原因治療へつなぐ」。ACSでは再灌流、不整脈では除細動・ペーシング・抗不整脈、機械的合併症や重症弁膜症では循環器・心臓血管外科の判断が必要になる [4,5,7]。
++- うっ血が強い場合は、輸液を自動的に反復しない。少量投与で反応を見ても改善しない、または酸素化・肺うっ血が悪化する場合は方針を切り替える [1,2]。
++- 昇圧薬は冠灌流圧と臓器灌流を保つために検討される。AHA statementではノルエピネフリンが多くの心原性ショックで選択肢になり得ると整理されているが、日本では添付文書、施設手順、投与経路、末梢漏出対策を確認する [5,9]。
++- 強心薬は低心拍出が主体のときに検討されるが、頻脈、不整脈、虚血悪化のリスクがある。ドブタミン、ドパミンなどの使用は、添付文書と施設プロトコルに沿い、上級医・循環器・ICUと決める [1,5,9]。
++- 薬剤で灌流が保てない、急速に悪化する、酸素化不良が重なる場合はMCSを検討する。日本ではPCPS/ECMO/IMPELLAの適応と運用は施設経験、デバイス利用条件、チーム体制に依存する [2,3]。
++- ECLS-SHOCKでは急性MI関連ショックに対する routine ECLS の30日死亡改善は示されず、DanGer Shockでは選択されたSTEMI関連ショックでmicroaxial flow pumpが6か月死亡を下げた一方、合併症が増えた。MCSは「早く入れればよい」ではなく、対象選択、挿入・抜去、合併症管理まで含めたチーム判断が必要である [3,8]。
++
++日本での注意:
++
++- 海外文献の vasopressor/inotrope、shock team、advanced shock center、MCS の記載は、そのまま日本の薬剤名、用量、適応、保険、デバイス運用に置き換えない。PMDA添付文書、JCS/J4CS文書、施設プロトコル、地域の循環器救急体制を確認する [2,3,9,10]。
++- 厚生労働省の循環器病対策推進基本計画は、心疾患を含む循環器病の医療提供体制整備を政策課題として位置づけている。現場では、自施設で完結できる治療と、早期転院・搬送調整が必要な治療を最初から分けて考える [10]。
++
++## 図解
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 心原性、閉塞性、敗血症性、出血性のどれを最も疑うか。混合ショックとして扱うべきか。
++- 追加輸液をしてよい状況か。肺うっ血、右室梗塞、心タンポナーデ、出血の評価は十分か。
++- どの時点で循環器、ICU、カテーテル室、心臓血管外科、転院先へ連絡するか。
++- 昇圧薬・強心薬の選択、投与経路、モニタリング、末梢投与時の漏出対策、中心静脈路の要否。
++- 再灌流、除細動/ペーシング、IABP、PCPS/ECMO、IMPELLAなどの適応を検討する段階か [3,4]。
++
++## 患者説明
++
++- 「血圧が低いだけでなく、心臓のポンプ機能が落ちて全身の血流が足りない可能性があります。」
++- 「心電図、心臓の超音波、肺に水がたまっていないか、手足の冷たさや尿量を見て、心臓が原因かを急いで確認します。」
++- 「肺に水がたまっている場合、点滴を増やすと息苦しさが悪くなることがあります。血圧を支える薬や心臓の治療を専門チームと相談します。」
++- 「心筋梗塞や重い不整脈が原因なら、カテーテル治療や電気的治療が必要になることがあります。」
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## ピットフォール
++
++- 血圧値だけを見て「脱水」と決め、肺うっ血を確認しないまま輸液を反復する。
++- 心電図を1回だけ見て終わる。ACSや不整脈は経時的に変化する。
++- 心エコーで左室だけを見る。右室梗塞、肺塞栓、心タンポナーデ、急性弁膜症を見落とす。
++- 冷汗・末梢冷感・尿量低下・意識変化を「なんとなく重そう」で終わらせ、低灌流として共有しない。
++- 昇圧薬・強心薬の開始が目的化し、原因治療や転院・MCS検討が遅れる。
++- 海外ガイドラインの薬剤・デバイス記載を、そのまま日本の用量・保険・施設運用に当てはめる。
++
++## 関連ノート
++
++- 関連ノート候補: 「ショック患者の初期対応」「敗血症性ショックで最初に何をするか」「急性冠症候群を疑う胸痛で何を確認するか」「肺塞栓を疑うショックで何を確認するか」「ベッドサイド心エコーでショックをどう見るか」
++- 内部リンク化は、既存ノートの実在確認後に行う。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜循環器.md`
++
++## 参考文献
++
++[1] Kitai T, Kohsaka S, Kato T, et al. JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure. Circulation Journal. 2025;89(8):1278-1444. https://doi.org/10.1253/circj.CJ-25-0002
++
++[2] Nakashima T, Kondo T, Nakata J, et al. Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock Using a Delphi Method Approach: A Report of the Japan Critical Care Cardiology Committee (J4CS). Circulation Journal. 2025;89(7):998-1011. https://doi.org/10.1253/circj.CJ-25-0192
++
++[3] Nishimura T, Hirata Y, Ise T, et al. JCS/JSCVS/JCC/CVIT 2023 Guideline Focused Update on Indication and Operation of PCPS/ECMO/IMPELLA. Circulation Journal. 2024;88(6):1010-1046. https://doi.org/10.1253/circj.CJ-23-0698
++
++[4] Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Journal of the American College of Cardiology. 2025;85(22):2135-2237. https://doi.org/10.1016/j.jacc.2024.11.009
++
++[5] van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation. 2017;136(16):e232-e268. https://doi.org/10.1161/CIR.0000000000000525
++
++[6] Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies. Journal of the American College of Cardiology. 2022;79(9):933-946. https://doi.org/10.1016/j.jacc.2022.01.018
++
++[7] Hochman JS, Sleeper LA, Webb JG, et al. Early Revascularization in Acute Myocardial Infarction Complicated by Cardiogenic Shock. New England Journal of Medicine. 1999;341(9):625-634. https://doi.org/10.1056/NEJM199908263410901
++
++[8] Thiele H, Zeymer U, Akin I, et al. Extracorporeal Life Support in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2023;389:1286-1297. https://doi.org/10.1056/NEJMoa2307227 / Moller JE, Engstrom T, Jensen LO, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2024;390:1382-1393. https://doi.org/10.1056/NEJMoa2312572
++
++[9] PMDA. 医療用医薬品情報: ノルアドリナリン注1mg、ドブタミン塩酸塩製剤、イノバン注100mg. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119404A1026?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119402A1299?user=1
++
++[10] 厚生労働省. 循環器病対策推進基本計画（第2期）. 2023. https://www.mhlw.go.jp/stf/newpage_31654.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成しました。
+
+記事ファイル:
+[心原性ショックを疑う低血圧患者で何を確認するか.md](</C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md>)
+
+作成した図解ファイル:
+- [心原性ショックを疑う低血圧患者で何を確認するか_01.png](</C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png>)
+- [心原性ショックを疑う低血圧患者で何を確認するか_02.png](</C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png>)
+- [心原性ショックを疑う低血圧患者で何を確認するか_03.png](</C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png>)
+
+確認した日本の主要ソース:
+JCS/JHFS 2025 心不全ガイドライン、J4CS 2025 cardiogenic shock expert consensus、JCS 2023 MCS focused update、PMDA添付文書、厚生労働省 循環器病対策推進基本計画。
+
+確認した海外・国際主要ソース:
+2025 ACC/AHA ACS guideline、AHA cardiogenic shock scientific statement、SCAI SHOCK分類、SHOCK trial、ECLS-SHOCK、DanGer Shock。
+
+公開前チェック:
+標準frontmatter・見出し、本文引用 `[1]`-`[10]` と参考文献対応、PNG画像3件の実在、mojibake・SVG/Mermaid等の禁止図解形式なしを確認済みです。なお、このフォルダは git repository ではなかったため `git status` は確認できませんでした。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..94ec9da33ac9016a0ab7b8996367cca932d8b5bd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/心原性ショックを疑う低血圧患者で何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "心原性ショックを疑う低血圧患者で何を確認するか"
++description: "心電図・心エコー・肺うっ血・末梢冷感から心原性を見抜き、過剰輸液を避ける。"
++aliases:
++  - "心原性ショックの確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心原性ショックを疑う低血圧患者で何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心原性ショックを疑う低血圧患者で何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心原性ショックを疑う低血圧患者で何を確認するか。
++
++## まず結論
++
++- 低血圧だけで心原性ショックとは判断しない。低灌流（意識変化、冷汗、末梢冷感、尿量低下、乳酸上昇）と、心原性を示す所見（心電図異常、心エコー異常、肺うっ血、頸静脈怒張など）を同時に確認する [1,2]。
++- 最初の数分は「心電図」「心エコー」「肺うっ血」「末梢冷感」を並行して見る。ST変化・新規脚ブロック・致死性不整脈、左室/右室機能低下、急性弁膜症、心嚢液貯留、B-lineや胸水があれば心原性・閉塞性を強く疑う [1,2,5]。
++- うっ血がある低血圧に漫然と大量輸液を行うと、肺水腫と酸素化を悪化させる可能性がある。輸液反応性が不明な場合は、少量で再評価し、昇圧薬・強心薬・利尿・再灌流・MCSの要否を上級医、循環器、ICUと早期に相談する [1,2,5]。
++- 急性冠症候群による心原性ショックでは、早期再灌流が予後改善に直結する重要介入である [4,7]。ただし、敗血症、出血、肺塞栓、心タンポナーデ、緊張性気胸などは並行して除外する [2,6]。
++- 日本で使用する昇圧薬・強心薬・MCSは、薬剤添付文書、施設プロトコル、実施可能な循環器/ICU体制に依存する。投与量やデバイス選択は研修医単独で決めず、施設手順に沿って確認する [3,9,10]。
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++## 判断の型
++
++1. ショックか：低血圧に加えて、低灌流のサインを探す。血圧値だけでなく、意識、皮膚、尿量、乳酸、腎機能、肝胆道系酵素、末梢冷感の変化を見る [1,6]。
++2. 心臓が原因か：12誘導心電図、ベッドサイド心エコー、肺エコー/胸部X線、頸静脈怒張、ラ音、末梢冷感を組み合わせる。左室・右室・弁・心嚢液の異常を短時間で拾う [1,2,5]。
++3. うっ血があるか：肺B-line、胸水、ラ音、低酸素、頸静脈怒張があれば、大量輸液よりも循環器・ICUへの早期エスカレーションを優先する [1,2]。
++4. 原因治療に直結する病態か：ACS、不整脈、機械的合併症、重症弁膜症、心筋炎、右室梗塞、肺塞栓、心タンポナーデを探す [2,4,5]。
++5. 重症度を共有するか：SCAI SHOCK分類のA-Eは、悪化速度とエスカレーションの必要性をチーム内で共有する言語として有用である [6]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温を確認し、心電図モニター、血圧、SpO2、静脈路、採血、動脈血/静脈血ガス、乳酸を同時に進める [1,5]。
++- 12誘導心電図を早期に取り、ST上昇/低下、新規脚ブロック、徐脈、頻拍、心室性不整脈、ペーシング不全を確認する [4,5]。
++- ベッドサイド心エコーで、左室収縮、右室拡大/収縮低下、局所壁運動、重症弁膜症、乳頭筋断裂を示唆する僧帽弁逆流、心嚢液、下大静脈を確認する [1,5]。
++- 肺うっ血を、ラ音、低酸素、肺エコーB-line、胸部X線で見る。肺うっ血が強い場合、低血圧でも大量輸液は危険になり得る [1,2]。
++- 心原性が疑わしい時点で、上級医、循環器、ICU、カテーテル室、必要時は心臓血管外科へ早めに共有する。搬送・転院が必要な施設では、遅らせない [2,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群による心原性ショック | 早期再灌流が予後に関わる | 胸痛、ST変化、新規脚ブロック、壁運動異常、トロポニン上昇 [4,7] |
++| 高 | 致死性不整脈・徐脈 | 除細動、ペーシング、薬物治療で急変を止められる可能性 | wide QRS頻拍、VT/VF、完全房室ブロック、徐脈性ショック [5] |
++| 高 | 右室梗塞 | 硝酸薬や過剰利尿で悪化し得る | 下壁梗塞、右側胸部誘導、右室拡大、頸静脈怒張、肺うっ血が乏しい低血圧 [5] |
++| 高 | 心タンポナーデ | 心原性に見えて閉塞性ショックであり、治療が異なる | 心嚢液、右房/右室虚脱、頸静脈怒張、奇脈 [5,6] |
++| 高 | 肺塞栓 | 右室不全・低酸素・ショックの原因になる | 右室拡大、D-shaped LV、低酸素、Dダイマー、リスク因子 [6] |
++| 中 | 急性弁膜症・機械的合併症 | ACS後の急性MR、VSD、自由壁破裂は緊急対応が必要 | 新規雑音、急性肺水腫、局所壁運動異常、心エコー異常 [4,5] |
++| 中 | 敗血症・出血との混合ショック | 心原性所見があっても血管拡張や低容量が重なる | 発熱、感染巣、出血、Hb低下、温かい皮膚、広い脈圧 [2,6] |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 12誘導心電図 | ACS、不整脈、伝導障害を拾う | 初回正常でも経時変化があり得るため再検する [4] |
++| ベッドサイド心エコー | LV/RV機能、壁運動、弁膜症、心嚢液、下大静脈を評価する | 画像が不十分なら心エコー可能な医師・技師に早期相談する [1,5] |
++| 肺エコー・胸部X線 | 肺うっ血、胸水、肺炎、気胸を評価する | 低血圧で肺うっ血があれば輸液方針を見直す [1,2] |
++| 血液ガス・乳酸 | 低灌流、酸塩基、呼吸不全の評価 | 乳酸上昇は心原性に限らず重症度のサインとして扱う [6] |
++| トロポニン、BNP/NT-proBNP | 心筋傷害、心不全を補助評価する | BNP高値だけで心原性とは断定しない。腎機能や慢性心不全で上がる [1,6] |
++| 採血一般、凝固、腎肝機能 | 臓器障害、出血、感染、薬剤調整を評価する | 昇圧薬、造影、MCSのリスク評価にも関わる [2,3] |
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- 原則は「低灌流を改善しながら、原因治療へつなぐ」。ACSでは再灌流、不整脈では除細動・ペーシング・抗不整脈、機械的合併症や重症弁膜症では循環器・心臓血管外科の判断が必要になる [4,5,7]。
++- うっ血が強い場合は、輸液を自動的に反復しない。少量投与で反応を見ても改善しない、または酸素化・肺うっ血が悪化する場合は方針を切り替える [1,2]。
++- 昇圧薬は冠灌流圧と臓器灌流を保つために検討される。AHA statementではノルエピネフリンが多くの心原性ショックで選択肢になり得ると整理されているが、日本では添付文書、施設手順、投与経路、末梢漏出対策を確認する [5,9]。
++- 強心薬は低心拍出が主体のときに検討されるが、頻脈、不整脈、虚血悪化のリスクがある。ドブタミン、ドパミンなどの使用は、添付文書と施設プロトコルに沿い、上級医・循環器・ICUと決める [1,5,9]。
++- 薬剤で灌流が保てない、急速に悪化する、酸素化不良が重なる場合はMCSを検討する。日本ではPCPS/ECMO/IMPELLAの適応と運用は施設経験、デバイス利用条件、チーム体制に依存する [2,3]。
++- ECLS-SHOCKでは急性MI関連ショックに対する routine ECLS の30日死亡改善は示されず、DanGer Shockでは選択されたSTEMI関連ショックでmicroaxial flow pumpが6か月死亡を下げた一方、合併症が増えた。MCSは「早く入れればよい」ではなく、対象選択、挿入・抜去、合併症管理まで含めたチーム判断が必要である [3,8]。
++
++日本での注意:
++
++- 海外文献の vasopressor/inotrope、shock team、advanced shock center、MCS の記載は、そのまま日本の薬剤名、用量、適応、保険、デバイス運用に置き換えない。PMDA添付文書、JCS/J4CS文書、施設プロトコル、地域の循環器救急体制を確認する [2,3,9,10]。
++- 厚生労働省の循環器病対策推進基本計画は、心疾患を含む循環器病の医療提供体制整備を政策課題として位置づけている。現場では、自施設で完結できる治療と、早期転院・搬送調整が必要な治療を最初から分けて考える [10]。
++
++## 図解
++
++![心原性ショックの確認ポイント](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_01.png)
++
++![心原性ショック疑いの初期アルゴリズム](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_02.png)
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 心原性、閉塞性、敗血症性、出血性のどれを最も疑うか。混合ショックとして扱うべきか。
++- 追加輸液をしてよい状況か。肺うっ血、右室梗塞、心タンポナーデ、出血の評価は十分か。
++- どの時点で循環器、ICU、カテーテル室、心臓血管外科、転院先へ連絡するか。
++- 昇圧薬・強心薬の選択、投与経路、モニタリング、末梢投与時の漏出対策、中心静脈路の要否。
++- 再灌流、除細動/ペーシング、IABP、PCPS/ECMO、IMPELLAなどの適応を検討する段階か [3,4]。
++
++## 患者説明
++
++- 「血圧が低いだけでなく、心臓のポンプ機能が落ちて全身の血流が足りない可能性があります。」
++- 「心電図、心臓の超音波、肺に水がたまっていないか、手足の冷たさや尿量を見て、心臓が原因かを急いで確認します。」
++- 「肺に水がたまっている場合、点滴を増やすと息苦しさが悪くなることがあります。血圧を支える薬や心臓の治療を専門チームと相談します。」
++- 「心筋梗塞や重い不整脈が原因なら、カテーテル治療や電気的治療が必要になることがあります。」
++
++![心原性ショックの説明と安全確認](../../assets/diagrams/心原性ショックを疑う低血圧患者で何を確認するか/心原性ショックを疑う低血圧患者で何を確認するか_03.png)
++
++## ピットフォール
++
++- 血圧値だけを見て「脱水」と決め、肺うっ血を確認しないまま輸液を反復する。
++- 心電図を1回だけ見て終わる。ACSや不整脈は経時的に変化する。
++- 心エコーで左室だけを見る。右室梗塞、肺塞栓、心タンポナーデ、急性弁膜症を見落とす。
++- 冷汗・末梢冷感・尿量低下・意識変化を「なんとなく重そう」で終わらせ、低灌流として共有しない。
++- 昇圧薬・強心薬の開始が目的化し、原因治療や転院・MCS検討が遅れる。
++- 海外ガイドラインの薬剤・デバイス記載を、そのまま日本の用量・保険・施設運用に当てはめる。
++
++## 関連ノート
++
++- 関連ノート候補: 「ショック患者の初期対応」「敗血症性ショックで最初に何をするか」「急性冠症候群を疑う胸痛で何を確認するか」「肺塞栓を疑うショックで何を確認するか」「ベッドサイド心エコーでショックをどう見るか」
++- 内部リンク化は、既存ノートの実在確認後に行う。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜循環器.md`
++
++## 参考文献
++
++[1] Kitai T, Kohsaka S, Kato T, et al. JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure. Circulation Journal. 2025;89(8):1278-1444. https://doi.org/10.1253/circj.CJ-25-0002
++
++[2] Nakashima T, Kondo T, Nakata J, et al. Expert Consensus Statement on the Evaluation, Treatment, and Transfer of Cardiogenic Shock Using a Delphi Method Approach: A Report of the Japan Critical Care Cardiology Committee (J4CS). Circulation Journal. 2025;89(7):998-1011. https://doi.org/10.1253/circj.CJ-25-0192
++
++[3] Nishimura T, Hirata Y, Ise T, et al. JCS/JSCVS/JCC/CVIT 2023 Guideline Focused Update on Indication and Operation of PCPS/ECMO/IMPELLA. Circulation Journal. 2024;88(6):1010-1046. https://doi.org/10.1253/circj.CJ-23-0698
++
++[4] Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Journal of the American College of Cardiology. 2025;85(22):2135-2237. https://doi.org/10.1016/j.jacc.2024.11.009
++
++[5] van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation. 2017;136(16):e232-e268. https://doi.org/10.1161/CIR.0000000000000525
++
++[6] Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies. Journal of the American College of Cardiology. 2022;79(9):933-946. https://doi.org/10.1016/j.jacc.2022.01.018
++
++[7] Hochman JS, Sleeper LA, Webb JG, et al. Early Revascularization in Acute Myocardial Infarction Complicated by Cardiogenic Shock. New England Journal of Medicine. 1999;341(9):625-634. https://doi.org/10.1056/NEJM199908263410901
++
++[8] Thiele H, Zeymer U, Akin I, et al. Extracorporeal Life Support in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2023;389:1286-1297. https://doi.org/10.1056/NEJMoa2307227 / Moller JE, Engstrom T, Jensen LO, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock. New England Journal of Medicine. 2024;390:1382-1393. https://doi.org/10.1056/NEJMoa2312572
++
++[9] PMDA. 医療用医薬品情報: ノルアドリナリン注1mg、ドブタミン塩酸塩製剤、イノバン注100mg. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119404A1026?user=1 / https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2119402A1299?user=1
++
++[10] 厚生労働省. 循環器病対策推進基本計画（第2期）. 2023. https://www.mhlw.go.jp/stf/newpage_31654.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:17:00.033037Z ERROR codex_core::session: failed to record rollout items: thread 019dce5c-b9ec-7410-9616-60766bcd7d9d not found
+tokens used
+204,461
+

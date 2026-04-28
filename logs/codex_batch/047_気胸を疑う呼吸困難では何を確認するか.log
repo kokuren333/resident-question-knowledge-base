@@ -1,0 +1,2244 @@
+[START] 2026-04-27 19:18:43
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 気胸を疑う呼吸困難では何を確認するか
+- 実タイトル: 気胸を疑う呼吸困難では何を確認するか
+- 説明: 片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/胸痛・呼吸困難
+- 記事ファイル: content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+- 図解保存先: content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか
+- 図解ファイル接頭辞: 気胸を疑う呼吸困難では何を確認するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `気胸を疑う呼吸困難では何を確認するか_01.png`, `気胸を疑う呼吸困難では何を確認するか_02.png`, `気胸を疑う呼吸困難では何を確認するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成完了しました。公開前チェックでは、標準frontmatter・標準見出し・引用対応・画像リンク実在・mojibake検索・禁止図解形式の混入なしを確認済みです。
+
+**作成・更新した記事**
+- [気胸を疑う呼吸困難では何を確認するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md)
+
+**作成した図解**
+- [気胸を疑う呼吸困難では何を確認するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
+- [気胸を疑う呼吸困難では何を確認するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
+- [気胸を疑う呼吸困難では何を確認するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
+
+**確認した日本の主要ソース**
+日本呼吸器学会、MSDマニュアル日本語版、日本気胸・嚢胞性肺疾患学会ガイドライン書誌、PMDA医療安全情報 No.60、PMDAキシロカイン添付文書、厚生労働省医療安全事例集。
+
+**確認した海外・国際主要ソース**
+BTS Pleural Disease Guideline 2023、WSES-AAST thoracic trauma guideline、ACEP Sonoguide。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce72-cfb6-7431-9140-32fb3ca30732
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 気胸を疑う呼吸困難では何を確認するか
+- 実タイトル: 気胸を疑う呼吸困難では何を確認するか
+- 説明: 片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/胸痛・呼吸困難
+- 記事ファイル: content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+- 図解保存先: content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか
+- 図解ファイル接頭辞: 気胸を疑う呼吸困難では何を確認するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `気胸を疑う呼吸困難では何を確認するか_01.png`, `気胸を疑う呼吸困難では何を確認するか_02.png`, `気胸を疑う呼吸困難では何を確認するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:18:44.227670Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用する Skills は、臨床根拠整理のための `clinical-evidence-curator`、記事作成のための `resident-clinical-question-writer`、図解生成のための `imagegen` です。まずテンプレートと既存ノートの書式を確認し、同時に根拠ソースを集めます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | rg "胸痛|呼吸困難|気胸|Template|MOC|救急"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/80_テンプレート/Template｜クリニカルクエスチョン.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 978ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 1084ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 1087ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 1134ms:
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template?????.md
+content\80_??????\Template????????????.md
+content\80_??????\Template?MOC.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC????????????.md
+content\00_MOC\MOC???.md
+content\00_MOC\MOC?????????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC?????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC???????????.md
+
+web search: 
+web search: British Thoracic Society Guideline for pleural disease spontaneous pneumothorax 2023 pneumothorax PDF
+web search: 
+web search: site:jacsurg.gr.jp 気胸 ガイドライン 自然気胸 診療 ガイドライン
+web search: 
+web search: 自然気胸 診療ガイドライン 2014 PDF 日本 呼吸器外科学会
+web search: 
+web search: ACEP sonoguide pneumothorax lung ultrasound absent lung sliding barcode sign
+codex
+テンプレートファイル自体は表示上 mojibake が混じっていますが、ユーザー指定の標準ヘッダーを正として、YAMLキー構造と見出し構成を合わせます。根拠は日本呼吸器学会の一般向け疾患解説、PMDA添付文書、厚労省医療安全資料、BTS 2023、WSES-AAST 2025、ACEP Sonoguide/MSDを軸にします。
+codex
+図解3枚の生成が完了しました。次に生成物をプロジェクト配下へコピーし、ファイル実在確認をしてから本文へリンクします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath $env:USERPROFILE'"\\.codex -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:25:22.196484Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 3.4 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-18-44-019dce72-cfb6-7431-9140-32fb3ca30732.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-16-08-019dce70-70db-7c42-aa8c-73c7c6bf5f61.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-18-08-019dce72-4381-75e0-8b63-67b355058aea.jsonl       
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\logs_2.sqlite                                                                                    
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-17-17-019dce71-7e54-7a10-a19a-6f9228c4e7e0.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-18-02-019dce72-2dd7-7f50-8958-8d251b33fbaf.jsonl       
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef393b8598819185a...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recurse -File -In ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 3424ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-18-44-019dce72-cfb6-7431-9140-32fb3ca30732.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-16-08-019dce70-70db-7c42-aa8c-73c7c6bf5f61.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-18-08-019dce72-4381-75e0-8b63-67b355058aea.jsonl       
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\logs_2.sqlite                                                                                    
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-17-17-019dce71-7e54-7a10-a19a-6f9228c4e7e0.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-18-02-019dce72-2dd7-7f50-8958-8d251b33fbaf.jsonl       
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef393b8598819185a...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recurse -File -In ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce72-cfb6-7431-9140-32fb3ca30732' -File | Sort-Object LastWriteTime | Select-Object FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 860ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef38314cd081919fd...
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef389345208191a9e...
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef393b8598819185a...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce72-cfb6-7431-9140-32fb3ca30732' -File | Sort-Object LastWriteTime | ForEach-Object { "'$_.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1086ms:
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef38314cd081919fd2adeb9211ca66.png
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef389345208191a9e0ede198751bdd.png
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef393b8598819185a3daf8381eaae0.png
+
+web search: 
+web search: British Thoracic Society Guideline for pleural disease spontaneous pneumothorax 2023 Thorax pmc
+web search: 
+web search: 日本呼吸器学会 気胸 症状 診断 治療
+web search: 
+web search: site:jrs.or.jp 気胸 疾患 解説 呼吸器学会
+web search: 
+web search: 厚生労働省 医療安全 胸腔ドレーン 気胸 PDF
+web search: 
+web search: 気胸 治療 ガイドライン 日本 PDF 自然気胸 胸腔鏡
+codex
+国内の正式な気胸ガイドラインは、オンライン本文を確認できるものとしては限定的でした。参照可能な国内資料として、日本気胸・嚢胞性肺疾患学会の2009年版ガイドライン書誌、日本呼吸器学会の疾患解説、PMDA医療安全情報・添付文書を本文に反映します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -LiteralPath 'content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか' | Out-Null
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce72-cfb6-7431-9140-32fb3ca30732\\ig_0f52bc1c9a57386b0169ef38314cd081919fd2adeb9211ca66.png' -Destination 'content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce72-cfb6-7431-9140-32fb3ca30732\\ig_0f52bc1c9a57386b0169ef389345208191a9e0ede198751bdd.png' -Destination 'content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce72-cfb6-7431-9140-32fb3ca30732\\ig_0f52bc1c9a57386b0169ef393b8598819185a3daf8381eaae0.png' -Destination 'content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png'
+Test-Path -LiteralPath 'content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png'
+Test-Path -LiteralPath 'content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png'
+Test-Path -LiteralPath 'content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 3077ms:
+True
+True
+True
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath 'content/assets/diag ...
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+codex
+これから本文を作成します。内容は「不安定なら緊張性気胸として画像待ちを避ける」「安定ならX線・肺エコー・必要時CTで確認」「続発性・外傷性・陽圧換気予定は早めに専門科へ」を主軸にします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -Path 'content/01_救急・初期対応/胸痛・呼吸困難' | Out-Null
+Get-ChildItem -Path 'content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1862ms:
+
+Name                       Length
+----                       ------
+気胸を疑う呼吸困難では何を確認するか_01.png 1697720
+気胸を疑う呼吸困難では何を確認するか_02.png 1608122
+気胸を疑う呼吸困難では何を確認するか_03.png 1928473
+
+
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\胸痛・呼吸困難\気胸を疑う呼吸困難では何を確認するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a052e9a011fe8f3de3fb3800c53192e2e982f7db
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "気胸を疑う呼吸困難では何を確認するか"
++description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
++aliases:
++  - "気胸の初期評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "気胸を疑う呼吸困難では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 気胸を疑う呼吸困難では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は、上級医・救急科・呼吸器内科・呼吸器外科に相談してください。
++
++## クリニカルクエスチョン
++
++気胸を疑う呼吸困難では、片側胸痛、患側呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージを急ぐ状況をどう確認するか。
++
++## まず結論
++
++- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
++- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
++- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
++- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
++- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++## 判断の型
++
++1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
++2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
++3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
++4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1][10]
++5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
++
++## 初期対応
++
++- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
++- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
++- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
++- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
++- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 緊張性気胸 | 数分単位でショック、呼吸停止、心停止に至りうる | 低血圧、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急変 |
++| 高 | ACS | 胸痛・呼吸困難として重なる | 冷汗、圧迫感、リスク因子、心電図変化、トロポニン |
++| 高 | 肺塞栓 | 突然の胸痛・呼吸困難・頻脈で重なる | DVTリスク、低酸素、失神、右心負荷 |
++| 高 | 大動脈解離 | 胸背部痛とショックで重なる | 裂ける痛み、左右血圧差、神経症状、縦隔拡大 |
++| 中 | 喘息/COPD急性増悪 | 呼吸音低下が両側または局所で紛らわしい | wheeze、既往、感染契機、CO2貯留 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と呼吸困難で重なる | 発熱、咳嗽、浸潤影、炎症反応 |
++| 中 | 心タンポナーデ | 低血圧、頸静脈怒張で緊張性気胸と似る | 心音減弱、心エコー、外傷・心嚢液 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
++| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
++| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
++| 心電図・トロポニン | ACS除外 | 胸痛の初期評価として並行する。 |
++| 血液ガス | 低酸素・高CO2、換気不全の評価 | COPDなど続発性気胸では呼吸予備能が少ない。 |
++| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
++- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
++- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
++- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
++- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
++- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・クランプ・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調している。[8]
++- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
++
++## 図解
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 緊張性気胸を疑う根拠は何か。画像を待てる状態か、待てない状態か。
++- 予定する減圧部位・ドレーン挿入部位は施設手順と合っているか。左右、体位、画像、同意、介助者を確認したか。
++- 原発性自然気胸として保存的にみてよいか、続発性・外傷性・医原性として早めにドレナージすべきか。
++- 陽圧換気、NPPV、全身麻酔、航空機搬送、長距離転院の予定があるか。
++- 呼吸器内科・呼吸器外科・救急科へ相談するタイミング、入院適応、再発予防の説明をどうするか。
++
++## 患者説明
++
++- 「肺の外側に空気が漏れて、肺がふくらみにくくなっている状態です。突然の胸の痛みや息苦しさとして出ることがあります。」
++- 「血圧低下や強い低酸素がある場合は、命に関わる緊張性気胸の可能性があり、画像検査を待たずに空気を逃がす処置が必要になることがあります。」
++- 「状態が安定していて小さい場合は、酸素投与や安静、画像での経過確認でみることがあります。息苦しさが強い、肺のしぼみが大きい、基礎肺疾患がある場合は、針や管で空気を抜く治療を検討します。」
++- 「再発することがあるため、退院後に息苦しさや胸痛が再び出た場合は早めに受診してください。喫煙は再発や肺疾患に関わるため禁煙を勧めます。」
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## ピットフォール
++
++- 呼吸音低下が目立たない小さな気胸を、身体所見だけで否定する。
++- 緊張性気胸を疑う不安定例で、X線やCTを待って減圧が遅れる。
++- 胸痛を気胸で説明して、ACS、肺塞栓、大動脈解離を同時に評価しない。
++- 臥位X線で気胸を見落とす。外傷・ICU・処置後では肺エコーやCTを組み合わせる。
++- 陽圧換気や全身麻酔前の小気胸を軽く扱う。
++- ドレーン挿入時に左右、体位、画像、穿刺部位、ドレーン接続、閉塞・クランプをチームで確認しない。
++- 肺エコーのlung sliding消失を気胸と即断する。主気管支挿管、無気肺、胸膜癒着、呼吸停止でも起こりうる。
++
++## 関連ノート
++
++- 関連ノート候補: `胸痛ではまず何を除外するか`
++- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
++- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
++- 関連ノート候補: `肺エコーで気胸をどう評価するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC救急・初期対応.md`
++- `content/00_MOC/MOC呼吸器.md`
++- `content/00_MOC/MOC検査・画像・手技.md`
++
++## 参考文献
++
++[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
++
++[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
++
++[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
++
++[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
++
++[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
++
++[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
++
++[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
++
++[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
++
++[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
++
++[10] 一般社団法人日本呼吸器学会. Q8. 急に胸が痛くなり良くなりません。心臓や肺の病気でしょうか？ 呼吸器Q&A（2024年9月）. https://www.jrs.or.jp/citizen/faq/q08.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a052e9a011fe8f3de3fb3800c53192e2e982f7db
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "気胸を疑う呼吸困難では何を確認するか"
++description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
++aliases:
++  - "気胸の初期評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "気胸を疑う呼吸困難では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 気胸を疑う呼吸困難では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は、上級医・救急科・呼吸器内科・呼吸器外科に相談してください。
++
++## クリニカルクエスチョン
++
++気胸を疑う呼吸困難では、片側胸痛、患側呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージを急ぐ状況をどう確認するか。
++
++## まず結論
++
++- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
++- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
++- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
++- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
++- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++## 判断の型
++
++1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
++2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
++3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
++4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1][10]
++5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
++
++## 初期対応
++
++- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
++- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
++- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
++- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
++- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 緊張性気胸 | 数分単位でショック、呼吸停止、心停止に至りうる | 低血圧、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急変 |
++| 高 | ACS | 胸痛・呼吸困難として重なる | 冷汗、圧迫感、リスク因子、心電図変化、トロポニン |
++| 高 | 肺塞栓 | 突然の胸痛・呼吸困難・頻脈で重なる | DVTリスク、低酸素、失神、右心負荷 |
++| 高 | 大動脈解離 | 胸背部痛とショックで重なる | 裂ける痛み、左右血圧差、神経症状、縦隔拡大 |
++| 中 | 喘息/COPD急性増悪 | 呼吸音低下が両側または局所で紛らわしい | wheeze、既往、感染契機、CO2貯留 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と呼吸困難で重なる | 発熱、咳嗽、浸潤影、炎症反応 |
++| 中 | 心タンポナーデ | 低血圧、頸静脈怒張で緊張性気胸と似る | 心音減弱、心エコー、外傷・心嚢液 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
++| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
++| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
++| 心電図・トロポニン | ACS除外 | 胸痛の初期評価として並行する。 |
++| 血液ガス | 低酸素・高CO2、換気不全の評価 | COPDなど続発性気胸では呼吸予備能が少ない。 |
++| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
++- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
++- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
++- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
++- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
++- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・クランプ・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調している。[8]
++- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
++
++## 図解
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 緊張性気胸を疑う根拠は何か。画像を待てる状態か、待てない状態か。
++- 予定する減圧部位・ドレーン挿入部位は施設手順と合っているか。左右、体位、画像、同意、介助者を確認したか。
++- 原発性自然気胸として保存的にみてよいか、続発性・外傷性・医原性として早めにドレナージすべきか。
++- 陽圧換気、NPPV、全身麻酔、航空機搬送、長距離転院の予定があるか。
++- 呼吸器内科・呼吸器外科・救急科へ相談するタイミング、入院適応、再発予防の説明をどうするか。
++
++## 患者説明
++
++- 「肺の外側に空気が漏れて、肺がふくらみにくくなっている状態です。突然の胸の痛みや息苦しさとして出ることがあります。」
++- 「血圧低下や強い低酸素がある場合は、命に関わる緊張性気胸の可能性があり、画像検査を待たずに空気を逃がす処置が必要になることがあります。」
++- 「状態が安定していて小さい場合は、酸素投与や安静、画像での経過確認でみることがあります。息苦しさが強い、肺のしぼみが大きい、基礎肺疾患がある場合は、針や管で空気を抜く治療を検討します。」
++- 「再発することがあるため、退院後に息苦しさや胸痛が再び出た場合は早めに受診してください。喫煙は再発や肺疾患に関わるため禁煙を勧めます。」
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## ピットフォール
++
++- 呼吸音低下が目立たない小さな気胸を、身体所見だけで否定する。
++- 緊張性気胸を疑う不安定例で、X線やCTを待って減圧が遅れる。
++- 胸痛を気胸で説明して、ACS、肺塞栓、大動脈解離を同時に評価しない。
++- 臥位X線で気胸を見落とす。外傷・ICU・処置後では肺エコーやCTを組み合わせる。
++- 陽圧換気や全身麻酔前の小気胸を軽く扱う。
++- ドレーン挿入時に左右、体位、画像、穿刺部位、ドレーン接続、閉塞・クランプをチームで確認しない。
++- 肺エコーのlung sliding消失を気胸と即断する。主気管支挿管、無気肺、胸膜癒着、呼吸停止でも起こりうる。
++
++## 関連ノート
++
++- 関連ノート候補: `胸痛ではまず何を除外するか`
++- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
++- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
++- 関連ノート候補: `肺エコーで気胸をどう評価するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC救急・初期対応.md`
++- `content/00_MOC/MOC呼吸器.md`
++- `content/00_MOC/MOC検査・画像・手技.md`
++
++## 参考文献
++
++[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
++
++[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
++
++[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
++
++[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
++
++[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
++
++[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
++
++[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
++
++[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
++
++[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
++
++[10] 一般社団法人日本呼吸器学会. Q8. 急に胸が痛くなり良くなりません。心臓や肺の病気でしょうか？ 呼吸器Q&A（2024年9月）. https://www.jrs.or.jp/citizen/faq/q08.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+本文と画像リンクを入れました。いまからファイル実在、Markdownリンク、mojibakeらしい文字列、禁止されたコードネイティブ図解記法の混入を確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath 'content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md'; Get-Item -LiteralPath 'content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md' | Select-Object FullName,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "Mermaid|mermaid|<svg|```mermaid|graphviz|plantuml|canvas|ASCII|縺|繧|譁|蟆|鬆|逶|隱|蜿|�" '"'content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Path 'content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:29:33.314051Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1 seconds
+Output:
+
+ exited 1 in 1030ms:
+2026-04-27T10:29:33.363867Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.1 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1077ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1117ms:
+
+Name                       Length
+----                       ------
+気胸を疑う呼吸困難では何を確認するか_01.png 1697720
+気胸を疑う呼吸困難では何を確認するか_02.png 1608122
+気胸を疑う呼吸困難では何を確認するか_03.png 1928473
+
+
+
+ succeeded in 1177ms:
+True
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a052e9a011fe8f3de3fb3800c53192e2e982f7db
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "気胸を疑う呼吸困難では何を確認するか"
++description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
++aliases:
++  - "気胸の初期評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "気胸を疑う呼吸困難では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 気胸を疑う呼吸困難では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は、上級医・救急科・呼吸器内科・呼吸器外科に相談してください。
++
++## クリニカルクエスチョン
++
++気胸を疑う呼吸困難では、片側胸痛、患側呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージを急ぐ状況をどう確認するか。
++
++## まず結論
++
++- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
++- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
++- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
++- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
++- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++## 判断の型
++
++1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
++2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
++3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
++4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1][10]
++5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
++
++## 初期対応
++
++- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
++- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
++- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
++- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
++- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 緊張性気胸 | 数分単位でショック、呼吸停止、心停止に至りうる | 低血圧、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急変 |
++| 高 | ACS | 胸痛・呼吸困難として重なる | 冷汗、圧迫感、リスク因子、心電図変化、トロポニン |
++| 高 | 肺塞栓 | 突然の胸痛・呼吸困難・頻脈で重なる | DVTリスク、低酸素、失神、右心負荷 |
++| 高 | 大動脈解離 | 胸背部痛とショックで重なる | 裂ける痛み、左右血圧差、神経症状、縦隔拡大 |
++| 中 | 喘息/COPD急性増悪 | 呼吸音低下が両側または局所で紛らわしい | wheeze、既往、感染契機、CO2貯留 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と呼吸困難で重なる | 発熱、咳嗽、浸潤影、炎症反応 |
++| 中 | 心タンポナーデ | 低血圧、頸静脈怒張で緊張性気胸と似る | 心音減弱、心エコー、外傷・心嚢液 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
++| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
++| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
++| 心電図・トロポニン | ACS除外 | 胸痛の初期評価として並行する。 |
++| 血液ガス | 低酸素・高CO2、換気不全の評価 | COPDなど続発性気胸では呼吸予備能が少ない。 |
++| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
++- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
++- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
++- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
++- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
++- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・クランプ・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調している。[8]
++- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
++
++## 図解
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 緊張性気胸を疑う根拠は何か。画像を待てる状態か、待てない状態か。
++- 予定する減圧部位・ドレーン挿入部位は施設手順と合っているか。左右、体位、画像、同意、介助者を確認したか。
++- 原発性自然気胸として保存的にみてよいか、続発性・外傷性・医原性として早めにドレナージすべきか。
++- 陽圧換気、NPPV、全身麻酔、航空機搬送、長距離転院の予定があるか。
++- 呼吸器内科・呼吸器外科・救急科へ相談するタイミング、入院適応、再発予防の説明をどうするか。
++
++## 患者説明
++
++- 「肺の外側に空気が漏れて、肺がふくらみにくくなっている状態です。突然の胸の痛みや息苦しさとして出ることがあります。」
++- 「血圧低下や強い低酸素がある場合は、命に関わる緊張性気胸の可能性があり、画像検査を待たずに空気を逃がす処置が必要になることがあります。」
++- 「状態が安定していて小さい場合は、酸素投与や安静、画像での経過確認でみることがあります。息苦しさが強い、肺のしぼみが大きい、基礎肺疾患がある場合は、針や管で空気を抜く治療を検討します。」
++- 「再発することがあるため、退院後に息苦しさや胸痛が再び出た場合は早めに受診してください。喫煙は再発や肺疾患に関わるため禁煙を勧めます。」
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## ピットフォール
++
++- 呼吸音低下が目立たない小さな気胸を、身体所見だけで否定する。
++- 緊張性気胸を疑う不安定例で、X線やCTを待って減圧が遅れる。
++- 胸痛を気胸で説明して、ACS、肺塞栓、大動脈解離を同時に評価しない。
++- 臥位X線で気胸を見落とす。外傷・ICU・処置後では肺エコーやCTを組み合わせる。
++- 陽圧換気や全身麻酔前の小気胸を軽く扱う。
++- ドレーン挿入時に左右、体位、画像、穿刺部位、ドレーン接続、閉塞・クランプをチームで確認しない。
++- 肺エコーのlung sliding消失を気胸と即断する。主気管支挿管、無気肺、胸膜癒着、呼吸停止でも起こりうる。
++
++## 関連ノート
++
++- 関連ノート候補: `胸痛ではまず何を除外するか`
++- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
++- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
++- 関連ノート候補: `肺エコーで気胸をどう評価するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC救急・初期対応.md`
++- `content/00_MOC/MOC呼吸器.md`
++- `content/00_MOC/MOC検査・画像・手技.md`
++
++## 参考文献
++
++[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
++
++[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
++
++[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
++
++[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
++
++[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
++
++[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
++
++[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
++
++[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
++
++[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
++
++[10] 一般社団法人日本呼吸器学会. Q8. 急に胸が痛くなり良くなりません。心臓や肺の病気でしょうか？ 呼吸器Q&A（2024年9月）. https://www.jrs.or.jp/citizen/faq/q08.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note = '"'content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md'
+"'$base = Split-Path -Parent $note
+$links = Select-String -LiteralPath $note -Pattern '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)' -AllMatches
+foreach ("'$m in $links.Matches) {
+  $rel = $m.Groups[1].Value
+  $path = Join-Path $base $rel
+  $resolved = Resolve-Path -LiteralPath $path -ErrorAction SilentlyContinue
+  if ($resolved) { "OK`t$rel" } else { "MISSING`t$rel" }
+}' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 806ms:
+OK	../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png
+OK	../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png
+OK	../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png
+OK	../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png
+OK	../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png
+OK	../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a052e9a011fe8f3de3fb3800c53192e2e982f7db
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "気胸を疑う呼吸困難では何を確認するか"
++description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
++aliases:
++  - "気胸の初期評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "気胸を疑う呼吸困難では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 気胸を疑う呼吸困難では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は、上級医・救急科・呼吸器内科・呼吸器外科に相談してください。
++
++## クリニカルクエスチョン
++
++気胸を疑う呼吸困難では、片側胸痛、患側呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージを急ぐ状況をどう確認するか。
++
++## まず結論
++
++- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
++- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
++- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
++- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
++- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++## 判断の型
++
++1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
++2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
++3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
++4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1][10]
++5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
++
++## 初期対応
++
++- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
++- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
++- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
++- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
++- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 緊張性気胸 | 数分単位でショック、呼吸停止、心停止に至りうる | 低血圧、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急変 |
++| 高 | ACS | 胸痛・呼吸困難として重なる | 冷汗、圧迫感、リスク因子、心電図変化、トロポニン |
++| 高 | 肺塞栓 | 突然の胸痛・呼吸困難・頻脈で重なる | DVTリスク、低酸素、失神、右心負荷 |
++| 高 | 大動脈解離 | 胸背部痛とショックで重なる | 裂ける痛み、左右血圧差、神経症状、縦隔拡大 |
++| 中 | 喘息/COPD急性増悪 | 呼吸音低下が両側または局所で紛らわしい | wheeze、既往、感染契機、CO2貯留 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と呼吸困難で重なる | 発熱、咳嗽、浸潤影、炎症反応 |
++| 中 | 心タンポナーデ | 低血圧、頸静脈怒張で緊張性気胸と似る | 心音減弱、心エコー、外傷・心嚢液 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
++| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
++| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
++| 心電図・トロポニン | ACS除外 | 胸痛の初期評価として並行する。 |
++| 血液ガス | 低酸素・高CO2、換気不全の評価 | COPDなど続発性気胸では呼吸予備能が少ない。 |
++| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
++- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
++- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
++- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
++- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
++- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・クランプ・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調している。[8]
++- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
++
++## 図解
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 緊張性気胸を疑う根拠は何か。画像を待てる状態か、待てない状態か。
++- 予定する減圧部位・ドレーン挿入部位は施設手順と合っているか。左右、体位、画像、同意、介助者を確認したか。
++- 原発性自然気胸として保存的にみてよいか、続発性・外傷性・医原性として早めにドレナージすべきか。
++- 陽圧換気、NPPV、全身麻酔、航空機搬送、長距離転院の予定があるか。
++- 呼吸器内科・呼吸器外科・救急科へ相談するタイミング、入院適応、再発予防の説明をどうするか。
++
++## 患者説明
++
++- 「肺の外側に空気が漏れて、肺がふくらみにくくなっている状態です。突然の胸の痛みや息苦しさとして出ることがあります。」
++- 「血圧低下や強い低酸素がある場合は、命に関わる緊張性気胸の可能性があり、画像検査を待たずに空気を逃がす処置が必要になることがあります。」
++- 「状態が安定していて小さい場合は、酸素投与や安静、画像での経過確認でみることがあります。息苦しさが強い、肺のしぼみが大きい、基礎肺疾患がある場合は、針や管で空気を抜く治療を検討します。」
++- 「再発することがあるため、退院後に息苦しさや胸痛が再び出た場合は早めに受診してください。喫煙は再発や肺疾患に関わるため禁煙を勧めます。」
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## ピットフォール
++
++- 呼吸音低下が目立たない小さな気胸を、身体所見だけで否定する。
++- 緊張性気胸を疑う不安定例で、X線やCTを待って減圧が遅れる。
++- 胸痛を気胸で説明して、ACS、肺塞栓、大動脈解離を同時に評価しない。
++- 臥位X線で気胸を見落とす。外傷・ICU・処置後では肺エコーやCTを組み合わせる。
++- 陽圧換気や全身麻酔前の小気胸を軽く扱う。
++- ドレーン挿入時に左右、体位、画像、穿刺部位、ドレーン接続、閉塞・クランプをチームで確認しない。
++- 肺エコーのlung sliding消失を気胸と即断する。主気管支挿管、無気肺、胸膜癒着、呼吸停止でも起こりうる。
++
++## 関連ノート
++
++- 関連ノート候補: `胸痛ではまず何を除外するか`
++- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
++- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
++- 関連ノート候補: `肺エコーで気胸をどう評価するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC救急・初期対応.md`
++- `content/00_MOC/MOC呼吸器.md`
++- `content/00_MOC/MOC検査・画像・手技.md`
++
++## 参考文献
++
++[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
++
++[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
++
++[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
++
++[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
++
++[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
++
++[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
++
++[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
++
++[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
++
++[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
++
++[10] 一般社団法人日本呼吸器学会. Q8. 急に胸が痛くなり良くなりません。心臓や肺の病気でしょうか？ 呼吸器Q&A（2024年9月）. https://www.jrs.or.jp/citizen/faq/q08.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+web search: 
+web search: 厚生労働省 気胸 胸腔ドレーン 医療安全
+codex
+厚労省の医療安全事例集にも胸腔ドレーンの固定・接続関連事例が確認できたので、参考文献10を国内医療安全ソースに差し替えて反映します。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\胸痛・呼吸困難\気胸を疑う呼吸困難では何を確認するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..bc95e80fcfc84ce76d8abc38de65e58c9413cde4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "気胸を疑う呼吸困難では何を確認するか"
++description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
++aliases:
++  - "気胸の初期評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "気胸を疑う呼吸困難では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 気胸を疑う呼吸困難では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は、上級医・救急科・呼吸器内科・呼吸器外科に相談してください。
++
++## クリニカルクエスチョン
++
++気胸を疑う呼吸困難では、片側胸痛、患側呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージを急ぐ状況をどう確認するか。
++
++## まず結論
++
++- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
++- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
++- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
++- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
++- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++## 判断の型
++
++1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
++2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
++3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
++4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1]
++5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
++
++## 初期対応
++
++- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
++- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
++- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
++- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
++- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 緊張性気胸 | 数分単位でショック、呼吸停止、心停止に至りうる | 低血圧、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急変 |
++| 高 | ACS | 胸痛・呼吸困難として重なる | 冷汗、圧迫感、リスク因子、心電図変化、トロポニン |
++| 高 | 肺塞栓 | 突然の胸痛・呼吸困難・頻脈で重なる | DVTリスク、低酸素、失神、右心負荷 |
++| 高 | 大動脈解離 | 胸背部痛とショックで重なる | 裂ける痛み、左右血圧差、神経症状、縦隔拡大 |
++| 中 | 喘息/COPD急性増悪 | 呼吸音低下が両側または局所で紛らわしい | wheeze、既往、感染契機、CO2貯留 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と呼吸困難で重なる | 発熱、咳嗽、浸潤影、炎症反応 |
++| 中 | 心タンポナーデ | 低血圧、頸静脈怒張で緊張性気胸と似る | 心音減弱、心エコー、外傷・心嚢液 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
++| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
++| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
++| 心電図・トロポニン | ACS除外 | 胸痛の初期評価として並行する。 |
++| 血液ガス | 低酸素・高CO2、換気不全の評価 | COPDなど続発性気胸では呼吸予備能が少ない。 |
++| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
++- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
++- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
++- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
++- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
++- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・固定不良・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調しており、厚生労働省の医療安全事例集にも胸腔ドレーンの固定・接続確認に関する事例が集計されている。[8][10]
++- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
++
++## 図解
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 緊張性気胸を疑う根拠は何か。画像を待てる状態か、待てない状態か。
++- 予定する減圧部位・ドレーン挿入部位は施設手順と合っているか。左右、体位、画像、同意、介助者を確認したか。
++- 原発性自然気胸として保存的にみてよいか、続発性・外傷性・医原性として早めにドレナージすべきか。
++- 陽圧換気、NPPV、全身麻酔、航空機搬送、長距離転院の予定があるか。
++- 呼吸器内科・呼吸器外科・救急科へ相談するタイミング、入院適応、再発予防の説明をどうするか。
++
++## 患者説明
++
++- 「肺の外側に空気が漏れて、肺がふくらみにくくなっている状態です。突然の胸の痛みや息苦しさとして出ることがあります。」
++- 「血圧低下や強い低酸素がある場合は、命に関わる緊張性気胸の可能性があり、画像検査を待たずに空気を逃がす処置が必要になることがあります。」
++- 「状態が安定していて小さい場合は、酸素投与や安静、画像での経過確認でみることがあります。息苦しさが強い、肺のしぼみが大きい、基礎肺疾患がある場合は、針や管で空気を抜く治療を検討します。」
++- 「再発することがあるため、退院後に息苦しさや胸痛が再び出た場合は早めに受診してください。喫煙は再発や肺疾患に関わるため禁煙を勧めます。」
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## ピットフォール
++
++- 呼吸音低下が目立たない小さな気胸を、身体所見だけで否定する。
++- 緊張性気胸を疑う不安定例で、X線やCTを待って減圧が遅れる。
++- 胸痛を気胸で説明して、ACS、肺塞栓、大動脈解離を同時に評価しない。
++- 臥位X線で気胸を見落とす。外傷・ICU・処置後では肺エコーやCTを組み合わせる。
++- 陽圧換気や全身麻酔前の小気胸を軽く扱う。
++- ドレーン挿入時に左右、体位、画像、穿刺部位、ドレーン接続、閉塞・クランプをチームで確認しない。
++- 肺エコーのlung sliding消失を気胸と即断する。主気管支挿管、無気肺、胸膜癒着、呼吸停止でも起こりうる。
++
++## 関連ノート
++
++- 関連ノート候補: `胸痛ではまず何を除外するか`
++- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
++- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
++- 関連ノート候補: `肺エコーで気胸をどう評価するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC救急・初期対応.md`
++- `content/00_MOC/MOC呼吸器.md`
++- `content/00_MOC/MOC検査・画像・手技.md`
++
++## 参考文献
++
++[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
++
++[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
++
++[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
++
++[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
++
++[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
++
++[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
++
++[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
++
++[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
++
++[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
++
++[10] 厚生労働省. 記述情報集計結果（医療安全関連事例集計、胸腔ドレーン固定確認事例を含む）. https://www.mhlw.go.jp/topics/bukyoku/isei/i-anzen/1/syukei10/7.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..bc95e80fcfc84ce76d8abc38de65e58c9413cde4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "気胸を疑う呼吸困難では何を確認するか"
++description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
++aliases:
++  - "気胸の初期評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "気胸を疑う呼吸困難では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 気胸を疑う呼吸困難では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は、上級医・救急科・呼吸器内科・呼吸器外科に相談してください。
++
++## クリニカルクエスチョン
++
++気胸を疑う呼吸困難では、片側胸痛、患側呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージを急ぐ状況をどう確認するか。
++
++## まず結論
++
++- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
++- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
++- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
++- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
++- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++## 判断の型
++
++1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
++2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
++3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
++4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1]
++5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
++
++## 初期対応
++
++- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
++- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
++- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
++- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
++- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 緊張性気胸 | 数分単位でショック、呼吸停止、心停止に至りうる | 低血圧、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急変 |
++| 高 | ACS | 胸痛・呼吸困難として重なる | 冷汗、圧迫感、リスク因子、心電図変化、トロポニン |
++| 高 | 肺塞栓 | 突然の胸痛・呼吸困難・頻脈で重なる | DVTリスク、低酸素、失神、右心負荷 |
++| 高 | 大動脈解離 | 胸背部痛とショックで重なる | 裂ける痛み、左右血圧差、神経症状、縦隔拡大 |
++| 中 | 喘息/COPD急性増悪 | 呼吸音低下が両側または局所で紛らわしい | wheeze、既往、感染契機、CO2貯留 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と呼吸困難で重なる | 発熱、咳嗽、浸潤影、炎症反応 |
++| 中 | 心タンポナーデ | 低血圧、頸静脈怒張で緊張性気胸と似る | 心音減弱、心エコー、外傷・心嚢液 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
++| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
++| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
++| 心電図・トロポニン | ACS除外 | 胸痛の初期評価として並行する。 |
++| 血液ガス | 低酸素・高CO2、換気不全の評価 | COPDなど続発性気胸では呼吸予備能が少ない。 |
++| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
++- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
++- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
++- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
++- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
++- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・固定不良・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調しており、厚生労働省の医療安全事例集にも胸腔ドレーンの固定・接続確認に関する事例が集計されている。[8][10]
++- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
++
++## 図解
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 緊張性気胸を疑う根拠は何か。画像を待てる状態か、待てない状態か。
++- 予定する減圧部位・ドレーン挿入部位は施設手順と合っているか。左右、体位、画像、同意、介助者を確認したか。
++- 原発性自然気胸として保存的にみてよいか、続発性・外傷性・医原性として早めにドレナージすべきか。
++- 陽圧換気、NPPV、全身麻酔、航空機搬送、長距離転院の予定があるか。
++- 呼吸器内科・呼吸器外科・救急科へ相談するタイミング、入院適応、再発予防の説明をどうするか。
++
++## 患者説明
++
++- 「肺の外側に空気が漏れて、肺がふくらみにくくなっている状態です。突然の胸の痛みや息苦しさとして出ることがあります。」
++- 「血圧低下や強い低酸素がある場合は、命に関わる緊張性気胸の可能性があり、画像検査を待たずに空気を逃がす処置が必要になることがあります。」
++- 「状態が安定していて小さい場合は、酸素投与や安静、画像での経過確認でみることがあります。息苦しさが強い、肺のしぼみが大きい、基礎肺疾患がある場合は、針や管で空気を抜く治療を検討します。」
++- 「再発することがあるため、退院後に息苦しさや胸痛が再び出た場合は早めに受診してください。喫煙は再発や肺疾患に関わるため禁煙を勧めます。」
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## ピットフォール
++
++- 呼吸音低下が目立たない小さな気胸を、身体所見だけで否定する。
++- 緊張性気胸を疑う不安定例で、X線やCTを待って減圧が遅れる。
++- 胸痛を気胸で説明して、ACS、肺塞栓、大動脈解離を同時に評価しない。
++- 臥位X線で気胸を見落とす。外傷・ICU・処置後では肺エコーやCTを組み合わせる。
++- 陽圧換気や全身麻酔前の小気胸を軽く扱う。
++- ドレーン挿入時に左右、体位、画像、穿刺部位、ドレーン接続、閉塞・クランプをチームで確認しない。
++- 肺エコーのlung sliding消失を気胸と即断する。主気管支挿管、無気肺、胸膜癒着、呼吸停止でも起こりうる。
++
++## 関連ノート
++
++- 関連ノート候補: `胸痛ではまず何を除外するか`
++- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
++- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
++- 関連ノート候補: `肺エコーで気胸をどう評価するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC救急・初期対応.md`
++- `content/00_MOC/MOC呼吸器.md`
++- `content/00_MOC/MOC検査・画像・手技.md`
++
++## 参考文献
++
++[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
++
++[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
++
++[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
++
++[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
++
++[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
++
++[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
++
++[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
++
++[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
++
++[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
++
++[10] 厚生労働省. 記述情報集計結果（医療安全関連事例集計、胸腔ドレーン固定確認事例を含む）. https://www.mhlw.go.jp/topics/bukyoku/isei/i-anzen/1/syukei10/7.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+記事作成後の公開前チェックとして `resident-quartz-publish-preflight` も使います。構造、引用対応、画像リンク、禁止図解形式を最後に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^---$|''^title:|''^description:|''^aliases:|''^tags:|''^question:|''^clinical_area:|''^audience:|''^evidence_level:|''^created:|''^updated:|''^enableToc:|''^## " '"'content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"\\[[0-9]+\\]|"'^'"\\[[0-9]+\\]\" 'content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "Mermaid|mermaid|<svg|```|graphviz|plantuml|canvas|ASCII|縺|繧|譁|蟆|鬆|逶|隱|蜿|�" '"'content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 977ms:
+1:---
+2:title: "気胸を疑う呼吸困難では何を確認するか"
+3:description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
+4:aliases:
+6:tags:
+10:question: "気胸を疑う呼吸困難では何を確認するか"
+11:clinical_area: "救急・初期対応"
+12:audience: "研修医"
+13:evidence_level: "mixed"
+14:created: "2026-04-27"
+15:updated: "2026-04-27"
+16:enableToc: true
+17:---
+23:## クリニカルクエスチョン
+27:## まず結論
+37:## 判断の型
+45:## 初期対応
+53:## 鑑別・見逃し
+65:## 検査
+78:## 治療・マネジメント
+88:## 図解
+96:## 指導医に確認するポイント
+104:## 患者説明
+113:## ピットフォール
+123:## 関連ノート
+130:## MOC更新候補
+136:## 参考文献
+158:## 更新ログ
+
+ succeeded in 990ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ縲＾bsidian / Quartz 縺ｧ蜈ｬ髢九〒縺阪ｋ迥ｶ諷九°遒ｺ隱阪☆繧九・
+## 繝√ぉ繝・け鬆・岼
+
+- frontmatter 縺梧ｨ呎ｺ門ｽ｢蠑上°縲・- 蠢・郁ｦ句・縺励′謠・▲縺ｦ縺・ｋ縺九・- 蛹ｻ逋ょｮ牙・縺ｮ蜈崎ｲｬ繝ｻ逶ｸ隲・｡ｨ迴ｾ縺後≠繧九°縲・- 縲後∪縺夂ｵ占ｫ悶阪′縺ゅｋ縺九・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪梧欠蟆主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝医阪後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪′遨ｺ縺ｧ縺ｪ縺・°縲・- 譛ｬ譁・ｸｭ蠑慕畑縺ｨ蜿り・枚迪ｮ逡ｪ蜿ｷ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・- 蜿り・枚迪ｮ縺ｫURL縺ｾ縺溘・DOI縺後≠繧九°縲・- 譛ｪ菴懈・繝弱・繝医∈縺ｮ wikilink 縺後↑縺・°縲・- Obsidian/Quartz縺ｧ謇ｱ縺・↓縺上＞繝代せ繧・ｷｻ莉伜盾辣ｧ縺後↑縺・°縲・- 譁・ｭ怜喧縺代［ojibake縲∬ｪｭ繧√↑縺・律譛ｬ隱槭′豺ｷ蜈･縺励※縺・↑縺・°縲・- `$imagegen` 縺ｧ逕滓・縺励◆髢｢騾｣蝗ｳ隗｣縺・-3蛟九≠繧翫～content/assets/diagrams/` 驟堺ｸ九・螳溷惠繝輔ぃ繧､繝ｫ繧貞盾辣ｧ縺励※縺・ｋ縺九・- 蝗ｳ隗｣縺悟ｿ・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺ｪ縺｣縺ｦ縺・ｋ縺九・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蝗ｳ隗｣縺梧ｷｷ蜈･縺励※縺・↑縺・°縲・- 譌･譛ｬ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ蝓ｺ貅悶・蜈ｬ逧・ｳ・侭縺ｨ縲∬恭隱槫恟縺ｾ縺溘・蝗ｽ髫幄ｳ・侭縺ｮ荳｡譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺・ｋ縺九・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+ succeeded in 982ms:
+125:- 関連ノート候補: `胸痛ではまず何を除外するか`
+126:- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
+127:- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
+128:- 関連ノート候補: `肺エコーで気胸をどう評価するか`
+132:- `content/00_MOC/MOC救急・初期対応.md`
+133:- `content/00_MOC/MOC呼吸器.md`
+134:- `content/00_MOC/MOC検査・画像・手技.md`
+
+ succeeded in 983ms:
+29:- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
+30:- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
+31:- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
+32:- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
+33:- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
+39:1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
+40:2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
+41:3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
+42:4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1]
+43:5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
+47:- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
+48:- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
+49:- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
+50:- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
+51:- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
+69:| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
+70:| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
+71:| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
+74:| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
+80:- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
+81:- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
+82:- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
+83:- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
+84:- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
+85:- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・固定不良・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調しており、厚生労働省の医療安全事例集にも胸腔ドレーンの固定・接続確認に関する事例が集計されている。[8][10]
+86:- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
+138:[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
+140:[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
+142:[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
+144:[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
+146:[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
+148:[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
+150:[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
+152:[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
+154:[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
+156:[10] 厚生労働省. 記述情報集計結果（医療安全関連事例集計、胸腔ドレーン固定確認事例を含む）. https://www.mhlw.go.jp/topics/bukyoku/isei/i-anzen/1/syukei10/7.html
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..bc95e80fcfc84ce76d8abc38de65e58c9413cde4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "気胸を疑う呼吸困難では何を確認するか"
++description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
++aliases:
++  - "気胸の初期評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "気胸を疑う呼吸困難では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 気胸を疑う呼吸困難では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は、上級医・救急科・呼吸器内科・呼吸器外科に相談してください。
++
++## クリニカルクエスチョン
++
++気胸を疑う呼吸困難では、片側胸痛、患側呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージを急ぐ状況をどう確認するか。
++
++## まず結論
++
++- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
++- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
++- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
++- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
++- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++## 判断の型
++
++1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
++2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
++3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
++4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1]
++5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
++
++## 初期対応
++
++- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
++- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
++- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
++- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
++- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 緊張性気胸 | 数分単位でショック、呼吸停止、心停止に至りうる | 低血圧、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急変 |
++| 高 | ACS | 胸痛・呼吸困難として重なる | 冷汗、圧迫感、リスク因子、心電図変化、トロポニン |
++| 高 | 肺塞栓 | 突然の胸痛・呼吸困難・頻脈で重なる | DVTリスク、低酸素、失神、右心負荷 |
++| 高 | 大動脈解離 | 胸背部痛とショックで重なる | 裂ける痛み、左右血圧差、神経症状、縦隔拡大 |
++| 中 | 喘息/COPD急性増悪 | 呼吸音低下が両側または局所で紛らわしい | wheeze、既往、感染契機、CO2貯留 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と呼吸困難で重なる | 発熱、咳嗽、浸潤影、炎症反応 |
++| 中 | 心タンポナーデ | 低血圧、頸静脈怒張で緊張性気胸と似る | 心音減弱、心エコー、外傷・心嚢液 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
++| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
++| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
++| 心電図・トロポニン | ACS除外 | 胸痛の初期評価として並行する。 |
++| 血液ガス | 低酸素・高CO2、換気不全の評価 | COPDなど続発性気胸では呼吸予備能が少ない。 |
++| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
++- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
++- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
++- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
++- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
++- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・固定不良・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調しており、厚生労働省の医療安全事例集にも胸腔ドレーンの固定・接続確認に関する事例が集計されている。[8][10]
++- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
++
++## 図解
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 緊張性気胸を疑う根拠は何か。画像を待てる状態か、待てない状態か。
++- 予定する減圧部位・ドレーン挿入部位は施設手順と合っているか。左右、体位、画像、同意、介助者を確認したか。
++- 原発性自然気胸として保存的にみてよいか、続発性・外傷性・医原性として早めにドレナージすべきか。
++- 陽圧換気、NPPV、全身麻酔、航空機搬送、長距離転院の予定があるか。
++- 呼吸器内科・呼吸器外科・救急科へ相談するタイミング、入院適応、再発予防の説明をどうするか。
++
++## 患者説明
++
++- 「肺の外側に空気が漏れて、肺がふくらみにくくなっている状態です。突然の胸の痛みや息苦しさとして出ることがあります。」
++- 「血圧低下や強い低酸素がある場合は、命に関わる緊張性気胸の可能性があり、画像検査を待たずに空気を逃がす処置が必要になることがあります。」
++- 「状態が安定していて小さい場合は、酸素投与や安静、画像での経過確認でみることがあります。息苦しさが強い、肺のしぼみが大きい、基礎肺疾患がある場合は、針や管で空気を抜く治療を検討します。」
++- 「再発することがあるため、退院後に息苦しさや胸痛が再び出た場合は早めに受診してください。喫煙は再発や肺疾患に関わるため禁煙を勧めます。」
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## ピットフォール
++
++- 呼吸音低下が目立たない小さな気胸を、身体所見だけで否定する。
++- 緊張性気胸を疑う不安定例で、X線やCTを待って減圧が遅れる。
++- 胸痛を気胸で説明して、ACS、肺塞栓、大動脈解離を同時に評価しない。
++- 臥位X線で気胸を見落とす。外傷・ICU・処置後では肺エコーやCTを組み合わせる。
++- 陽圧換気や全身麻酔前の小気胸を軽く扱う。
++- ドレーン挿入時に左右、体位、画像、穿刺部位、ドレーン接続、閉塞・クランプをチームで確認しない。
++- 肺エコーのlung sliding消失を気胸と即断する。主気管支挿管、無気肺、胸膜癒着、呼吸停止でも起こりうる。
++
++## 関連ノート
++
++- 関連ノート候補: `胸痛ではまず何を除外するか`
++- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
++- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
++- 関連ノート候補: `肺エコーで気胸をどう評価するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC救急・初期対応.md`
++- `content/00_MOC/MOC呼吸器.md`
++- `content/00_MOC/MOC検査・画像・手技.md`
++
++## 参考文献
++
++[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
++
++[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
++
++[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
++
++[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
++
++[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
++
++[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
++
++[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
++
++[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
++
++[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
++
++[10] 厚生労働省. 記述情報集計結果（医療安全関連事例集計、胸腔ドレーン固定確認事例を含む）. https://www.mhlw.go.jp/topics/bukyoku/isei/i-anzen/1/syukei10/7.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note = '"'content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md'
+"'$text = Get-Content -LiteralPath $note -Raw
+$bodyCites = [regex]::Matches($text, '"'(?<"'!''^)'"\\[(\\d+)\\]') | ForEach-Object { "'$_.Groups[1].Value } | Sort-Object -Unique
+$refs = [regex]::Matches($text, '"'(?m)"'^'"\\[(\\d+)\\]') | ForEach-Object { "'$_.Groups[1].Value } | Sort-Object -Unique
+"Body citations: $($bodyCites -join '"',')\"
+\"References: "'$($refs -join '"',')\"
+\"Missing refs: "'$(($bodyCites | Where-Object { $_ -notin $refs }) -join '"',')\"
+\"Unused refs: "'$(($refs | Where-Object { $_ -notin $bodyCites }) -join '"',')\"" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 878ms:
+Body citations: 1,10,2,3,4,5,6,7,8,9
+References: 1,10,2,3,4,5,6,7,8,9
+Missing refs: 
+Unused refs: 
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..bc95e80fcfc84ce76d8abc38de65e58c9413cde4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "気胸を疑う呼吸困難では何を確認するか"
++description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
++aliases:
++  - "気胸の初期評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "気胸を疑う呼吸困難では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 気胸を疑う呼吸困難では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は、上級医・救急科・呼吸器内科・呼吸器外科に相談してください。
++
++## クリニカルクエスチョン
++
++気胸を疑う呼吸困難では、片側胸痛、患側呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージを急ぐ状況をどう確認するか。
++
++## まず結論
++
++- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
++- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
++- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
++- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
++- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++## 判断の型
++
++1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
++2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
++3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
++4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1]
++5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
++
++## 初期対応
++
++- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
++- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
++- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
++- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
++- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 緊張性気胸 | 数分単位でショック、呼吸停止、心停止に至りうる | 低血圧、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急変 |
++| 高 | ACS | 胸痛・呼吸困難として重なる | 冷汗、圧迫感、リスク因子、心電図変化、トロポニン |
++| 高 | 肺塞栓 | 突然の胸痛・呼吸困難・頻脈で重なる | DVTリスク、低酸素、失神、右心負荷 |
++| 高 | 大動脈解離 | 胸背部痛とショックで重なる | 裂ける痛み、左右血圧差、神経症状、縦隔拡大 |
++| 中 | 喘息/COPD急性増悪 | 呼吸音低下が両側または局所で紛らわしい | wheeze、既往、感染契機、CO2貯留 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と呼吸困難で重なる | 発熱、咳嗽、浸潤影、炎症反応 |
++| 中 | 心タンポナーデ | 低血圧、頸静脈怒張で緊張性気胸と似る | 心音減弱、心エコー、外傷・心嚢液 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
++| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
++| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
++| 心電図・トロポニン | ACS除外 | 胸痛の初期評価として並行する。 |
++| 血液ガス | 低酸素・高CO2、換気不全の評価 | COPDなど続発性気胸では呼吸予備能が少ない。 |
++| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
++- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
++- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
++- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
++- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
++- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・固定不良・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調しており、厚生労働省の医療安全事例集にも胸腔ドレーンの固定・接続確認に関する事例が集計されている。[8][10]
++- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
++
++## 図解
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 緊張性気胸を疑う根拠は何か。画像を待てる状態か、待てない状態か。
++- 予定する減圧部位・ドレーン挿入部位は施設手順と合っているか。左右、体位、画像、同意、介助者を確認したか。
++- 原発性自然気胸として保存的にみてよいか、続発性・外傷性・医原性として早めにドレナージすべきか。
++- 陽圧換気、NPPV、全身麻酔、航空機搬送、長距離転院の予定があるか。
++- 呼吸器内科・呼吸器外科・救急科へ相談するタイミング、入院適応、再発予防の説明をどうするか。
++
++## 患者説明
++
++- 「肺の外側に空気が漏れて、肺がふくらみにくくなっている状態です。突然の胸の痛みや息苦しさとして出ることがあります。」
++- 「血圧低下や強い低酸素がある場合は、命に関わる緊張性気胸の可能性があり、画像検査を待たずに空気を逃がす処置が必要になることがあります。」
++- 「状態が安定していて小さい場合は、酸素投与や安静、画像での経過確認でみることがあります。息苦しさが強い、肺のしぼみが大きい、基礎肺疾患がある場合は、針や管で空気を抜く治療を検討します。」
++- 「再発することがあるため、退院後に息苦しさや胸痛が再び出た場合は早めに受診してください。喫煙は再発や肺疾患に関わるため禁煙を勧めます。」
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## ピットフォール
++
++- 呼吸音低下が目立たない小さな気胸を、身体所見だけで否定する。
++- 緊張性気胸を疑う不安定例で、X線やCTを待って減圧が遅れる。
++- 胸痛を気胸で説明して、ACS、肺塞栓、大動脈解離を同時に評価しない。
++- 臥位X線で気胸を見落とす。外傷・ICU・処置後では肺エコーやCTを組み合わせる。
++- 陽圧換気や全身麻酔前の小気胸を軽く扱う。
++- ドレーン挿入時に左右、体位、画像、穿刺部位、ドレーン接続、閉塞・クランプをチームで確認しない。
++- 肺エコーのlung sliding消失を気胸と即断する。主気管支挿管、無気肺、胸膜癒着、呼吸停止でも起こりうる。
++
++## 関連ノート
++
++- 関連ノート候補: `胸痛ではまず何を除外するか`
++- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
++- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
++- 関連ノート候補: `肺エコーで気胸をどう評価するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC救急・初期対応.md`
++- `content/00_MOC/MOC呼吸器.md`
++- `content/00_MOC/MOC検査・画像・手技.md`
++
++## 参考文献
++
++[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
++
++[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
++
++[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
++
++[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
++
++[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
++
++[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
++
++[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
++
++[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
++
++[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
++
++[10] 厚生労働省. 記述情報集計結果（医療安全関連事例集計、胸腔ドレーン固定確認事例を含む）. https://www.mhlw.go.jp/topics/bukyoku/isei/i-anzen/1/syukei10/7.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成完了しました。公開前チェックでは、標準frontmatter・標準見出し・引用対応・画像リンク実在・mojibake検索・禁止図解形式の混入なしを確認済みです。
+
+**作成・更新した記事**
+- [気胸を疑う呼吸困難では何を確認するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md)
+
+**作成した図解**
+- [気胸を疑う呼吸困難では何を確認するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
+- [気胸を疑う呼吸困難では何を確認するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
+- [気胸を疑う呼吸困難では何を確認するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
+
+**確認した日本の主要ソース**
+日本呼吸器学会、MSDマニュアル日本語版、日本気胸・嚢胞性肺疾患学会ガイドライン書誌、PMDA医療安全情報 No.60、PMDAキシロカイン添付文書、厚生労働省医療安全事例集。
+
+**確認した海外・国際主要ソース**
+BTS Pleural Disease Guideline 2023、WSES-AAST thoracic trauma guideline、ACEP Sonoguide。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..bc95e80fcfc84ce76d8abc38de65e58c9413cde4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/気胸を疑う呼吸困難では何を確認するか.md
+@@ -0,0 +1,160 @@
++---
++title: "気胸を疑う呼吸困難では何を確認するか"
++description: "片側胸痛、呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージ適応を初期対応で整理する。"
++aliases:
++  - "気胸の初期評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "気胸を疑う呼吸困難では何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 気胸を疑う呼吸困難では何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は、上級医・救急科・呼吸器内科・呼吸器外科に相談してください。
++
++## クリニカルクエスチョン
++
++気胸を疑う呼吸困難では、片側胸痛、患側呼吸音低下、緊張性気胸の危険所見、胸腔ドレナージを急ぐ状況をどう確認するか。
++
++## まず結論
++
++- 突然の片側胸痛、呼吸困難、患側呼吸音低下、打診過共鳴、皮下気腫があれば気胸を疑う。小さい気胸では身体所見が乏しいため、所見がないことだけで除外しない。[1][2]
++- 低血圧、ショック、意識障害、高度低酸素、頸静脈怒張、気管偏位、陽圧換気中の急な換気不良があれば緊張性気胸を疑い、画像確認を待たずに緊急減圧と胸腔ドレナージを上級医と進める。[2][5]
++- 安定していれば、胸部X線で肺虚脱と縦隔偏位を確認し、臥位・外傷・処置後では肺エコーやCTを組み合わせる。肺エコーではlung sliding消失、B-line消失、lung pointを確認するが、主気管支挿管、無気肺、胸膜癒着などで偽陽性がある。[3][6]
++- 方針は「不安定か」「原発性か続発性・外傷性か」「症状が強いか」「陽圧換気・全身麻酔・航空機搬送が予定されるか」で決める。続発性・外傷性・陽圧換気予定では早めにドレナージと専門科相談を考える。[2][4][5]
++- 日本での注意として、自然気胸治療の国内ガイドライン書誌はあるがオンライン本文は限定的で、施設ごとの救急手順・胸腔ドレーンキット・呼吸器外科体制の差が大きい。手技前は左右、穿刺部位、体位、画像、同意、局所麻酔薬、ドレーン接続をチームで確認する。[7][8][9]
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++## 判断の型
++
++1. **まず生理学的に不安定かをみる。** SpO2、呼吸数、血圧、脈拍、意識、末梢冷感、チアノーゼ、発語困難、補助呼吸筋使用を確認する。緊張性気胸は臨床診断であり、疑いが強ければ画像を待たない。[2][5]
++2. **片側性を探す。** 痛みの側、呼吸音の左右差、胸郭運動の左右差、打診過共鳴、皮下気腫、外傷痕・処置痕を同じ側でそろえて確認する。[1][2]
++3. **背景で重みづけする。** 若年やせ型・喫煙では原発性自然気胸、COPD・間質性肺炎・リンパ脈管筋腫症・肺ランゲルハンス細胞組織球症では続発性気胸、外傷・中心静脈穿刺・胸腔穿刺・人工呼吸では外傷性または医原性気胸を考える。[1][2]
++4. **鑑別を同時に捨てない。** 胸痛と呼吸困難ではACS、肺塞栓、大動脈解離、肺炎、喘息/COPD急性増悪、心タンポナーデも並走評価する。[1]
++5. **処置が必要な気胸かを判定する。** 症状、虚脱の大きさ、続発性・外傷性、陽圧換気予定、全身麻酔予定、搬送予定、再発、両側性、持続エアリークで上級医・専門科相談の閾値を下げる。[2][4][5]
++
++## 初期対応
++
++- ABCDEで評価し、酸素投与、モニター、静脈路、12誘導心電図、ベッドサイドX線・肺エコーの準備を並行する。気胸だけに固定せず、循環不安定なら心電図、心エコー、FAST/E-FASTも検討する。[5][6]
++- 緊張性気胸を疑う所見は、急速に悪化する呼吸困難、低血圧、頻脈、意識障害、高度低酸素、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急な気道内圧上昇である。[2][5]
++- 不安定で緊張性気胸が強く疑われる場合は、上級医へ即時連絡し、施設手順に従い緊急減圧と胸腔ドレナージを準備する。MSD日本語版では第2肋間鎖骨中線、外傷領域では第4または第5肋間前腋窩線から中腋窩線が推奨されることがあり、施設方針に合わせる。[2][5]
++- 安定している場合は、立位または座位の胸部X線を基本に、臥位・外傷・処置後・診断が曖昧な場合は肺エコーやCTを追加する。[2][3][6]
++- ドレナージを行う可能性がある時点で、抗凝固薬、血小板数・凝固、同意、アレルギー、局所麻酔薬、左右確認、体位、介助者、閉鎖式ドレナージシステムを確認する。[8][9]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 緊張性気胸 | 数分単位でショック、呼吸停止、心停止に至りうる | 低血圧、頸静脈怒張、患側呼吸音消失、気管偏位、陽圧換気中の急変 |
++| 高 | ACS | 胸痛・呼吸困難として重なる | 冷汗、圧迫感、リスク因子、心電図変化、トロポニン |
++| 高 | 肺塞栓 | 突然の胸痛・呼吸困難・頻脈で重なる | DVTリスク、低酸素、失神、右心負荷 |
++| 高 | 大動脈解離 | 胸背部痛とショックで重なる | 裂ける痛み、左右血圧差、神経症状、縦隔拡大 |
++| 中 | 喘息/COPD急性増悪 | 呼吸音低下が両側または局所で紛らわしい | wheeze、既往、感染契機、CO2貯留 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と呼吸困難で重なる | 発熱、咳嗽、浸潤影、炎症反応 |
++| 中 | 心タンポナーデ | 低血圧、頸静脈怒張で緊張性気胸と似る | 心音減弱、心エコー、外傷・心嚢液 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 胸部X線 | 気胸の確認、虚脱の大きさ、縦隔偏位、ドレーン位置確認 | 緊張性気胸を強く疑う不安定例では、X線待ちで処置を遅らせない。[2] |
++| 肺エコー | ベッドサイドで気胸を示唆する所見を確認 | lung sliding消失は感度が高いが特異的ではない。B-lineが1本でもあればその部位の気胸は否定的。lung pointは特異度が高い。[6] |
++| CT | 小さい気胸、外傷、基礎肺疾患、ブラ・嚢胞、合併損傷の評価 | 不安定例では搬送リスクが高い。安定化後に適応を判断する。[5] |
++| 心電図・トロポニン | ACS除外 | 胸痛の初期評価として並行する。 |
++| 血液ガス | 低酸素・高CO2、換気不全の評価 | COPDなど続発性気胸では呼吸予備能が少ない。 |
++| E-FAST/心エコー | 外傷性気胸、血胸、心タンポナーデの評価 | 外傷・ショックでは気胸だけに固定しない。[5] |
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++## 治療・マネジメント
++
++- **緊張性気胸疑い:** 画像確定を待たず、緊急減圧と胸腔ドレナージを上級医と実施する。減圧後も胸腔ドレナージが必要になるため、処置後のX線、エアリーク、呼吸・循環の再評価を行う。[2][5]
++- **無症状または軽症の原発性自然気胸:** 海外のBTS 2023では、生理学的障害がなく症状が最小限なら大きさにかかわらず保存的管理を考慮できるとする。日本では外来フォロー体制、再診可能性、患者背景、施設方針を確認する。[3]
++- **症状のある原発性自然気胸:** 穿刺脱気、外来デバイス、胸腔ドレナージを選択肢として検討する。呼吸困難や胸痛が強い場合、虚脱が大きい場合は専門科相談を早める。[2][3]
++- **続発性・外傷性・医原性気胸:** 基礎肺疾患や外傷では呼吸予備能が少なく、単純気胸でも悪化しやすい。MSDでは続発性・外傷性は一般に胸腔ドレナージ、WSES-AASTでは外傷性の単純・緊張性気胸に胸腔チューブを治療選択とする。[2][5]
++- **陽圧換気・全身麻酔・航空機搬送予定:** 小さい気胸でも緊張性気胸へ進展しうるため、ドレナージを含めて事前に方針確認する。[4]
++- **日本での注意:** 胸腔ドレーン関連では肺・大血管損傷、左右取り違え、接続・固定不良・閉塞などが重大事故につながる。PMDA医療安全情報は、挿入時の画像確認、穿刺方向、ドレーン先端位置確認、排液・エアリーク・呼吸状態の観察を強調しており、厚生労働省の医療安全事例集にも胸腔ドレーンの固定・接続確認に関する事例が集計されている。[8][10]
++- **局所麻酔薬:** 胸腔ドレーン挿入時にリドカインを使う場合は、添付文書、施設規定、体重、肝機能、併用薬、アドレナリン含有の有無を確認する。最大量や濃度は施設手順と上級医の確認を優先する。[9]
++
++## 図解
++
++![気胸初期評価の判断フロー](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_01.png)
++
++![気胸の鑑別・検査・対応アルゴリズム](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_02.png)
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 緊張性気胸を疑う根拠は何か。画像を待てる状態か、待てない状態か。
++- 予定する減圧部位・ドレーン挿入部位は施設手順と合っているか。左右、体位、画像、同意、介助者を確認したか。
++- 原発性自然気胸として保存的にみてよいか、続発性・外傷性・医原性として早めにドレナージすべきか。
++- 陽圧換気、NPPV、全身麻酔、航空機搬送、長距離転院の予定があるか。
++- 呼吸器内科・呼吸器外科・救急科へ相談するタイミング、入院適応、再発予防の説明をどうするか。
++
++## 患者説明
++
++- 「肺の外側に空気が漏れて、肺がふくらみにくくなっている状態です。突然の胸の痛みや息苦しさとして出ることがあります。」
++- 「血圧低下や強い低酸素がある場合は、命に関わる緊張性気胸の可能性があり、画像検査を待たずに空気を逃がす処置が必要になることがあります。」
++- 「状態が安定していて小さい場合は、酸素投与や安静、画像での経過確認でみることがあります。息苦しさが強い、肺のしぼみが大きい、基礎肺疾患がある場合は、針や管で空気を抜く治療を検討します。」
++- 「再発することがあるため、退院後に息苦しさや胸痛が再び出た場合は早めに受診してください。喫煙は再発や肺疾患に関わるため禁煙を勧めます。」
++
++![気胸の重症度と患者説明](../../assets/diagrams/気胸を疑う呼吸困難では何を確認するか/気胸を疑う呼吸困難では何を確認するか_03.png)
++
++## ピットフォール
++
++- 呼吸音低下が目立たない小さな気胸を、身体所見だけで否定する。
++- 緊張性気胸を疑う不安定例で、X線やCTを待って減圧が遅れる。
++- 胸痛を気胸で説明して、ACS、肺塞栓、大動脈解離を同時に評価しない。
++- 臥位X線で気胸を見落とす。外傷・ICU・処置後では肺エコーやCTを組み合わせる。
++- 陽圧換気や全身麻酔前の小気胸を軽く扱う。
++- ドレーン挿入時に左右、体位、画像、穿刺部位、ドレーン接続、閉塞・クランプをチームで確認しない。
++- 肺エコーのlung sliding消失を気胸と即断する。主気管支挿管、無気肺、胸膜癒着、呼吸停止でも起こりうる。
++
++## 関連ノート
++
++- 関連ノート候補: `胸痛ではまず何を除外するか`
++- 関連ノート候補: `呼吸困難の初期対応では何を確認するか`
++- 関連ノート候補: `胸腔ドレーン挿入前に何を確認するか`
++- 関連ノート候補: `肺エコーで気胸をどう評価するか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC救急・初期対応.md`
++- `content/00_MOC/MOC呼吸器.md`
++- `content/00_MOC/MOC検査・画像・手技.md`
++
++## 参考文献
++
++[1] 一般社団法人日本呼吸器学会. G-04 気胸. 呼吸器の病気（2025年9月）. https://www.jrs.or.jp/citizen/disease/g/g-04.html
++
++[2] MSDマニュアル プロフェッショナル版. 気胸. レビュー/改訂 2023年8月. https://www.msdmanuals.com/ja-jp/professional/05-%E8%82%BA%E7%96%BE%E6%82%A3/%E7%B8%A6%E9%9A%94%E3%81%8A%E3%82%88%E3%81%B3%E8%83%B8%E8%86%9C%E3%81%AE%E7%96%BE%E6%82%A3/%E6%B0%97%E8%83%B8
++
++[3] Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1-s42. doi:10.1136/thorax-2022-219784. https://thorax.bmj.com/content/78/Suppl_3/s1
++
++[4] MSDマニュアル プロフェッショナル版. 気胸（外傷性）. https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E5%A4%96%E5%82%B7/%E6%B0%97%E8%83%B8-%E5%A4%96%E5%82%B7%E6%80%A7
++
++[5] Coccolini F, et al. Thoracic trauma WSES-AAST guidelines. World Journal of Emergency Surgery. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/
++
++[6] American College of Emergency Physicians. Sonoguide: Lung. https://www.acep.org/sonoguide/basic/lung/
++
++[7] 日本気胸・嚢胞性肺疾患学会 編. 気胸・嚢胞性肺疾患規約・用語・ガイドライン 2009年版（第2版）. 金原出版; 2009. https://cir.nii.ac.jp/crid/1130282269280913536
++
++[8] PMDA. PMDA医療安全情報 No.60 胸腔ドレーン取扱い時の注意について. 2020年8月. https://www.pmda.go.jp/safety/info-services/medical-safety-info/0001.html
++
++[9] PMDA. 医療用医薬品情報: キシロカイン注射液0.5%/1%/2%（リドカイン）添付文書. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1214401A1027?user=1
++
++[10] 厚生労働省. 記述情報集計結果（医療安全関連事例集計、胸腔ドレーン固定確認事例を含む）. https://www.mhlw.go.jp/topics/bukyoku/isei/i-anzen/1/syukei10/7.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:31:11.903794Z ERROR codex_core::session: failed to record rollout items: thread 019dce72-cfb6-7431-9140-32fb3ca30732 not found
+tokens used
+206,624
+

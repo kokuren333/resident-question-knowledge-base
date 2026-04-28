@@ -1,0 +1,3108 @@
+[START] 2026-04-27 19:45:23
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+- 実タイトル: 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+- 説明: 薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/アナフィラキシー
+- 記事ファイル: content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+- 図解保存先: content/assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+- 図解ファイル接頭辞: 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png`, `薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png`, `薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+作成・更新した記事ファイル:
+- [薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md)
+
+作成した図解ファイル:
+- [薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
+- [薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
+- [薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
+
+確認した日本の主要ソース:
+- 日本アレルギー学会「アナフィラキシーガイドライン2022」
+- 厚生労働省/PMDA「重篤副作用疾患別対応マニュアル アナフィラキシー」
+- PMDA 医療用医薬品情報: ボスミン注1mg、エピペン、アドレナリン注0.1%シリンジ
+
+確認した海外・国際主要ソース:
+- World Allergy Organization Anaphylaxis Guidance 2020
+- Resuscitation Council UK anaphylaxis emergency treatment guideline
+- EAACI guideline: Anaphylaxis 2021 update
+
+確認結果:
+- 標準見出しあり
+- 画像リンク先はすべて実在
+- SVG/Mermaid/HTML/CSS/Canvas等の図解代替なし
+- mojibake候補パターンは新規記事内で検出なし
+- MOC更新候補は本文末尾に記載済み
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce8b-3a5b-7001-9a2b-4a28611a9918
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+- 実タイトル: 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+- 説明: 薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/アナフィラキシー
+- 記事ファイル: content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+- 図解保存先: content/assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+- 図解ファイル接頭辞: 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png`, `薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png`, `薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:45:24.345209Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用するスキルは、臨床エビデンス評価、研修医クリニカルクエスチョン作成、imagegen、最後に公開前チェックです。まずテンプレートと既存ノートの形式を確認し、並行して根拠資料を集めます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\80_テンプレート\\Template｜クリニカルクエスチョン.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 972ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 1027ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 1052ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ縲＾bsidian / Quartz 縺ｧ蜈ｬ髢九〒縺阪ｋ迥ｶ諷九°遒ｺ隱阪☆繧九・
+## 繝√ぉ繝・け鬆・岼
+
+- frontmatter 縺梧ｨ呎ｺ門ｽ｢蠑上°縲・- 蠢・郁ｦ句・縺励′謠・▲縺ｦ縺・ｋ縺九・- 蛹ｻ逋ょｮ牙・縺ｮ蜈崎ｲｬ繝ｻ逶ｸ隲・｡ｨ迴ｾ縺後≠繧九°縲・- 縲後∪縺夂ｵ占ｫ悶阪′縺ゅｋ縺九・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪梧欠蟆主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝医阪後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪′遨ｺ縺ｧ縺ｪ縺・°縲・- 譛ｬ譁・ｸｭ蠑慕畑縺ｨ蜿り・枚迪ｮ逡ｪ蜿ｷ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・- 蜿り・枚迪ｮ縺ｫURL縺ｾ縺溘・DOI縺後≠繧九°縲・- 譛ｪ菴懈・繝弱・繝医∈縺ｮ wikilink 縺後↑縺・°縲・- Obsidian/Quartz縺ｧ謇ｱ縺・↓縺上＞繝代せ繧・ｷｻ莉伜盾辣ｧ縺後↑縺・°縲・- 譁・ｭ怜喧縺代［ojibake縲∬ｪｭ繧√↑縺・律譛ｬ隱槭′豺ｷ蜈･縺励※縺・↑縺・°縲・- `$imagegen` 縺ｧ逕滓・縺励◆髢｢騾｣蝗ｳ隗｣縺・-3蛟九≠繧翫～content/assets/diagrams/` 驟堺ｸ九・螳溷惠繝輔ぃ繧､繝ｫ繧貞盾辣ｧ縺励※縺・ｋ縺九・- 蝗ｳ隗｣縺悟ｿ・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺ｪ縺｣縺ｦ縺・ｋ縺九・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蝗ｳ隗｣縺梧ｷｷ蜈･縺励※縺・↑縺・°縲・- 譌･譛ｬ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ蝓ｺ貅悶・蜈ｬ逧・ｳ・侭縺ｨ縲∬恭隱槫恟縺ｾ縺溘・蝗ｽ髫幄ｳ・侭縺ｮ荳｡譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺・ｋ縺九・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+ succeeded in 1058ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+codex
+テンプレートファイル自体に mojibake が含まれているため、そのまま継承すると条件に反します。構造はテンプレートに合わせつつ、AGENTS.md の標準ヘッダーにある正常な日本語見出しで作成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | Select-Object -First 40' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応' -Recurse -Filter '*.md' | Select-Object -First 20 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:45:46.395589Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.8 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 767ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 846ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md
+
+2026-04-27T10:45:46.533108Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_02.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_01.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_03.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_02.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_01.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_03.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_02.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_01.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_03.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_02.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_01.png
+content\assets\diagrams\頸椎損傷を疑う外傷では何をしてはいけないか\頸椎損傷を疑う外傷では何をしてはいけないか_03.png
+content\assets\diagrams\頸椎損傷を疑う外傷では何をしてはいけないか\頸椎損傷を疑う外傷では何をしてはいけないか_02.png
+content\assets\diagrams\頸椎損傷を疑う外傷では何をしてはいけないか\頸椎損傷を疑う外傷では何をしてはいけないか_01.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_03.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_02.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_01.png
+content\assets\diagrams\頭部外傷患者でCTを撮るべき条件は何か\頭部外傷患者でCTを撮るべき条件は何か_03.png
+content\assets\diagrams\頭部外傷患者でCTを撮るべき条件は何か\頭部外傷患者でCTを撮るべき条件は何か_02.png
+content\assets\diagrams\頭部外傷患者でCTを撮るべき条件は何か\頭部外傷患者でCTを撮るべき条件は何か_01.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_03.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_02.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_01.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_03.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_02.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_01.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_03.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_02.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_01.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_03.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_02.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_01.png
+content\assets\diagrams\転倒高齢者を救急外来でどう評価するか\転倒高齢者を救急外来でどう評価するか_03.png
+content\assets\diagrams\転倒高齢者を救急外来でどう評価するか\転倒高齢者を救急外来でどう評価するか_02.png
+content\assets\diagrams\転倒高齢者を救急外来でどう評価するか\転倒高齢者を救急外来でどう評価するか_01.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_03.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_02.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_01.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_03.png
+
+ exited 1 in 909ms:
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_02.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_01.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_03.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_02.png
+content\assets\diagrams\高齢者の意識障害でせん妄と器質疾患をどう見分けるか\高齢者の意識障害でせん妄と器質疾患をどう見分けるか_01.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_03.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_02.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_01.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_03.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_02.png
+content\assets\diagrams\頻脈と低血圧がある患者で不整脈治療を急ぐべきか\頻脈と低血圧がある患者で不整脈治療を急ぐべきか_01.png
+content\assets\diagrams\頸椎損傷を疑う外傷では何をしてはいけないか\頸椎損傷を疑う外傷では何をしてはいけないか_03.png
+content\assets\diagrams\頸椎損傷を疑う外傷では何をしてはいけないか\頸椎損傷を疑う外傷では何をしてはいけないか_02.png
+content\assets\diagrams\頸椎損傷を疑う外傷では何をしてはいけないか\頸椎損傷を疑う外傷では何をしてはいけないか_01.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_03.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_02.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_01.png
+content\assets\diagrams\頭部外傷患者でCTを撮るべき条件は何か\頭部外傷患者でCTを撮るべき条件は何か_03.png
+content\assets\diagrams\頭部外傷患者でCTを撮るべき条件は何か\頭部外傷患者でCTを撮るべき条件は何か_02.png
+content\assets\diagrams\頭部外傷患者でCTを撮るべき条件は何か\頭部外傷患者でCTを撮るべき条件は何か_01.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_03.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_02.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_01.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_03.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_02.png
+content\assets\diagrams\閉塞性ショックを疑う場面では何を考えるか\閉塞性ショックを疑う場面では何を考えるか_01.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_03.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_02.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_01.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_03.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_02.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_01.png
+content\assets\diagrams\転倒高齢者を救急外来でどう評価するか\転倒高齢者を救急外来でどう評価するか_03.png
+content\assets\diagrams\転倒高齢者を救急外来でどう評価するか\転倒高齢者を救急外来でどう評価するか_02.png
+content\assets\diagrams\転倒高齢者を救急外来でどう評価するか\転倒高齢者を救急外来でどう評価するか_01.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_03.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_02.png
+content\assets\diagrams\血液ガスで呼吸不全をどう判断するか\血液ガスで呼吸不全をどう判断するか_01.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_03.png
+
+web search: 
+web search: 日本アレルギー学会 アナフィラキシーガイドライン 2022 アドレナリン 筋注 0.01 mg/kg
+web search: 
+web search: アナフィラキシーガイドライン 2022 日本アレルギー学会 PDF アドレナリン
+web search: 
+web search: https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+web search: 
+web search: 'アナフィラキシー' in https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+web search: 
+web search: https://www.pmda.go.jp/files/000279383.pdf
+web search: 
+web search: 'アドレナリン' in https://www.pmda.go.jp/files/000279383.pdf
+web search: 
+web search: site:jsaweb.jp アナフィラキシーガイドライン2022 pdf
+web search: 
+web search: https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
+web search: 
+web search: https://www.jsaweb.jp/modules/journal/index.php?content_id=4
+web search: 
+web search: https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+web search: 
+web search: エピペン 添付文書 0.15 0.3 体重 15kg 30kg PMDA
+codex
+国内資料は、日本アレルギー学会 2022、PMDA/厚労省の重篤副作用マニュアル 2026、PMDA添付文書を軸にします。海外資料は WAO 2020 と Resuscitation Council UK 2021 を優先し、初期対応・観察・二相性反応の位置づけを補います。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\ショック・循環不全\\アナフィラキシーによるショックをどう見抜き対応するか.md' -TotalCount 220" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\ABCDE・一次評価\\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md' -TotalCount 160" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath 'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'; Test-Path -LiteralPath 'content\\assets\\diagrams\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1108ms:
+---
+title: "謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・
+description: "隨ｬ荳蜊ｰ雎｡縺九ｉ豌鈴％繝ｻ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ繝ｻ諢剰ｭ倥・蜈ｨ霄ｫ隕ｳ蟇溘∪縺ｧ繧呈ｼ上ｌ縺ｪ縺剰ｩ穂ｾ｡縺励・㍾逞・ぅ閠・ｒ隕矩・＆縺ｪ縺・渕譛ｬ謇矩・ｒ謨ｴ逅・☆繧九・
+aliases:
+  - "ABCDE隧穂ｾ｡縺ｮ鬆・分"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺阪∫ｬｬ荳蜊ｰ雎｡縺九ｉ豌鈴％繝ｻ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ繝ｻ諢剰ｭ倥・蜈ｨ霄ｫ隕ｳ蟇溘∪縺ｧ縲、BCDE隧穂ｾ｡繧偵←縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺九・
+## 縺ｾ縺夂ｵ占ｫ・
+- 譛蛻昴↓縲悟ｮ牙・遒ｺ隱阪∫ｬｬ荳蜊ｰ雎｡縲∝ｿ懈抄隕∬ｫ九√Δ繝九ち繝ｼ繝ｻ驟ｸ邏繝ｻ髱呵ц霍ｯ縺ｮ貅門ｙ縲阪ｒ蟋九ａ繧九ょｿ・●豁｢縺ｾ縺溘・辟｡蜿榊ｿ懊・豁｣蟶ｸ蜻ｼ蜷ｸ縺ｪ縺励↑繧峨、BCDE隧穂ｾ｡繧堤ｶ壹￠縺咤LS/ALS縺ｸ遘ｻ繧・[1,2]縲・- 隧穂ｾ｡縺ｯ蜴溷援縺ｨ縺励※ **A: Airway縲。: Breathing縲，: Circulation縲．: Disability縲・: Exposure/Environment** 縺ｮ鬆・↓騾ｲ繧√ｋ [3,4]縲・- 蜷・ｮｵ髫弱〒逕溷多繧定у縺九☆逡ｰ蟶ｸ繧定ｦ九▽縺代◆繧峨∵ｬ｡縺ｸ騾ｲ繧蜑阪↓縺昴・蝣ｴ縺ｧ莉句・縺吶ｋ縲・BCDE縺ｯ縲悟・驛ｨ隕九※縺九ｉ豐ｻ逋ゅ阪〒縺ｯ縺ｪ縺上瑚ｩ穂ｾ｡縺励↑縺後ｉ螳牙ｮ壼喧縲阪☆繧区婿豕輔〒縺ゅｋ [3,4]縲・- 莉句・蠕後・蠢・★A縺九ｉ蜀崎ｩ穂ｾ｡縺吶ｋ縲よｰ鈴％遒ｺ菫昴・・邏謚穂ｸ弱∬ｼｸ豸ｲ縲∵ｭ｢陦縲・式髱吶∽ｽ謎ｽ榊､画鋤縺ｪ縺ｩ縺ｮ蜃ｦ鄂ｮ縺ｧ迥ｶ諷九・螟牙喧縺吶ｋ [3,4]縲・- 螟門す縺ｧ縺ｯJATEC/ATLS縺ｮ荳谺｡隧穂ｾ｡縺ｨ縺励※ABCDE繧堤畑縺・・ｸ讀惹ｿ晁ｭｷ縲∝､門・陦蛻ｶ蠕｡縲∽ｽ惹ｽ捺ｸｩ莠磯亟繧呈掠譛溘↓邨・∩霎ｼ繧 [5,6]縲・- 譌･譛ｬ縺ｧ縺ｯ驟ｸ邏縺ｯ蛹ｻ逋ら畑蛹ｻ阮ｬ蜩√→縺励※謇ｱ繧上ｌ繧九るｫ呂O2陦逞・Μ繧ｹ繧ｯ縺後≠繧区ぅ閠・〒縺ｯ縲・・邏謚穂ｸ弱・蠢・ｦ∵ｧ縺ｨ逶ｮ讓儡pO2繧剃ｸ顔ｴ壼現繝ｻ譁ｽ險ｭ繝励Ο繝医さ繝ｫ縺ｧ遒ｺ隱阪☆繧・[7,8]縲・
+## 蛻､譁ｭ縺ｮ蝙・
+1. **蜈･蜿｣縺ｧ豎ｺ繧√ｋ**: 謔｣閠・ｒ隕九◆迸ｬ髢薙↓縲∽ｼ夊ｩｱ縺ｧ縺阪ｋ縺九∝他蜷ｸ蜉ｪ蜉帙′蠑ｷ縺・°縲・｡碑牡繝ｻ蜀ｷ豎励・菴灘虚繝ｻ諢剰ｭ倥′縺ｩ縺・°繧定ｦ九ｋ縲ょ些髯ｺ縺ｪ繧牙ｿ懈抄繧貞他縺ｶ縲・2. **A縺九ｉ鬆・↓遒ｺ隱阪☆繧・*: A縺ｧ豌鈴％縲。縺ｧ蜻ｼ蜷ｸ縲，縺ｧ蠕ｪ迺ｰ縲．縺ｧ諢剰ｭ倥・逾樒ｵ後・縺ｧ蜈ｨ霄ｫ繝ｻ菴捺ｸｩ繝ｻ迺ｰ蠅・ｒ遒ｺ隱阪☆繧九・3. **逡ｰ蟶ｸ縺ｯ縺昴・蝣ｴ縺ｧ莉句・縺吶ｋ**: 豌鈴％髢牙｡槭∽ｽ朱・邏縲√す繝ｧ繝・け縲∵э隴倅ｽ惹ｸ九∽ｽ惹ｽ捺ｸｩ縺ｪ縺ｩ縺ｯ縲∝次蝗險ｺ譁ｭ繧貞ｾ・◆縺壹↓謾ｯ謖∫凾豕輔→蠢懈抄隕∬ｫ九ｒ蟋九ａ繧九・4. **莉句・蠕後↓謌ｻ繧・*: 驟ｸ邏謚穂ｸ主ｾ後∵ｭ｢陦蠕後∬ｼｸ豸ｲ蠕後∵ｰ鈴％謫堺ｽ懷ｾ後・縲、縺九ｉ蜀崎ｩ穂ｾ｡縺吶ｋ縲・5. **螳牙ｮ壼ｾ後↓莠梧ｬ｡隧穂ｾ｡縺ｸ騾ｲ繧**: SAMPLE縲∽ｸｻ險ｴ縲∵里蠕縲∝・譛阪√い繝ｬ繝ｫ繧ｮ繝ｼ縲∬ｺｫ菴楢ｨｺ蟇溘∵､懈渊繧貞ｺ・￡繧九・縺ｯ縲∽ｸ谺｡隧穂ｾ｡縺ｧ蛻・ｿｫ縺励◆逡ｰ蟶ｸ繧呈鏡縺｣縺溷ｾ後↓陦後≧ [3,4]縲・
+![ABCDE隧穂ｾ｡縺ｮ蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇01.png)
+
+## 蛻晄悄蟇ｾ蠢・
+- **螳牙・遒ｺ隱・*: 諢滓沒髦ｲ隴ｷ縲∵垓蜉帙・阮ｬ迚ｩ譖晞愆繝ｻ謾ｾ蟆・ｷ・蛹門ｭｦ迚ｩ雉ｪ譖晞愆縲∝､門す讖溯ｻ｢縲∝捉蝗ｲ縺ｮ螳牙・繧堤｢ｺ隱阪☆繧九・- **隨ｬ荳蜊ｰ雎｡**: 隧ｱ縺帙ｋ縺九∝ｺｧ菴堺ｿ晄戟縺ｧ縺阪ｋ縺九∝他蜷ｸ髻ｳ縺瑚◇縺薙∴繧九°縲√メ繧｢繝弱・繧ｼ繝ｻ蜀ｷ豎励・闥ｼ逋ｽ繝ｻ縺舌▲縺溘ｊ諢溘′縺ゅｋ縺九ｒ隕九ｋ縲・- **蠢懈抄隕∬ｫ・*: 縲御ｸ榊ｮ牙ｮ壹阪梧ｰ鈴％縺梧ｪ縺励＞縲阪後す繝ｧ繝・け縲阪梧э隴倅ｽ惹ｸ九阪碁㍾逞・､門す縲阪・縲∫比ｿｮ蛹ｻ縺縺代〒謚ｱ縺医★譌ｩ譛溘↓荳顔ｴ壼現縲∫恚隴ｷ蟶ｫ縲∵舞諤･繝√・繝縲∝ｿ・ｦ∵凾蟆る摩遘代ｒ蜻ｼ縺ｶ [3,4]縲・- **蜷梧凾騾ｲ陦後〒貅門ｙ**: 繝｢繝九ち繝ｼ縲ヾpO2縲∬｡蝨ｧ縲∝ｿ・崕蝗ｳ縲∽ｽ捺ｸｩ縲∬｡邉悶・・邏縲∝精蠑輔√ヰ繝・げ繝舌Ν繝悶・繧ｹ繧ｯ縲・撕閼郁ｷｯ/鬪ｨ鬮・ｷｯ縲∵治陦縲・勁邏ｰ蜍募勣繧呈ｺ門ｙ縺吶ｋ縲・- **蠢・●豁｢縺ｮ髯､螟・*: 蜿榊ｿ懊↑縺励∵ｭ｣蟶ｸ縺ｪ蜻ｼ蜷ｸ縺ｪ縺励∬ц諡咲｢ｺ隱阪↓閾ｪ菫｡縺後↑縺・ｴ蜷医・縲゛RC縺ｫ豐ｿ縺｣縺ｦ閭ｸ鬪ｨ蝨ｧ霑ｫ縺ｨAED/髯､邏ｰ蜍輔ｒ蜆ｪ蜈医☆繧・[1,2]縲・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 豌鈴％髢牙｡槭・隱､蝴･繝ｻ繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ | A縺ｮ逡ｰ蟶ｸ縺ｯ謨ｰ蛻・〒菴朱・邏縲∝ｿ・●豁｢縺ｫ縺､縺ｪ縺後ｋ | 隧ｱ縺帙↑縺・∝迄魑ｴ縲∝淀螢ｰ縲∵ｵ∵ｶ弱・｡秘擇/蜥ｽ鬆ｭ豬ｮ閻ｫ縲∝瑞迚ｩ |
+| 鬮・| 邱雁ｼｵ諤ｧ豌苓・繝ｻ驥咲裸蝟俶・/COPD蠅玲が繝ｻ閧ｺ蝪樊・| B縺ｮ逡ｰ蟶ｸ縺ｯ驟ｸ邏謚穂ｸ弱□縺代〒縺ｯ謾ｹ蝟・＠縺ｪ縺・％縺ｨ縺後≠繧・| 蜉ｪ蜉帛他蜷ｸ縲∫援蛛ｴ蜻ｼ蜷ｸ髻ｳ菴惹ｸ九・ｸ髱呵ц諤貞ｼｵ縲ヾpO2菴惹ｸ九∝他蜷ｸ謨ｰ蠅怜刈 |
+| 鬮・| 繧ｷ繝ｧ繝・け縲∵風陦逞・∝・陦縲、CS縲∝､ｧ蜍戊ц逍ｾ謔｣ | C縺ｮ逡ｰ蟶ｸ縺ｯ陦蝨ｧ縺縺代〒縺ｯ驕・ｌ縺ｦ迴ｾ繧後ｋ | 蜀ｷ豎励∵忰譴｢蜀ｷ諢溘・ｻ閼医∵э隴伜､牙ｮｹ縲∝ｰｿ驥丈ｽ惹ｸ九∬・閭碁Κ逞・|
+| 鬮・| 菴手｡邉悶√￠縺・ｌ繧薙∬┻蜊剃ｸｭ縲∬脈迚ｩ荳ｭ豈・| D縺ｮ逡ｰ蟶ｸ縺ｯ菴朱・邏繝ｻ菴手｡蝨ｧ縺ｮ邨先棡縺ｧ繧りｵｷ縺薙ｋ | JCS/GCS菴惹ｸ九∫楜蟄皮焚蟶ｸ縲∫援鮗ｻ逞ｺ縲∬｡邉紋ｽ主､縲∬脈蜑､豁ｴ |
+| 荳ｭ | 菴惹ｽ捺ｸｩ縲・ｫ倅ｽ捺ｸｩ縲・㍾逞・､門す縲∫坩逍ｹ | E縺ｧ蛻昴ａ縺ｦ謇九′縺九ｊ縺瑚ｦ九▽縺九ｋ縺薙→縺後≠繧・| 菴捺ｸｩ逡ｰ蟶ｸ縲∫ｴｫ譁代∝､門す逞輔∝絢蜑ｵ縲∫・蛯ｷ縲∬┳豌ｴ |
+
+![ABCDE縺斐→縺ｮ蜊ｱ髯ｺ謇隕九→蛻晏虚](../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇02.png)
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| SpO2縲∝他蜷ｸ謨ｰ縲∬・險ｺ | B縺ｮ逡ｰ蟶ｸ繧呈掠縺乗鏡縺・| SpO2縺梧ｭ｣蟶ｸ縺ｧ繧ょ他蜷ｸ莉穂ｺ矩㍼蠅怜､ｧ縲∵鋤豌嶺ｸ榊・縲，O荳ｭ豈偵・隕矩・＠蠕励ｋ |
+| 陦蝨ｧ縲∝ｿ・崕蝗ｳ縲∵忰譴｢蜀ｷ諢溘，RT | C縺ｮ逡ｰ蟶ｸ繧呈鏡縺・| 陦蝨ｧ菴惹ｸ九ｒ蠕・◆縺壹・ｻ閼医∝・豎励∵э隴伜､牙喧繧帝㍾隕悶☆繧・|
+| 陦邉・| D縺ｮ蜿ｯ騾・噪蜴溷屏繧呈鏡縺・| 諢剰ｭ倬囿螳ｳ縺ｧ縺ｯ譌ｩ譛溘↓貂ｬ螳壹☆繧・|
+| 陦豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ | 蜻ｼ蜷ｸ荳榊・縲∝ｾｪ迺ｰ荳榊・縲∽ｻ｣隰晉焚蟶ｸ繧定ｩ穂ｾ｡縺吶ｋ | 謗｡陦蠕・■縺ｧ驟ｸ邏縲∵鋤豌苓｣懷勧縲∵ｭ｢陦縲∬ｼｸ豸ｲ縺ｪ縺ｩ繧帝≦繧峨○縺ｪ縺・|
+| CBC縲∫函蛹門ｭｦ縲∝・蝗ｺ縲∽ｺ､蟾ｮ驕ｩ蜷医∝淹鬢・| 蜃ｺ陦縲∵─譟薙∬∮蝎ｨ髫懷ｮｳ縲∬ｼｸ陦貅門ｙ | 迥ｶ諷倶ｸ榊ｮ牙ｮ壹↑繧画､懈渊螳､謳ｬ騾√ｈ繧翫・繝・ラ繧ｵ繧､繝牙ｮ牙ｮ壼喧繧貞━蜈医☆繧・|
+| X邱壹∬ｶ・浹豕｢縲，T | 豌苓・縲∬ぜ轤弱∝ｿ・圓豸ｲ縲∬・閻泌・蜃ｺ陦縲∬┻蜊剃ｸｭ縺ｪ縺ｩ繧定ｩ穂ｾ｡縺吶ｋ | CT縺ｯ縲窟BCDE縺瑚ｨｱ縺呎ぅ閠・阪↓陦後≧縲よ成騾∽ｸｭ謔ｪ蛹悶・繝ｪ繧ｹ繧ｯ繧定・∴繧・|
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **A 豌鈴％**: 隧ｱ縺帙ｋ縺ｪ繧画ｰ鈴％縺ｯ荳螳夂ｨ句ｺｦ菫昴◆繧後※縺・ｋ縺後∝淀螢ｰ縲∝迄魑ｴ縲∝瑞迚ｩ縲・｡秘擇螟門す縲∵э隴倅ｽ惹ｸ九′縺ゅｌ縺ｰ蜷ｸ蠑輔∽ｸ矩｡取嫌荳翫√お繧｢繧ｦ繧ｧ繧､縲√ヰ繝・げ繝舌Ν繝悶・繧ｹ繧ｯ縲∵ｰ礼ｮ｡謖ｿ邂｡縺ｮ貅門ｙ繧定・∴繧九よｰ鈴％遒ｺ菫昴′蠢・ｦ√◎縺・↑繧画掠縺丈ｺｺ繧貞他縺ｶ縲・- **B 蜻ｼ蜷ｸ**: 蜻ｼ蜷ｸ謨ｰ縲∝巻蜉帛他蜷ｸ縲∝ｷｦ蜿ｳ蟾ｮ縲ヾpO2繧定ｦ九※縲∽ｽ朱・邏繧・他蜷ｸ莉穂ｺ矩㍼蠅怜､ｧ縺後≠繧後・驟ｸ邏謚穂ｸ弱∵鋤豌苓｣懷勧縲∫ｷ雁ｼｵ諤ｧ豌苓・縺ｪ縺ｩ縺ｮ蜊ｳ譎ょｯｾ蠢懊′蠢・ｦ√↑逞・・繧定・∴繧・[3,6]縲・- **C 蠕ｪ迺ｰ**: 螟門・陦縺ｯ蝨ｧ霑ｫ豁｢陦繧貞━蜈医☆繧九ゅす繝ｧ繝・け縺檎桝繧上＠縺代ｌ縺ｰ繝｢繝九ち繝ｼ縲∝､ｪ縺・撕閼郁ｷｯ縲∵治陦縲∬ｼｸ豸ｲ/霈ｸ陦貅門ｙ縲∵─譟薙・蜃ｺ陦繝ｻ蠢・次諤ｧ繝ｻ髢牙｡樊ｧ繧ｷ繝ｧ繝・け縺ｮ蜴溷屏讀懃ｴ｢繧剃ｸｦ陦後☆繧九・- **D 諢剰ｭ・*: AVPU/JCS/GCS縲∫楜蟄斐・ｺｻ逞ｺ縲√￠縺・ｌ繧薙∬｡邉悶ｒ遒ｺ隱阪☆繧九よэ隴倬囿螳ｳ縺ｯ閼ｳ縺縺代〒縺ｪ縺上∽ｽ朱・邏縲∽ｽ手｡蝨ｧ縲∽ｽ手｡邉悶∬脈迚ｩ縲∽ｸｭ豈偵∵─譟薙・邨先棡縺ｨ縺励※謇ｱ縺・・- **E 蜈ｨ霄ｫ隕ｳ蟇溘・迺ｰ蠅・*: 蠢・ｦ√↑遽・峇縺ｧ閼ｱ陦｣縺励∬レ驛ｨ縲∫坩逍ｹ縲∝､門す縲∝絢蜑ｵ縲∫・蛯ｷ縲∵ｵｮ閻ｫ縲∽ｽ捺ｸｩ繧堤｢ｺ隱阪☆繧九りｦｳ蟇溷ｾ後・菫晄ｸｩ縺励∽ｽ惹ｽ捺ｸｩ繧帝亟縺・[5,6]縲・- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*: 蛹ｻ逋ら畑驟ｸ邏縺ｯPMDA豺ｻ莉俶枚譖ｸ荳翫ｂ蛹ｻ逋ら畑蛹ｻ阮ｬ蜩√〒縺ゅｊ縲・・邏谺荵上↓繧医ｋ逞・憾謾ｹ蝟・↓逕ｨ縺・ｉ繧後ｋ縲る聞譎る俣鬮俶ｿ・ｺｦ驟ｸ邏繧・ｫ呂O2陦逞・Μ繧ｹ繧ｯ縺ｧ縺ｯ縲∵命險ｭ縺ｮ驟ｸ邏逋よｳ輔・繝九Η繧｢繝ｫ縲∬｡豸ｲ繧ｬ繧ｹ縲∽ｸ顔ｴ壼現蛻､譁ｭ縺ｫ蝓ｺ縺･縺咲岼讓儡pO2繧定ｪｿ謨ｴ縺吶ｋ [7,8]縲・
+## 蝗ｳ隗｣
+
+![ABCDE隧穂ｾ｡縺ｮ蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇01.png)
+
+![ABCDE縺斐→縺ｮ蜊ｱ髯ｺ謇隕九→蛻晏虚](../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇02.png)
+
+![謔｣閠・ｪｬ譏弱→譌･譛ｬ縺ｧ縺ｮ豕ｨ諢従(../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 豌鈴％遒ｺ菫昴∵諺邂｡縲¨PPV/HFNC縲√ヰ繝・げ繝舌Ν繝悶・繧ｹ繧ｯ謠帶ｰ励ｒ隱ｰ縺梧球蠖薙☆繧九°縲・- 繧ｷ繝ｧ繝・け縺ｮ蝙九∬ｼｸ豸ｲ驥上∬ｼｸ陦髢句ｧ九∵・蝨ｧ阮ｬ縲∵蒲闖瑚脈縲∵─譟捺ｺ舌さ繝ｳ繝医Ο繝ｼ繝ｫ繧偵←縺・ｲ繧√ｋ縺九・- CT繧・､懈渊螳､縺ｸ遘ｻ蜍輔〒縺阪ｋ螳牙ｮ壼ｺｦ縺九√・繝・ラ繧ｵ繧､繝芽ｩ穂ｾ｡繧堤ｶ壹￠繧九∋縺阪°縲・- 螟門す縺ｧ縺ｯ鬆ｸ讀惹ｿ晁ｭｷ縲√メ繝ｼ繝諡幃寔縲∬ｼｸ陦繝励Ο繝医さ繝ｫ縲∵焔陦・IVR/霆｢髯｢縺ｮ蛻､譁ｭ繧偵←縺・☆繧九°縲・- 鬮呂O2陦逞・Μ繧ｹ繧ｯ縲∝ｦ雁ｨ縲∝ｰ丞・縲・ｫ倬ｽ｢閠・∫ｵよ忰譛滓婿驥昴↑縺ｩ縲・壼ｸｸ縺ｮABCDE縺ｫ蜉縺医※驟肴・縺吶∋縺咲せ縺後≠繧九°縲・
+## 謔｣閠・ｪｬ譏・
+- 縲後∪縺壼他蜷ｸ縲∬｡蝨ｧ縲∵э隴倥ｒ鬆・分縺ｫ遒ｺ隱阪＠縺ｾ縺吶ゅ・- 縲悟些縺ｪ縺・焚蟶ｸ縺後≠繧後・縲∝次蝗縺悟ｮ悟・縺ｫ蛻・°繧句燕縺ｧ繧ょ・縺ｫ謾ｯ縺医ｋ蜃ｦ鄂ｮ繧偵＠縺ｾ縺吶ゅ・- 縲悟ｿ・ｦ√↑遽・峇縺ｧ譛阪ｒ髢九＞縺ｦ蜈ｨ霄ｫ繧堤｢ｺ隱阪＠縺ｾ縺吶ら｢ｺ隱榊ｾ後・菫晄ｸｩ縺励∪縺吶ゅ・- 縲檎憾諷九′螟峨ｏ繧翫ｄ縺吶＞縺ｮ縺ｧ縲∝・鄂ｮ縺ｮ蠕後ｂ蜷後§鬆・分縺ｧ郢ｰ繧願ｿ斐＠遒ｺ隱阪＠縺ｾ縺吶ゅ・
+![謔｣閠・ｪｬ譏弱→譌･譛ｬ縺ｧ縺ｮ豕ｨ諢従(../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇03.png)
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 險ｺ譁ｭ蜷阪ｒ閠・∴蟋九ａ縺ｦ縲、/B/C縺ｮ荳榊ｮ牙ｮ壹＆繧定ｦ玖誠縺ｨ縺吶・- 陦蝨ｧ縺御ｿ昴◆繧後※縺・ｋ縺縺代〒蠕ｪ迺ｰ縺ｯ螳牙ｮ壹→蛻､譁ｭ縺吶ｋ縲・- SpO2縺縺代ｒ隕九※縲∝他蜷ｸ謨ｰ縲∝巻蜉帛他蜷ｸ縲∵鋤豌嶺ｸ榊・繧定ｦ九↑縺・・- 諢剰ｭ倬囿螳ｳ繧定┻逍ｾ謔｣縺縺代〒隱ｬ譏弱＠縲∽ｽ朱・邏縲∽ｽ手｡蝨ｧ縲∽ｽ手｡邉悶ｒ遒ｺ隱阪＠縺ｪ縺・・- 閼ｱ陦｣隕ｳ蟇溘ｒ縺励◆蠕後↓菫晄ｸｩ縺励↑縺・・- 荳蠎ｦABCDE繧堤ｵゅ∴繧九→螳牙ｿ・＠縲∽ｻ句・蠕後・蜀崎ｩ穂ｾ｡繧貞ｿ倥ｌ繧九・- 遐比ｿｮ蛹ｻ縺縺代〒荳榊ｮ牙ｮ壽ぅ閠・ｒ謚ｱ縺医∝ｿ懈抄隕∬ｫ九′驕・ｌ繧九・
+## 髢｢騾｣繝弱・繝・
+- [[謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺犠]
+- 髢｢騾｣繝弱・繝亥呵｣・ 繧ｷ繝ｧ繝・け縺ｮ蛻晄悄蟇ｾ蠢懊・・邏謚穂ｸ弱・菴ｿ縺・・縺代∵э隴倬囿螳ｳ縺ｮ蛻晄悄隧穂ｾ｡縲∵ｰ鈴％遒ｺ菫昴・貅門ｙ縲∝､門す荳谺｡隧穂ｾ｡
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md` 縺ｫ縲窟BCDE繝ｻ荳谺｡隧穂ｾ｡縲埼・荳九・險倅ｺ九→縺励※霑ｽ蜉蛟呵｣懊・
+## 蜿り・枚迪ｮ
+
+[1] 譌･譛ｬ陂・函蜊碑ｭｰ莨・ JRC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[2] 蜴夂函蜉ｴ蜒咲怐. 謨第･蛹ｻ逋・ 謨第･陂・函豕輔・謖・・2020・亥ｸよｰ醍畑・峨・蜻ｨ遏･. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
+
+[3] Resuscitation Council UK. The ABCDE Approach. Updated July 2024. https://www.resus.org.uk/library/abcde-approach
+
+[4] World Health Organization and International Committee of the Red Cross. Basic emergency care: approach to the acutely ill and injured. 2018. https://www.who.int/publications-detail-redirect/9789241513081
+
+[5] American College of Surgeons. Advanced Trauma Life Support. https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/
+
+[6] Kool DR, Blickman JG. Advanced Trauma Life Support. ABCDE from a radiological point of view. Emerg Radiol. 2007;14(3):135-141. https://doi.org/10.1007/s10140-007-0633-x
+
+[7] 譌･譛ｬ蜻ｼ蜷ｸ繧ｱ繧｢繝ｻ繝ｪ繝上ン繝ｪ繝・・繧ｷ繝ｧ繝ｳ蟄ｦ莨夐・邏逋よｳ輔・繝九Η繧｢繝ｫ菴懈・蟋泌藤莨・ 譌･譛ｬ蜻ｼ蜷ｸ蝎ｨ蟄ｦ莨夊ぜ逕溽炊蟆る摩蟋泌藤莨・ 驟ｸ邏逋よｳ輔・繝九Η繧｢繝ｫ. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
+
+[8] PMDA. 譌･譛ｬ阮ｬ螻譁ｹ 驟ｸ邏 豺ｻ莉俶枚譖ｸ遲画ュ蝣ｱ. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/799070EX1054_1?user=1
+
+[9] NICE. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. https://www.nice.org.uk/Guidance/CG50
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲・
+
+ succeeded in 1111ms:
+False
+True
+
+ succeeded in 1172ms:
+---
+title: "繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°"
+description: "逧ｮ閹夂裸迥ｶ縺御ｹ上＠縺・い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け繧よΦ螳壹＠縲√い繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧帝≦繧峨○縺ｪ縺・・譛溷愛譁ｭ繧呈紛逅・☆繧九・
+aliases:
+  - "繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°"
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+逧ｮ閹夂裸迥ｶ縺檎岼遶九◆縺ｪ縺・√∪縺溘・荳ｻ險ｴ縺御ｽ手｡蝨ｧ繝ｻ蜻ｼ蜷ｸ蝗ｰ髮｣繝ｻ螟ｱ逾槭□縺代↓隕九∴繧区ぅ閠・〒縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・桝縺・√い繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧帝≦繧峨○縺壹↓蟇ｾ蠢懊☆繧九°縲・
+## 縺ｾ縺夂ｵ占ｫ・
+- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｯ縲梧･縺ｪ逋ｺ逞・阪瑚ｪ伜屏縺ｸ縺ｮ譖晞愆縲阪梧ｰ鈴％繝ｻ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ繝ｻ豸亥喧蝎ｨ繝ｻ逧ｮ閹夂ｲ倩・逞・憾縺ｮ邨・∩蜷医ｏ縺帙阪〒閾ｨ蠎願ｨｺ譁ｭ縺吶ｋ縲ら坩閹夂裸迥ｶ縺後↑縺・％縺ｨ縺縺代〒髯､螟悶＠縺ｪ縺・・1],[4]
+- 菴手｡蝨ｧ縲∝､ｱ逾槭∵э隴伜､牙ｮｹ縲∝迄魑ｴ縲∝淀螢ｰ縲∝朕鬆ｭ驕募柱諢溘∵戟邯壹☆繧句ｼｷ縺・・逞帙・蜿榊ｾｩ蝌泌瑞縺梧･縺ｫ蜃ｺ縺溘ｉ縲√∪縺壹い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け繧帝荘蛻･縺ｮ荳贋ｽ阪↓鄂ｮ縺上・1],[2]
+- 險ｺ譁ｭ縺励◆縲√∪縺溘・蠑ｷ縺冗桝縺・ｴ蜷医・隨ｬ荳驕ｸ謚槭・繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ縺ｧ縺ゅｊ縲∵蒲繝偵せ繧ｿ繝溘Φ阮ｬ繝ｻ繧ｹ繝・Ο繧､繝峨・讀懈渊繧貞・縺ｫ縺励※遲区ｳｨ繧帝≦繧峨○縺ｪ縺・・1],[4],[6]
+- 譌･譛ｬ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟄ｦ莨壹ぎ繧､繝峨Λ繧､繝ｳ2022縺ｧ縺ｯ縲・.1%繧｢繝峨Ξ繝翫Μ繝ｳ 1 mg/mL繧貞､ｧ閻ｿ驛ｨ荳ｭ螟ｮ蜑榊､門・縺ｸ 0.01 mg/kg縲∵怙螟ｧ謌蝉ｺｺ0.5 mg繝ｻ蟆丞・0.3 mg繧堤峩縺｡縺ｫ遲区ｳｨ縺吶ｋ謨ｴ逅・〒縺ゅｋ縲・1]
+- 驟ｸ邏縲∽ｻｰ閾･菴阪∪縺溘・蜻ｼ蜷ｸ迥ｶ諷九↓蠢懊§縺滉ｽ謎ｽ阪∝､ｧ驥剰ｼｸ豸ｲ縲∝次蝗譖晞愆縺ｮ荳ｭ豁｢縲√Δ繝九ち繝ｼ縲∝・隧穂ｾ｡縲∽ｸ顔ｴ壼現繝ｻ謨第･繝ｻICU縺ｸ縺ｮ譌ｩ譛溽嶌隲・ｒ蜷梧凾荳ｦ陦後〒陦後≧縲・1],[4]
+- 繝医Μ繝励ち繝ｼ繧ｼ縲∝ｿ・崕蝗ｳ縲∫判蜒上∵─譟薙・蜃ｺ陦讀懃ｴ｢縺ｯ驥崎ｦ√□縺後∵ｲｻ逋る幕蟋句ｾ後↓縲瑚ｨｺ譁ｭ縺ｮ陬懷勧縲阪碁荘蛻･縺ｮ髯､螟悶阪檎ｵ碁℃險倬鹸縲阪・逶ｮ逧・〒陦後≧縲・1],[5]
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け蛻晄悄蟇ｾ蠢懊・蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_01.png)
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. **譎る俣霆ｸ繧定ｦ九ｋ**  
+   謨ｰ蛻・°繧画焚譎る俣莉･蜀・↓縲・｣溷刀縲∬脈蜑､縲・蠖ｱ蜑､縲∬怩蛻ｺ蛯ｷ縲√Λ繝・ャ繧ｯ繧ｹ縲・°蜍輔∝・鄂ｮ縲∬ｼｸ陦縺ｪ縺ｩ縺ｮ蠕後〒謔ｪ蛹悶＠縺ｦ縺・↑縺・°繧堤｢ｺ隱阪☆繧九・1],[4]
+
+2. **逧ｮ閹壹〒縺ｯ縺ｪ縺就BC縺ｧ驥咲裸蠎ｦ繧定ｦ九ｋ**  
+   阨・ｺｻ逍ｹ繝ｻ邏・桝縺御ｹ上＠縺上※繧ゅ∝淀螢ｰ縲∝精豌玲ｧ蝟倬ｳｴ縲∝迄魑ｴ縲ヾpO2菴惹ｸ九∽ｽ手｡蝨ｧ縲∵忰譴｢蜀ｷ諢溘∝､ｱ逾槭∵э隴伜､牙ｮｹ縺後≠繧後・繧ｷ繝ｧ繝・け縺ｨ縺励※謇ｱ縺・・1],[2]
+
+3. **霑ｷ縺｣縺溘ｉ縲梧ｲｻ逋ゅ＠縺ｦ縺九ｉ隧ｰ繧√ｋ縲・*  
+   繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺悟ｼｷ縺冗桝繧上ｌ縲∝ｾｪ迺ｰ縺ｾ縺溘・蜻ｼ蜷ｸ縺悟ｴｩ繧後※縺・ｋ蝣ｴ髱｢縺ｧ縺ｯ縲∵､懈渊邨先棡繧貞ｾ・◆縺壹↓繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧貞━蜈医☆繧九・1],[4],[6]
+
+4. **髑大挨縺ｯ荳ｦ陦後＠縺ｦ貎ｰ縺・*  
+   謨苓｡逞・∝・陦縲∝ｿ・ｭ区｢怜｡槭・荳肴紛閼医∬ぜ蝪樊薙∵ｰ苓・縲∬｡邂｡霑ｷ襍ｰ逾樒ｵ悟渚蟆・∝迄諱ｯ逋ｺ菴懊∫焚迚ｩ繝ｻ蝟蛾ｭ豬ｮ閻ｫ繧貞酔譎ゅ↓隧穂ｾ｡縺吶ｋ縲・1],[5]
+
+5. **蜿榊ｿ懊ｒ譎る俣縺ｧ蜀崎ｩ穂ｾ｡縺吶ｋ**  
+   繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ蠕後ｂ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ縺梧隼蝟・＠縺ｪ縺・√∪縺溘・謔ｪ蛹悶☆繧句ｴ蜷医・縲・-15蛻・＃縺ｨ縺ｮ蜀肴兜荳弱∬ｼｸ豸ｲ縲∵・蝨ｧ阮ｬ縲∵ｰ鈴％遒ｺ菫昴！CU邂｡逅・ｒ荳顔ｴ壼現縺ｨ讀懆ｨ弱☆繧九・1],[4]
+
+## 蛻晄悄蟇ｾ蠢・
+- 蠢懈抄繧貞他縺ｳ縲∵舞諤･繧ｫ繝ｼ繝医・・邏縲∝精蠑輔√ヰ繝・げ繝舌Ν繝悶・繧ｹ繧ｯ縲∵諺邂｡貅門ｙ縲√Δ繝九ち繝ｼ縲・撕閼郁ｷｯ繧堤｢ｺ菫昴☆繧九・- 蜴溷屏阮ｬ蜑､繝ｻ霈ｸ豸ｲ繝ｻ騾蠖ｱ蜑､繝ｻ霈ｸ陦繝ｻ鬟溽黄鞫ょ叙繧貞庄閭ｽ縺ｪ遽・峇縺ｧ荳ｭ豁｢縺励∬怩驥昴↑縺ｩ髯､蜴ｻ縺ｧ縺阪ｋ隱伜屏縺ｯ蜃ｦ鄂ｮ縺吶ｋ縲・1],[4]
+- ABCDE縺ｧ縲∵ｰ鈴％迢ｭ遯・∝他蜷ｸ莉穂ｺ矩㍼縲ヾpO2縲∬｡蝨ｧ縲∬ц諡阪∵э隴倥∫坩閹壽ｸｩ縲∝ｰｿ驥上ｒ遒ｺ隱阪☆繧九・- 菴手｡蝨ｧ繧・､ｱ逾槭′縺ゅｌ縺ｰ莉ｰ閾･菴阪ｒ蝓ｺ譛ｬ縺ｫ縺励∽ｸ玖い謖吩ｸ翫ｒ讀懆ｨ弱☆繧九ょ・蜷舌ｄ蜻ｼ蜷ｸ蝗ｰ髮｣縺悟ｼｷ縺・ｴ蜷医・隱､蝴･繝ｻ謠帶ｰ励ｒ蜆ｪ蜈医＠縺ｦ菴謎ｽ阪ｒ隱ｿ謨ｴ縺吶ｋ縲・1],[4]
+- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｨ險ｺ譁ｭ縺ｾ縺溘・蠑ｷ縺冗桝縺・ｴ蜷医・縲・.1%繧｢繝峨Ξ繝翫Μ繝ｳ 1 mg/mL繧貞､ｧ閻ｿ驛ｨ荳ｭ螟ｮ蜑榊､門・縺ｸ遲区ｳｨ縺吶ｋ縲ょ嵜蜀・ぎ繧､繝峨Λ繧､繝ｳ縺ｮ逶ｮ螳峨・ 0.01 mg/kg縲∵怙螟ｧ謌蝉ｺｺ0.5 mg繝ｻ蟆丞・0.3 mg縺ｧ縺ゅｋ縲・1]
+- 驟ｸ邏謚穂ｸ弱∫ｭ牙ｼｵ譎ｶ雉ｪ豸ｲ縺ｮ諤･騾滓兜荳弱∵ｰ礼ｮ｡謾ｯ謾｣邵ｮ縺ｸ縺ｮ蜷ｸ蜈･ﾎｲ2蛻ｺ豼阮ｬ縲∽ｸ頑ｰ鈴％豬ｮ閻ｫ縺ｸ縺ｮ豌鈴％遒ｺ菫晄ｺ門ｙ繧剃ｸｦ陦後☆繧九・1],[4]
+- 蠢・●豁｢縺ｾ縺溘・蠢・●豁｢縺ｫ霑代＞迥ｶ諷九ｒ髯､縺阪∝・蝗槫ｯｾ蠢懊→縺励※縺ｮ繧｢繝峨Ξ繝翫Μ繝ｳ髱呎ｳｨ繝懊・繝ｩ繧ｹ縺ｯ荳肴紛閼医・鬮倩｡蝨ｧ縺ｪ縺ｩ縺ｮ譛牙ｮｳ莠玖ｱ｡繝ｪ繧ｹ繧ｯ縺後≠繧九◆繧・∩縺代∝ｿ・ｦ∵凾縺ｯ逶｣隕紋ｸ九〒邨碁ｨ楢・′蟶碁㊧繝ｻ謖∫ｶ壽兜荳弱ｒ謇ｱ縺・・1],[4]
+
+## 髑大挨繝ｻ隕矩・＠
+
+- **逧ｮ閹夂裸迥ｶ縺後↑縺・い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ**  
+  諤･縺ｪ菴手｡蝨ｧ縲∵ｰ礼ｮ｡謾ｯ謾｣邵ｮ縲∽ｸ頑ｰ鈴％髢牙｡槭∝ｼｷ縺・ｶ亥喧蝎ｨ逞・憾縺ｧ縺ｯ縲∝・蝙狗噪縺ｪ阨・ｺｻ逍ｹ縺後↑縺上※繧ら桝縺・・1],[4]
+
+- **陦邂｡霑ｷ襍ｰ逾樒ｵ悟渚蟆・*  
+  蠕占ц縲∝・豎励・｡秘擇闥ｼ逋ｽ縲∽ｻｰ閾･菴阪〒騾溘ｄ縺九↓謾ｹ蝟・☆繧狗ｵ碁℃縺ｯ遉ｺ蜚・噪縲ゅ◆縺縺玲屎髴ｲ蠕後・蜻ｼ蜷ｸ蝎ｨ逞・憾繧・戟邯壹☆繧倶ｽ手｡蝨ｧ縺後≠繧後・繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧貞━蜈医☆繧九・
+- **謨苓｡逞・・蜃ｺ陦繝ｻ蠢・次諤ｧ繧ｷ繝ｧ繝・け**  
+  逋ｺ辭ｱ縲∵─譟灘ｷ｣縲∝・陦縲∬・逞帙∝ｿ・崕蝗ｳ逡ｰ蟶ｸ縲∝ｿ・お繧ｳ繝ｼ謇隕九ｒ遒ｺ隱阪☆繧九ゅい繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｨ縺励※蜃ｦ鄂ｮ縺励↑縺後ｉ縲∫泝逶ｾ縺吶ｋ謇隕九′蜃ｺ縺溘ｉ險ｺ譁ｭ繧呈峩譁ｰ縺吶ｋ縲・
+- **蝟俶・逋ｺ菴懊・COPD諤･諤ｧ蠅玲が**  
+  蝟倬ｳｴ縺縺代↓隕九∴縺ｦ繧ゅ・｣溽黄繝ｻ阮ｬ蜑､繝ｻ陷よｯ偵・騾蠖ｱ蜑､蠕後・諤･縺ｪ蜈ｨ霄ｫ逞・憾縲∽ｽ手｡蝨ｧ縲∫坩閹夂ｲ倩・逞・憾縲∬・逞帙・蝌泌瑞縺後≠繧後・繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧定・∴繧九・
+- **ACE髦ｻ螳ｳ阮ｬ髢｢騾｣陦邂｡諤ｧ豬ｮ閻ｫ繝ｻ驕ｺ莨晄ｧ陦邂｡諤ｧ豬ｮ閻ｫ**  
+  阨・ｺｻ逍ｹ繧剃ｼｴ繧上↑縺・｡秘擇繝ｻ闊後・蝟蛾ｭ豬ｮ閻ｫ縺ｧ縺ｯ髑大挨縺ｫ蜈･繧後ｋ縲よｰ鈴％隧穂ｾ｡縺ｨ閠ｳ鮠ｻ遘代・鮗ｻ驟皮ｧ醍嶌隲・ｒ驕・ｉ縺帙↑縺・・
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け繧定ｦ矩・＆縺ｪ縺・荘蛻･縺ｨ豐ｻ逋ゅ・豬√ｌ](../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_02.png)
+
+## 讀懈渊
+
+- **讀懈渊縺ｯ豐ｻ逋ゅｒ驕・ｉ縺帙↑縺・*  
+  繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｯ閾ｨ蠎願ｨｺ譁ｭ縺ｧ蛻晄悄豐ｻ逋ゅｒ髢句ｧ九☆繧九よ治陦繧・判蜒上・縺溘ａ縺ｫ繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧貞ｾ・◆縺ｪ縺・・1],[4]
+
+- **繝医Μ繝励ち繝ｼ繧ｼ**  
+  險ｺ譁ｭ陬懷勧縺ｨ縺励※譛臥畑縺ｪ縺薙→縺後≠繧九′縲・匆諤ｧ縺ｧ繧る勁螟悶〒縺阪↑縺・ょ庄閭ｽ縺ｪ繧画･諤ｧ譛溘→蠕梧律縺ｮ繝吶・繧ｹ繝ｩ繧､繝ｳ繧呈ｯ碑ｼ・〒縺阪ｋ蠖｢縺ｧ謗｡陦繧呈､懆ｨ弱☆繧九・4],[5]
+
+- **繧ｷ繝ｧ繝・け髑大挨縺ｮ縺溘ａ縺ｮ讀懈渊**  
+  陦邂励・崕隗｣雉ｪ縲∬・閧晄ｩ溯・縲∬｡邉悶∬｡豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ縲∝ｿ・崕蝗ｳ縲∬・驛ｨX邱壹∝ｿ・お繧ｳ繝ｼ縲∵─譟薙・蜃ｺ陦讀懃ｴ｢縺ｯ縲∫ｵ碁℃縺ｨ遏帷崟縺後≠繧九→縺阪ｄ蜿榊ｿ應ｸ榊香蛻・↑縺ｨ縺阪↓迚ｹ縺ｫ驥崎ｦ√・
+- **隱伜屏蜷悟ｮ壹・縺溘ａ縺ｮ諠・ｱ**  
+  逋ｺ逞・凾蛻ｻ縲∵曹蜿也黄縲∝・譁ｹ阮ｬ縲∵ｳｨ蟆・脈縲・蠖ｱ蜑､縲∵ｶ域ｯ定脈縲√Λ繝・ャ繧ｯ繧ｹ縲∬怩蛻ｺ蛯ｷ縲・°蜍輔∵怦邨後・｣ｲ驟偵¨SAIDs縲∃ｲ驕ｮ譁ｭ阮ｬ繝ｻACE髦ｻ螳ｳ阮ｬ縺ｮ蜀・恪繧定ｨ倬鹸縺吶ｋ縲・1],[4]
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **隨ｬ荳驕ｸ謚槭・繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ**  
+  蝗ｽ蜀・ぎ繧､繝峨Λ繧､繝ｳ縺ｯ縲∬ｨｺ譁ｭ縺ｾ縺溘・蠑ｷ縺冗桝縺・ｴ蜷医↓螟ｧ閻ｿ驛ｨ荳ｭ螟ｮ蜑榊､門・縺ｸ 0.01 mg/kg縲∵怙螟ｧ謌蝉ｺｺ0.5 mg繝ｻ蟆丞・0.3 mg縺ｮ遲区ｳｨ繧呈耳螂ｨ縺励※縺・ｋ縲・1]
+
+- **蜀肴兜荳弱→髮｣豐ｻ萓・*  
+  蜉ｹ譫懊′遏ｭ譎る俣縺ｧ貂帛ｼｱ縺吶ｋ縺溘ａ縲∝渚蠢應ｸ榊香蛻・↑繧・-15蛻・＃縺ｨ縺ｮ蜀肴兜荳弱ｒ讀懆ｨ弱☆繧九り､・焚蝗樒ｭ区ｳｨ繧定ｦ√☆繧九∽ｽ手｡蝨ｧ縺碁・蟒ｶ縺吶ｋ縲∵ｰ鈴％迢ｭ遯・′騾ｲ繧蝣ｴ蜷医・縲∵舞諤･繝ｻICU繝ｻ鮗ｻ驟皮ｧ代→謖∫ｶ壹い繝峨Ξ繝翫Μ繝ｳ縲∵・蝨ｧ阮ｬ縲∵ｰ鈴％遒ｺ菫昴ｒ逶ｸ隲・☆繧九・1],[4]
+
+- **陬懷勧逋よｳ輔・菴咲ｽｮ縺･縺・*  
+  謚励ヲ繧ｹ繧ｿ繝溘Φ阮ｬ縺ｯ逧ｮ閹夂裸迥ｶ縺ｮ邱ｩ蜥後√せ繝・Ο繧､繝峨・驕・匱繝ｻ莠檎嶌諤ｧ蜿榊ｿ懊∈縺ｮ譛溷ｾ・→縺励※菴ｿ繧上ｌ繧九％縺ｨ縺後≠繧九′縲∵･諤ｧ譛溘・蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ遐ｴ邯ｻ繧帝溘ｄ縺九↓謾ｹ蝟・☆繧倶ｸｻ豐ｻ逋ゅ〒縺ｯ縺ｪ縺・ゅ％繧後ｉ縺ｧ繧｢繝峨Ξ繝翫Μ繝ｳ繧堤ｽｮ縺肴鋤縺医↑縺・・6]
+
+- **隕ｳ蟇溘→莠檎嶌諤ｧ蜿榊ｿ・*  
+  驥咲裸萓九√い繝峨Ξ繝翫Μ繝ｳ隍・焚蝗樊兜荳弱∝迄諱ｯ繝ｻ蠢・｡邂｡逍ｾ謔｣縲∝次蝗荳肴・縲・□譁ｹ蟶ｰ螳・∝・辯・Μ繧ｹ繧ｯ縺碁ｫ倥＞蝣ｴ蜷医・髟ｷ繧√・隕ｳ蟇溘ｄ蜈･髯｢繧呈､懆ｨ弱☆繧九らｱｳ蝗ｽ邉ｻpractice parameter縺ｧ縺ｯ縲・㍾逞・∪縺溘・蜿榊ｾｩ繧｢繝峨Ξ繝翫Μ繝ｳ縺御ｺ檎嶌諤ｧ蜿榊ｿ懊・繝ｪ繧ｹ繧ｯ蝗蟄舌→縺輔ｌ繧九・6]
+
+- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*  
+  蛹ｻ阮ｬ蜩・未騾｣縺ｧ縺ｯ縲∝字逕溷感蜒咲怐/PMDA縺ｮ驥咲ｯ､蜑ｯ菴懃畑逍ｾ謔｣蛻･蟇ｾ蠢懊・繝九Η繧｢繝ｫ繧ゅ∝・譛溽裸迥ｶ縺ｸ縺ｮ譌ｩ譛溷ｯｾ蠢懊→蛹ｻ逋り・髄縺鷹荘蛻･繝ｻ豐ｻ逋よ紛逅・ｒ遒ｺ隱阪☆繧玖ｳ・侭縺ｫ縺ｪ繧九・2],[3]  
+  繧ｨ繝斐・繝ｳ縺ｯ譌･譛ｬ縺ｮ豺ｻ莉俶枚譖ｸ荳翫∬怩豈偵・鬟溽黄繝ｻ阮ｬ迚ｩ縺ｪ縺ｩ縺ｫ繧医ｋ繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ蜿榊ｿ懊∈縺ｮ縲瑚｣懷勧豐ｻ逋ょ王縲阪〒縺ゅｊ縲∽ｽｿ逕ｨ蠕後ｂ蛹ｻ逋よｩ滄未縺ｧ縺ｮ隧穂ｾ｡繝ｻ隕ｳ蟇溘′蠢・ｦ√〒縺ゅｋ縲・8]  
+  縺ｾ縺溘√い繝峨Ξ繝翫Μ繝ｳ陬ｽ蜑､縺ｮ豺ｻ莉俶枚譖ｸ縺ｫ縺ｯ謚礼ｲｾ逾樒羅阮ｬ繝ｻﾎｱ驕ｮ譁ｭ阮ｬ縺ｪ縺ｩ縺ｨ縺ｮ遖∝ｿ瑚ｨ倩ｼ峨′縺ゅｋ縺後√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け縺ｮ謨第･豐ｻ逋よ凾縺ｯ萓句､悶→縺輔ｌ繧玖ｨ倩ｼ峨′縺ゅｋ縲ら樟蝣ｴ縺ｧ縺ｯ豺ｻ莉俶枚譖ｸ縲∵命險ｭ謇矩・∽ｸ顔ｴ壼現蛻､譁ｭ繧堤｢ｺ隱阪☆繧九・7],[9]
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け縺ｮ阮ｬ蜑､豕ｨ諢上→謔｣閠・ｪｬ譏讃(../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_03.png)
+
+## 蝗ｳ隗｣
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け蛻晄悄蟇ｾ蠢懊・蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_01.png)
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け繧定ｦ矩・＆縺ｪ縺・荘蛻･縺ｨ豐ｻ逋ゅ・豬√ｌ](../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_02.png)
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け縺ｮ阮ｬ蜑､豕ｨ諢上→謔｣閠・ｪｬ譏讃(../../assets/diagrams/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°/繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｫ繧医ｋ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺榊ｯｾ蠢懊☆繧九°_03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 縺薙・謔｣閠・〒繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧呈怙繧ら桝縺・ｹ諡縺ｨ縲∝酔譎ゅ↓髯､螟悶☆縺ｹ縺阪す繝ｧ繝・け髑大挨縺ｯ菴輔°縲・- 繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ驥上∝・謚穂ｸ朱俣髫斐∽ｽｿ逕ｨ陬ｽ蜑､縲∵兜荳朱Κ菴阪′譁ｽ險ｭ謇矩・→蜷医▲縺ｦ縺・ｋ縺九・- 豌鈴％遒ｺ菫昴！CU蜈･螳､縲・ｺｻ驟皮ｧ代・閠ｳ鮠ｻ遘代・謨第･遘代・繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟆る摩遘醍嶌隲・・繧ｿ繧､繝溘Φ繧ｰ縲・- 蜴溷屏阮ｬ蜑､繝ｻ騾蠖ｱ蜑､繝ｻ鬟溷刀繝ｻ陷よｯ偵・險倬鹸縲∫ｦ∝ｿ檎匳骭ｲ縲∫ｴｹ莉狗憾縲∝・逋ｺ譎り｡悟虚險育判繧偵←縺・ｮ九☆縺九・- ﾎｲ驕ｮ譁ｭ阮ｬ蜀・恪縲∝ｦ雁ｨ縲・ｫ倬ｽ｢縲∝・蜍戊ц逍ｾ謔｣縲∝迄諱ｯ蜷井ｽｵ縺ｪ縺ｩ縺ｧ豕ｨ諢上☆縺ｹ縺咲せ縲・
+## 謔｣閠・ｪｬ譏・
+- 縲梧･縺ｪ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蜿榊ｿ懊〒縲∝他蜷ｸ繧・｡蝨ｧ縺ｫ蠖ｱ髻ｿ縺励※蜻ｽ縺ｫ髢｢繧上ｋ縺薙→縺後≠繧翫∪縺吶ら坩閹壹・逋ｺ逍ｹ縺檎岼遶九◆縺ｪ縺・ｴ蜷医〒繧りｵｷ縺薙ｊ縺ｾ縺吶阪→隱ｬ譏弱☆繧九・- 縲梧怙蛻昴↓蜉ｹ縺乗ｲｻ逋ゅ・繧｢繝峨Ξ繝翫Μ繝ｳ縺ｮ遲玖ｉ豕ｨ蟆・〒縲∵蒲繧｢繝ｬ繝ｫ繧ｮ繝ｼ阮ｬ繧・せ繝・Ο繧､繝峨・陬懷勧逧・↓菴ｿ縺・∪縺吶阪→莨昴∴繧九・- 縲御ｸ蠎ｦ繧医￥縺ｪ縺｣縺ｦ繧ょ・縺ｳ謔ｪ縺上↑繧九％縺ｨ縺後≠繧九◆繧√√＠縺ｰ繧峨￥隕ｳ蟇溘＠縺ｾ縺吶阪→隱ｬ譏弱☆繧九・- 縲悟次蝗蛟呵｣懊∫匱逞・凾蛻ｻ縲・｣溘∋縺溽黄縲∽ｽｿ縺｣縺溯脈縲∬怩蛻ｺ縺輔ｌ縲・蠖ｱ蜑､縲・°蜍輔↑縺ｩ繧剃ｸ邱偵↓遒ｺ隱阪＠縺ｾ縺吶阪→蜈ｱ譛峨☆繧九・- 蟶ｰ螳・凾縺ｯ蜀咲匱譎ゅ・蜿苓ｨｺ陦悟虚縲√お繝斐・繝ｳ蜃ｦ譁ｹ繝ｻ菴ｿ逕ｨ謖・ｰ弱・隕∝凄縲√い繝ｬ繝ｫ繧ｮ繝ｼ蟆る摩螟匁擂繝輔か繝ｭ繝ｼ繧剃ｸ顔ｴ壼現縺ｨ逶ｸ隲・☆繧九・4],[8]
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 阨・ｺｻ逍ｹ縺後↑縺・◆繧√↓縲∽ｽ手｡蝨ｧ繝ｻ蝟倬ｳｴ繝ｻ螟ｱ逾槭ｒ蛻･逍ｾ謔｣縺縺代〒隱ｬ譏弱＠縺ｦ縺励∪縺・・- 謚励ヲ繧ｹ繧ｿ繝溘Φ阮ｬ繧・せ繝・Ο繧､繝峨ｒ蜈医↓謚穂ｸ弱＠縲√い繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ縺碁≦繧後ｋ縲・- 謗｡陦縲，T縲∝ｿ・崕蝗ｳ縲∬・驛ｨX邱壹ｒ縺昴ｍ縺医ｋ縺ｾ縺ｧ豐ｻ逋る幕蟋九ｒ蠕・▽縲・- 繧｢繝峨Ξ繝翫Μ繝ｳ縺ｮ豼・ｺｦ縲∵兜荳守ｵ瑚ｷｯ縲∵兜荳朱㍼繧貞叙繧企＆縺医ｋ縲らｭ区ｳｨ縺ｯ 1 mg/mL陬ｽ蜑､繧貞､ｧ閻ｿ驛ｨ荳ｭ螟ｮ蜑榊､門・縺ｸ陦後≧謨ｴ逅・ｒ繝√・繝縺ｧ遒ｺ隱阪☆繧九・1],[4]
+- 謾ｹ蝟・ｾ後↓隕ｳ蟇溘・蜴溷屏險倬鹸繝ｻ蜀咲匱譎りｪｬ譏弱・蟆る摩螟匁擂繝輔か繝ｭ繝ｼ繧堤怐逡･縺吶ｋ縲・- 縲後い繝峨Ξ繝翫Μ繝ｳ縺ｯ蜊ｱ髯ｺ縲阪→縺・≧荳榊ｮ峨□縺代〒縲√す繝ｧ繝・け縺ｫ蟇ｾ縺吶ｋ隨ｬ荳驕ｸ謚櫁脈繧呈而縺医ｋ縲る℃驥乗兜荳弱ｄ髱呎ｳｨ繝懊・繝ｩ繧ｹ縺ｯ蜊ｱ髯ｺ縺縺後・←蛻・↑遲区ｳｨ繧帝≦繧峨○繧九％縺ｨ繧ょ些髯ｺ縺ｧ縺ゅｋ縲・1],[4]
+
+## 髢｢騾｣繝弱・繝・
+迴ｾ譎らせ縺ｧ縺ｯ譛ｪ菴懈・繝弱・繝医∈縺ｮ繝ｪ繝ｳ繧ｯ縺ｯ蠑ｵ繧峨↑縺・・
+髢｢騾｣繝弱・繝亥呵｣・
+
+- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧堤桝縺｣縺溘ｉ繧｢繝峨Ξ繝翫Μ繝ｳ繧偵＞縺､謇薙▽縺・- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｧ繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ蠕後・菴輔ｒ隕ｳ蟇溘☆繧九°
+- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｨ陦邂｡霑ｷ襍ｰ逾樒ｵ悟渚蟆・ｒ縺ｩ縺・ｦ句・縺代ｋ縺・- ﾎｲ驕ｮ譁ｭ阮ｬ蜀・恪荳ｭ縺ｮ繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｧ縺ｯ菴輔↓豕ｨ諢上☆繧九°
+- 繧ｷ繝ｧ繝・け謔｣閠・ｒ隕九◆繧画怙蛻昴↓菴輔ｒ縺吶ｋ縺・
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md`
+- `content/00_MOC/MOC・懊す繝ｧ繝・け繝ｻ蠕ｪ迺ｰ荳榊・.md`
+- `content/00_MOC/MOC・懊い繝ｬ繝ｫ繧ｮ繝ｼ.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 譌･譛ｬ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟄ｦ莨哂naphylaxis蟇ｾ遲門ｧ泌藤莨・ 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｬ繧､繝峨Λ繧､繝ｳ2022. 2022・・023蟷ｴ菫ｮ豁｣迚茨ｼ・ https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+
+[2] 蜴夂函蜉ｴ蜒咲怐. 驥咲ｯ､蜑ｯ菴懃畑逍ｾ謔｣蛻･蟇ｾ蠢懊・繝九Η繧｢繝ｫ 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ. 2008蟷ｴ3譛茨ｼ・019蟷ｴ9譛域隼螳壹・026蟷ｴ2譛域隼螳夲ｼ・ https://www.pmda.go.jp/files/000279383.pdf
+
+[3] PMDA. 驥咲ｯ､蜑ｯ菴懃畑逍ｾ謔｣蛻･蟇ｾ蠢懊・繝九Η繧｢繝ｫ・亥現逋る未菫り・髄縺托ｼ・ 2026蟷ｴ2譛域隼螳壽軸霈・ https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+
+[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
+
+[5] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
+
+[6] Shaker MS, Wallace DV, Golden DBK, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and GRADE analysis. Journal of Allergy and Clinical Immunology. 2020;145(4):1082-1123. https://doi.org/10.1016/j.jaci.2020.01.017
+
+[7] PMDA. 繝懊せ繝溘Φ豕ｨ1mg 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. 2026蟷ｴ3譛域隼險・ https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
+
+[8] PMDA. 繧ｨ繝斐・繝ｳ豕ｨ蟆・ｶｲ0.15mg・上お繝斐・繝ｳ豕ｨ蟆・ｶｲ0.3mg 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. 2026蟷ｴ3譛域隼險・ https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
+
+[9] PMDA. 繧｢繝峨Ξ繝翫Μ繝ｳ豕ｨ0.1%繧ｷ繝ｪ繝ｳ繧ｸ縲後ユ繝ｫ繝｢縲・蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. 2026蟷ｴ3譛域隼險・ https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲よ律譛ｬ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟄ｦ莨壹ぎ繧､繝峨Λ繧､繝ｳ2022縲∝字逕溷感蜒咲怐/PMDA雉・侭縲仝AO/EAACI/AAAAI-ACAAI邉ｻ雉・侭縲￣MDA豺ｻ莉俶枚譖ｸ繧堤｢ｺ隱阪・
+
+codex
+既存記事にも mojibake が多く混入していますが、今回は新規記事だけを正常な UTF-8 日本語で作成します。先に `$imagegen` で3枚を生成し、実ファイルとしてプロジェクト配下に保存してから本文リンクを入れます。
+codex
+3枚の図解は画面上では日本語が読める状態です。次に `$CODEX_HOME` 側の生成ファイルを探して、指定ディレクトリへコピーします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\" -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 992ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3f1b29bc8191be2...
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f4eb1bc8191a0f...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef3f235d648191991...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3ef2eeb88191800...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eef2944819181b...
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f105448819191f...
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3f01eb208191b11...
+C:\Users\mtmoi\.codex\generated_images\019dce89-415a-74c3-81e6-68d8840c4f57\ig_0298d5df389822170169ef3ee423f88191b39...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef3ee829888191b38...
+C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128\ig_05b47f29e900233b0169ef3ebbaae08191a21...
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3ec100a48191995...
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3e84a0e88191b52...
+
+
+
+2026-04-27T10:50:53.218342Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2.2 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3f1b29bc8191be2...
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f4eb1bc8191a0f...
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef3f235d648191991...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3ef2eeb88191800...
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\state_5.sqlite                                                                                   
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eef2944819181b...
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-33-17-019dce80-240f-7711-83a5-083d6459575d.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-49-37-019dce8f-1692-7822-920f-8fd406a92eae.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-43-15-019dce89-415a-74c3-81e6-68d8840c4f57.jsonl       
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath "$env:USERPROFILE\.codex" -Recurse -File - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 2203ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3f1b29bc8191be2...
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f4eb1bc8191a0f...
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef3f235d648191991...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3ef2eeb88191800...
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\state_5.sqlite                                                                                   
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eef2944819181b...
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-33-17-019dce80-240f-7711-83a5-083d6459575d.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-49-37-019dce8f-1692-7822-920f-8fd406a92eae.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-43-15-019dce89-415a-74c3-81e6-68d8840c4f57.jsonl       
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath "$env:USERPROFILE\.codex" -Recurse -File - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 8 | ForEach-Object { "'$_.LastWriteTime.ToString('"'yyyy-MM-dd HH:mm:ss') + ' ' + "'$_.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 987ms:
+2026-04-27 19:50:52 C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3ef5a164819182183df431bd798d.png
+2026-04-27 19:50:51 C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3f1b29bc8191be22a5508e3e77fe.png
+2026-04-27 19:50:49 C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f4eb1bc8191a0fe0f2d6f59394a.png
+2026-04-27 19:50:45 C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef3f235d648191991e4cfe4f9eb297.png
+2026-04-27 19:50:41 C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3ef2eeb8819180002dbdcb8c8213.png
+2026-04-27 19:50:29 C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eef2944819181b7e1f42de04936.png
+2026-04-27 19:49:49 C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f105448819191f6bc8388088d28.png
+2026-04-27 19:49:48 C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3f01eb208191b1137f36dbb5ed65.png
+
+codex
+生成されたうち1枚は退院前チェックとして使えますが、別の1枚に「造影剤」と出ており今回のタイトルには狭すぎます。薬剤投与一般に合う図へ差し替えるため、必要な2枚を再生成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 6 | ForEach-Object { "'$_.LastWriteTime.ToString('"'yyyy-MM-dd HH:mm:ss') + '|' + "'$_.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 928ms:
+2026-04-27 19:54:39|C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef4020c0908191a2bb74429a9d4802.png
+2026-04-27 19:54:37|C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef401654608191a991976edb847095.png
+2026-04-27 19:54:25|C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef400b113c8191b12e726e763df8af.png
+2026-04-27 19:54:19|C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef402383cc8191b5fdf60cd9ec31fe.png
+2026-04-27 19:54:16|C:\Users\mtmoi\.codex\generated_images\019dce89-415a-74c3-81e6-68d8840c4f57\ig_0298d5df389822170169ef3ffb3714819190616ffed39aacb5.png
+2026-04-27 19:54:09|C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3fd9d88c8191ab36190e4d4e3bdb.png
+
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+web search: 
+web search: https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+web search: 
+web search: 'アドレナリン' in https://www.pmda.go.jp/files/000279383.pdf
+web search: 
+web search: 
+web search: 
+web search: World Allergy Organization Anaphylaxis Guidance 2020 epinephrine first line intramuscular PMC
+codex
+採用する図解は、全体フロー、鑑別・評価アルゴリズム、再発予防チェックの3枚にします。本文は「薬剤投与中」に焦点を絞り、造影剤やβ遮断薬など個別状況は注意点として扱います。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content\\assets\\diagrams\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか'
+New-Item -ItemType Directory -Force -LiteralPath "'$dest | Out-Null
+Copy-Item -LiteralPath '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-3a5b-7001-9a2b-4a28611a9918\\ig_00fadcd2126aee550169ef401654608191a991976edb847095.png' -Destination (Join-Path "'$dest '"'薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce89-415a-74c3-81e6-68d8840c4f57\\ig_0298d5df389822170169ef3ffb3714819190616ffed39aacb5.png' -Destination (Join-Path "'$dest '"'薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8b-3a5b-7001-9a2b-4a28611a9918\\ig_00fadcd2126aee550169ef3f235d648191991e4cfe4f9eb297.png' -Destination (Join-Path "'$dest '"'薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png') -Force
+Get-ChildItem -LiteralPath "'$dest | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 915ms:
+
+Name                           Length
+----                           ------
+薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png 1659467
+薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png 1590736
+薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png 1538748
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:3 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath $dest | Out-Null
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+codex
+これから記事ファイルを作成します。主要な臨床主張には本文中の番号引用を付け、投与中止、ABCDE、アドレナリン筋注、記録・再投与回避を当直で使える順に並べます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -Path 'content\\01_救急・初期対応\\アナフィラキシー' | Out-Null" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 649ms:
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\アナフィラキシー\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..f44a3fe2aa387a9e44eae147299680b3080d31a7
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..f44a3fe2aa387a9e44eae147299680b3080d31a7
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+codex
+記事本文を作成しました。これから frontmatter、標準見出し、引用番号、画像ファイル実在、mojibake らしい文字列の混入を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'; Get-Content -LiteralPath "'$p -TotalCount 80' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'; rg -n \"繧|縺|譁|螟|蜿|髑|逶|謔|荳|鬆|�|ï|Ã|ã|Â|縲\" "'$p' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dir='"'content\\assets\\diagrams\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか'; 1..3 | ForEach-Object { "'$f = Join-Path $dir ("薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_{0:D2}.png" -f $_); "$f`t$(Test-Path -LiteralPath $f)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'; rg -n \""'^## |''^# |''^'"\\[[0-9]+\\]|"'!'"\\[\" "'$p' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T11:01:31.701562Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.7 seconds
+Output:
+
+ exited 1 in 747ms:
+ succeeded in 883ms:
+---
+title: "阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺・
+description: "阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溷ｴ蜷医↓縲∬脈蜑､荳ｭ豁｢縲、BCDE隧穂ｾ｡縲√い繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ縲∝次蝗阮ｬ險倬鹸縺ｨ蜀肴兜荳主屓驕ｿ繧呈紛逅・☆繧九・
+aliases:
+  - "阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｮ繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ蟇ｾ蠢・
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺・
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺・
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ謇矩・′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ謨第･繝√・繝繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｾ縺溘・謚穂ｸ守峩蠕後↓縲∬普鮗ｻ逍ｹ繝ｻ邏・桝縺ｪ縺ｩ縺ｮ逧ｮ閹夂裸迥ｶ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘→縺阪∫比ｿｮ蛹ｻ縺ｯ菴輔ｒ荳ｭ豁｢縺励∽ｽ輔ｒ隧穂ｾ｡縺励√＞縺､繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧貞━蜈医＠縲∝次蝗阮ｬ繧偵←縺・ｨ倬鹸縺励※蜀肴兜荳弱ｒ驕ｿ縺代ｋ縺九・
+## 縺ｾ縺夂ｵ占ｫ・
+- 阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ諤･縺ｪ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ縲√∪縺壼次蝗蛟呵｣懊・阮ｬ蜑､謚穂ｸ弱ｒ豁｢繧√∝ｿ懈抄繧貞他縺ｳ縲、BCDE縺ｧ豌鈴％繝ｻ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ繧貞酔譎ゅ↓隧穂ｾ｡縺吶ｋ縲ゅい繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｯ逧ｮ閹夂裸迥ｶ縺檎岼遶九◆縺ｪ縺・％縺ｨ繧ゅ≠繧翫∝他蜷ｸ繝ｻ蠕ｪ迺ｰ逞・憾繧貞━蜈医＠縺ｦ驥咲裸蠎ｦ繧貞愛譁ｭ縺吶ｋ[1,4]縲・- 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧堤桝縺・∝他蜷ｸ髫懷ｮｳ縲∽ｽ手｡蝨ｧ縲∵э隴倬囿螳ｳ縲・ｲ陦後☆繧狗裸迥ｶ縺後≠繧後・縲∵､懈渊繧・蒲繝偵せ繧ｿ繝溘Φ阮ｬ繧貞ｾ・◆縺壹↓繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧堤ｬｬ荳驕ｸ謚槭→縺励※閠・∴繧擬1,4,5]縲・- 譌･譛ｬ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟄ｦ莨壹・繧ｬ繧､繝峨Λ繧､繝ｳ縺ｧ縺ｯ縲・.1%繧｢繝峨Ξ繝翫Μ繝ｳ縲√☆縺ｪ繧上■ 1 mg/mL 陬ｽ蜑､繧貞､ｧ閻ｿ螟門・蠎・ｭ九∈ 0.01 mg/kg縲∵・莠ｺ譛螟ｧ 0.5 mg 繧堤岼螳峨↓遲区ｳｨ縺吶ｋ謨ｴ逅・〒縺ゅｋ[1]縲ょｮ滓命譎ゅ・譁ｽ險ｭ繝励Ο繝医さ繝ｫ縲∽ｽｿ逕ｨ陬ｽ蜑､縲∽ｸ顔ｴ壼現蛻､譁ｭ繧堤｢ｺ隱阪☆繧九・- 驟ｸ邏縲√Δ繝九ち繝ｼ縲・撕閼郁ｷｯ縲∵･騾溯ｼｸ豸ｲ縲∵ｰ鈴％遒ｺ菫晄ｺ門ｙ繧剃ｸｦ陦後☆繧九よ蒲繝偵せ繧ｿ繝溘Φ阮ｬ繧・せ繝・Ο繧､繝峨・陬懷勧逧・ｲｻ逋ゅ〒縺ゅｊ縲∵･諤ｧ譛溘・蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ遐ｴ邯ｻ繧帝溘ｄ縺九↓謾ｹ蝟・☆繧倶ｸｻ豐ｻ逋ゅ→縺励※繧｢繝峨Ξ繝翫Μ繝ｳ繧堤ｽｮ縺肴鋤縺医↑縺Ъ1,4,5]縲・- 逞・憾縺梧隼蝟・＠縺ｦ繧ゅ∫匱逞・凾蛻ｻ縲∵兜荳手脈縲∵兜荳朱㍼縲∵兜荳守ｵ瑚ｷｯ縲√Ο繝・ヨ縲∽ｽｵ逕ｨ阮ｬ縲√ヰ繧､繧ｿ繝ｫ縲∝・鄂ｮ縲∝渚蠢懊ｒ險倬鹸縺励・崕蟄舌き繝ｫ繝・・繧｢繝ｬ繝ｫ繧ｮ繝ｼ谺・↓蜴溷屏阮ｬ蛟呵｣懊ｒ譏手ｨ倥☆繧九ょｮ画・縺ｪ蜀肴兜荳弱ｒ驕ｿ縺代∝ｿ・ｦ√↓蠢懊§縺ｦ繧｢繝ｬ繝ｫ繧ｮ繝ｼ蟆る摩蛹ｻ縺ｸ縺､縺ｪ縺深1,2,6]縲・
+![阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｮ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺ｸ縺ｮ蛻晄悄蟇ｾ蠢懊ヵ繝ｭ繝ｼ](../../assets/diagrams/阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺・阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺祇01.png)
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. **譎る俣霆ｸ縺ｧ逍代≧**  
+   謚穂ｸ朱幕蟋九°繧画焚蛻・°繧画焚譎る俣莉･蜀・↓縲∬普鮗ｻ逍ｹ縲∫ｴ・桝縲∵悉逞偵∬｡邂｡豬ｮ閻ｫ縲∝迄魑ｴ縲∝淀螢ｰ縲∝朕鬆ｭ驕募柱諢溘∵・闍ｦ縺励＆縲∽ｽ手｡蝨ｧ縲∝､ｱ逾槭∬・逞帙∝・蜷舌′蜃ｺ縺溘ｉ縲∬脈蜑､髢｢騾｣繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧剃ｸ贋ｽ阪↓鄂ｮ縺充1,4]縲・
+2. **逧ｮ閹壹□縺代〒縺ｪ縺就BC繧定ｦ九ｋ**  
+   縲瑚普鮗ｻ逍ｹ縺後≠繧九°縲阪ｈ繧翫√梧ｰ鈴％豬ｮ閻ｫ縺ｯ縺ｪ縺・°縲阪悟他蜷ｸ莉穂ｺ矩㍼繧ТpO2縺ｯ謔ｪ蛹悶＠縺ｦ縺・↑縺・°縲阪瑚｡蝨ｧ繝ｻ閼域牛繝ｻ諢剰ｭ倥・蟠ｩ繧後※縺・↑縺・°縲阪ｒ蜈医↓隕九ｋ縲ら坩閹夂裸迥ｶ縺御ｹ上＠縺・い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ゅ≠繧擬1,4]縲・
+3. **霑ｷ縺｣縺溘ｉ豐ｻ逋ゅｒ驕・ｉ縺帙↑縺・*  
+   諤･縺ｪ逧ｮ閹夂裸迥ｶ縺ｫ蜻ｼ蜷ｸ縺ｾ縺溘・蠕ｪ迺ｰ逞・憾縺碁㍾縺ｪ繧句ｴ蜷医√ヨ繝ｪ繝励ち繝ｼ繧ｼ縲∝ｿ・崕蝗ｳ縲∵治陦縲∫判蜒上ｒ縺昴ｍ縺医ｋ蜑阪↓螳牙ｮ壼喧繧貞━蜈医☆繧擬1,4,5]縲・
+4. **蜴溷屏阮ｬ縺ｮ蜷悟ｮ壹・蠕後〒讀懆ｨｼ縺ｧ縺阪ｋ蠖｢縺ｫ谿九☆**  
+   謚穂ｸ惹ｸｭ豁｢縺縺代〒邨ゅｏ繧峨○縺壹∬脈蜑､蜷阪∽ｸ闊ｬ蜷阪∵兜荳守ｵ瑚ｷｯ縲∵兜荳朱幕蟋九・荳ｭ豁｢譎ょ綾縲∵兜荳朱㍼縲∝ｸ碁㊧豸ｲ縲√Ο繝・ヨ縲∽ｽｵ逕ｨ阮ｬ縲∝・鄂ｮ蜑榊ｾ後・繝舌う繧ｿ繝ｫ繧定ｨ倬鹸縺吶ｋ[2,6]縲・
+## 蛻晄悄蟇ｾ蠢・
+- **謚穂ｸ弱ｒ豁｢繧√ｋ**: 逍代ｏ縺励＞阮ｬ蜑､縲∬ｼｸ豸ｲ繝ｩ繧､繝ｳ縲∵ｳｨ蜈･繝昴Φ繝励∝酔縺倥Λ繧､繝ｳ縺九ｉ豬√＠縺ｦ縺・ｋ阮ｬ蜑､繧堤｢ｺ隱阪☆繧九ょ庄閭ｽ縺ｪ繧峨Ν繝ｼ繝医・謚懷悉縺帙★縲∫函逅・｣溷｡ｩ豸ｲ縺ｧ遒ｺ菫昴＠縲∬ｿｽ蜉阮ｬ蜑､縺ｮ隱､謚穂ｸ弱ｒ髦ｲ縺舌・- **蠢懈抄繧貞他縺ｶ**: 荳顔ｴ壼現縲∫恚隴ｷ蟶ｫ縲∵舞諤･繧ｫ繝ｼ繝医∵ｰ鈴％遒ｺ菫昴〒縺阪ｋ莠ｺ縲∬脈蜑､貅門ｙ縺ｧ縺阪ｋ莠ｺ繧呈掠繧√↓髮・ａ繧九よが蛹悶＠縺ｦ縺九ｉ荳莠ｺ縺ｧ謚ｱ縺医↑縺・・- **ABCDE縺ｧ隧穂ｾ｡縺吶ｋ**: A縺ｯ蝸・｣ｰ繝ｻ蜥ｽ鬆ｭ驕募柱諢溘・闊悟哨蜚・・閼ｹ縲。縺ｯ蝟倬ｳｴ繝ｻ蜻ｼ蜷ｸ謨ｰ繝ｻSpO2繝ｻ蜉ｪ蜉帛他蜷ｸ縲，縺ｯ陦蝨ｧ繝ｻ閼域牛繝ｻ譛ｫ譴｢蜀ｷ諢溘・逧ｮ閹夊牡縲．縺ｯ諢剰ｭ倥・荳咲ｩ上・縺ｯ阨・ｺｻ逍ｹ繝ｻ邏・桝繝ｻ豬ｮ閻ｫ繝ｻ逋ｺ豎励ｒ遒ｺ隱阪☆繧擬1,4]縲・- **繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧堤桝縺医・繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧呈ｺ門ｙ縺吶ｋ**: 蜻ｼ蜷ｸ闍ｦ縲∝迄魑ｴ縲∽ｽ朱・邏縲∽ｽ手｡蝨ｧ縲∝､ｱ逾槭・ｲ陦後☆繧狗裸迥ｶ縺後≠繧後・縲∵蒲繝偵せ繧ｿ繝溘Φ阮ｬ繧・せ繝・Ο繧､繝峨ｈ繧雁燕縺ｫ讀懆ｨ弱☆繧擬1,4,5]縲・- **蜷梧凾縺ｫ謾ｯ謖∫凾豕輔ｒ騾ｲ繧√ｋ**: 鬮俶ｿ・ｺｦ驟ｸ邏縲√Δ繝九ち繝ｼ縲・撕閼郁ｷｯ縲∵･騾溯ｼｸ豸ｲ縲∽ｻｰ閾･菴阪∪縺溘・荳玖い謖吩ｸ翫∵ｰ鈴％遒ｺ菫晄ｺ門ｙ繧偵∫裸迥ｶ縺ｨ譁ｽ險ｭ謇矩・↓蠢懊§縺ｦ騾ｲ繧√ｋ[1,4]縲・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 髑大挨 | 隕矩・＠繧・☆縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ | 逧ｮ閹夂裸迥ｶ縺瑚ｻｽ縺・√∪縺溘・陦蝨ｧ菴惹ｸ九′驕・ｌ縺ｦ隕九∴繧・| 阮ｬ蜑､譖晞愆蠕後・諤･縺ｪ阨・ｺｻ逍ｹ縲∝他蜷ｸ闍ｦ縲∝迄魑ｴ縲∝朕鬆ｭ驕募柱諢溘∽ｽ手｡蝨ｧ縲∵ｶ亥喧蝎ｨ逞・憾 |
+| 鬮・| 豌礼ｮ｡謾ｯ蝟俶・逋ｺ菴・| 蝟倬ｳｴ縺縺代↓隕九∴繧・| 逧ｮ閹夂裸迥ｶ縲∬脈蜑､譖晞愆縲∬｡蝨ｧ菴惹ｸ九∬・驛ｨ逞・憾縺後≠繧後・繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧貞・閠・|
+| 鬮・| 陦邂｡霑ｷ襍ｰ逾樒ｵ悟渚蟆・| 謗｡陦繝ｻ豕ｨ蟆・峩蠕後↓襍ｷ縺薙ｋ | 蠕占ц縲∝・豎励・｡秘擇闥ｼ逋ｽ縲∬・菴阪〒騾溘ｄ縺九↓謾ｹ蝟・り普鮗ｻ逍ｹ繧・迄魑ｴ縺ｯ騾壼ｸｸ逶ｮ遶九◆縺ｪ縺・|
+| 鬮・| 蠢・次諤ｧ繧ｷ繝ｧ繝・け繝ｻ荳肴紛閼・| 阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｮ諤･螟峨→縺励※驥阪↑繧・| 閭ｸ逞帙∝ｿ・崕蝗ｳ逡ｰ蟶ｸ縲∬ぜ豌ｴ閻ｫ縲∵里蠕縲∬脈蜑､縺ｮ蠕ｪ迺ｰ蝎ｨ蜑ｯ菴懃畑 |
+| 荳ｭ | 謨苓｡逞・・霈ｸ豸ｲ蜿榊ｿ懊・逋ｺ辭ｱ蜿榊ｿ・| 逋ｺ辭ｱ繧・が蟇偵′荳ｻ險ｴ縺ｫ縺ｪ繧・| 逋ｺ辭ｱ縲∵─譟灘ｷ｣縲∵兜荳手｣ｽ蜑､縲∝淹鬢翫∫ｵ梧凾螟牙喧 |
+| 荳ｭ | 驕ｺ莨晄ｧ縺ｾ縺溘・阮ｬ蜑､諤ｧ陦邂｡諤ｧ豬ｮ閻ｫ | 阨・ｺｻ逍ｹ縺ｪ縺励・鬘秘擇繝ｻ蜥ｽ鬆ｭ豬ｮ閻ｫ縺ｧ邏帙ｉ繧上＠縺・| ACE髦ｻ螳ｳ阮ｬ縲∝ｮｶ譌乗ｭｴ縲∝渚蠕ｩ豁ｴ縲∬普鮗ｻ逍ｹ縺ｮ譛臥┌縲∵ｰ鈴％逞・憾 |
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｨ陦邂｡霑ｷ襍ｰ逾樒ｵ悟渚蟆・・隕句・縺第婿](../../assets/diagrams/阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺・阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺祇02.png)
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 繝舌う繧ｿ繝ｫ縲ヾpO2縲∵э隴倩ｩ穂ｾ｡ | 驥咲裸蠎ｦ縺ｨ豐ｻ逋ょ渚蠢懊ｒ隕九ｋ | 荳蠎ｦ豁｣蟶ｸ縺ｧ繧よが蛹悶＠縺・ｋ縺溘ａ縲∫ｹｰ繧願ｿ斐☆ |
+| 蠢・崕蝗ｳ縲√Δ繝九ち繝ｼ | 荳肴紛閼医∬劒陦縲√い繝峨Ξ繝翫Μ繝ｳ蠕後・螟牙喧繧堤｢ｺ隱・| 蠢・崕蝗ｳ蠕・■縺ｧ繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧帝≦繧峨○縺ｪ縺・|
+| 陦邉・| 諢剰ｭ倬囿螳ｳ繝ｻ逋ｺ豎励・髑大挨 | 菴手｡邉悶・荳ｦ陦後＠縺ｦ陬懈ｭ｣縺吶ｋ |
+| 陦豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ | 蜻ｼ蜷ｸ荳榊・縲∝ｾｪ迺ｰ荳榊・縲√す繝ｧ繝・け縺ｮ隧穂ｾ｡ | 謗｡陦縺ｮ縺溘ａ縺ｫ豐ｻ逋る幕蟋九ｒ蠕・◆縺ｪ縺・|
+| 陦貂・ヨ繝ｪ繝励ち繝ｼ繧ｼ | 險ｺ譁ｭ陬懷勧縲∝ｾ梧律縺ｮ讀懆ｨｼ | 髯ｰ諤ｧ縺ｧ繧ゅい繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧帝勁螟悶〒縺阪↑縺・よ命險ｭ縺ｧ謗｡陦繧ｿ繧､繝溘Φ繧ｰ繧堤｢ｺ隱阪☆繧擬4,5] |
+| CBC縲∫函蛹門ｭｦ縲∝・蝗ｺ縲∝淹鬢翫↑縺ｩ | 髑大挨逍ｾ謔｣繧・ｽｵ蟄倡羅諷九・遒ｺ隱・| 螳牙ｮ壼喧蠕後↓蠢・ｦ∵ｧ繧貞愛譁ｭ縺吶ｋ |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ**  
+  繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺檎桝繧上ｌ縲∝他蜷ｸ繝ｻ蠕ｪ迺ｰ逞・憾縺後≠繧句ｴ蜷医・隨ｬ荳驕ｸ謚槭・繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ縺ｧ縺ゅｋ[1,4,5]縲ょ嵜蜀・ぎ繧､繝峨Λ繧､繝ｳ縺ｧ縺ｯ 0.1%繧｢繝峨Ξ繝翫Μ繝ｳ 1 mg/mL 繧貞､ｧ閻ｿ螟門・蠎・ｭ九∈ 0.01 mg/kg縲∵・莠ｺ譛螟ｧ 0.5 mg 繧堤岼螳峨↓縺吶ｋ[1]縲ょ・謚穂ｸ朱俣髫斐ｄ謖∫ｶ壽兜荳弱・驕ｩ蠢懊・縲∝渚蠢懊∬｡蝨ｧ縲∝他蜷ｸ迥ｶ諷九∵命險ｭ謇矩・∽ｸ顔ｴ壼現蛻､譁ｭ縺ｧ豎ｺ繧√ｋ縲・
+- **驟ｸ邏繝ｻ菴謎ｽ阪・霈ｸ豸ｲ**  
+  菴朱・邏繧・他蜷ｸ闍ｦ縺後≠繧後・驟ｸ邏謚穂ｸ弱ｒ陦後＞縲∽ｽ手｡蝨ｧ繧・す繝ｧ繝・け縺ｧ縺ｯ莉ｰ閾･菴阪・荳玖い謖吩ｸ翫→遲牙ｼｵ譎ｶ雉ｪ豸ｲ縺ｮ諤･騾滓兜荳弱ｒ讀懆ｨ弱☆繧擬1,4]縲ょ・蜷舌∝他蜷ｸ闍ｦ縲∝ｦ雁ｨ縲∵ｰ鈴％豬ｮ閻ｫ縺後≠繧句ｴ蜷医・縲∬ｪ､蝴･繧・鋤豌励ｒ閠・∴縺ｦ菴謎ｽ阪ｒ隱ｿ謨ｴ縺吶ｋ縲・
+- **豌鈴％遒ｺ菫昴・貅門ｙ**  
+  蝸・｣ｰ縲∬・繝ｻ蜿｣蜚・・蜥ｽ鬆ｭ豬ｮ閻ｫ縲∝精豌玲ｧ蝟倬ｳｴ縲ヾpO2菴惹ｸ九∽ｼ夊ｩｱ蝗ｰ髮｣縺後≠繧後・縲∵掠譛溘↓豌鈴％遒ｺ菫昴〒縺阪ｋ莠ｺ繧貞他縺ｶ縲よｰ鈴％豬ｮ閻ｫ縺碁ｲ繧蜑阪↓逶ｸ隲・☆繧九・
+- **陬懷勧阮ｬ**  
+  H1謚励ヲ繧ｹ繧ｿ繝溘Φ阮ｬ縺ｯ逧ｮ閹夂裸迥ｶ縺ｮ邱ｩ蜥後√せ繝・Ο繧､繝峨・驕・匱逶ｸ繝ｻ莠檎嶌諤ｧ蜿榊ｿ懊∈縺ｮ譛溷ｾ・〒菴ｿ繧上ｌ繧九％縺ｨ縺後≠繧九′縲∵･諤ｧ譛溘・豌鈴％繝ｻ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ繧帝溘ｄ縺九↓謾ｹ蝟・☆繧区ｲｻ逋ゅ〒縺ｯ縺ｪ縺Ъ1,4,5]縲ゅ％繧後ｉ縺ｧ繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ繧帝≦繧峨○縺ｪ縺・・
+- **隕ｳ蟇溘→蜀崎ｩ穂ｾ｡**  
+  逞・憾謾ｹ蝟・ｾ後ｂ莠檎嶌諤ｧ蜿榊ｿ懊ｄ蜀咲㏍縺後≠繧翫≧繧九◆繧√・㍾逞・ｺｦ縲√い繝峨Ξ繝翫Μ繝ｳ隍・焚蝗樊兜荳弱∝迄諱ｯ縲∵戟邯夂裸迥ｶ縲∵成騾∝峅髮｣縲∝､憺俣縺ｪ縺ｩ繧定ｸ上∪縺医※隕ｳ蟇滓凾髢薙ｄ蜈･髯｢繧貞愛譁ｭ縺吶ｋ[4,5]縲・
+- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*  
+  繧ｨ繝斐・繝ｳ縺ｯ縲・｣溽黄繝ｻ阮ｬ迚ｩ縺ｪ縺ｩ縺ｫ繧医ｋ繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ蜿榊ｿ懊∈縺ｮ陬懷勧豐ｻ逋り脈縺ｧ縺ゅｊ縲∽ｽｿ逕ｨ蠕後ｂ蛹ｻ逋よｩ滄未縺ｧ縺ｮ隧穂ｾ｡縺悟ｿ・ｦ√〒縺ゅｋ[8]縲る劼蜀・･螟峨〒縺ｯ縲∬・蟾ｱ豕ｨ蟆・脈縺ｮ譛臥┌縺縺代〒縺ｪ縺上∵命險ｭ謗｡逕ｨ縺ｮ繧｢繝峨Ξ繝翫Μ繝ｳ陬ｽ蜑､縲∵ｿ・ｺｦ縲∵兜荳守ｵ瑚ｷｯ縲∵兜荳朱㍼繧堤｢ｺ隱阪☆繧九ゅい繝峨Ξ繝翫Μ繝ｳ陬ｽ蜑､縺ｮ豺ｻ莉俶枚譖ｸ縺ｫ縺ｯ菴ｵ逕ｨ豕ｨ諢上ｄ蜴溷援遖∝ｿ後′險倩ｼ峨＆繧後ｋ縺後√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧ｷ繝ｧ繝・け遲峨・謨第･豐ｻ逋よ凾縺ｯ萓句､也噪縺ｫ菴ｿ逕ｨ縺輔ｌ繧玖ｨ倩ｼ峨′縺ゅｋ縺溘ａ縲∵命險ｭ謇矩・→荳顔ｴ壼現蛻､譁ｭ縺ｫ蠕薙≧[7,9]縲・
+## 蝗ｳ隗｣
+
+![阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｮ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺ｸ縺ｮ蛻晄悄蟇ｾ蠢懊ヵ繝ｭ繝ｼ](../../assets/diagrams/阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺・阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺祇01.png)
+
+![繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｨ陦邂｡霑ｷ襍ｰ逾樒ｵ悟渚蟆・・隕句・縺第婿](../../assets/diagrams/阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺・阮ｬ蜑､謚穂ｸ惹ｸｭ縺ｫ阨・ｺｻ逍ｹ縺ｨ蜻ｼ蜷ｸ闍ｦ縺悟・縺溘ｉ菴輔ｒ縺吶ｋ縺祇02.png)
+
+
+ succeeded in 714ms:
+19:# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+23:## クリニカルクエスチョン
+27:## まず結論
+35:![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
+37:## 判断の型
+51:## 初期対応
+59:## 鑑別・見逃し
+70:![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
+72:## 検査
+83:## 治療・マネジメント
+103:## 図解
+105:![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
+107:![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
+109:![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
+111:## 指導医に確認するポイント
+119:## 患者説明
+126:![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
+128:## ピットフォール
+137:## 関連ノート
+148:## MOC更新候補
+154:## 参考文献
+156:[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+158:[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
+160:[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+162:[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
+164:[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
+166:[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
+168:[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
+170:[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
+172:[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+174:## 更新ログ
+
+ succeeded in 840ms:
+content\assets\diagrams\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png	True
+content\assets\diagrams\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png	True
+content\assets\diagrams\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png	True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..f44a3fe2aa387a9e44eae147299680b3080d31a7
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'; 1..9 | ForEach-Object { "'$n=$_; $count=(rg -o "'"\\["'$n'"\\]\" "'$p | Measure-Object).Count; "[$n] $count" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 852ms:
+[1] 3
+[2] 1
+[3] 1
+[4] 1
+[5] 1
+[6] 1
+[7] 1
+[8] 2
+[9] 1
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'; "'$base=Split-Path -Parent $p; Select-String -LiteralPath $p -Pattern '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)' -AllMatches | ForEach-Object { foreach("'$m in $_.Matches){ $rel=$m.Groups[1].Value; $full=[System.IO.Path]::GetFullPath((Join-Path $base $rel)); "$rel`t$(Test-Path -LiteralPath $full)" } }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 761ms:
+../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png	True
+../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png	True
+../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png	True
+../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png	True
+../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png	True
+../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png	True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..f44a3fe2aa387a9e44eae147299680b3080d31a7
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\アナフィラキシー\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4efee7529a5c8c76ffc055d0a80e093bad17ed46
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルも、医薬品関連の副作用初期対応を確認する国内資料として参照できる[3]。エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4efee7529a5c8c76ffc055d0a80e093bad17ed46
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルも、医薬品関連の副作用初期対応を確認する国内資料として参照できる[3]。エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+codex
+引用の未使用候補を1か所補正しました。最後に公開前チェックとして、標準見出し、禁止された図解形式の不在、画像実在、mojibake候補を確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'; rg -n \""'```mermaid|<svg|<canvas|graphviz|plantuml|ASCII|'"\\.svg|\\.webp|\\.jpg|繧|縺|譁|螟|蜿|髑|逶|謔|荳|鬆|�|ï|Ã|ã|Â|縲\" "'$p' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'; "'$heads=@('"'## クリニカルクエスチョン','## まず結論','## 判断の型','## 初期対応','## 鑑別・見逃し','## 検査','## 治療・マネジメント','## 図解','## 指導医に確認するポイント','## 患者説明','## ピットフォール','## 関連ノート','## 参考文献','## 更新ログ'); foreach("'$h in $heads){ "$h`t$((Select-String -LiteralPath $p -SimpleMatch $h -Quiet))" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'; "'$base=Split-Path -Parent $p; $bad=0; Select-String -LiteralPath $p -Pattern '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)' -AllMatches | ForEach-Object { foreach("'$m in $_.Matches){ $rel=$m.Groups[1].Value; $full=[System.IO.Path]::GetFullPath((Join-Path $base $rel)); if(!(Test-Path -LiteralPath $full)){ $bad++ ; "MISSING $rel" } } }; "missing_images=$bad"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか' -Filter '*.png' | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T11:03:28.344100Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+
+ exited 1 in 948ms:
+ succeeded in 1005ms:
+## クリニカルクエスチョン	True
+## まず結論	True
+## 判断の型	True
+## 初期対応	True
+## 鑑別・見逃し	True
+## 検査	True
+## 治療・マネジメント	True
+## 図解	True
+## 指導医に確認するポイント	True
+## 患者説明	True
+## ピットフォール	True
+## 関連ノート	True
+## 参考文献	True
+## 更新ログ	True
+
+ succeeded in 1106ms:
+missing_images=0
+
+ succeeded in 903ms:
+
+Name                           Length
+----                           ------
+薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png 1659467
+薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png 1590736
+薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png 1538748
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4efee7529a5c8c76ffc055d0a80e093bad17ed46
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルも、医薬品関連の副作用初期対応を確認する国内資料として参照できる[3]。エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^title:|''^description:|''^# |''^## " '"'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"\\[[1-9]\\]\" 'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 722ms:
+2:title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
+3:description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
+19:# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
+23:## クリニカルクエスチョン
+27:## まず結論
+37:## 判断の型
+51:## 初期対応
+59:## 鑑別・見逃し
+72:## 検査
+83:## 治療・マネジメント
+103:## 図解
+111:## 指導医に確認するポイント
+119:## 患者説明
+128:## ピットフォール
+137:## 関連ノート
+148:## MOC更新候補
+154:## 参考文献
+174:## 更新ログ
+
+ succeeded in 748ms:
+31:- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
+86:  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
+101:  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルも、医薬品関連の副作用初期対応を確認する国内資料として参照できる[3]。エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
+156:[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+158:[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
+160:[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+162:[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
+164:[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
+166:[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
+168:[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
+170:[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
+172:[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4efee7529a5c8c76ffc055d0a80e093bad17ed46
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルも、医薬品関連の副作用初期対応を確認する国内資料として参照できる[3]。エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"\\[[0-9,]+\\]\" 'content\\01_救急・初期対応\\アナフィラキシー\\薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 653ms:
+29:- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
+30:- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
+31:- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
+32:- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
+33:- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
+40:   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
+43:   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
+46:   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
+49:   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
+55:- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
+56:- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
+57:- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
+80:| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
+86:  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
+89:  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
+95:  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
+98:  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
+101:  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルも、医薬品関連の副作用初期対応を確認する国内資料として参照できる[3]。エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
+123:- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
+124:- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
+131:- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
+156:[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+158:[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
+160:[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+162:[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
+164:[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
+166:[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
+168:[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
+170:[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
+172:[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4efee7529a5c8c76ffc055d0a80e093bad17ed46
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルも、医薬品関連の副作用初期対応を確認する国内資料として参照できる[3]。エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+codex
+作成しました。
+
+作成・更新した記事ファイル:
+- [薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md)
+
+作成した図解ファイル:
+- [薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
+- [薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
+- [薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
+
+確認した日本の主要ソース:
+- 日本アレルギー学会「アナフィラキシーガイドライン2022」
+- 厚生労働省/PMDA「重篤副作用疾患別対応マニュアル アナフィラキシー」
+- PMDA 医療用医薬品情報: ボスミン注1mg、エピペン、アドレナリン注0.1%シリンジ
+
+確認した海外・国際主要ソース:
+- World Allergy Organization Anaphylaxis Guidance 2020
+- Resuscitation Council UK anaphylaxis emergency treatment guideline
+- EAACI guideline: Anaphylaxis 2021 update
+
+確認結果:
+- 標準見出しあり
+- 画像リンク先はすべて実在
+- SVG/Mermaid/HTML/CSS/Canvas等の図解代替なし
+- mojibake候補パターンは新規記事内で検出なし
+- MOC更新候補は本文末尾に記載済み
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4efee7529a5c8c76ffc055d0a80e093bad17ed46
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md
+@@ -0,0 +1,176 @@
++---
++title: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++description: "薬剤投与中に蕁麻疹と呼吸苦が出た場合に、薬剤中止、ABCDE評価、アドレナリン筋注、原因薬記録と再投与回避を整理する。"
++aliases:
++  - "薬剤投与中のアナフィラキシー対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設手順が関わる場合は上級医・救急チーム・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++薬剤投与中または投与直後に、蕁麻疹・紅斑などの皮膚症状と呼吸苦が出たとき、研修医は何を中止し、何を評価し、いつアドレナリン筋注を優先し、原因薬をどう記録して再投与を避けるか。
++
++## まず結論
++
++- 薬剤投与中に急な蕁麻疹と呼吸苦が出たら、まず原因候補の薬剤投与を止め、応援を呼び、ABCDEで気道・呼吸・循環を同時に評価する。アナフィラキシーは皮膚症状が目立たないこともあり、呼吸・循環症状を優先して重症度を判断する[1,4]。
++- アナフィラキシーを疑い、呼吸障害、低血圧、意識障害、進行する症状があれば、検査や抗ヒスタミン薬を待たずにアドレナリン筋注を第一選択として考える[1,4,5]。
++- 日本アレルギー学会のガイドラインでは、0.1%アドレナリン、すなわち 1 mg/mL 製剤を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安に筋注する整理である[1]。実施時は施設プロトコル、使用製剤、上級医判断を確認する。
++- 酸素、モニター、静脈路、急速輸液、気道確保準備を並行する。抗ヒスタミン薬やステロイドは補助的治療であり、急性期の呼吸・循環破綻を速やかに改善する主治療としてアドレナリンを置き換えない[1,4,5]。
++- 症状が改善しても、発症時刻、投与薬、投与量、投与経路、ロット、併用薬、バイタル、処置、反応を記録し、電子カルテのアレルギー欄に原因薬候補を明記する。安易な再投与を避け、必要に応じてアレルギー専門医へつなぐ[1,2,6]。
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++## 判断の型
++
++1. **時間軸で疑う**  
++   投与開始から数分から数時間以内に、蕁麻疹、紅斑、掻痒、血管浮腫、喘鳴、嗄声、咽頭違和感、息苦しさ、低血圧、失神、腹痛、嘔吐が出たら、薬剤関連アナフィラキシーを上位に置く[1,4]。
++
++2. **皮膚だけでなくABCを見る**  
++   「蕁麻疹があるか」より、「気道浮腫はないか」「呼吸仕事量やSpO2は悪化していないか」「血圧・脈拍・意識は崩れていないか」を先に見る。皮膚症状が乏しいアナフィラキシーもある[1,4]。
++
++3. **迷ったら治療を遅らせない**  
++   急な皮膚症状に呼吸または循環症状が重なる場合、トリプターゼ、心電図、採血、画像をそろえる前に安定化を優先する[1,4,5]。
++
++4. **原因薬の同定は後で検証できる形に残す**  
++   投与中止だけで終わらせず、薬剤名、一般名、投与経路、投与開始・中止時刻、投与量、希釈液、ロット、併用薬、処置前後のバイタルを記録する[2,6]。
++
++## 初期対応
++
++- **投与を止める**: 疑わしい薬剤、輸液ライン、注入ポンプ、同じラインから流している薬剤を確認する。可能ならルートは抜去せず、生理食塩液で確保し、追加薬剤の誤投与を防ぐ。
++- **応援を呼ぶ**: 上級医、看護師、救急カート、気道確保できる人、薬剤準備できる人を早めに集める。悪化してから一人で抱えない。
++- **ABCDEで評価する**: Aは嗄声・咽頭違和感・舌口唇腫脹、Bは喘鳴・呼吸数・SpO2・努力呼吸、Cは血圧・脈拍・末梢冷感・皮膚色、Dは意識・不穏、Eは蕁麻疹・紅斑・浮腫・発汗を確認する[1,4]。
++- **アナフィラキシーを疑えばアドレナリン筋注を準備する**: 呼吸苦、喘鳴、低酸素、低血圧、失神、進行する症状があれば、抗ヒスタミン薬やステロイドより前に検討する[1,4,5]。
++- **同時に支持療法を進める**: 高濃度酸素、モニター、静脈路、急速輸液、仰臥位または下肢挙上、気道確保準備を、症状と施設手順に応じて進める[1,4]。
++
++## 鑑別・見逃し
++
++| 優先度 | 鑑別 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー | 皮膚症状が軽い、または血圧低下が遅れて見える | 薬剤曝露後の急な蕁麻疹、呼吸苦、喘鳴、咽頭違和感、低血圧、消化器症状 |
++| 高 | 気管支喘息発作 | 喘鳴だけに見える | 皮膚症状、薬剤曝露、血圧低下、腹部症状があればアナフィラキシーを再考 |
++| 高 | 血管迷走神経反射 | 採血・注射直後に起こる | 徐脈、冷汗、顔面蒼白、臥位で速やかに改善。蕁麻疹や喘鳴は通常目立たない |
++| 高 | 心原性ショック・不整脈 | 薬剤投与中の急変として重なる | 胸痛、心電図異常、肺水腫、既往、薬剤の循環器副作用 |
++| 中 | 敗血症・輸液反応・発熱反応 | 発熱や悪寒が主訴になる | 発熱、感染巣、投与製剤、培養、経時変化 |
++| 中 | 遺伝性または薬剤性血管性浮腫 | 蕁麻疹なしの顔面・咽頭浮腫で紛らわしい | ACE阻害薬、家族歴、反復歴、蕁麻疹の有無、気道症状 |
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識評価 | 重症度と治療反応を見る | 一度正常でも悪化しうるため、繰り返す |
++| 心電図、モニター | 不整脈、虚血、アドレナリン後の変化を確認 | 心電図待ちでアドレナリン筋注を遅らせない |
++| 血糖 | 意識障害・発汗の鑑別 | 低血糖は並行して補正する |
++| 血液ガス、乳酸 | 呼吸不全、循環不全、ショックの評価 | 採血のために治療開始を待たない |
++| 血清トリプターゼ | 診断補助、後日の検証 | 陰性でもアナフィラキシーを除外できない。施設で採血タイミングを確認する[4,5] |
++| CBC、生化学、凝固、培養など | 鑑別疾患や併存病態の確認 | 安定化後に必要性を判断する |
++
++## 治療・マネジメント
++
++- **アドレナリン筋注**  
++  アナフィラキシーが疑われ、呼吸・循環症状がある場合の第一選択はアドレナリン筋注である[1,4,5]。国内ガイドラインでは 0.1%アドレナリン 1 mg/mL を大腿外側広筋へ 0.01 mg/kg、成人最大 0.5 mg を目安にする[1]。再投与間隔や持続投与の適応は、反応、血圧、呼吸状態、施設手順、上級医判断で決める。
++
++- **酸素・体位・輸液**  
++  低酸素や呼吸苦があれば酸素投与を行い、低血圧やショックでは仰臥位・下肢挙上と等張晶質液の急速投与を検討する[1,4]。嘔吐、呼吸苦、妊娠、気道浮腫がある場合は、誤嚥や換気を考えて体位を調整する。
++
++- **気道確保の準備**  
++  嗄声、舌・口唇・咽頭浮腫、吸気性喘鳴、SpO2低下、会話困難があれば、早期に気道確保できる人を呼ぶ。気道浮腫が進む前に相談する。
++
++- **補助薬**  
++  H1抗ヒスタミン薬は皮膚症状の緩和、ステロイドは遅発相・二相性反応への期待で使われることがあるが、急性期の気道・呼吸・循環を速やかに改善する治療ではない[1,4,5]。これらでアドレナリン筋注を遅らせない。
++
++- **観察と再評価**  
++  症状改善後も二相性反応や再燃がありうるため、重症度、アドレナリン複数回投与、喘息、持続症状、搬送困難、夜間などを踏まえて観察時間や入院を判断する[4,5]。
++
++- **日本での注意**  
++  厚生労働省/PMDAの重篤副作用疾患別対応マニュアルも、医薬品関連の副作用初期対応を確認する国内資料として参照できる[3]。エピペンは、食物・薬物などによるアナフィラキシー反応への補助治療薬であり、使用後も医療機関での評価が必要である[8]。院内急変では、自己注射薬の有無だけでなく、施設採用のアドレナリン製剤、濃度、投与経路、投与量を確認する。アドレナリン製剤の添付文書には併用注意や原則禁忌が記載されるが、アナフィラキシーショック等の救急治療時は例外的に使用される記載があるため、施設手順と上級医判断に従う[7,9]。
++
++## 図解
++
++![薬剤投与中の蕁麻疹と呼吸苦への初期対応フロー](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_01.png)
++
++![アナフィラキシーと血管迷走神経反射の見分け方](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_02.png)
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この症状をアナフィラキシーとして扱う根拠と、同時に除外すべき鑑別は何か。
++- アドレナリン筋注の用量、投与経路、再投与間隔、使用する製剤は施設手順と合っているか。
++- 気道確保、ICU、救急科、麻酔科、アレルギー専門科へ相談するタイミングはいつか。
++- 原因薬候補、同系統薬、添加物、希釈液、ラテックス、輸血・造影剤などをどこまで記録するか。
++- 退院時説明、エピペン処方・指導、再診指示、専門外来紹介をどう組み立てるか。
++
++## 患者説明
++
++- 「薬の投与中に、皮膚の症状と息苦しさが同時に出ました。急なアレルギー反応で、呼吸や血圧に影響することがあります」と説明する。
++- 「最初に原因になりうる薬を止め、呼吸と血圧を確認し、必要な場合はアドレナリンの筋肉注射、酸素、点滴で対応します」と伝える。
++- 「一度よくなっても再び悪くなることがあるため、しばらく観察します」と説明する[4,5]。
++- 「次に同じ薬を使う前に必ず確認できるよう、薬剤名と症状を記録します。自己判断で再使用しないでください」と共有する[2,6]。
++
++![再発を防ぐ退院前チェック](../../assets/diagrams/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか_03.png)
++
++## ピットフォール
++
++- 蕁麻疹だけに注目し、嗄声、咽頭違和感、喘鳴、低血圧、失神を見落とす。
++- 抗ヒスタミン薬やステロイドを先に入れて、アドレナリン筋注が遅れる[1,4,5]。
++- 採血、トリプターゼ、心電図、画像検査をそろえるまで治療開始を待つ。
++- 投与を止めた薬剤名だけを曖昧に記録し、一般名、時刻、投与量、経路、併用薬、処置反応を残さない。
++- 「アレルギー」とだけ記載し、原因薬候補と反応の重症度が次回投与前に伝わらない。
++- 改善後の観察、再燃時の受診指示、専門外来紹介を忘れる。
++
++## 関連ノート
++
++既存ノートの文字化けやリンク先未確認があるため、本文中の内部リンクは追加しない。
++
++関連ノート候補:
++
++- アナフィラキシーによるショックをどう見抜き対応するか
++- 救急外来で患者を診るときABCDE評価はどの順番で進めるか
++- 薬剤アレルギー歴をどう聴取し記録するか
++- エピペンをいつ処方しどう説明するか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC・救急・初期対応.md` に「アナフィラキシー」配下の記事として追加候補。
++- `content/00_MOC/MOC・アレルギー.md` が存在する場合、薬剤アレルギー・アナフィラキシー関連として追加候補。
++- `content/00_MOC/MOC・薬剤・処方・副作用.md` が存在する場合、薬剤投与中急変・副作用対応として追加候補。
++
++## 参考文献
++
++[1] 日本アレルギー学会 Anaphylaxis対策特別委員会. アナフィラキシーガイドライン2022. 2022（2023年修正版）. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 厚生労働省. 重篤副作用疾患別対応マニュアル アナフィラキシー. 2008年3月（2019年9月改定、2026年2月改定）. https://www.pmda.go.jp/files/000279383.pdf
++
++[3] PMDA. 重篤副作用疾患別対応マニュアル（医療関係者向け）. 2026年2月改定資料掲載. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[4] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organization Journal. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[5] Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers. 2021, updated. https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
++
++[6] Muraro A, Worm M, Alviani C, et al. EAACI guideline: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[7] PMDA. ボスミン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451400A1030?user=1
++
++[8] PMDA. エピペン注射液0.15mg・エピペン注射液0.3mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[9] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本アレルギー学会ガイドライン、厚生労働省/PMDA資料、PMDA添付文書、WAO/RCUK/EAACI資料を確認し、薬剤投与中の蕁麻疹と呼吸苦への初期対応として整理。
+
+2026-04-27T11:05:04.245143Z ERROR codex_core::session: failed to record rollout items: thread 019dce8b-3a5b-7001-9a2b-4a28611a9918 not found
+tokens used
+376,290
+

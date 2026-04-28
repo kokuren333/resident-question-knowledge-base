@@ -1,0 +1,2070 @@
+[START] 2026-04-27 18:54:34
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: ショック患者を見たら最初に何をするか
+- 実タイトル: ショック患者を見たら最初に何をするか
+- 説明: ショックの認識、応援要請、酸素投与、ルート確保、輸液、原因検索の初動を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/ショック・循環不全
+- 記事ファイル: content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+- 図解保存先: content/assets/diagrams/ショック患者を見たら最初に何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/ショック患者を見たら最初に何をするか
+- 図解ファイル接頭辞: ショック患者を見たら最初に何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `ショック患者を見たら最初に何をするか_01.png`, `ショック患者を見たら最初に何をするか_02.png`, `ショック患者を見たら最初に何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。画像リンクは実在確認済みで、本文中引用と参考文献番号も対応しています。
+
+**作成・更新した記事**
+- [ショック患者を見たら最初に何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md)
+
+**作成した図解ファイル**
+- [ショック患者を見たら最初に何をするか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
+- [ショック患者を見たら最初に何をするか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
+- [ショック患者を見たら最初に何をするか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
+
+**確認した日本の主要ソース**
+- 日本版敗血症診療ガイドライン2024
+- JRC蘇生ガイドライン2020
+- 外傷初期診療ガイドラインJATEC 改訂第6版
+- 日本アレルギー学会 アナフィラキシーガイドライン2022
+- PMDA: アドレナリン、ノルアドレナリン添付文書情報
+- 日本呼吸器学会ほか 酸素療法マニュアル
+
+**確認した海外・国際主要ソース**
+- Surviving Sepsis Campaign 2021
+- AHA Adult Advanced Life Support Guidelines
+- NICE Suspected sepsis guideline
+
+公開前チェックとして、標準見出し、引用番号、画像リンク実在、文字化け痕跡の検索を確認しました。なお、このフォルダはGitリポジトリとして認識されなかったため、`git status` は実行確認できていません。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce5c-bbd1-75d1-a9bc-7e02bdb446e9
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: ショック患者を見たら最初に何をするか
+- 実タイトル: ショック患者を見たら最初に何をするか
+- 説明: ショックの認識、応援要請、酸素投与、ルート確保、輸液、原因検索の初動を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/ショック・循環不全
+- 記事ファイル: content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+- 図解保存先: content/assets/diagrams/ショック患者を見たら最初に何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/ショック患者を見たら最初に何をするか
+- 図解ファイル接頭辞: ショック患者を見たら最初に何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `ショック患者を見たら最初に何をするか_01.png`, `ショック患者を見たら最初に何をするか_02.png`, `ショック患者を見たら最初に何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T09:54:40.653786Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用するスキルは、臨床エビデンス評価、研修医クリニカルクエスチョン作成、imagegenです。まずテンプレートと既存記事の書式を確認し、並行してショック初期対応の国内外ソースを確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\80_テンプレート\\Template｜クリニカルクエスチョン.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg --files content | rg 'ショック|循環|救急|初期対応|Template'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 10291ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 14438ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 15315ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 16819ms:
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template?????.md
+content\80_??????\Template????????????.md
+content\80_??????\Template?MOC.md
+
+web search: 
+web search: 日本救急医学会 JRC 蘇生ガイドライン 2020 ショック 初期対応 ABCDE
+web search: 
+web search: Surviving Sepsis Campaign 2021 septic shock initial resuscitation lactate vasopressors norepinephrine guideline DOI
+web search: 
+web search: AHA Guidelines CPR ECC 2020 adult advanced life support systematic approach shock hypoxemia hypotension PDF
+web search: 
+web search: 酸素療法 ガイドライン 日本 救急 酸素投与 SpO2 目標
+web search: 
+web search: https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=2
+web search: 
+web search: '初期蘇生' in https://www.jstage.jst.go.jp/article/jsicm/advpub/0/advpub_2400001/_article/-char/ja
+web search: 
+web search: PMDA アドレナリン 注射液 添付文書 アナフィラキシー ショック 用法 筋肉内
+codex
+テンプレートファイル自体は文字化けしているため、AGENTS.mdにある標準ヘッダーとテンプレートのキー構造を正しい日本語で再構成します。臨床内容はJ-SSCG 2024、JRC、JATEC、PMDA/添付文書、国内酸素療法資料、SSC/AHA/NICEを軸にします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | Select-Object -First 40' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応' -Recurse -File -Filter '*.md' | Select-Object -First 10 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\00_MOC' -File -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Name" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1266ms:
+content\90_未分類・インボックス\Inbox｜あとで整理.md
+content\90_未分類・インボックス\Draft｜作成中.md
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\00_MOC\MOC｜小児・産婦人科.md
+content\00_MOC\MOC｜外科・整形・皮膚.md
+content\00_MOC\MOC｜呼吸器.md
+content\00_MOC\MOC｜医療安全・法律・倫理.md
+content\00_MOC\MOC｜内分泌・代謝.md
+content\00_MOC\MOC｜未分類・インボックス.md
+content\00_MOC\MOC｜救急・初期対応.md
+content\00_MOC\MOC｜感染症・抗菌薬.md
+content\00_MOC\MOC｜心電図・循環器.md
+content\00_MOC\MOC｜消化器.md
+content\00_MOC\MOC｜検査・画像・手技.md
+content\00_MOC\MOC｜病棟管理・退院支援.md
+content\00_MOC\MOC｜腎臓・泌尿器.md
+content\00_MOC\MOC｜神経.md
+content\00_MOC\MOC｜研修医の働き方・学習法.md
+content\00_MOC\MOC｜総合入口.md
+content\00_MOC\MOC｜精神・せん妄・睡眠.md
+content\00_MOC\MOC｜薬剤・処方・副作用.md
+content\00_MOC\MOC｜膠原病・免疫・アレルギー.md
+content\00_MOC\MOC｜血液・腫瘍・輸血.md
+content\00_MOC\MOC｜輸液・電解質・酸塩基.md
+
+ succeeded in 1367ms:
+ succeeded in 1420ms:
+MOC｜内分泌・代謝.md
+MOC｜医療安全・法律・倫理.md
+MOC｜呼吸器.md
+MOC｜外科・整形・皮膚.md
+MOC｜小児・産婦人科.md
+MOC｜心電図・循環器.md
+MOC｜感染症・抗菌薬.md
+MOC｜救急・初期対応.md
+MOC｜未分類・インボックス.md
+MOC｜検査・画像・手技.md
+MOC｜消化器.md
+MOC｜病棟管理・退院支援.md
+MOC｜研修医の働き方・学習法.md
+MOC｜神経.md
+MOC｜精神・せん妄・睡眠.md
+MOC｜総合入口.md
+MOC｜腎臓・泌尿器.md
+MOC｜膠原病・免疫・アレルギー.md
+MOC｜薬剤・処方・副作用.md
+MOC｜血液・腫瘍・輸血.md
+MOC｜輸液・電解質・酸塩基.md
+
+codex
+本文の骨子は固まりました。先にプロジェクト用の図解3枚をimagegenで生成し、生成物をワークスペース内に移してからMarkdown本文へリンクします。
+codex
+図解は3枚とも生成できました。次に生成ファイルを探して、指定ディレクトリへPNGとしてコピーし、リンク前に実在確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath $env:USERPROFILE'"\\.codex -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath . -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 928ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\.obsidian...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\logs\codex_batch\...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\logs\codex_batch\...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\logs\codex_batch\...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\logs\codex_batch\...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\logs\codex_batch\...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\logs\codex_batch\...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\logs\codex_batch\...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\logs\codex_batch\...
+
+
+
+2026-04-27T09:59:38.952464Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.9 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe1-7fc0-9191-94d895d90919\ig_04c8215de818d1650169ef330af3188191a38...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbd1-75d1-a9bc-7e02bdb446e9\ig_07435293c7fcbddf0169ef3340f2bc8191a7f...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe3-7b71-b624-e868c6639e8e\ig_09d49859a545235d0169ef32e39a0c8191baf...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef32f767248191bdc...
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T18-54-39-019dce5c-bdd1-73b2-b822-f99277c72bdb.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T18-54-38-019dce5c-be23-71c1-a180-0296facc72fa.jsonl       
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bdd1-73b2-b822-f99277c72bdb\ig_0c3f8012b14ebb970169ef332b435481918da...
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recurse -File -In ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 1934ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe1-7fc0-9191-94d895d90919\ig_04c8215de818d1650169ef330af3188191a38...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbd1-75d1-a9bc-7e02bdb446e9\ig_07435293c7fcbddf0169ef3340f2bc8191a7f...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe3-7b71-b624-e868c6639e8e\ig_09d49859a545235d0169ef32e39a0c8191baf...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef32f767248191bdc...
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T18-54-39-019dce5c-bdd1-73b2-b822-f99277c72bdb.jsonl       
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T18-54-38-019dce5c-be23-71c1-a180-0296facc72fa.jsonl       
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bdd1-73b2-b822-f99277c72bdb\ig_0c3f8012b14ebb970169ef332b435481918da...
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recurse -File -In ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 6 FullName,LastWriteTime | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1199ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe1-7fc0-9191-94d895d90919
+LastWriteTime : 2026/04/27 18:59:35
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbd1-75d1-a9bc-7e02bdb446e9
+LastWriteTime : 2026/04/27 18:59:31
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe3-7b71-b624-e868c6639e8e
+LastWriteTime : 2026/04/27 18:59:24
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6
+LastWriteTime : 2026/04/27 18:59:24
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bdd1-73b2-b822-f99277c72bdb
+LastWriteTime : 2026/04/27 18:59:11
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-be23-71c1-a180-0296facc72fa
+LastWriteTime : 2026/04/27 18:58:58
+
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce5c-bbe1-7fc0-9191-94d895d90919\" -File | Select-Object FullName,Length,LastWriteTime | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce5c-bbd1-75d1-a9bc-7e02bdb446e9\" -File | Select-Object FullName,Length,LastWriteTime | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce5c-bbe3-7b71-b624-e868c6639e8e\" -File | Select-Object FullName,Length,LastWriteTime | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 850ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbd1-75d1-a9bc-7e02bdb446e9\ig_07435293c7fcbddf0169ef32
+                b8d0b4819199e7757b4d3bafe3.png
+Length        : 1469410
+LastWriteTime : 2026/04/27 18:57:20
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbd1-75d1-a9bc-7e02bdb446e9\ig_07435293c7fcbddf0169ef33
+                00f5b88191a666ca5752edefd8.png
+Length        : 1470964
+LastWriteTime : 2026/04/27 18:58:24
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbd1-75d1-a9bc-7e02bdb446e9\ig_07435293c7fcbddf0169ef33
+                40f2bc8191a7fda879d050f190.png
+Length        : 1435500
+LastWriteTime : 2026/04/27 18:59:31
+
+
+
+
+ succeeded in 847ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe3-7b71-b624-e868c6639e8e\ig_09d49859a545235d0169ef32
+                e39a0c8191baf82c0ca16d9394.png
+Length        : 1415061
+LastWriteTime : 2026/04/27 18:59:24
+
+
+
+
+ succeeded in 888ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe1-7fc0-9191-94d895d90919\ig_04c8215de818d1650169ef32
+                bea1f481918c1842199b544f44.png
+Length        : 1398693
+LastWriteTime : 2026/04/27 18:57:30
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe1-7fc0-9191-94d895d90919\ig_04c8215de818d1650169ef33
+                0af3188191a38ec373f3d32c8c.png
+Length        : 1475734
+LastWriteTime : 2026/04/27 18:59:35
+
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content\\assets\\diagrams\\ショック患者を見たら最初に何をするか'
+New-Item -ItemType Directory -Force -LiteralPath "'$dest | Out-Null
+$files = Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 3
+"'$names = @('"'ショック患者を見たら最初に何をするか_03.png','ショック患者を見たら最初に何をするか_01.png','ショック患者を見たら最初に何をするか_02.png')
+for ("'$i = 0; $i -lt $files.Count; $i++) { Copy-Item -LiteralPath $files[$i].FullName -Destination (Join-Path $dest $names[$i]) -Force }
+Get-ChildItem -LiteralPath $dest -File | Select-Object Name,Length,LastWriteTime | Format-Table -AutoSize' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1065ms:
+
+Name                       Length LastWriteTime      
+----                       ------ -------------      
+ショック患者を見たら最初に何をするか_01.png 1453550 2026/04/27 19:00:08
+ショック患者を見たら最初に何をするか_02.png 1425380 2026/04/27 19:00:08
+ショック患者を見たら最初に何をするか_03.png 1590101 2026/04/27 19:00:08
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:3 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath $dest | Out-Null
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+codex
+直近PNGの単純な時刻順コピーでは、別タスク由来の既存画像が混ざっていました。指定プロンプトで生成された3枚を判別し直し、誤ったコピーは置き換えます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 20 @{Name='Path';Expression={"'$_.FullName}},Length,LastWriteTime | Format-List' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 746ms:
+
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef33
+                7d2f4481918ea7c9066190c55c.png
+Length        : 1651652
+LastWriteTime : 2026/04/27 19:00:30
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b766-7860-aa80-c6be5f028447\ig_0c2554f49b1a74900169ef33
+                0e58548191b949dd20b36c0899.png
+Length        : 1298130
+LastWriteTime : 2026/04/27 19:00:28
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-bea3-7c02-a34c-8bb986ee065e\ig_047ccaa9afc6ce240169ef33
+                54a86081918a01450793364911.png
+Length        : 1734019
+LastWriteTime : 2026/04/27 19:00:25
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b926-7d40-9367-a9e69ef1d5a2\ig_05e2d56f5f1cc4970169ef33
+                00db4881919aad439f4e6ef9ff.png
+Length        : 1387014
+LastWriteTime : 2026/04/27 19:00:24
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b76d-7f32-b7f5-5493bf4cb46a\ig_049829cea206727b0169ef33
+                4dc09881919060d75cada982df.png
+Length        : 1886811
+LastWriteTime : 2026/04/27 19:00:12
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b7eb-7f62-8f6d-988a0239f760\ig_0cc87d56b0f67c750169ef32
+                fed7b081919dd620df54915bc1.png
+Length        : 1590101
+LastWriteTime : 2026/04/27 19:00:08
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b7f1-7771-9fcb-7294eec323ad\ig_026f026199bf26980169ef33
+                586dc48191a3ef5dd8ea388ef2.png
+Length        : 1453550
+LastWriteTime : 2026/04/27 19:00:08
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b9f0-7813-952b-37990d47083b\ig_0d9b158e18abb5160169ef33
+                0f67c88191b4b34592ab4983ec.png
+Length        : 1425380
+LastWriteTime : 2026/04/27 19:00:08
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef33
+                12f1088191a19582b994e93daa.png
+Length        : 1666447
+LastWriteTime : 2026/04/27 19:00:07
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-beab-7d30-ba0f-a7ed93658811\ig_0940eb7c755460ea0169ef33
+                2203dc81919ff02139755584e2.png
+Length        : 1481077
+LastWriteTime : 2026/04/27 19:00:00
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b6ca-7791-8835-bbb49428abd7\ig_0a301ce7a4574eb50169ef32
+                f80fcc8191a2f82643d6492077.png
+Length        : 1590238
+LastWriteTime : 2026/04/27 18:59:58
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b730-7aa2-8eb3-58e78569e902\ig_017287a22e38fa690169ef33
+                2d0dac8191888c8a4d9565c77a.png
+Length        : 1579732
+LastWriteTime : 2026/04/27 18:59:58
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c6-7ee2-aa44-b1551aee54a5\ig_008d594e9591c4570169ef33
+                29c49081919f8b953271cd8acd.png
+Length        : 1731457
+LastWriteTime : 2026/04/27 18:59:55
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-c1f2-7b62-af80-c01492a74794\ig_0107c304cbfa23410169ef33
+                4d15d08191b053011ead378030.png
+Length        : 1380682
+LastWriteTime : 2026/04/27 18:59:52
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b8bd-7603-b3aa-82b850f55e8e\ig_04dc019196aafb560169ef33
+                47458481919ce487bbff0f570c.png
+Length        : 1585519
+LastWriteTime : 2026/04/27 18:59:41
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe1-7fc0-9191-94d895d90919\ig_04c8215de818d1650169ef33
+                0af3188191a38ec373f3d32c8c.png
+Length        : 1475734
+LastWriteTime : 2026/04/27 18:59:35
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbd1-75d1-a9bc-7e02bdb446e9\ig_07435293c7fcbddf0169ef33
+                40f2bc8191a7fda879d050f190.png
+Length        : 1435500
+LastWriteTime : 2026/04/27 18:59:31
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-bbe3-7b71-b624-e868c6639e8e\ig_09d49859a545235d0169ef32
+                e39a0c8191baf82c0ca16d9394.png
+Length        : 1415061
+LastWriteTime : 2026/04/27 18:59:24
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef32
+                f767248191bdcd2bc9696127c0.png
+Length        : 1553463
+LastWriteTime : 2026/04/27 18:59:24
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-bdd1-73b2-b822-f99277c72bdb\ig_0c3f8012b14ebb970169ef33
+                2b435481918da49671a69bcf33.png
+Length        : 1174327
+LastWriteTime : 2026/04/27 18:59:11
+
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Add-Type -AssemblyName System.Drawing
+$files = Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 24
+"'$thumbW=320; $thumbH=180; $labelH=35; $cols=4; $rows=[Math]::Ceiling($files.Count/$cols)
+$bmp = New-Object System.Drawing.Bitmap ($cols*$thumbW), ($rows*($thumbH+$labelH))
+$g=[System.Drawing.Graphics]::FromImage($bmp); $g.Clear([System.Drawing.Color]::White)
+$font=New-Object System.Drawing.Font('"'Arial',10)
+for("'$i=0;$i -lt $files.Count;$i++){
+  $img=[System.Drawing.Image]::FromFile($files[$i].FullName)
+  $x=($i%$cols)*$thumbW; $y=[Math]::Floor($i/$cols)*($thumbH+$labelH)
+  $g.DrawImage($img,$x,$y,$thumbW,$thumbH)
+  $g.DrawString("$i $($files[$i].LastWriteTime.ToString('"'HH:mm:ss'))\","'$font,[System.Drawing.Brushes]::Black,$x+4,$y+$thumbH+2)
+  $img.Dispose()
+}
+$out='"'tmp_recent_generated_contact_sheet.png'
+"'$bmp.Save((Join-Path (Get-Location) $out),[System.Drawing.Imaging.ImageFormat]::Png)
+$g.Dispose(); $bmp.Dispose()
+Resolve-Path $out' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 2776ms:
+
+Path                                                                                                                   
+----                                                                                                                   
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\tmp_recent_genera...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content\\assets\\diagrams\\ショック患者を見たら最初に何をするか'
+if ("'!(Test-Path -LiteralPath $dest)) { New-Item -ItemType Directory -Path $dest | Out-Null }
+$files = Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 24
+"'$map = @{
+  '"'21' = 'ショック患者を見たら最初に何をするか_01.png'
+  '17' = 'ショック患者を見たら最初に何をするか_02.png'
+  '19' = 'ショック患者を見たら最初に何をするか_03.png'
+}
+foreach ("'$key in $map.Keys) { Copy-Item -LiteralPath $files[[int]$key].FullName -Destination (Join-Path $dest $map[$key]) -Force }
+Get-ChildItem -LiteralPath $dest -File | Select-Object Name,Length,LastWriteTime | Format-Table -AutoSize' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 835ms:
+
+Name                       Length LastWriteTime      
+----                       ------ -------------      
+ショック患者を見たら最初に何をするか_01.png 1475734 2026/04/27 18:59:35
+ショック患者を見たら最初に何をするか_02.png 1579732 2026/04/27 18:59:58
+ショック患者を見たら最初に何をするか_03.png 1380682 2026/04/27 18:59:52
+
+
+
+web search: 
+web search: 日本版敗血症診療ガイドライン2024 PDF 敗血症性ショック ノルアドレナリン 初期蘇生 輸液
+web search: 
+web search: Surviving Sepsis Campaign 2021 Guidelines adult sepsis septic shock norepinephrine first line vasopressor 30 ml/kg DOI
+web search: 
+web search: norepinephrine injectable package insert PMDA ノルアドレナリン 注射液 添付文書
+web search: 
+web search: 厚生労働省 救急 蘇生 酸素投与 ショック ガイドライン
+web search: 
+web search: 2020 American Heart Association Guidelines adult advanced life support unstable tachycardia synchronized cardioversion DOI
+codex
+記事は、最初の1分で「助けを呼ぶ・ABCDE・酸素/モニター/除細動器・太いルート・輸液と原因別介入」を並走させる構成にします。これからMarkdownを作成し、図解リンクは実在確認済みのPNGだけを挿入します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'if (!(Test-Path -LiteralPath '"'content\\01_救急・初期対応\\ショック・循環不全')) { New-Item -ItemType Directory -Path 'content\\01_救急・初期対応\\ショック・循環不全' | Out-Null }
+Test-Path -LiteralPath 'content\\assets\\diagrams\\ショック患者を見たら最初に何をするか\\ショック患者を見たら最初に何をするか_01.png'
+Test-Path -LiteralPath 'content\\assets\\diagrams\\ショック患者を見たら最初に何をするか\\ショック患者を見たら最初に何をするか_02.png'
+Test-Path -LiteralPath 'content\\assets\\diagrams\\ショック患者を見たら最初に何をするか\\ショック患者を見たら最初に何をするか_03.png'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 862ms:
+True
+True
+True
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8d62ad5c28e7ea377a4d12c444f54559d27abc56
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+@@ -0,0 +1,169 @@
++---
++title: "ショック患者を見たら最初に何をするか"
++description: "ショックの認識、応援要請、酸素投与、ルート確保、輸液、原因検索の初動を整理する。"
++aliases:
++  - "ショック初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショック患者を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショック患者を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++ショック患者を見たら最初に何をするか。
++
++## まず結論
++
++- ショックを「血圧低下」だけで待たず、意識変容、冷汗・皮膚冷感、頻脈、呼吸促迫、尿量低下、乳酸上昇などの低灌流として認識する[1][8]。
++- 最初に一人で抱えず、上級医、看護師、救急チーム、ICU/専門科を呼び、モニター、酸素、除細動器、救急カートを同時に準備する[2][9]。
++- ABCDEで、気道・呼吸・循環の破綻を先に処置しながら、太い静脈路2本または骨髄路を確保し、採血、血液ガス、乳酸、血糖、心電図、エコーを並行する[2][7][9]。
++- 輸液は細胞外液を用いて少量ボーラスごとに再評価する。敗血症性ショックでは初期3時間に30 mL/kgを目安にしつつ、心不全、腎不全、高齢者では過剰輸液を避ける[1][8]。
++- 原因別に、出血なら止血・輸血、敗血症なら培養と抗菌薬、心原性なら心電図・心エコーと循環器相談、閉塞性なら緊張性気胸・肺塞栓・心タンポナーデの解除、アナフィラキシーならアドレナリン筋注を遅らせない[1][3][4][5][6]。
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. 「低血圧か」ではなく「低灌流か」を見る。収縮期血圧、平均動脈圧、脈拍、呼吸数、SpO2、意識、皮膚、CRT、尿量、乳酸を組み合わせる[1][8]。
++2. 最初の声出しは「ショック疑いです。応援とモニター、酸素、太いルート、血ガス、心電図、エコーをお願いします」と具体化する。
++3. ABCDEを1周で終わらせず、介入後に再評価する。酸素を投与した、輸液を入れた、昇圧薬を始めた、除圧した、除細動した、抗菌薬を入れた、という各介入後に戻る[2][8]。
++4. 原因は4群で仮置きする。循環血液量減少性、心原性、閉塞性、分布異常性で考えると、止血、輸液、輸血、除圧、抗菌薬、アドレナリン、循環器相談を漏らしにくい。
++5. 検査は治療を遅らせない。ショックは「検査してから治療」ではなく「危険なら処置しながら原因を絞る」状況である[7][8]。
++
++## 初期対応
++
++- 応援要請: 上級医、看護師リーダー、救急/ICU、必要な専門科を早めに呼ぶ。重症患者は人手、モニター、薬剤、搬送先を同時に動かす。
++- A/B: 気道閉塞、努力呼吸、低酸素、誤嚥リスクを確認し、酸素投与を開始する。低酸素があればリザーバーマスクやHFNC、換気補助、挿管準備を検討する[7][8]。
++- C: 心電図、血圧、SpO2を連続モニターし、除細動器を近くに置く。不安定な頻拍性不整脈では同期下カルディオバージョンが推奨される[9]。
++- ルート: 18G以上を目安に太い末梢静脈路2本を狙う。末梢確保が遅れる場合は骨髄路を検討する。AHAでは緊急薬剤投与でIVをまず試み、困難ならIOを用いる流れが示されている[9]。
++- 輸液: 乳酸、CRT、皮膚、肺うっ血、頸静脈、心エコーを見ながら、細胞外液を少量ずつ投与して反応を確認する。敗血症性ショックでは晶質液が第一選択で、30 mL/kg/3時間が国際的目安だが、全例に漫然と入れ続けない[1][8]。
++- 採血・検査: 血液ガス、乳酸、血糖、電解質、腎機能、肝胆道系、血算、凝固、交差適合、トロポニン、培養、12誘導心電図、胸部X線、POCUSを状況に応じて並行する。
++- 昇圧薬: 輸液反応性が乏しい、輸液を待てない、または過剰輸液が危険な敗血症性ショックではノルアドレナリンを早期に検討する。国際ガイドラインでは第一選択とされ、中心静脈路を待たず短時間の近位末梢静脈投与も許容されるが、施設プロトコルと上級医確認が前提である[1][8]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 大量出血・外傷・消化管出血 | 輸液だけでは解決せず、止血と輸血が必要 | 外傷、吐下血、腹痛、貧血、FAST陽性、抗凝固薬 |
++| 高 | 敗血症性ショック | 抗菌薬、感染源制御、輸液、昇圧薬を遅らせない | 発熱/低体温、悪寒、感染巣、乳酸高値、意識変容[1][8][10] |
++| 高 | 急性冠症候群・心筋梗塞 | 輸液で悪化することがあり、再灌流や循環補助が必要 | 胸痛、ST変化、壁運動異常、肺水腫 |
++| 高 | 不安定頻拍・徐脈 | 電気治療やペーシングが初動になる | 動悸、失神、広QRS頻拍、徐脈、意識障害[9] |
++| 高 | 緊張性気胸 | 画像を待つと遅れる | 片側呼吸音低下、頸静脈怒張、胸部外傷、人工呼吸中 |
++| 高 | 肺塞栓 | 低酸素とショックを来し、早期専門相談が必要 | 急な呼吸困難、胸痛、DVTリスク、右心負荷 |
++| 高 | 心タンポナーデ | 輸液だけで持たず、穿刺/手術が必要 | 頸静脈怒張、心音減弱、外傷、心嚢液 |
++| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、K、Hbを早く見る | 乳酸は敗血症以外でも上がる。経時変化を見る[8] |
++| 血糖 | 低血糖・高血糖の除外 | 意識障害では最初に確認する |
++| 12誘導心電図 | ACS、不整脈、高K血症 | 不安定なら電気治療を優先する[9] |
++| 心エコー/POCUS | 心機能、右心負荷、心嚢液、IVC、肺うっ血 | POCUS陰性で重症疾患を除外しきらない |
++| FAST/腹部エコー | 外傷性出血、腹腔内液体 | 循環不安定ならCTより先に蘇生と外科相談 |
++| 血液培養2セット | 敗血症の原因検索 | 抗菌薬を不必要に遅らせない[1][10] |
++| 交差適合・凝固 | 大量出血・DICの準備 | MTPや輸血プロトコルを早めに確認する[3] |
++| 胸部X線/CT | 気胸、肺炎、肺水腫、出血源 | 不安定ならベッドサイド評価と処置を優先 |
++
++## 治療・マネジメント
++
++- 酸素: 低酸素、呼吸仕事量増大、意識障害があれば投与する。COPDやCO2貯留リスクでは過剰酸素に注意しつつ、ショックや重篤低酸素では低酸素の是正を優先する[7]。
++- 輸液: まず晶質液を使う。敗血症性ショックでは早期に十分量が必要だが、肺水腫、心不全、腎不全、右心不全では小刻みに再評価する[1][8]。
++- 輸血・止血: 大量出血では輸液で血圧を「薄めて」満足しない。外傷、消化管出血、産科出血では施設の大量輸血プロトコル、外科/内視鏡/IVR/産科への早期相談を行う[3]。
++- 昇圧薬: 敗血症性ショックの第一選択はノルアドレナリンで、初期目標MAP 65 mmHgが国際的に推奨される[8]。日本の添付文書でも急性低血圧またはショック時の補助治療に用いられるが、輸液・輸血の代わりではない点に注意する[6]。
++- アナフィラキシー: アドレナリン筋注を第一選択として遅らせない。酸素、輸液、気道管理、抗ヒスタミン薬、ステロイドは補助であり、アドレナリンの代わりではない[4][5]。
++- 不整脈: 不安定な頻拍、広QRS頻拍、徐脈によるショックは、薬剤で粘らず同期下カルディオバージョン、除細動、ペーシングを早期に考える[2][9]。
++- 原因制御: 抗菌薬、ドレナージ、除圧、止血、再灌流、解毒、内視鏡、手術、IVRなど、循環を立て直すだけでなく原因を止める。
++
++### 日本での注意
++
++- ノルアドレナリンは国内添付文書で「ショック時の補助治療」とされるが、応急処置剤であり、輸液または輸血にかわるものではない[6]。
++- アドレナリン製剤は添付文書上、アナフィラキシーショックの救急治療の第一次選択剤とされる一方、用量、投与経路、希釈、禁忌例外、過量投与リスクは製剤ごとに確認する[5]。
++- 敗血症性ショックの初期輸液、末梢からの昇圧薬開始、抗菌薬投与タイミングは国際推奨と国内運用が施設ごとに異なる。院内敗血症バンドル、ICU入室基準、薬剤濃度、末梢投与の観察ルールを確認する[1][8]。
++- 大量輸血は施設のMTP、血液型不明時の緊急輸血手順、同意・照合手順に従う。手順確認の遅れが止血遅延になり得る[3]。
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 図解
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「ショック」として扱ってよいか。低灌流の根拠は何か。
++- どの原因群が最も危険か。出血、敗血症、心原性、閉塞性、アナフィラキシーのうち、今すぐ除外できないものは何か。
++- 輸液をどこまで入れるか。次の再評価指標は血圧、CRT、尿量、乳酸、肺エコー、心エコーのどれか。
++- 昇圧薬、輸血、抗菌薬、除圧、電気治療、挿管、ICU入室のどれを先に動かすか。
++- 施設の敗血症バンドル、MTP、末梢ノルアドレナリン、アナフィラキシー対応、挿管応援のルールは何か。
++
++## 患者説明
++
++- 「血圧だけでなく、体の臓器に血液が十分届いていない可能性があります。命に関わる状態として、酸素、点滴、採血、心電図、画像検査を同時に進めます。」
++- 「原因は出血、感染、心臓、肺の血管や胸の中の圧、強いアレルギー反応など複数あります。検査を待つ間にも必要な処置を先に行います。」
++- 「薬や輸血、集中治療、専門科処置が必要になることがあります。状況が急に変わるため、治療方針は検査結果と反応を見ながら更新します。」
++
++## ピットフォール
++
++- 血圧が正常だからショックではない、と考える。代償期では頻脈、冷汗、CRT延長、尿量低下、乳酸上昇が先に出る。
++- 「点滴を入れてから相談」と考え、応援要請が遅れる。
++- 検査室やCTへ移動してから悪化する。循環不安定ならベッドサイド蘇生と専門科相談を優先する。
++- 心原性ショックや閉塞性ショックに大量輸液を続け、肺水腫や右心負荷を悪化させる。
++- 出血性ショックに晶質液だけを続ける。止血、輸血、MTP、外科/IVRの起動が必要である[3]。
++- アナフィラキシーで抗ヒスタミン薬やステロイドを先に使い、アドレナリン筋注が遅れる[4][5]。
++- ノルアドレナリンを「輸液や輸血の代わり」として使う。添付文書上も代替ではない[6]。
++- 不安定な頻拍に薬剤で粘り、同期下カルディオバージョンが遅れる[9]。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- 関連ノート候補: 「敗血症性ショックの初期対応」「アナフィラキシーを疑ったら何をするか」「大量出血でMTPをいつ起動するか」「不安定頻拍を見たらどう動くか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「ショック・循環不全」項目として本記事を追加候補。
++- 将来、「ショック・循環不全」配下に敗血症性ショック、出血性ショック、心原性ショック、閉塞性ショック、アナフィラキシーの記事をまとめる候補。
++
++## 参考文献
++
++[1] 日本集中治療医学会・日本救急医学会. 日本版敗血症診療ガイドライン2024. 日本集中治療医学会雑誌. 2024. DOI: https://doi.org/10.3918/jsicm.2400001
++
++[2] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[3] 日本外傷学会, 日本救急医学会 監修. 外傷初期診療ガイドラインJATEC 改訂第6版. 2021. 国立国会図書館書誌情報: https://ndlsearch.ndl.go.jp/books/R100000002-I031286472
++
++[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[5] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[6] PMDA. ノルアドリナリン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++[7] 日本呼吸器学会ほか. 酸素療法マニュアル. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
++
++[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. DOI: https://doi.org/10.1007/s00134-021-06506-y
++
++[9] American Heart Association. Adult Advanced Life Support Guidelines. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[10] National Institute for Health and Care Excellence. Suspected sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2024. https://www.ncbi.nlm.nih.gov/books/NBK553314/
++
++## 更新ログ
++
++- 2026-04-27: 初回作成。国内外ガイドライン、PMDA添付文書情報を確認し、imagegen由来のPNG図解3枚を添付。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8d62ad5c28e7ea377a4d12c444f54559d27abc56
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+@@ -0,0 +1,169 @@
++---
++title: "ショック患者を見たら最初に何をするか"
++description: "ショックの認識、応援要請、酸素投与、ルート確保、輸液、原因検索の初動を整理する。"
++aliases:
++  - "ショック初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショック患者を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショック患者を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++ショック患者を見たら最初に何をするか。
++
++## まず結論
++
++- ショックを「血圧低下」だけで待たず、意識変容、冷汗・皮膚冷感、頻脈、呼吸促迫、尿量低下、乳酸上昇などの低灌流として認識する[1][8]。
++- 最初に一人で抱えず、上級医、看護師、救急チーム、ICU/専門科を呼び、モニター、酸素、除細動器、救急カートを同時に準備する[2][9]。
++- ABCDEで、気道・呼吸・循環の破綻を先に処置しながら、太い静脈路2本または骨髄路を確保し、採血、血液ガス、乳酸、血糖、心電図、エコーを並行する[2][7][9]。
++- 輸液は細胞外液を用いて少量ボーラスごとに再評価する。敗血症性ショックでは初期3時間に30 mL/kgを目安にしつつ、心不全、腎不全、高齢者では過剰輸液を避ける[1][8]。
++- 原因別に、出血なら止血・輸血、敗血症なら培養と抗菌薬、心原性なら心電図・心エコーと循環器相談、閉塞性なら緊張性気胸・肺塞栓・心タンポナーデの解除、アナフィラキシーならアドレナリン筋注を遅らせない[1][3][4][5][6]。
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. 「低血圧か」ではなく「低灌流か」を見る。収縮期血圧、平均動脈圧、脈拍、呼吸数、SpO2、意識、皮膚、CRT、尿量、乳酸を組み合わせる[1][8]。
++2. 最初の声出しは「ショック疑いです。応援とモニター、酸素、太いルート、血ガス、心電図、エコーをお願いします」と具体化する。
++3. ABCDEを1周で終わらせず、介入後に再評価する。酸素を投与した、輸液を入れた、昇圧薬を始めた、除圧した、除細動した、抗菌薬を入れた、という各介入後に戻る[2][8]。
++4. 原因は4群で仮置きする。循環血液量減少性、心原性、閉塞性、分布異常性で考えると、止血、輸液、輸血、除圧、抗菌薬、アドレナリン、循環器相談を漏らしにくい。
++5. 検査は治療を遅らせない。ショックは「検査してから治療」ではなく「危険なら処置しながら原因を絞る」状況である[7][8]。
++
++## 初期対応
++
++- 応援要請: 上級医、看護師リーダー、救急/ICU、必要な専門科を早めに呼ぶ。重症患者は人手、モニター、薬剤、搬送先を同時に動かす。
++- A/B: 気道閉塞、努力呼吸、低酸素、誤嚥リスクを確認し、酸素投与を開始する。低酸素があればリザーバーマスクやHFNC、換気補助、挿管準備を検討する[7][8]。
++- C: 心電図、血圧、SpO2を連続モニターし、除細動器を近くに置く。不安定な頻拍性不整脈では同期下カルディオバージョンが推奨される[9]。
++- ルート: 18G以上を目安に太い末梢静脈路2本を狙う。末梢確保が遅れる場合は骨髄路を検討する。AHAでは緊急薬剤投与でIVをまず試み、困難ならIOを用いる流れが示されている[9]。
++- 輸液: 乳酸、CRT、皮膚、肺うっ血、頸静脈、心エコーを見ながら、細胞外液を少量ずつ投与して反応を確認する。敗血症性ショックでは晶質液が第一選択で、30 mL/kg/3時間が国際的目安だが、全例に漫然と入れ続けない[1][8]。
++- 採血・検査: 血液ガス、乳酸、血糖、電解質、腎機能、肝胆道系、血算、凝固、交差適合、トロポニン、培養、12誘導心電図、胸部X線、POCUSを状況に応じて並行する。
++- 昇圧薬: 輸液反応性が乏しい、輸液を待てない、または過剰輸液が危険な敗血症性ショックではノルアドレナリンを早期に検討する。国際ガイドラインでは第一選択とされ、中心静脈路を待たず短時間の近位末梢静脈投与も許容されるが、施設プロトコルと上級医確認が前提である[1][8]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 大量出血・外傷・消化管出血 | 輸液だけでは解決せず、止血と輸血が必要 | 外傷、吐下血、腹痛、貧血、FAST陽性、抗凝固薬 |
++| 高 | 敗血症性ショック | 抗菌薬、感染源制御、輸液、昇圧薬を遅らせない | 発熱/低体温、悪寒、感染巣、乳酸高値、意識変容[1][8][10] |
++| 高 | 急性冠症候群・心筋梗塞 | 輸液で悪化することがあり、再灌流や循環補助が必要 | 胸痛、ST変化、壁運動異常、肺水腫 |
++| 高 | 不安定頻拍・徐脈 | 電気治療やペーシングが初動になる | 動悸、失神、広QRS頻拍、徐脈、意識障害[9] |
++| 高 | 緊張性気胸 | 画像を待つと遅れる | 片側呼吸音低下、頸静脈怒張、胸部外傷、人工呼吸中 |
++| 高 | 肺塞栓 | 低酸素とショックを来し、早期専門相談が必要 | 急な呼吸困難、胸痛、DVTリスク、右心負荷 |
++| 高 | 心タンポナーデ | 輸液だけで持たず、穿刺/手術が必要 | 頸静脈怒張、心音減弱、外傷、心嚢液 |
++| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、K、Hbを早く見る | 乳酸は敗血症以外でも上がる。経時変化を見る[8] |
++| 血糖 | 低血糖・高血糖の除外 | 意識障害では最初に確認する |
++| 12誘導心電図 | ACS、不整脈、高K血症 | 不安定なら電気治療を優先する[9] |
++| 心エコー/POCUS | 心機能、右心負荷、心嚢液、IVC、肺うっ血 | POCUS陰性で重症疾患を除外しきらない |
++| FAST/腹部エコー | 外傷性出血、腹腔内液体 | 循環不安定ならCTより先に蘇生と外科相談 |
++| 血液培養2セット | 敗血症の原因検索 | 抗菌薬を不必要に遅らせない[1][10] |
++| 交差適合・凝固 | 大量出血・DICの準備 | MTPや輸血プロトコルを早めに確認する[3] |
++| 胸部X線/CT | 気胸、肺炎、肺水腫、出血源 | 不安定ならベッドサイド評価と処置を優先 |
++
++## 治療・マネジメント
++
++- 酸素: 低酸素、呼吸仕事量増大、意識障害があれば投与する。COPDやCO2貯留リスクでは過剰酸素に注意しつつ、ショックや重篤低酸素では低酸素の是正を優先する[7]。
++- 輸液: まず晶質液を使う。敗血症性ショックでは早期に十分量が必要だが、肺水腫、心不全、腎不全、右心不全では小刻みに再評価する[1][8]。
++- 輸血・止血: 大量出血では輸液で血圧を「薄めて」満足しない。外傷、消化管出血、産科出血では施設の大量輸血プロトコル、外科/内視鏡/IVR/産科への早期相談を行う[3]。
++- 昇圧薬: 敗血症性ショックの第一選択はノルアドレナリンで、初期目標MAP 65 mmHgが国際的に推奨される[8]。日本の添付文書でも急性低血圧またはショック時の補助治療に用いられるが、輸液・輸血の代わりではない点に注意する[6]。
++- アナフィラキシー: アドレナリン筋注を第一選択として遅らせない。酸素、輸液、気道管理、抗ヒスタミン薬、ステロイドは補助であり、アドレナリンの代わりではない[4][5]。
++- 不整脈: 不安定な頻拍、広QRS頻拍、徐脈によるショックは、薬剤で粘らず同期下カルディオバージョン、除細動、ペーシングを早期に考える[2][9]。
++- 原因制御: 抗菌薬、ドレナージ、除圧、止血、再灌流、解毒、内視鏡、手術、IVRなど、循環を立て直すだけでなく原因を止める。
++
++### 日本での注意
++
++- ノルアドレナリンは国内添付文書で「ショック時の補助治療」とされるが、応急処置剤であり、輸液または輸血にかわるものではない[6]。
++- アドレナリン製剤は添付文書上、アナフィラキシーショックの救急治療の第一次選択剤とされる一方、用量、投与経路、希釈、禁忌例外、過量投与リスクは製剤ごとに確認する[5]。
++- 敗血症性ショックの初期輸液、末梢からの昇圧薬開始、抗菌薬投与タイミングは国際推奨と国内運用が施設ごとに異なる。院内敗血症バンドル、ICU入室基準、薬剤濃度、末梢投与の観察ルールを確認する[1][8]。
++- 大量輸血は施設のMTP、血液型不明時の緊急輸血手順、同意・照合手順に従う。手順確認の遅れが止血遅延になり得る[3]。
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 図解
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「ショック」として扱ってよいか。低灌流の根拠は何か。
++- どの原因群が最も危険か。出血、敗血症、心原性、閉塞性、アナフィラキシーのうち、今すぐ除外できないものは何か。
++- 輸液をどこまで入れるか。次の再評価指標は血圧、CRT、尿量、乳酸、肺エコー、心エコーのどれか。
++- 昇圧薬、輸血、抗菌薬、除圧、電気治療、挿管、ICU入室のどれを先に動かすか。
++- 施設の敗血症バンドル、MTP、末梢ノルアドレナリン、アナフィラキシー対応、挿管応援のルールは何か。
++
++## 患者説明
++
++- 「血圧だけでなく、体の臓器に血液が十分届いていない可能性があります。命に関わる状態として、酸素、点滴、採血、心電図、画像検査を同時に進めます。」
++- 「原因は出血、感染、心臓、肺の血管や胸の中の圧、強いアレルギー反応など複数あります。検査を待つ間にも必要な処置を先に行います。」
++- 「薬や輸血、集中治療、専門科処置が必要になることがあります。状況が急に変わるため、治療方針は検査結果と反応を見ながら更新します。」
++
++## ピットフォール
++
++- 血圧が正常だからショックではない、と考える。代償期では頻脈、冷汗、CRT延長、尿量低下、乳酸上昇が先に出る。
++- 「点滴を入れてから相談」と考え、応援要請が遅れる。
++- 検査室やCTへ移動してから悪化する。循環不安定ならベッドサイド蘇生と専門科相談を優先する。
++- 心原性ショックや閉塞性ショックに大量輸液を続け、肺水腫や右心負荷を悪化させる。
++- 出血性ショックに晶質液だけを続ける。止血、輸血、MTP、外科/IVRの起動が必要である[3]。
++- アナフィラキシーで抗ヒスタミン薬やステロイドを先に使い、アドレナリン筋注が遅れる[4][5]。
++- ノルアドレナリンを「輸液や輸血の代わり」として使う。添付文書上も代替ではない[6]。
++- 不安定な頻拍に薬剤で粘り、同期下カルディオバージョンが遅れる[9]。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- 関連ノート候補: 「敗血症性ショックの初期対応」「アナフィラキシーを疑ったら何をするか」「大量出血でMTPをいつ起動するか」「不安定頻拍を見たらどう動くか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「ショック・循環不全」項目として本記事を追加候補。
++- 将来、「ショック・循環不全」配下に敗血症性ショック、出血性ショック、心原性ショック、閉塞性ショック、アナフィラキシーの記事をまとめる候補。
++
++## 参考文献
++
++[1] 日本集中治療医学会・日本救急医学会. 日本版敗血症診療ガイドライン2024. 日本集中治療医学会雑誌. 2024. DOI: https://doi.org/10.3918/jsicm.2400001
++
++[2] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[3] 日本外傷学会, 日本救急医学会 監修. 外傷初期診療ガイドラインJATEC 改訂第6版. 2021. 国立国会図書館書誌情報: https://ndlsearch.ndl.go.jp/books/R100000002-I031286472
++
++[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[5] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[6] PMDA. ノルアドリナリン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++[7] 日本呼吸器学会ほか. 酸素療法マニュアル. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
++
++[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. DOI: https://doi.org/10.1007/s00134-021-06506-y
++
++[9] American Heart Association. Adult Advanced Life Support Guidelines. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[10] National Institute for Health and Care Excellence. Suspected sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2024. https://www.ncbi.nlm.nih.gov/books/NBK553314/
++
++## 更新ログ
++
++- 2026-04-27: 初回作成。国内外ガイドライン、PMDA添付文書情報を確認し、imagegen由来のPNG図解3枚を添付。
+
+codex
+本文を作成しました。次は公開前チェックとして、frontmatter・見出し・引用対応・画像リンク実在・文字化け痕跡を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"縺|繧|譁|逶|蛻|蜿|豐|蠑|鬆|�|mojibake|Mermaid|SVG|Graphviz|PlantUML|Canvas|ASCII\" 'content\\01_救急・初期対応\\ショック・循環不全\\ショック患者を見たら最初に何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\ショック・循環不全\\ショック患者を見たら最初に何をするか.md';
+"'$content = Get-Content -LiteralPath $p -Raw -Encoding UTF8
+'"'Has title: ' + ("'$content -match '"'"'^title:'"')
+'Has standard headings: ' + (@('## クリニカルクエスチョン','## まず結論','## 判断の型','## 初期対応','## 鑑別・見逃し','## 検査','## 治療・マネジメント','## 図解','## 指導医に確認するポイント','## 患者説明','## ピットフォール','## 関連ノート','## 参考文献','## 更新ログ') | ForEach-Object { "'$content.Contains($_) } | Where-Object { -not $_ } | Measure-Object).Count
+'"'Image links: ' + ([regex]::Matches("'$content,'"'"'!'"\\[').Count)
+'Refs cited: ' + (([regex]::Matches("'$content,'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique) -join '"',')" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\ショック患者を見たら最初に何をするか' -File | Select-Object Name,Length | Format-Table -AutoSize" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:06:28.762298Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1 seconds
+Output:
+
+ exited 1 in 1028ms:
+ succeeded in 1048ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ縲＾bsidian / Quartz 縺ｧ蜈ｬ髢九〒縺阪ｋ迥ｶ諷九°遒ｺ隱阪☆繧九・
+## 繝√ぉ繝・け鬆・岼
+
+- frontmatter 縺梧ｨ呎ｺ門ｽ｢蠑上°縲・- 蠢・郁ｦ句・縺励′謠・▲縺ｦ縺・ｋ縺九・- 蛹ｻ逋ょｮ牙・縺ｮ蜈崎ｲｬ繝ｻ逶ｸ隲・｡ｨ迴ｾ縺後≠繧九°縲・- 縲後∪縺夂ｵ占ｫ悶阪′縺ゅｋ縺九・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪梧欠蟆主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝医阪後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪′遨ｺ縺ｧ縺ｪ縺・°縲・- 譛ｬ譁・ｸｭ蠑慕畑縺ｨ蜿り・枚迪ｮ逡ｪ蜿ｷ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・- 蜿り・枚迪ｮ縺ｫURL縺ｾ縺溘・DOI縺後≠繧九°縲・- 譛ｪ菴懈・繝弱・繝医∈縺ｮ wikilink 縺後↑縺・°縲・- Obsidian/Quartz縺ｧ謇ｱ縺・↓縺上＞繝代せ繧・ｷｻ莉伜盾辣ｧ縺後↑縺・°縲・- 譁・ｭ怜喧縺代［ojibake縲∬ｪｭ繧√↑縺・律譛ｬ隱槭′豺ｷ蜈･縺励※縺・↑縺・°縲・- `$imagegen` 縺ｧ逕滓・縺励◆髢｢騾｣蝗ｳ隗｣縺・-3蛟九≠繧翫～content/assets/diagrams/` 驟堺ｸ九・螳溷惠繝輔ぃ繧､繝ｫ繧貞盾辣ｧ縺励※縺・ｋ縺九・- 蝗ｳ隗｣縺悟ｿ・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺ｪ縺｣縺ｦ縺・ｋ縺九・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蝗ｳ隗｣縺梧ｷｷ蜈･縺励※縺・↑縺・°縲・- 譌･譛ｬ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ蝓ｺ貅悶・蜈ｬ逧・ｳ・侭縺ｨ縲∬恭隱槫恟縺ｾ縺溘・蝗ｽ髫幄ｳ・侭縺ｮ荳｡譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺・ｋ縺九・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+ succeeded in 1111ms:
+
+Name                       Length
+----                       ------
+ショック患者を見たら最初に何をするか_01.png 1475734
+ショック患者を見たら最初に何をするか_02.png 1579732
+ショック患者を見たら最初に何をするか_03.png 1380682
+
+
+
+ succeeded in 1228ms:
+Has title: False
+Has standard headings: 0
+Image links: 6
+Refs cited: 1,10,2,3,4,5,6,7,8,9
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8d62ad5c28e7ea377a4d12c444f54559d27abc56
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+@@ -0,0 +1,169 @@
++---
++title: "ショック患者を見たら最初に何をするか"
++description: "ショックの認識、応援要請、酸素投与、ルート確保、輸液、原因検索の初動を整理する。"
++aliases:
++  - "ショック初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショック患者を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショック患者を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++ショック患者を見たら最初に何をするか。
++
++## まず結論
++
++- ショックを「血圧低下」だけで待たず、意識変容、冷汗・皮膚冷感、頻脈、呼吸促迫、尿量低下、乳酸上昇などの低灌流として認識する[1][8]。
++- 最初に一人で抱えず、上級医、看護師、救急チーム、ICU/専門科を呼び、モニター、酸素、除細動器、救急カートを同時に準備する[2][9]。
++- ABCDEで、気道・呼吸・循環の破綻を先に処置しながら、太い静脈路2本または骨髄路を確保し、採血、血液ガス、乳酸、血糖、心電図、エコーを並行する[2][7][9]。
++- 輸液は細胞外液を用いて少量ボーラスごとに再評価する。敗血症性ショックでは初期3時間に30 mL/kgを目安にしつつ、心不全、腎不全、高齢者では過剰輸液を避ける[1][8]。
++- 原因別に、出血なら止血・輸血、敗血症なら培養と抗菌薬、心原性なら心電図・心エコーと循環器相談、閉塞性なら緊張性気胸・肺塞栓・心タンポナーデの解除、アナフィラキシーならアドレナリン筋注を遅らせない[1][3][4][5][6]。
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. 「低血圧か」ではなく「低灌流か」を見る。収縮期血圧、平均動脈圧、脈拍、呼吸数、SpO2、意識、皮膚、CRT、尿量、乳酸を組み合わせる[1][8]。
++2. 最初の声出しは「ショック疑いです。応援とモニター、酸素、太いルート、血ガス、心電図、エコーをお願いします」と具体化する。
++3. ABCDEを1周で終わらせず、介入後に再評価する。酸素を投与した、輸液を入れた、昇圧薬を始めた、除圧した、除細動した、抗菌薬を入れた、という各介入後に戻る[2][8]。
++4. 原因は4群で仮置きする。循環血液量減少性、心原性、閉塞性、分布異常性で考えると、止血、輸液、輸血、除圧、抗菌薬、アドレナリン、循環器相談を漏らしにくい。
++5. 検査は治療を遅らせない。ショックは「検査してから治療」ではなく「危険なら処置しながら原因を絞る」状況である[7][8]。
++
++## 初期対応
++
++- 応援要請: 上級医、看護師リーダー、救急/ICU、必要な専門科を早めに呼ぶ。重症患者は人手、モニター、薬剤、搬送先を同時に動かす。
++- A/B: 気道閉塞、努力呼吸、低酸素、誤嚥リスクを確認し、酸素投与を開始する。低酸素があればリザーバーマスクやHFNC、換気補助、挿管準備を検討する[7][8]。
++- C: 心電図、血圧、SpO2を連続モニターし、除細動器を近くに置く。不安定な頻拍性不整脈では同期下カルディオバージョンが推奨される[9]。
++- ルート: 18G以上を目安に太い末梢静脈路2本を狙う。末梢確保が遅れる場合は骨髄路を検討する。AHAでは緊急薬剤投与でIVをまず試み、困難ならIOを用いる流れが示されている[9]。
++- 輸液: 乳酸、CRT、皮膚、肺うっ血、頸静脈、心エコーを見ながら、細胞外液を少量ずつ投与して反応を確認する。敗血症性ショックでは晶質液が第一選択で、30 mL/kg/3時間が国際的目安だが、全例に漫然と入れ続けない[1][8]。
++- 採血・検査: 血液ガス、乳酸、血糖、電解質、腎機能、肝胆道系、血算、凝固、交差適合、トロポニン、培養、12誘導心電図、胸部X線、POCUSを状況に応じて並行する。
++- 昇圧薬: 輸液反応性が乏しい、輸液を待てない、または過剰輸液が危険な敗血症性ショックではノルアドレナリンを早期に検討する。国際ガイドラインでは第一選択とされ、中心静脈路を待たず短時間の近位末梢静脈投与も許容されるが、施設プロトコルと上級医確認が前提である[1][8]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 大量出血・外傷・消化管出血 | 輸液だけでは解決せず、止血と輸血が必要 | 外傷、吐下血、腹痛、貧血、FAST陽性、抗凝固薬 |
++| 高 | 敗血症性ショック | 抗菌薬、感染源制御、輸液、昇圧薬を遅らせない | 発熱/低体温、悪寒、感染巣、乳酸高値、意識変容[1][8][10] |
++| 高 | 急性冠症候群・心筋梗塞 | 輸液で悪化することがあり、再灌流や循環補助が必要 | 胸痛、ST変化、壁運動異常、肺水腫 |
++| 高 | 不安定頻拍・徐脈 | 電気治療やペーシングが初動になる | 動悸、失神、広QRS頻拍、徐脈、意識障害[9] |
++| 高 | 緊張性気胸 | 画像を待つと遅れる | 片側呼吸音低下、頸静脈怒張、胸部外傷、人工呼吸中 |
++| 高 | 肺塞栓 | 低酸素とショックを来し、早期専門相談が必要 | 急な呼吸困難、胸痛、DVTリスク、右心負荷 |
++| 高 | 心タンポナーデ | 輸液だけで持たず、穿刺/手術が必要 | 頸静脈怒張、心音減弱、外傷、心嚢液 |
++| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、K、Hbを早く見る | 乳酸は敗血症以外でも上がる。経時変化を見る[8] |
++| 血糖 | 低血糖・高血糖の除外 | 意識障害では最初に確認する |
++| 12誘導心電図 | ACS、不整脈、高K血症 | 不安定なら電気治療を優先する[9] |
++| 心エコー/POCUS | 心機能、右心負荷、心嚢液、IVC、肺うっ血 | POCUS陰性で重症疾患を除外しきらない |
++| FAST/腹部エコー | 外傷性出血、腹腔内液体 | 循環不安定ならCTより先に蘇生と外科相談 |
++| 血液培養2セット | 敗血症の原因検索 | 抗菌薬を不必要に遅らせない[1][10] |
++| 交差適合・凝固 | 大量出血・DICの準備 | MTPや輸血プロトコルを早めに確認する[3] |
++| 胸部X線/CT | 気胸、肺炎、肺水腫、出血源 | 不安定ならベッドサイド評価と処置を優先 |
++
++## 治療・マネジメント
++
++- 酸素: 低酸素、呼吸仕事量増大、意識障害があれば投与する。COPDやCO2貯留リスクでは過剰酸素に注意しつつ、ショックや重篤低酸素では低酸素の是正を優先する[7]。
++- 輸液: まず晶質液を使う。敗血症性ショックでは早期に十分量が必要だが、肺水腫、心不全、腎不全、右心不全では小刻みに再評価する[1][8]。
++- 輸血・止血: 大量出血では輸液で血圧を「薄めて」満足しない。外傷、消化管出血、産科出血では施設の大量輸血プロトコル、外科/内視鏡/IVR/産科への早期相談を行う[3]。
++- 昇圧薬: 敗血症性ショックの第一選択はノルアドレナリンで、初期目標MAP 65 mmHgが国際的に推奨される[8]。日本の添付文書でも急性低血圧またはショック時の補助治療に用いられるが、輸液・輸血の代わりではない点に注意する[6]。
++- アナフィラキシー: アドレナリン筋注を第一選択として遅らせない。酸素、輸液、気道管理、抗ヒスタミン薬、ステロイドは補助であり、アドレナリンの代わりではない[4][5]。
++- 不整脈: 不安定な頻拍、広QRS頻拍、徐脈によるショックは、薬剤で粘らず同期下カルディオバージョン、除細動、ペーシングを早期に考える[2][9]。
++- 原因制御: 抗菌薬、ドレナージ、除圧、止血、再灌流、解毒、内視鏡、手術、IVRなど、循環を立て直すだけでなく原因を止める。
++
++### 日本での注意
++
++- ノルアドレナリンは国内添付文書で「ショック時の補助治療」とされるが、応急処置剤であり、輸液または輸血にかわるものではない[6]。
++- アドレナリン製剤は添付文書上、アナフィラキシーショックの救急治療の第一次選択剤とされる一方、用量、投与経路、希釈、禁忌例外、過量投与リスクは製剤ごとに確認する[5]。
++- 敗血症性ショックの初期輸液、末梢からの昇圧薬開始、抗菌薬投与タイミングは国際推奨と国内運用が施設ごとに異なる。院内敗血症バンドル、ICU入室基準、薬剤濃度、末梢投与の観察ルールを確認する[1][8]。
++- 大量輸血は施設のMTP、血液型不明時の緊急輸血手順、同意・照合手順に従う。手順確認の遅れが止血遅延になり得る[3]。
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 図解
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「ショック」として扱ってよいか。低灌流の根拠は何か。
++- どの原因群が最も危険か。出血、敗血症、心原性、閉塞性、アナフィラキシーのうち、今すぐ除外できないものは何か。
++- 輸液をどこまで入れるか。次の再評価指標は血圧、CRT、尿量、乳酸、肺エコー、心エコーのどれか。
++- 昇圧薬、輸血、抗菌薬、除圧、電気治療、挿管、ICU入室のどれを先に動かすか。
++- 施設の敗血症バンドル、MTP、末梢ノルアドレナリン、アナフィラキシー対応、挿管応援のルールは何か。
++
++## 患者説明
++
++- 「血圧だけでなく、体の臓器に血液が十分届いていない可能性があります。命に関わる状態として、酸素、点滴、採血、心電図、画像検査を同時に進めます。」
++- 「原因は出血、感染、心臓、肺の血管や胸の中の圧、強いアレルギー反応など複数あります。検査を待つ間にも必要な処置を先に行います。」
++- 「薬や輸血、集中治療、専門科処置が必要になることがあります。状況が急に変わるため、治療方針は検査結果と反応を見ながら更新します。」
++
++## ピットフォール
++
++- 血圧が正常だからショックではない、と考える。代償期では頻脈、冷汗、CRT延長、尿量低下、乳酸上昇が先に出る。
++- 「点滴を入れてから相談」と考え、応援要請が遅れる。
++- 検査室やCTへ移動してから悪化する。循環不安定ならベッドサイド蘇生と専門科相談を優先する。
++- 心原性ショックや閉塞性ショックに大量輸液を続け、肺水腫や右心負荷を悪化させる。
++- 出血性ショックに晶質液だけを続ける。止血、輸血、MTP、外科/IVRの起動が必要である[3]。
++- アナフィラキシーで抗ヒスタミン薬やステロイドを先に使い、アドレナリン筋注が遅れる[4][5]。
++- ノルアドレナリンを「輸液や輸血の代わり」として使う。添付文書上も代替ではない[6]。
++- 不安定な頻拍に薬剤で粘り、同期下カルディオバージョンが遅れる[9]。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- 関連ノート候補: 「敗血症性ショックの初期対応」「アナフィラキシーを疑ったら何をするか」「大量出血でMTPをいつ起動するか」「不安定頻拍を見たらどう動くか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「ショック・循環不全」項目として本記事を追加候補。
++- 将来、「ショック・循環不全」配下に敗血症性ショック、出血性ショック、心原性ショック、閉塞性ショック、アナフィラキシーの記事をまとめる候補。
++
++## 参考文献
++
++[1] 日本集中治療医学会・日本救急医学会. 日本版敗血症診療ガイドライン2024. 日本集中治療医学会雑誌. 2024. DOI: https://doi.org/10.3918/jsicm.2400001
++
++[2] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[3] 日本外傷学会, 日本救急医学会 監修. 外傷初期診療ガイドラインJATEC 改訂第6版. 2021. 国立国会図書館書誌情報: https://ndlsearch.ndl.go.jp/books/R100000002-I031286472
++
++[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[5] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[6] PMDA. ノルアドリナリン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++[7] 日本呼吸器学会ほか. 酸素療法マニュアル. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
++
++[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. DOI: https://doi.org/10.1007/s00134-021-06506-y
++
++[9] American Heart Association. Adult Advanced Life Support Guidelines. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[10] National Institute for Health and Care Excellence. Suspected sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2024. https://www.ncbi.nlm.nih.gov/books/NBK553314/
++
++## 更新ログ
++
++- 2026-04-27: 初回作成。国内外ガイドライン、PMDA添付文書情報を確認し、imagegen由来のPNG図解3枚を添付。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^title:|''^## |!'"\\[|\\[[0-9]+\\]\" 'content\\01_救急・初期対応\\ショック・循環不全\\ショック患者を見たら最初に何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note = Resolve-Path '"'content\\01_救急・初期対応\\ショック・循環不全\\ショック患者を見たら最初に何をするか.md'
+"'$base = Split-Path $note
+$content = Get-Content -LiteralPath $note -Raw -Encoding UTF8
+[regex]::Matches($content,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)') | ForEach-Object {
+  "'$rel = $_.Groups[1].Value
+  $full = [System.IO.Path]::GetFullPath((Join-Path $base $rel))
+  "$rel => $(Test-Path -LiteralPath $full)"
+}' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 959ms:
+2:title: "ショック患者を見たら最初に何をするか"
+23:## クリニカルクエスチョン
+27:## まず結論
+29:- ショックを「血圧低下」だけで待たず、意識変容、冷汗・皮膚冷感、頻脈、呼吸促迫、尿量低下、乳酸上昇などの低灌流として認識する[1][8]。
+30:- 最初に一人で抱えず、上級医、看護師、救急チーム、ICU/専門科を呼び、モニター、酸素、除細動器、救急カートを同時に準備する[2][9]。
+31:- ABCDEで、気道・呼吸・循環の破綻を先に処置しながら、太い静脈路2本または骨髄路を確保し、採血、血液ガス、乳酸、血糖、心電図、エコーを並行する[2][7][9]。
+32:- 輸液は細胞外液を用いて少量ボーラスごとに再評価する。敗血症性ショックでは初期3時間に30 mL/kgを目安にしつつ、心不全、腎不全、高齢者では過剰輸液を避ける[1][8]。
+33:- 原因別に、出血なら止血・輸血、敗血症なら培養と抗菌薬、心原性なら心電図・心エコーと循環器相談、閉塞性なら緊張性気胸・肺塞栓・心タンポナーデの解除、アナフィラキシーならアドレナリン筋注を遅らせない[1][3][4][5][6]。
+35:![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
+37:## 判断の型
+39:1. 「低血圧か」ではなく「低灌流か」を見る。収縮期血圧、平均動脈圧、脈拍、呼吸数、SpO2、意識、皮膚、CRT、尿量、乳酸を組み合わせる[1][8]。
+41:3. ABCDEを1周で終わらせず、介入後に再評価する。酸素を投与した、輸液を入れた、昇圧薬を始めた、除圧した、除細動した、抗菌薬を入れた、という各介入後に戻る[2][8]。
+43:5. 検査は治療を遅らせない。ショックは「検査してから治療」ではなく「危険なら処置しながら原因を絞る」状況である[7][8]。
+45:## 初期対応
+48:- A/B: 気道閉塞、努力呼吸、低酸素、誤嚥リスクを確認し、酸素投与を開始する。低酸素があればリザーバーマスクやHFNC、換気補助、挿管準備を検討する[7][8]。
+49:- C: 心電図、血圧、SpO2を連続モニターし、除細動器を近くに置く。不安定な頻拍性不整脈では同期下カルディオバージョンが推奨される[9]。
+50:- ルート: 18G以上を目安に太い末梢静脈路2本を狙う。末梢確保が遅れる場合は骨髄路を検討する。AHAでは緊急薬剤投与でIVをまず試み、困難ならIOを用いる流れが示されている[9]。
+51:- 輸液: 乳酸、CRT、皮膚、肺うっ血、頸静脈、心エコーを見ながら、細胞外液を少量ずつ投与して反応を確認する。敗血症性ショックでは晶質液が第一選択で、30 mL/kg/3時間が国際的目安だが、全例に漫然と入れ続けない[1][8]。
+53:- 昇圧薬: 輸液反応性が乏しい、輸液を待てない、または過剰輸液が危険な敗血症性ショックではノルアドレナリンを早期に検討する。国際ガイドラインでは第一選択とされ、中心静脈路を待たず短時間の近位末梢静脈投与も許容されるが、施設プロトコルと上級医確認が前提である[1][8]。
+55:## 鑑別・見逃し
+60:| 高 | 敗血症性ショック | 抗菌薬、感染源制御、輸液、昇圧薬を遅らせない | 発熱/低体温、悪寒、感染巣、乳酸高値、意識変容[1][8][10] |
+62:| 高 | 不安定頻拍・徐脈 | 電気治療やペーシングが初動になる | 動悸、失神、広QRS頻拍、徐脈、意識障害[9] |
+66:| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
+68:![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
+70:## 検査
+74:| 血液ガス・乳酸 | 低灌流、換気、酸塩基、K、Hbを早く見る | 乳酸は敗血症以外でも上がる。経時変化を見る[8] |
+76:| 12誘導心電図 | ACS、不整脈、高K血症 | 不安定なら電気治療を優先する[9] |
+79:| 血液培養2セット | 敗血症の原因検索 | 抗菌薬を不必要に遅らせない[1][10] |
+80:| 交差適合・凝固 | 大量出血・DICの準備 | MTPや輸血プロトコルを早めに確認する[3] |
+83:## 治療・マネジメント
+85:- 酸素: 低酸素、呼吸仕事量増大、意識障害があれば投与する。COPDやCO2貯留リスクでは過剰酸素に注意しつつ、ショックや重篤低酸素では低酸素の是正を優先する[7]。
+86:- 輸液: まず晶質液を使う。敗血症性ショックでは早期に十分量が必要だが、肺水腫、心不全、腎不全、右心不全では小刻みに再評価する[1][8]。
+87:- 輸血・止血: 大量出血では輸液で血圧を「薄めて」満足しない。外傷、消化管出血、産科出血では施設の大量輸血プロトコル、外科/内視鏡/IVR/産科への早期相談を行う[3]。
+88:- 昇圧薬: 敗血症性ショックの第一選択はノルアドレナリンで、初期目標MAP 65 mmHgが国際的に推奨される[8]。日本の添付文書でも急性低血圧またはショック時の補助治療に用いられるが、輸液・輸血の代わりではない点に注意する[6]。
+89:- アナフィラキシー: アドレナリン筋注を第一選択として遅らせない。酸素、輸液、気道管理、抗ヒスタミン薬、ステロイドは補助であり、アドレナリンの代わりではない[4][5]。
+90:- 不整脈: 不安定な頻拍、広QRS頻拍、徐脈によるショックは、薬剤で粘らず同期下カルディオバージョン、除細動、ペーシングを早期に考える[2][9]。
+95:- ノルアドレナリンは国内添付文書で「ショック時の補助治療」とされるが、応急処置剤であり、輸液または輸血にかわるものではない[6]。
+96:- アドレナリン製剤は添付文書上、アナフィラキシーショックの救急治療の第一次選択剤とされる一方、用量、投与経路、希釈、禁忌例外、過量投与リスクは製剤ごとに確認する[5]。
+97:- 敗血症性ショックの初期輸液、末梢からの昇圧薬開始、抗菌薬投与タイミングは国際推奨と国内運用が施設ごとに異なる。院内敗血症バンドル、ICU入室基準、薬剤濃度、末梢投与の観察ルールを確認する[1][8]。
+98:- 大量輸血は施設のMTP、血液型不明時の緊急輸血手順、同意・照合手順に従う。手順確認の遅れが止血遅延になり得る[3]。
+100:![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
+102:## 図解
+104:![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
+106:![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
+108:![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
+110:## 指導医に確認するポイント
+118:## 患者説明
+124:## ピットフォール
+130:- 出血性ショックに晶質液だけを続ける。止血、輸血、MTP、外科/IVRの起動が必要である[3]。
+131:- アナフィラキシーで抗ヒスタミン薬やステロイドを先に使い、アドレナリン筋注が遅れる[4][5]。
+132:- ノルアドレナリンを「輸液や輸血の代わり」として使う。添付文書上も代替ではない[6]。
+133:- 不安定な頻拍に薬剤で粘り、同期下カルディオバージョンが遅れる[9]。
+135:## 関連ノート
+140:## MOC更新候補
+145:## 参考文献
+147:[1] 日本集中治療医学会・日本救急医学会. 日本版敗血症診療ガイドライン2024. 日本集中治療医学会雑誌. 2024. DOI: https://doi.org/10.3918/jsicm.2400001
+149:[2] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+151:[3] 日本外傷学会, 日本救急医学会 監修. 外傷初期診療ガイドラインJATEC 改訂第6版. 2021. 国立国会図書館書誌情報: https://ndlsearch.ndl.go.jp/books/R100000002-I031286472
+153:[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
+155:[5] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+157:[6] PMDA. ノルアドリナリン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
+159:[7] 日本呼吸器学会ほか. 酸素療法マニュアル. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
+161:[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. DOI: https://doi.org/10.1007/s00134-021-06506-y
+163:[9] American Heart Association. Adult Advanced Life Support Guidelines. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
+165:[10] National Institute for Health and Care Excellence. Suspected sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2024. https://www.ncbi.nlm.nih.gov/books/NBK553314/
+167:## 更新ログ
+
+2026-04-27T10:06:50.576533Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.2 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1232ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1351ms:
+../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png => True
+../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png => True
+../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png => True
+../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png => True
+../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png => True
+../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png => True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8d62ad5c28e7ea377a4d12c444f54559d27abc56
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+@@ -0,0 +1,169 @@
++---
++title: "ショック患者を見たら最初に何をするか"
++description: "ショックの認識、応援要請、酸素投与、ルート確保、輸液、原因検索の初動を整理する。"
++aliases:
++  - "ショック初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショック患者を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショック患者を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++ショック患者を見たら最初に何をするか。
++
++## まず結論
++
++- ショックを「血圧低下」だけで待たず、意識変容、冷汗・皮膚冷感、頻脈、呼吸促迫、尿量低下、乳酸上昇などの低灌流として認識する[1][8]。
++- 最初に一人で抱えず、上級医、看護師、救急チーム、ICU/専門科を呼び、モニター、酸素、除細動器、救急カートを同時に準備する[2][9]。
++- ABCDEで、気道・呼吸・循環の破綻を先に処置しながら、太い静脈路2本または骨髄路を確保し、採血、血液ガス、乳酸、血糖、心電図、エコーを並行する[2][7][9]。
++- 輸液は細胞外液を用いて少量ボーラスごとに再評価する。敗血症性ショックでは初期3時間に30 mL/kgを目安にしつつ、心不全、腎不全、高齢者では過剰輸液を避ける[1][8]。
++- 原因別に、出血なら止血・輸血、敗血症なら培養と抗菌薬、心原性なら心電図・心エコーと循環器相談、閉塞性なら緊張性気胸・肺塞栓・心タンポナーデの解除、アナフィラキシーならアドレナリン筋注を遅らせない[1][3][4][5][6]。
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. 「低血圧か」ではなく「低灌流か」を見る。収縮期血圧、平均動脈圧、脈拍、呼吸数、SpO2、意識、皮膚、CRT、尿量、乳酸を組み合わせる[1][8]。
++2. 最初の声出しは「ショック疑いです。応援とモニター、酸素、太いルート、血ガス、心電図、エコーをお願いします」と具体化する。
++3. ABCDEを1周で終わらせず、介入後に再評価する。酸素を投与した、輸液を入れた、昇圧薬を始めた、除圧した、除細動した、抗菌薬を入れた、という各介入後に戻る[2][8]。
++4. 原因は4群で仮置きする。循環血液量減少性、心原性、閉塞性、分布異常性で考えると、止血、輸液、輸血、除圧、抗菌薬、アドレナリン、循環器相談を漏らしにくい。
++5. 検査は治療を遅らせない。ショックは「検査してから治療」ではなく「危険なら処置しながら原因を絞る」状況である[7][8]。
++
++## 初期対応
++
++- 応援要請: 上級医、看護師リーダー、救急/ICU、必要な専門科を早めに呼ぶ。重症患者は人手、モニター、薬剤、搬送先を同時に動かす。
++- A/B: 気道閉塞、努力呼吸、低酸素、誤嚥リスクを確認し、酸素投与を開始する。低酸素があればリザーバーマスクやHFNC、換気補助、挿管準備を検討する[7][8]。
++- C: 心電図、血圧、SpO2を連続モニターし、除細動器を近くに置く。不安定な頻拍性不整脈では同期下カルディオバージョンが推奨される[9]。
++- ルート: 18G以上を目安に太い末梢静脈路2本を狙う。末梢確保が遅れる場合は骨髄路を検討する。AHAでは緊急薬剤投与でIVをまず試み、困難ならIOを用いる流れが示されている[9]。
++- 輸液: 乳酸、CRT、皮膚、肺うっ血、頸静脈、心エコーを見ながら、細胞外液を少量ずつ投与して反応を確認する。敗血症性ショックでは晶質液が第一選択で、30 mL/kg/3時間が国際的目安だが、全例に漫然と入れ続けない[1][8]。
++- 採血・検査: 血液ガス、乳酸、血糖、電解質、腎機能、肝胆道系、血算、凝固、交差適合、トロポニン、培養、12誘導心電図、胸部X線、POCUSを状況に応じて並行する。
++- 昇圧薬: 輸液反応性が乏しい、輸液を待てない、または過剰輸液が危険な敗血症性ショックではノルアドレナリンを早期に検討する。国際ガイドラインでは第一選択とされ、中心静脈路を待たず短時間の近位末梢静脈投与も許容されるが、施設プロトコルと上級医確認が前提である[1][8]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 大量出血・外傷・消化管出血 | 輸液だけでは解決せず、止血と輸血が必要 | 外傷、吐下血、腹痛、貧血、FAST陽性、抗凝固薬 |
++| 高 | 敗血症性ショック | 抗菌薬、感染源制御、輸液、昇圧薬を遅らせない | 発熱/低体温、悪寒、感染巣、乳酸高値、意識変容[1][8][10] |
++| 高 | 急性冠症候群・心筋梗塞 | 輸液で悪化することがあり、再灌流や循環補助が必要 | 胸痛、ST変化、壁運動異常、肺水腫 |
++| 高 | 不安定頻拍・徐脈 | 電気治療やペーシングが初動になる | 動悸、失神、広QRS頻拍、徐脈、意識障害[9] |
++| 高 | 緊張性気胸 | 画像を待つと遅れる | 片側呼吸音低下、頸静脈怒張、胸部外傷、人工呼吸中 |
++| 高 | 肺塞栓 | 低酸素とショックを来し、早期専門相談が必要 | 急な呼吸困難、胸痛、DVTリスク、右心負荷 |
++| 高 | 心タンポナーデ | 輸液だけで持たず、穿刺/手術が必要 | 頸静脈怒張、心音減弱、外傷、心嚢液 |
++| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、K、Hbを早く見る | 乳酸は敗血症以外でも上がる。経時変化を見る[8] |
++| 血糖 | 低血糖・高血糖の除外 | 意識障害では最初に確認する |
++| 12誘導心電図 | ACS、不整脈、高K血症 | 不安定なら電気治療を優先する[9] |
++| 心エコー/POCUS | 心機能、右心負荷、心嚢液、IVC、肺うっ血 | POCUS陰性で重症疾患を除外しきらない |
++| FAST/腹部エコー | 外傷性出血、腹腔内液体 | 循環不安定ならCTより先に蘇生と外科相談 |
++| 血液培養2セット | 敗血症の原因検索 | 抗菌薬を不必要に遅らせない[1][10] |
++| 交差適合・凝固 | 大量出血・DICの準備 | MTPや輸血プロトコルを早めに確認する[3] |
++| 胸部X線/CT | 気胸、肺炎、肺水腫、出血源 | 不安定ならベッドサイド評価と処置を優先 |
++
++## 治療・マネジメント
++
++- 酸素: 低酸素、呼吸仕事量増大、意識障害があれば投与する。COPDやCO2貯留リスクでは過剰酸素に注意しつつ、ショックや重篤低酸素では低酸素の是正を優先する[7]。
++- 輸液: まず晶質液を使う。敗血症性ショックでは早期に十分量が必要だが、肺水腫、心不全、腎不全、右心不全では小刻みに再評価する[1][8]。
++- 輸血・止血: 大量出血では輸液で血圧を「薄めて」満足しない。外傷、消化管出血、産科出血では施設の大量輸血プロトコル、外科/内視鏡/IVR/産科への早期相談を行う[3]。
++- 昇圧薬: 敗血症性ショックの第一選択はノルアドレナリンで、初期目標MAP 65 mmHgが国際的に推奨される[8]。日本の添付文書でも急性低血圧またはショック時の補助治療に用いられるが、輸液・輸血の代わりではない点に注意する[6]。
++- アナフィラキシー: アドレナリン筋注を第一選択として遅らせない。酸素、輸液、気道管理、抗ヒスタミン薬、ステロイドは補助であり、アドレナリンの代わりではない[4][5]。
++- 不整脈: 不安定な頻拍、広QRS頻拍、徐脈によるショックは、薬剤で粘らず同期下カルディオバージョン、除細動、ペーシングを早期に考える[2][9]。
++- 原因制御: 抗菌薬、ドレナージ、除圧、止血、再灌流、解毒、内視鏡、手術、IVRなど、循環を立て直すだけでなく原因を止める。
++
++### 日本での注意
++
++- ノルアドレナリンは国内添付文書で「ショック時の補助治療」とされるが、応急処置剤であり、輸液または輸血にかわるものではない[6]。
++- アドレナリン製剤は添付文書上、アナフィラキシーショックの救急治療の第一次選択剤とされる一方、用量、投与経路、希釈、禁忌例外、過量投与リスクは製剤ごとに確認する[5]。
++- 敗血症性ショックの初期輸液、末梢からの昇圧薬開始、抗菌薬投与タイミングは国際推奨と国内運用が施設ごとに異なる。院内敗血症バンドル、ICU入室基準、薬剤濃度、末梢投与の観察ルールを確認する[1][8]。
++- 大量輸血は施設のMTP、血液型不明時の緊急輸血手順、同意・照合手順に従う。手順確認の遅れが止血遅延になり得る[3]。
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 図解
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「ショック」として扱ってよいか。低灌流の根拠は何か。
++- どの原因群が最も危険か。出血、敗血症、心原性、閉塞性、アナフィラキシーのうち、今すぐ除外できないものは何か。
++- 輸液をどこまで入れるか。次の再評価指標は血圧、CRT、尿量、乳酸、肺エコー、心エコーのどれか。
++- 昇圧薬、輸血、抗菌薬、除圧、電気治療、挿管、ICU入室のどれを先に動かすか。
++- 施設の敗血症バンドル、MTP、末梢ノルアドレナリン、アナフィラキシー対応、挿管応援のルールは何か。
++
++## 患者説明
++
++- 「血圧だけでなく、体の臓器に血液が十分届いていない可能性があります。命に関わる状態として、酸素、点滴、採血、心電図、画像検査を同時に進めます。」
++- 「原因は出血、感染、心臓、肺の血管や胸の中の圧、強いアレルギー反応など複数あります。検査を待つ間にも必要な処置を先に行います。」
++- 「薬や輸血、集中治療、専門科処置が必要になることがあります。状況が急に変わるため、治療方針は検査結果と反応を見ながら更新します。」
++
++## ピットフォール
++
++- 血圧が正常だからショックではない、と考える。代償期では頻脈、冷汗、CRT延長、尿量低下、乳酸上昇が先に出る。
++- 「点滴を入れてから相談」と考え、応援要請が遅れる。
++- 検査室やCTへ移動してから悪化する。循環不安定ならベッドサイド蘇生と専門科相談を優先する。
++- 心原性ショックや閉塞性ショックに大量輸液を続け、肺水腫や右心負荷を悪化させる。
++- 出血性ショックに晶質液だけを続ける。止血、輸血、MTP、外科/IVRの起動が必要である[3]。
++- アナフィラキシーで抗ヒスタミン薬やステロイドを先に使い、アドレナリン筋注が遅れる[4][5]。
++- ノルアドレナリンを「輸液や輸血の代わり」として使う。添付文書上も代替ではない[6]。
++- 不安定な頻拍に薬剤で粘り、同期下カルディオバージョンが遅れる[9]。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- 関連ノート候補: 「敗血症性ショックの初期対応」「アナフィラキシーを疑ったら何をするか」「大量出血でMTPをいつ起動するか」「不安定頻拍を見たらどう動くか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「ショック・循環不全」項目として本記事を追加候補。
++- 将来、「ショック・循環不全」配下に敗血症性ショック、出血性ショック、心原性ショック、閉塞性ショック、アナフィラキシーの記事をまとめる候補。
++
++## 参考文献
++
++[1] 日本集中治療医学会・日本救急医学会. 日本版敗血症診療ガイドライン2024. 日本集中治療医学会雑誌. 2024. DOI: https://doi.org/10.3918/jsicm.2400001
++
++[2] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[3] 日本外傷学会, 日本救急医学会 監修. 外傷初期診療ガイドラインJATEC 改訂第6版. 2021. 国立国会図書館書誌情報: https://ndlsearch.ndl.go.jp/books/R100000002-I031286472
++
++[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[5] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[6] PMDA. ノルアドリナリン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++[7] 日本呼吸器学会ほか. 酸素療法マニュアル. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
++
++[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. DOI: https://doi.org/10.1007/s00134-021-06506-y
++
++[9] American Heart Association. Adult Advanced Life Support Guidelines. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[10] National Institute for Health and Care Excellence. Suspected sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2024. https://www.ncbi.nlm.nih.gov/books/NBK553314/
++
++## 更新ログ
++
++- 2026-04-27: 初回作成。国内外ガイドライン、PMDA添付文書情報を確認し、imagegen由来のPNG図解3枚を添付。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Remove-Item -LiteralPath 'tmp_recent_generated_contact_sheet.png' -ErrorAction SilentlyContinue
+Test-Path -LiteralPath 'tmp_recent_generated_contact_sheet.png'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 617ms:
+False
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8d62ad5c28e7ea377a4d12c444f54559d27abc56
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+@@ -0,0 +1,169 @@
++---
++title: "ショック患者を見たら最初に何をするか"
++description: "ショックの認識、応援要請、酸素投与、ルート確保、輸液、原因検索の初動を整理する。"
++aliases:
++  - "ショック初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショック患者を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショック患者を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++ショック患者を見たら最初に何をするか。
++
++## まず結論
++
++- ショックを「血圧低下」だけで待たず、意識変容、冷汗・皮膚冷感、頻脈、呼吸促迫、尿量低下、乳酸上昇などの低灌流として認識する[1][8]。
++- 最初に一人で抱えず、上級医、看護師、救急チーム、ICU/専門科を呼び、モニター、酸素、除細動器、救急カートを同時に準備する[2][9]。
++- ABCDEで、気道・呼吸・循環の破綻を先に処置しながら、太い静脈路2本または骨髄路を確保し、採血、血液ガス、乳酸、血糖、心電図、エコーを並行する[2][7][9]。
++- 輸液は細胞外液を用いて少量ボーラスごとに再評価する。敗血症性ショックでは初期3時間に30 mL/kgを目安にしつつ、心不全、腎不全、高齢者では過剰輸液を避ける[1][8]。
++- 原因別に、出血なら止血・輸血、敗血症なら培養と抗菌薬、心原性なら心電図・心エコーと循環器相談、閉塞性なら緊張性気胸・肺塞栓・心タンポナーデの解除、アナフィラキシーならアドレナリン筋注を遅らせない[1][3][4][5][6]。
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. 「低血圧か」ではなく「低灌流か」を見る。収縮期血圧、平均動脈圧、脈拍、呼吸数、SpO2、意識、皮膚、CRT、尿量、乳酸を組み合わせる[1][8]。
++2. 最初の声出しは「ショック疑いです。応援とモニター、酸素、太いルート、血ガス、心電図、エコーをお願いします」と具体化する。
++3. ABCDEを1周で終わらせず、介入後に再評価する。酸素を投与した、輸液を入れた、昇圧薬を始めた、除圧した、除細動した、抗菌薬を入れた、という各介入後に戻る[2][8]。
++4. 原因は4群で仮置きする。循環血液量減少性、心原性、閉塞性、分布異常性で考えると、止血、輸液、輸血、除圧、抗菌薬、アドレナリン、循環器相談を漏らしにくい。
++5. 検査は治療を遅らせない。ショックは「検査してから治療」ではなく「危険なら処置しながら原因を絞る」状況である[7][8]。
++
++## 初期対応
++
++- 応援要請: 上級医、看護師リーダー、救急/ICU、必要な専門科を早めに呼ぶ。重症患者は人手、モニター、薬剤、搬送先を同時に動かす。
++- A/B: 気道閉塞、努力呼吸、低酸素、誤嚥リスクを確認し、酸素投与を開始する。低酸素があればリザーバーマスクやHFNC、換気補助、挿管準備を検討する[7][8]。
++- C: 心電図、血圧、SpO2を連続モニターし、除細動器を近くに置く。不安定な頻拍性不整脈では同期下カルディオバージョンが推奨される[9]。
++- ルート: 18G以上を目安に太い末梢静脈路2本を狙う。末梢確保が遅れる場合は骨髄路を検討する。AHAでは緊急薬剤投与でIVをまず試み、困難ならIOを用いる流れが示されている[9]。
++- 輸液: 乳酸、CRT、皮膚、肺うっ血、頸静脈、心エコーを見ながら、細胞外液を少量ずつ投与して反応を確認する。敗血症性ショックでは晶質液が第一選択で、30 mL/kg/3時間が国際的目安だが、全例に漫然と入れ続けない[1][8]。
++- 採血・検査: 血液ガス、乳酸、血糖、電解質、腎機能、肝胆道系、血算、凝固、交差適合、トロポニン、培養、12誘導心電図、胸部X線、POCUSを状況に応じて並行する。
++- 昇圧薬: 輸液反応性が乏しい、輸液を待てない、または過剰輸液が危険な敗血症性ショックではノルアドレナリンを早期に検討する。国際ガイドラインでは第一選択とされ、中心静脈路を待たず短時間の近位末梢静脈投与も許容されるが、施設プロトコルと上級医確認が前提である[1][8]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 大量出血・外傷・消化管出血 | 輸液だけでは解決せず、止血と輸血が必要 | 外傷、吐下血、腹痛、貧血、FAST陽性、抗凝固薬 |
++| 高 | 敗血症性ショック | 抗菌薬、感染源制御、輸液、昇圧薬を遅らせない | 発熱/低体温、悪寒、感染巣、乳酸高値、意識変容[1][8][10] |
++| 高 | 急性冠症候群・心筋梗塞 | 輸液で悪化することがあり、再灌流や循環補助が必要 | 胸痛、ST変化、壁運動異常、肺水腫 |
++| 高 | 不安定頻拍・徐脈 | 電気治療やペーシングが初動になる | 動悸、失神、広QRS頻拍、徐脈、意識障害[9] |
++| 高 | 緊張性気胸 | 画像を待つと遅れる | 片側呼吸音低下、頸静脈怒張、胸部外傷、人工呼吸中 |
++| 高 | 肺塞栓 | 低酸素とショックを来し、早期専門相談が必要 | 急な呼吸困難、胸痛、DVTリスク、右心負荷 |
++| 高 | 心タンポナーデ | 輸液だけで持たず、穿刺/手術が必要 | 頸静脈怒張、心音減弱、外傷、心嚢液 |
++| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、K、Hbを早く見る | 乳酸は敗血症以外でも上がる。経時変化を見る[8] |
++| 血糖 | 低血糖・高血糖の除外 | 意識障害では最初に確認する |
++| 12誘導心電図 | ACS、不整脈、高K血症 | 不安定なら電気治療を優先する[9] |
++| 心エコー/POCUS | 心機能、右心負荷、心嚢液、IVC、肺うっ血 | POCUS陰性で重症疾患を除外しきらない |
++| FAST/腹部エコー | 外傷性出血、腹腔内液体 | 循環不安定ならCTより先に蘇生と外科相談 |
++| 血液培養2セット | 敗血症の原因検索 | 抗菌薬を不必要に遅らせない[1][10] |
++| 交差適合・凝固 | 大量出血・DICの準備 | MTPや輸血プロトコルを早めに確認する[3] |
++| 胸部X線/CT | 気胸、肺炎、肺水腫、出血源 | 不安定ならベッドサイド評価と処置を優先 |
++
++## 治療・マネジメント
++
++- 酸素: 低酸素、呼吸仕事量増大、意識障害があれば投与する。COPDやCO2貯留リスクでは過剰酸素に注意しつつ、ショックや重篤低酸素では低酸素の是正を優先する[7]。
++- 輸液: まず晶質液を使う。敗血症性ショックでは早期に十分量が必要だが、肺水腫、心不全、腎不全、右心不全では小刻みに再評価する[1][8]。
++- 輸血・止血: 大量出血では輸液で血圧を「薄めて」満足しない。外傷、消化管出血、産科出血では施設の大量輸血プロトコル、外科/内視鏡/IVR/産科への早期相談を行う[3]。
++- 昇圧薬: 敗血症性ショックの第一選択はノルアドレナリンで、初期目標MAP 65 mmHgが国際的に推奨される[8]。日本の添付文書でも急性低血圧またはショック時の補助治療に用いられるが、輸液・輸血の代わりではない点に注意する[6]。
++- アナフィラキシー: アドレナリン筋注を第一選択として遅らせない。酸素、輸液、気道管理、抗ヒスタミン薬、ステロイドは補助であり、アドレナリンの代わりではない[4][5]。
++- 不整脈: 不安定な頻拍、広QRS頻拍、徐脈によるショックは、薬剤で粘らず同期下カルディオバージョン、除細動、ペーシングを早期に考える[2][9]。
++- 原因制御: 抗菌薬、ドレナージ、除圧、止血、再灌流、解毒、内視鏡、手術、IVRなど、循環を立て直すだけでなく原因を止める。
++
++### 日本での注意
++
++- ノルアドレナリンは国内添付文書で「ショック時の補助治療」とされるが、応急処置剤であり、輸液または輸血にかわるものではない[6]。
++- アドレナリン製剤は添付文書上、アナフィラキシーショックの救急治療の第一次選択剤とされる一方、用量、投与経路、希釈、禁忌例外、過量投与リスクは製剤ごとに確認する[5]。
++- 敗血症性ショックの初期輸液、末梢からの昇圧薬開始、抗菌薬投与タイミングは国際推奨と国内運用が施設ごとに異なる。院内敗血症バンドル、ICU入室基準、薬剤濃度、末梢投与の観察ルールを確認する[1][8]。
++- 大量輸血は施設のMTP、血液型不明時の緊急輸血手順、同意・照合手順に従う。手順確認の遅れが止血遅延になり得る[3]。
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 図解
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「ショック」として扱ってよいか。低灌流の根拠は何か。
++- どの原因群が最も危険か。出血、敗血症、心原性、閉塞性、アナフィラキシーのうち、今すぐ除外できないものは何か。
++- 輸液をどこまで入れるか。次の再評価指標は血圧、CRT、尿量、乳酸、肺エコー、心エコーのどれか。
++- 昇圧薬、輸血、抗菌薬、除圧、電気治療、挿管、ICU入室のどれを先に動かすか。
++- 施設の敗血症バンドル、MTP、末梢ノルアドレナリン、アナフィラキシー対応、挿管応援のルールは何か。
++
++## 患者説明
++
++- 「血圧だけでなく、体の臓器に血液が十分届いていない可能性があります。命に関わる状態として、酸素、点滴、採血、心電図、画像検査を同時に進めます。」
++- 「原因は出血、感染、心臓、肺の血管や胸の中の圧、強いアレルギー反応など複数あります。検査を待つ間にも必要な処置を先に行います。」
++- 「薬や輸血、集中治療、専門科処置が必要になることがあります。状況が急に変わるため、治療方針は検査結果と反応を見ながら更新します。」
++
++## ピットフォール
++
++- 血圧が正常だからショックではない、と考える。代償期では頻脈、冷汗、CRT延長、尿量低下、乳酸上昇が先に出る。
++- 「点滴を入れてから相談」と考え、応援要請が遅れる。
++- 検査室やCTへ移動してから悪化する。循環不安定ならベッドサイド蘇生と専門科相談を優先する。
++- 心原性ショックや閉塞性ショックに大量輸液を続け、肺水腫や右心負荷を悪化させる。
++- 出血性ショックに晶質液だけを続ける。止血、輸血、MTP、外科/IVRの起動が必要である[3]。
++- アナフィラキシーで抗ヒスタミン薬やステロイドを先に使い、アドレナリン筋注が遅れる[4][5]。
++- ノルアドレナリンを「輸液や輸血の代わり」として使う。添付文書上も代替ではない[6]。
++- 不安定な頻拍に薬剤で粘り、同期下カルディオバージョンが遅れる[9]。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- 関連ノート候補: 「敗血症性ショックの初期対応」「アナフィラキシーを疑ったら何をするか」「大量出血でMTPをいつ起動するか」「不安定頻拍を見たらどう動くか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「ショック・循環不全」項目として本記事を追加候補。
++- 将来、「ショック・循環不全」配下に敗血症性ショック、出血性ショック、心原性ショック、閉塞性ショック、アナフィラキシーの記事をまとめる候補。
++
++## 参考文献
++
++[1] 日本集中治療医学会・日本救急医学会. 日本版敗血症診療ガイドライン2024. 日本集中治療医学会雑誌. 2024. DOI: https://doi.org/10.3918/jsicm.2400001
++
++[2] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[3] 日本外傷学会, 日本救急医学会 監修. 外傷初期診療ガイドラインJATEC 改訂第6版. 2021. 国立国会図書館書誌情報: https://ndlsearch.ndl.go.jp/books/R100000002-I031286472
++
++[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[5] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[6] PMDA. ノルアドリナリン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++[7] 日本呼吸器学会ほか. 酸素療法マニュアル. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
++
++[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. DOI: https://doi.org/10.1007/s00134-021-06506-y
++
++[9] American Heart Association. Adult Advanced Life Support Guidelines. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[10] National Institute for Health and Care Excellence. Suspected sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2024. https://www.ncbi.nlm.nih.gov/books/NBK553314/
++
++## 更新ログ
++
++- 2026-04-27: 初回作成。国内外ガイドライン、PMDA添付文書情報を確認し、imagegen由来のPNG図解3枚を添付。
+
+codex
+作成しました。画像リンクは実在確認済みで、本文中引用と参考文献番号も対応しています。
+
+**作成・更新した記事**
+- [ショック患者を見たら最初に何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md)
+
+**作成した図解ファイル**
+- [ショック患者を見たら最初に何をするか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
+- [ショック患者を見たら最初に何をするか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
+- [ショック患者を見たら最初に何をするか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
+
+**確認した日本の主要ソース**
+- 日本版敗血症診療ガイドライン2024
+- JRC蘇生ガイドライン2020
+- 外傷初期診療ガイドラインJATEC 改訂第6版
+- 日本アレルギー学会 アナフィラキシーガイドライン2022
+- PMDA: アドレナリン、ノルアドレナリン添付文書情報
+- 日本呼吸器学会ほか 酸素療法マニュアル
+
+**確認した海外・国際主要ソース**
+- Surviving Sepsis Campaign 2021
+- AHA Adult Advanced Life Support Guidelines
+- NICE Suspected sepsis guideline
+
+公開前チェックとして、標準見出し、引用番号、画像リンク実在、文字化け痕跡の検索を確認しました。なお、このフォルダはGitリポジトリとして認識されなかったため、`git status` は実行確認できていません。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8d62ad5c28e7ea377a4d12c444f54559d27abc56
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md
+@@ -0,0 +1,169 @@
++---
++title: "ショック患者を見たら最初に何をするか"
++description: "ショックの認識、応援要請、酸素投与、ルート確保、輸液、原因検索の初動を整理する。"
++aliases:
++  - "ショック初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショック患者を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショック患者を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++ショック患者を見たら最初に何をするか。
++
++## まず結論
++
++- ショックを「血圧低下」だけで待たず、意識変容、冷汗・皮膚冷感、頻脈、呼吸促迫、尿量低下、乳酸上昇などの低灌流として認識する[1][8]。
++- 最初に一人で抱えず、上級医、看護師、救急チーム、ICU/専門科を呼び、モニター、酸素、除細動器、救急カートを同時に準備する[2][9]。
++- ABCDEで、気道・呼吸・循環の破綻を先に処置しながら、太い静脈路2本または骨髄路を確保し、採血、血液ガス、乳酸、血糖、心電図、エコーを並行する[2][7][9]。
++- 輸液は細胞外液を用いて少量ボーラスごとに再評価する。敗血症性ショックでは初期3時間に30 mL/kgを目安にしつつ、心不全、腎不全、高齢者では過剰輸液を避ける[1][8]。
++- 原因別に、出血なら止血・輸血、敗血症なら培養と抗菌薬、心原性なら心電図・心エコーと循環器相談、閉塞性なら緊張性気胸・肺塞栓・心タンポナーデの解除、アナフィラキシーならアドレナリン筋注を遅らせない[1][3][4][5][6]。
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. 「低血圧か」ではなく「低灌流か」を見る。収縮期血圧、平均動脈圧、脈拍、呼吸数、SpO2、意識、皮膚、CRT、尿量、乳酸を組み合わせる[1][8]。
++2. 最初の声出しは「ショック疑いです。応援とモニター、酸素、太いルート、血ガス、心電図、エコーをお願いします」と具体化する。
++3. ABCDEを1周で終わらせず、介入後に再評価する。酸素を投与した、輸液を入れた、昇圧薬を始めた、除圧した、除細動した、抗菌薬を入れた、という各介入後に戻る[2][8]。
++4. 原因は4群で仮置きする。循環血液量減少性、心原性、閉塞性、分布異常性で考えると、止血、輸液、輸血、除圧、抗菌薬、アドレナリン、循環器相談を漏らしにくい。
++5. 検査は治療を遅らせない。ショックは「検査してから治療」ではなく「危険なら処置しながら原因を絞る」状況である[7][8]。
++
++## 初期対応
++
++- 応援要請: 上級医、看護師リーダー、救急/ICU、必要な専門科を早めに呼ぶ。重症患者は人手、モニター、薬剤、搬送先を同時に動かす。
++- A/B: 気道閉塞、努力呼吸、低酸素、誤嚥リスクを確認し、酸素投与を開始する。低酸素があればリザーバーマスクやHFNC、換気補助、挿管準備を検討する[7][8]。
++- C: 心電図、血圧、SpO2を連続モニターし、除細動器を近くに置く。不安定な頻拍性不整脈では同期下カルディオバージョンが推奨される[9]。
++- ルート: 18G以上を目安に太い末梢静脈路2本を狙う。末梢確保が遅れる場合は骨髄路を検討する。AHAでは緊急薬剤投与でIVをまず試み、困難ならIOを用いる流れが示されている[9]。
++- 輸液: 乳酸、CRT、皮膚、肺うっ血、頸静脈、心エコーを見ながら、細胞外液を少量ずつ投与して反応を確認する。敗血症性ショックでは晶質液が第一選択で、30 mL/kg/3時間が国際的目安だが、全例に漫然と入れ続けない[1][8]。
++- 採血・検査: 血液ガス、乳酸、血糖、電解質、腎機能、肝胆道系、血算、凝固、交差適合、トロポニン、培養、12誘導心電図、胸部X線、POCUSを状況に応じて並行する。
++- 昇圧薬: 輸液反応性が乏しい、輸液を待てない、または過剰輸液が危険な敗血症性ショックではノルアドレナリンを早期に検討する。国際ガイドラインでは第一選択とされ、中心静脈路を待たず短時間の近位末梢静脈投与も許容されるが、施設プロトコルと上級医確認が前提である[1][8]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 大量出血・外傷・消化管出血 | 輸液だけでは解決せず、止血と輸血が必要 | 外傷、吐下血、腹痛、貧血、FAST陽性、抗凝固薬 |
++| 高 | 敗血症性ショック | 抗菌薬、感染源制御、輸液、昇圧薬を遅らせない | 発熱/低体温、悪寒、感染巣、乳酸高値、意識変容[1][8][10] |
++| 高 | 急性冠症候群・心筋梗塞 | 輸液で悪化することがあり、再灌流や循環補助が必要 | 胸痛、ST変化、壁運動異常、肺水腫 |
++| 高 | 不安定頻拍・徐脈 | 電気治療やペーシングが初動になる | 動悸、失神、広QRS頻拍、徐脈、意識障害[9] |
++| 高 | 緊張性気胸 | 画像を待つと遅れる | 片側呼吸音低下、頸静脈怒張、胸部外傷、人工呼吸中 |
++| 高 | 肺塞栓 | 低酸素とショックを来し、早期専門相談が必要 | 急な呼吸困難、胸痛、DVTリスク、右心負荷 |
++| 高 | 心タンポナーデ | 輸液だけで持たず、穿刺/手術が必要 | 頸静脈怒張、心音減弱、外傷、心嚢液 |
++| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、K、Hbを早く見る | 乳酸は敗血症以外でも上がる。経時変化を見る[8] |
++| 血糖 | 低血糖・高血糖の除外 | 意識障害では最初に確認する |
++| 12誘導心電図 | ACS、不整脈、高K血症 | 不安定なら電気治療を優先する[9] |
++| 心エコー/POCUS | 心機能、右心負荷、心嚢液、IVC、肺うっ血 | POCUS陰性で重症疾患を除外しきらない |
++| FAST/腹部エコー | 外傷性出血、腹腔内液体 | 循環不安定ならCTより先に蘇生と外科相談 |
++| 血液培養2セット | 敗血症の原因検索 | 抗菌薬を不必要に遅らせない[1][10] |
++| 交差適合・凝固 | 大量出血・DICの準備 | MTPや輸血プロトコルを早めに確認する[3] |
++| 胸部X線/CT | 気胸、肺炎、肺水腫、出血源 | 不安定ならベッドサイド評価と処置を優先 |
++
++## 治療・マネジメント
++
++- 酸素: 低酸素、呼吸仕事量増大、意識障害があれば投与する。COPDやCO2貯留リスクでは過剰酸素に注意しつつ、ショックや重篤低酸素では低酸素の是正を優先する[7]。
++- 輸液: まず晶質液を使う。敗血症性ショックでは早期に十分量が必要だが、肺水腫、心不全、腎不全、右心不全では小刻みに再評価する[1][8]。
++- 輸血・止血: 大量出血では輸液で血圧を「薄めて」満足しない。外傷、消化管出血、産科出血では施設の大量輸血プロトコル、外科/内視鏡/IVR/産科への早期相談を行う[3]。
++- 昇圧薬: 敗血症性ショックの第一選択はノルアドレナリンで、初期目標MAP 65 mmHgが国際的に推奨される[8]。日本の添付文書でも急性低血圧またはショック時の補助治療に用いられるが、輸液・輸血の代わりではない点に注意する[6]。
++- アナフィラキシー: アドレナリン筋注を第一選択として遅らせない。酸素、輸液、気道管理、抗ヒスタミン薬、ステロイドは補助であり、アドレナリンの代わりではない[4][5]。
++- 不整脈: 不安定な頻拍、広QRS頻拍、徐脈によるショックは、薬剤で粘らず同期下カルディオバージョン、除細動、ペーシングを早期に考える[2][9]。
++- 原因制御: 抗菌薬、ドレナージ、除圧、止血、再灌流、解毒、内視鏡、手術、IVRなど、循環を立て直すだけでなく原因を止める。
++
++### 日本での注意
++
++- ノルアドレナリンは国内添付文書で「ショック時の補助治療」とされるが、応急処置剤であり、輸液または輸血にかわるものではない[6]。
++- アドレナリン製剤は添付文書上、アナフィラキシーショックの救急治療の第一次選択剤とされる一方、用量、投与経路、希釈、禁忌例外、過量投与リスクは製剤ごとに確認する[5]。
++- 敗血症性ショックの初期輸液、末梢からの昇圧薬開始、抗菌薬投与タイミングは国際推奨と国内運用が施設ごとに異なる。院内敗血症バンドル、ICU入室基準、薬剤濃度、末梢投与の観察ルールを確認する[1][8]。
++- 大量輸血は施設のMTP、血液型不明時の緊急輸血手順、同意・照合手順に従う。手順確認の遅れが止血遅延になり得る[3]。
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 図解
++
++![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
++
++![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
++
++![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「ショック」として扱ってよいか。低灌流の根拠は何か。
++- どの原因群が最も危険か。出血、敗血症、心原性、閉塞性、アナフィラキシーのうち、今すぐ除外できないものは何か。
++- 輸液をどこまで入れるか。次の再評価指標は血圧、CRT、尿量、乳酸、肺エコー、心エコーのどれか。
++- 昇圧薬、輸血、抗菌薬、除圧、電気治療、挿管、ICU入室のどれを先に動かすか。
++- 施設の敗血症バンドル、MTP、末梢ノルアドレナリン、アナフィラキシー対応、挿管応援のルールは何か。
++
++## 患者説明
++
++- 「血圧だけでなく、体の臓器に血液が十分届いていない可能性があります。命に関わる状態として、酸素、点滴、採血、心電図、画像検査を同時に進めます。」
++- 「原因は出血、感染、心臓、肺の血管や胸の中の圧、強いアレルギー反応など複数あります。検査を待つ間にも必要な処置を先に行います。」
++- 「薬や輸血、集中治療、専門科処置が必要になることがあります。状況が急に変わるため、治療方針は検査結果と反応を見ながら更新します。」
++
++## ピットフォール
++
++- 血圧が正常だからショックではない、と考える。代償期では頻脈、冷汗、CRT延長、尿量低下、乳酸上昇が先に出る。
++- 「点滴を入れてから相談」と考え、応援要請が遅れる。
++- 検査室やCTへ移動してから悪化する。循環不安定ならベッドサイド蘇生と専門科相談を優先する。
++- 心原性ショックや閉塞性ショックに大量輸液を続け、肺水腫や右心負荷を悪化させる。
++- 出血性ショックに晶質液だけを続ける。止血、輸血、MTP、外科/IVRの起動が必要である[3]。
++- アナフィラキシーで抗ヒスタミン薬やステロイドを先に使い、アドレナリン筋注が遅れる[4][5]。
++- ノルアドレナリンを「輸液や輸血の代わり」として使う。添付文書上も代替ではない[6]。
++- 不安定な頻拍に薬剤で粘り、同期下カルディオバージョンが遅れる[9]。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- 関連ノート候補: 「敗血症性ショックの初期対応」「アナフィラキシーを疑ったら何をするか」「大量出血でMTPをいつ起動するか」「不安定頻拍を見たらどう動くか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「ショック・循環不全」項目として本記事を追加候補。
++- 将来、「ショック・循環不全」配下に敗血症性ショック、出血性ショック、心原性ショック、閉塞性ショック、アナフィラキシーの記事をまとめる候補。
++
++## 参考文献
++
++[1] 日本集中治療医学会・日本救急医学会. 日本版敗血症診療ガイドライン2024. 日本集中治療医学会雑誌. 2024. DOI: https://doi.org/10.3918/jsicm.2400001
++
++[2] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[3] 日本外傷学会, 日本救急医学会 監修. 外傷初期診療ガイドラインJATEC 改訂第6版. 2021. 国立国会図書館書誌情報: https://ndlsearch.ndl.go.jp/books/R100000002-I031286472
++
++[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
++
++[5] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[6] PMDA. ノルアドリナリン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++[7] 日本呼吸器学会ほか. 酸素療法マニュアル. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
++
++[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. DOI: https://doi.org/10.1007/s00134-021-06506-y
++
++[9] American Heart Association. Adult Advanced Life Support Guidelines. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[10] National Institute for Health and Care Excellence. Suspected sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2024. https://www.ncbi.nlm.nih.gov/books/NBK553314/
++
++## 更新ログ
++
++- 2026-04-27: 初回作成。国内外ガイドライン、PMDA添付文書情報を確認し、imagegen由来のPNG図解3枚を添付。
+
+2026-04-27T10:07:33.515343Z ERROR codex_core::session: failed to record rollout items: thread 019dce5c-bbd1-75d1-a9bc-7e02bdb446e9 not found
+tokens used
+355,864
+

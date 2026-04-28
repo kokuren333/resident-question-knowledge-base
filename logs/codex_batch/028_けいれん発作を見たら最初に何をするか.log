@@ -1,0 +1,1762 @@
+[START] 2026-04-27 19:06:16
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: けいれん発作を見たら最初に何をするか
+- 実タイトル: けいれん発作を見たら最初に何をするか
+- 説明: 安全確保、気道・酸素、血糖測定、ベンゾジアゼピン投与、原因検索の基本を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/意識障害・けいれん
+- 記事ファイル: content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+- 図解保存先: content/assets/diagrams/けいれん発作を見たら最初に何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/けいれん発作を見たら最初に何をするか
+- 図解ファイル接頭辞: けいれん発作を見たら最初に何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `けいれん発作を見たら最初に何をするか_01.png`, `けいれん発作を見たら最初に何をするか_02.png`, `けいれん発作を見たら最初に何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+**記事ファイル**
+- [けいれん発作を見たら最初に何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md)
+
+**作成した図解ファイル**
+- `content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png`
+- `content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png`
+- `content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png`
+
+**確認した日本の主要ソース**
+- 日本神経学会 てんかん診療ガイドライン2018: https://www.neurology-jp.org/guidelinem/tenkan_2018.html
+- 日本神経学会 てんかん診療ガイドライン2018追補版2022: https://www.neurology-jp.org/guidelinem/tenkan_tuiho_2018_ver2022.html
+- PMDA ミダフレッサ静注0.1%: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1139401A1020?user=1
+- PMDA ジアゼパム注射液10mg「NIG」: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1124402A2070?user=1
+- JRC蘇生ガイドライン2020: https://www.jrc-cpr.org/jrc-guideline-2020/
+
+**確認した海外・国際主要ソース**
+- NICE NG217 status epilepticus section: https://www.nice.org.uk/guidance/NG217/chapter/7-Treating-status-epilepticus
+- American Epilepsy Society guideline, DOI: https://doi.org/10.5698/1535-7597-16.1.48
+- ILAE status epilepticus definition, DOI: https://doi.org/10.1111/epi.13121
+- ACEP seizure clinical policy PDF: https://www.acep.org/siteassets/new-pdfs/clinical-policies/seizures.pdf
+
+確認済み: 標準frontmatter・見出し、引用番号対応、参考文献URL/DOI、画像3ファイルの実在、禁止形式混入なし、明らかな文字化けなし。MOCは大規模更新せず、本文末尾の更新候補に留めています。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce67-69fe-71e1-bb26-681deec3fbf9
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: けいれん発作を見たら最初に何をするか
+- 実タイトル: けいれん発作を見たら最初に何をするか
+- 説明: 安全確保、気道・酸素、血糖測定、ベンゾジアゼピン投与、原因検索の基本を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/意識障害・けいれん
+- 記事ファイル: content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+- 図解保存先: content/assets/diagrams/けいれん発作を見たら最初に何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/けいれん発作を見たら最初に何をするか
+- 図解ファイル接頭辞: けいれん発作を見たら最初に何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `けいれん発作を見たら最初に何をするか_01.png`, `けいれん発作を見たら最初に何をするか_02.png`, `けいれん発作を見たら最初に何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:06:17.238818Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用する Skills は、臨床エビデンス評価、研修医クリニカルクエスチョン作成、imagegen です。まずテンプレートと既存記事の形式を確認し、同時に国内外ソースを集めます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/.agents/skills/臨床エビデンス評価/SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'content/80_テンプレート/Template｜クリニカルクエスチョン.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/.agents/skills/研修医クリニカルクエスチョン作成/SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Path 'content/01_救急・初期対応' -Recurse -Filter '*.md' | Select-Object -First 5 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1132ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+
+ succeeded in 1148ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+├── 06_消化器/
+├── 07_腎臓・泌尿器/
+├── 08_内分泌・代謝/
+├── 09_神経/
+├── 10_精神・せん妄・睡眠/
+├── 11_血液・腫瘍・輸血/
+├── 12_膠原病・免疫・アレルギー/
+├── 13_小児・産婦人科/
+├── 14_外科・整形・皮膚/
+├── 15_検査・画像・手技/
+├── 16_薬剤・処方・副作用/
+├── 17_病棟管理・退院支援/
+├── 18_医療安全・法律・倫理/
+├── 19_研修医の働き方・学習法/
+├── 80_テンプレート/
+└── 90_未分類・インボックス/
+```
+
+## 標準frontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 標準見出し
+
+```markdown
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+```
+
+## 書き方
+
+- 「まず結論」は5-8行程度で、最初に読む価値を作る。
+- 「判断の型」は、研修医がベッドサイドで使える順序にする。
+- 「初期対応」は ABCDE、バイタル、重症度、隔離、安全確保などを必要に応じて含める。
+- 「鑑別・見逃し」は重症疾患を先に置く。
+- 「検査」は目的別に書き、ルーチン検査の羅列にしない。
+- 「治療・マネジメント」は一般原則、禁忌、相談基準を中心にする。
+- 「図解」には `$imagegen` で生成した2-3個のラスター画像を添付する。画像ファイルは `content/assets/diagrams/{{note_slug}}/` に置き、存在確認後にリンクする。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUMLなどで図解を作らない。
+- 「患者説明」は短い日本語で、過度な安心や断定を避ける。
+- 「ピットフォール」は研修医が実際に間違えやすい点に絞る。
+
+
+ succeeded in 1172ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 目的
+
+研修医向けクリニカルクエスチョンの前工程として、使うべき根拠を選び、本文に入れる主張と引用番号を整理する。
+
+文字化けを避ける。検索語、引用、文献名、ログ、Markdownには UTF-8 で読める日本語・英語だけを残し、mojibake が見えた場合は一次情報に戻って修正する。
+
+## ソース優先順位
+
+1. 日本の診療ガイドライン、国内学会声明、厚生労働省、PMDA、医薬品添付文書
+2. 英語圏・国際ガイドライン、WHO、CDC、NICE、IDSA、AHA/ACC、ESCなどの公的資料
+3. システマティックレビュー、メタ解析
+4. 大規模RCT、重要な観察研究
+5. 主要レビュー、教科書的総説
+6. FDA/EMAなどの海外規制当局情報
+7. 主要原著論文
+
+## 評価軸
+
+- その根拠が何の臨床判断を支えるか。
+- 対象患者が研修医の現場と近いか。
+- 効果だけでなく害、禁忌、限界が分かるか。
+- 推奨の強さとエビデンスの質が明示されているか。
+- DOI URL または公式URLを確認できるか。
+- 日本の研修医が使う際に、国内適応、用量、製剤、制度、保険、施設運用の差が問題にならないか。
+
+## 出力形式
+
+```markdown
+## Evidence brief
+
+- 中心CQ:
+- 対象読者:
+- 重要な安全論点:
+- 確立している点:
+- 議論中の点:
+- 避けるべき断定:
+- 日本の資料:
+- 海外の資料:
+- 日本と海外の違い:
+
+## Claim-evidence table
+
+| citation_no | section | 主張 | 根拠 | ソース種別 | 確信度 | 注意点 |
+|---|---|---|---|---|---|---|
+| [1] | まず結論 |  |  | guideline/review/original | 高/中/低 |  |
+
+## 参考文献
+
+[1] 著者または組織. (年). タイトル. URL
+```
+
+## 医療安全
+
+根拠が不十分な介入、施設差の大きい運用、専門科判断が必要な内容は、本文では「上級医・専門科に相談」と明示する。
+
+
+ succeeded in 1251ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+
+web search: 
+web search: 日本神経学会 てんかん診療ガイドライン 2018 てんかん重積状態 成人 ベンゾジアゼピン ジアゼパム ミダゾラム PDF
+web search: 
+web search: NICE convulsive status epilepticus emergency treatment benzodiazepine glucose oxygen airway adult guideline
+web search: 
+web search: https://www.neurology-jp.org/guidelinem/tenkan_2018.html
+web search: 
+web search: https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_tuiho_cq8-2.pdf
+web search: 
+web search: 厚生労働省 けいれん 発作 救急 血糖 測定 酸素 気道
+codex
+国内ソースでは日本神経学会の本編・追補版が、5分以上を治療開始の目安にし、気道・酸素・循環モニタリング、血糖補正、ベンゾジアゼピン、第2段階治療への移行を整理していました。PMDA添付文書で日本のミダゾラム・ジアゼパムの適応と投与注意も確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path $env:USERPROFILE'"\\.codex -Recurse -Directory -Filter 'generated_images' -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'content/01_救急・初期対応/ショック・循環不全/ショック患者を見たら最初に何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Path 'content/00_MOC' -Filter '*.md' -Recurse | Select-Object -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 760ms:
+---
+title: "ショック患者を見たら最初に何をするか"
+description: "ショックの認識、応援要請、酸素投与、ルート確保、輸液、原因検索の初動を整理する。"
+aliases:
+  - "ショック初期対応"
+tags:
+  - 領域/救急・初期対応
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "ショック患者を見たら最初に何をするか"
+clinical_area: "救急・初期対応"
+audience: "研修医"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# ショック患者を見たら最初に何をするか
+
+> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+ショック患者を見たら最初に何をするか。
+
+## まず結論
+
+- ショックを「血圧低下」だけで待たず、意識変容、冷汗・皮膚冷感、頻脈、呼吸促迫、尿量低下、乳酸上昇などの低灌流として認識する[1][8]。
+- 最初に一人で抱えず、上級医、看護師、救急チーム、ICU/専門科を呼び、モニター、酸素、除細動器、救急カートを同時に準備する[2][9]。
+- ABCDEで、気道・呼吸・循環の破綻を先に処置しながら、太い静脈路2本または骨髄路を確保し、採血、血液ガス、乳酸、血糖、心電図、エコーを並行する[2][7][9]。
+- 輸液は細胞外液を用いて少量ボーラスごとに再評価する。敗血症性ショックでは初期3時間に30 mL/kgを目安にしつつ、心不全、腎不全、高齢者では過剰輸液を避ける[1][8]。
+- 原因別に、出血なら止血・輸血、敗血症なら培養と抗菌薬、心原性なら心電図・心エコーと循環器相談、閉塞性なら緊張性気胸・肺塞栓・心タンポナーデの解除、アナフィラキシーならアドレナリン筋注を遅らせない[1][3][4][5][6]。
+
+![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
+
+## 判断の型
+
+1. 「低血圧か」ではなく「低灌流か」を見る。収縮期血圧、平均動脈圧、脈拍、呼吸数、SpO2、意識、皮膚、CRT、尿量、乳酸を組み合わせる[1][8]。
+2. 最初の声出しは「ショック疑いです。応援とモニター、酸素、太いルート、血ガス、心電図、エコーをお願いします」と具体化する。
+3. ABCDEを1周で終わらせず、介入後に再評価する。酸素を投与した、輸液を入れた、昇圧薬を始めた、除圧した、除細動した、抗菌薬を入れた、という各介入後に戻る[2][8]。
+4. 原因は4群で仮置きする。循環血液量減少性、心原性、閉塞性、分布異常性で考えると、止血、輸液、輸血、除圧、抗菌薬、アドレナリン、循環器相談を漏らしにくい。
+5. 検査は治療を遅らせない。ショックは「検査してから治療」ではなく「危険なら処置しながら原因を絞る」状況である[7][8]。
+
+## 初期対応
+
+- 応援要請: 上級医、看護師リーダー、救急/ICU、必要な専門科を早めに呼ぶ。重症患者は人手、モニター、薬剤、搬送先を同時に動かす。
+- A/B: 気道閉塞、努力呼吸、低酸素、誤嚥リスクを確認し、酸素投与を開始する。低酸素があればリザーバーマスクやHFNC、換気補助、挿管準備を検討する[7][8]。
+- C: 心電図、血圧、SpO2を連続モニターし、除細動器を近くに置く。不安定な頻拍性不整脈では同期下カルディオバージョンが推奨される[9]。
+- ルート: 18G以上を目安に太い末梢静脈路2本を狙う。末梢確保が遅れる場合は骨髄路を検討する。AHAでは緊急薬剤投与でIVをまず試み、困難ならIOを用いる流れが示されている[9]。
+- 輸液: 乳酸、CRT、皮膚、肺うっ血、頸静脈、心エコーを見ながら、細胞外液を少量ずつ投与して反応を確認する。敗血症性ショックでは晶質液が第一選択で、30 mL/kg/3時間が国際的目安だが、全例に漫然と入れ続けない[1][8]。
+- 採血・検査: 血液ガス、乳酸、血糖、電解質、腎機能、肝胆道系、血算、凝固、交差適合、トロポニン、培養、12誘導心電図、胸部X線、POCUSを状況に応じて並行する。
+- 昇圧薬: 輸液反応性が乏しい、輸液を待てない、または過剰輸液が危険な敗血症性ショックではノルアドレナリンを早期に検討する。国際ガイドラインでは第一選択とされ、中心静脈路を待たず短時間の近位末梢静脈投与も許容されるが、施設プロトコルと上級医確認が前提である[1][8]。
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 | 大量出血・外傷・消化管出血 | 輸液だけでは解決せず、止血と輸血が必要 | 外傷、吐下血、腹痛、貧血、FAST陽性、抗凝固薬 |
+| 高 | 敗血症性ショック | 抗菌薬、感染源制御、輸液、昇圧薬を遅らせない | 発熱/低体温、悪寒、感染巣、乳酸高値、意識変容[1][8][10] |
+| 高 | 急性冠症候群・心筋梗塞 | 輸液で悪化することがあり、再灌流や循環補助が必要 | 胸痛、ST変化、壁運動異常、肺水腫 |
+| 高 | 不安定頻拍・徐脈 | 電気治療やペーシングが初動になる | 動悸、失神、広QRS頻拍、徐脈、意識障害[9] |
+| 高 | 緊張性気胸 | 画像を待つと遅れる | 片側呼吸音低下、頸静脈怒張、胸部外傷、人工呼吸中 |
+| 高 | 肺塞栓 | 低酸素とショックを来し、早期専門相談が必要 | 急な呼吸困難、胸痛、DVTリスク、右心負荷 |
+| 高 | 心タンポナーデ | 輸液だけで持たず、穿刺/手術が必要 | 頸静脈怒張、心音減弱、外傷、心嚢液 |
+| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
+
+![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+| 血液ガス・乳酸 | 低灌流、換気、酸塩基、K、Hbを早く見る | 乳酸は敗血症以外でも上がる。経時変化を見る[8] |
+| 血糖 | 低血糖・高血糖の除外 | 意識障害では最初に確認する |
+| 12誘導心電図 | ACS、不整脈、高K血症 | 不安定なら電気治療を優先する[9] |
+| 心エコー/POCUS | 心機能、右心負荷、心嚢液、IVC、肺うっ血 | POCUS陰性で重症疾患を除外しきらない |
+| FAST/腹部エコー | 外傷性出血、腹腔内液体 | 循環不安定ならCTより先に蘇生と外科相談 |
+| 血液培養2セット | 敗血症の原因検索 | 抗菌薬を不必要に遅らせない[1][10] |
+| 交差適合・凝固 | 大量出血・DICの準備 | MTPや輸血プロトコルを早めに確認する[3] |
+| 胸部X線/CT | 気胸、肺炎、肺水腫、出血源 | 不安定ならベッドサイド評価と処置を優先 |
+
+## 治療・マネジメント
+
+- 酸素: 低酸素、呼吸仕事量増大、意識障害があれば投与する。COPDやCO2貯留リスクでは過剰酸素に注意しつつ、ショックや重篤低酸素では低酸素の是正を優先する[7]。
+- 輸液: まず晶質液を使う。敗血症性ショックでは早期に十分量が必要だが、肺水腫、心不全、腎不全、右心不全では小刻みに再評価する[1][8]。
+- 輸血・止血: 大量出血では輸液で血圧を「薄めて」満足しない。外傷、消化管出血、産科出血では施設の大量輸血プロトコル、外科/内視鏡/IVR/産科への早期相談を行う[3]。
+- 昇圧薬: 敗血症性ショックの第一選択はノルアドレナリンで、初期目標MAP 65 mmHgが国際的に推奨される[8]。日本の添付文書でも急性低血圧またはショック時の補助治療に用いられるが、輸液・輸血の代わりではない点に注意する[6]。
+- アナフィラキシー: アドレナリン筋注を第一選択として遅らせない。酸素、輸液、気道管理、抗ヒスタミン薬、ステロイドは補助であり、アドレナリンの代わりではない[4][5]。
+- 不整脈: 不安定な頻拍、広QRS頻拍、徐脈によるショックは、薬剤で粘らず同期下カルディオバージョン、除細動、ペーシングを早期に考える[2][9]。
+- 原因制御: 抗菌薬、ドレナージ、除圧、止血、再灌流、解毒、内視鏡、手術、IVRなど、循環を立て直すだけでなく原因を止める。
+
+### 日本での注意
+
+- ノルアドレナリンは国内添付文書で「ショック時の補助治療」とされるが、応急処置剤であり、輸液または輸血にかわるものではない[6]。
+- アドレナリン製剤は添付文書上、アナフィラキシーショックの救急治療の第一次選択剤とされる一方、用量、投与経路、希釈、禁忌例外、過量投与リスクは製剤ごとに確認する[5]。
+- 敗血症性ショックの初期輸液、末梢からの昇圧薬開始、抗菌薬投与タイミングは国際推奨と国内運用が施設ごとに異なる。院内敗血症バンドル、ICU入室基準、薬剤濃度、末梢投与の観察ルールを確認する[1][8]。
+- 大量輸血は施設のMTP、血液型不明時の緊急輸血手順、同意・照合手順に従う。手順確認の遅れが止血遅延になり得る[3]。
+
+![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
+
+## 図解
+
+![ショック初期対応の全体像](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_01.png)
+
+![ショックの鑑別と見逃し防止](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_02.png)
+
+![ショック初期治療の注意点](../../assets/diagrams/ショック患者を見たら最初に何をするか/ショック患者を見たら最初に何をするか_03.png)
+
+## 指導医に確認するポイント
+
+- この患者は「ショック」として扱ってよいか。低灌流の根拠は何か。
+- どの原因群が最も危険か。出血、敗血症、心原性、閉塞性、アナフィラキシーのうち、今すぐ除外できないものは何か。
+- 輸液をどこまで入れるか。次の再評価指標は血圧、CRT、尿量、乳酸、肺エコー、心エコーのどれか。
+- 昇圧薬、輸血、抗菌薬、除圧、電気治療、挿管、ICU入室のどれを先に動かすか。
+- 施設の敗血症バンドル、MTP、末梢ノルアドレナリン、アナフィラキシー対応、挿管応援のルールは何か。
+
+## 患者説明
+
+- 「血圧だけでなく、体の臓器に血液が十分届いていない可能性があります。命に関わる状態として、酸素、点滴、採血、心電図、画像検査を同時に進めます。」
+- 「原因は出血、感染、心臓、肺の血管や胸の中の圧、強いアレルギー反応など複数あります。検査を待つ間にも必要な処置を先に行います。」
+- 「薬や輸血、集中治療、専門科処置が必要になることがあります。状況が急に変わるため、治療方針は検査結果と反応を見ながら更新します。」
+
+## ピットフォール
+
+- 血圧が正常だからショックではない、と考える。代償期では頻脈、冷汗、CRT延長、尿量低下、乳酸上昇が先に出る。
+- 「点滴を入れてから相談」と考え、応援要請が遅れる。
+- 検査室やCTへ移動してから悪化する。循環不安定ならベッドサイド蘇生と専門科相談を優先する。
+- 心原性ショックや閉塞性ショックに大量輸液を続け、肺水腫や右心負荷を悪化させる。
+- 出血性ショックに晶質液だけを続ける。止血、輸血、MTP、外科/IVRの起動が必要である[3]。
+- アナフィラキシーで抗ヒスタミン薬やステロイドを先に使い、アドレナリン筋注が遅れる[4][5]。
+- ノルアドレナリンを「輸液や輸血の代わり」として使う。添付文書上も代替ではない[6]。
+- 不安定な頻拍に薬剤で粘り、同期下カルディオバージョンが遅れる[9]。
+
+## 関連ノート
+
+- [[MOC｜救急・初期対応]]
+- 関連ノート候補: 「敗血症性ショックの初期対応」「アナフィラキシーを疑ったら何をするか」「大量出血でMTPをいつ起動するか」「不安定頻拍を見たらどう動くか」
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜救急・初期対応.md` に「ショック・循環不全」項目として本記事を追加候補。
+- 将来、「ショック・循環不全」配下に敗血症性ショック、出血性ショック、心原性ショック、閉塞性ショック、アナフィラキシーの記事をまとめる候補。
+
+## 参考文献
+
+[1] 日本集中治療医学会・日本救急医学会. 日本版敗血症診療ガイドライン2024. 日本集中治療医学会雑誌. 2024. DOI: https://doi.org/10.3918/jsicm.2400001
+
+[2] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[3] 日本外傷学会, 日本救急医学会 監修. 外傷初期診療ガイドラインJATEC 改訂第6版. 2021. 国立国会図書館書誌情報: https://ndlsearch.ndl.go.jp/books/R100000002-I031286472
+
+[4] 日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
+
+[5] PMDA. アドレナリン注0.1%シリンジ「テルモ」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+
+[6] PMDA. ノルアドリナリン注1mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
+
+[7] 日本呼吸器学会ほか. 酸素療法マニュアル. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
+
+[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. DOI: https://doi.org/10.1007/s00134-021-06506-y
+
+[9] American Heart Association. Adult Advanced Life Support Guidelines. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
+
+[10] National Institute for Health and Care Excellence. Suspected sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2024. https://www.ncbi.nlm.nih.gov/books/NBK553314/
+
+## 更新ログ
+
+- 2026-04-27: 初回作成。国内外ガイドライン、PMDA添付文書情報を確認し、imagegen由来のPNG図解3枚を添付。
+
+
+ succeeded in 762ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜内分泌・代謝.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜医療安全・法律・倫理.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜呼吸器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜外科・整形・皮膚.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜小児・産婦人科.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜心電図・循環器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜感染症・抗菌薬.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜救急・初期対応.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜未分類・インボックス.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜検査・画像・手技.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜消化器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜病棟管理・退院支援.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜研修医の働き方・学習法.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜神経.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜精神・せん妄・睡眠.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜総合入口.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜腎臓・泌尿器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜膠原病・免疫・アレルギー.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜薬剤・処方・副作用.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜血液・腫瘍・輸血.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜輸液・電解質・酸塩基.md
+
+2026-04-27T10:07:15.288452Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.3 seconds
+Output:
+C:\Users\mtmoi\.codex\generated_images
+
+ exited 1 in 1312ms:
+C:\Users\mtmoi\.codex\generated_images
+
+codex
+図解3枚を生成しました。次に `$CODEX_HOME` 側の生成物をプロジェクト内の指定ディレクトリへコピーし、画像ファイルの実在確認後に本文を書き込みます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path $env:USERPROFILE'"\\.codex\\generated_images -Recurse -File | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path 'content/assets/diagrams/けいれん発作を見たら最初に何をするか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 809ms:
+True
+
+ succeeded in 949ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef365eda44819185e...
+C:\Users\mtmoi\.codex\generated_images\019dce67-69fe-71e1-bb26-681deec3fbf9\ig_0ec65cdb0bc888d80169ef3658ce488191a32...
+C:\Users\mtmoi\.codex\generated_images\019dce6a-406b-7003-b531-f61011d92251\ig_062ee87f3c0f730c0169ef366713f8819189c...
+C:\Users\mtmoi\.codex\generated_images\019dce6a-389b-7731-ad04-b64069ff73ff\ig_0f8808fc4a5320d70169ef3641520081919d6...
+C:\Users\mtmoi\.codex\generated_images\019dce67-a79f-7fc3-9672-03c290ed39b3\ig_07d373f1a9db855c0169ef365fd3ac819180b...
+C:\Users\mtmoi\.codex\generated_images\019dce68-975b-7823-8d11-fcea4c7b159f\ig_0c685f618f5fca040169ef3601d0b48191810...
+C:\Users\mtmoi\.codex\generated_images\019dce69-5462-7e93-aa4c-425f4b854d52\ig_0cb5540950fc91670169ef3646416881919d9...
+C:\Users\mtmoi\.codex\generated_images\019dce69-6b11-7233-91ab-e369c52c8b3c\ig_09a9cc30d34d59170169ef36385ab48191aae...
+C:\Users\mtmoi\.codex\generated_images\019dce6a-406b-7003-b531-f61011d92251\ig_062ee87f3c0f730c0169ef361885bc8191b66...
+C:\Users\mtmoi\.codex\generated_images\019dce67-69fe-71e1-bb26-681deec3fbf9\ig_0ec65cdb0bc888d80169ef35a064cc81919e6...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path $env:USERPROFILE'"\\.codex\\generated_images -Recurse -File | Sort-Object LastWriteTime -Descending | Select-Object -First 3 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1127ms:
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef365eda44819185e581baa6934f17.png
+C:\Users\mtmoi\.codex\generated_images\019dce67-69fe-71e1-bb26-681deec3fbf9\ig_0ec65cdb0bc888d80169ef3658ce488191a320a16d1c65210d.png
+C:\Users\mtmoi\.codex\generated_images\019dce6a-406b-7003-b531-f61011d92251\ig_062ee87f3c0f730c0169ef366713f8819189c6629a6e2ba12f.png
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path $env:USERPROFILE'"\\.codex\\generated_images\\019dce67-69fe-71e1-bb26-681deec3fbf9 -File | Select-Object Name,LastWriteTime | Sort-Object LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 691ms:
+
+Name                                                      LastWriteTime      
+----                                                      -------------      
+ig_0ec65cdb0bc888d80169ef3556b3808191aa17f818554b285a.png 2026/04/27 19:08:31
+ig_0ec65cdb0bc888d80169ef35a064cc81919e67dffbbef1cb0d.png 2026/04/27 19:11:44
+ig_0ec65cdb0bc888d80169ef3658ce488191a320a16d1c65210d.png 2026/04/27 19:12:59
+
+
+
+web search: 
+web search: site:neurology-jp.org/guidelinem てんかん診療ガイドライン2018 てんかん重積状態 PDF
+web search: 
+web search: site:pmda.go.jp/PmdaSearch/rdSearch ミダゾラム 注 てんかん重積 PMDA
+web search: 
+web search: convulsive status epilepticus guideline benzodiazepine airway glucose oxygen 5 minutes AES 2016 PMC
+web search: 
+web search: Glauser evidence-based guideline treatment convulsive status epilepticus children adults Epilepsy Currents 2016 PMC DOI
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -Path 'content/assets/diagrams/けいれん発作を見たら最初に何をするか' | Out-Null
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce67-69fe-71e1-bb26-681deec3fbf9\\ig_0ec65cdb0bc888d80169ef3556b3808191aa17f818554b285a.png' -Destination 'content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce67-69fe-71e1-bb26-681deec3fbf9\\ig_0ec65cdb0bc888d80169ef35a064cc81919e67dffbbef1cb0d.png' -Destination 'content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce67-69fe-71e1-bb26-681deec3fbf9\\ig_0ec65cdb0bc888d80169ef3658ce488191a320a16d1c65210d.png' -Destination 'content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png'
+Get-ChildItem -LiteralPath 'content/assets/diagrams/けいれん発作を見たら最初に何をするか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 861ms:
+
+Name                       Length
+----                       ------
+けいれん発作を見たら最初に何をするか_01.png 1775901
+けいれん発作を見たら最初に何をするか_02.png 1720805
+けいれん発作を見たら最初に何をするか_03.png 1660245
+
+
+
+codex
+本文は、5分を境に「自然停止を待つ発作」から「けいれん性てんかん重積として治療を急ぐ発作」へ切り替える構成にします。薬剤名は出しますが、用量・経路は国内添付文書と院内プロトコル確認を前提にして、研修医単独の指示に見えないように書きます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -Path 'content/01_救急・初期対応/意識障害・けいれん' | Out-Null" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 599ms:
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..890f4d97a2c2e9515fe07875e0bee3d1d31d0799
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+@@ -0,0 +1,167 @@
++---
++title: "けいれん発作を見たら最初に何をするか"
++description: "安全確保、気道・酸素、血糖測定、ベンゾジアゼピン投与、原因検索の基本を整理する。"
++aliases:
++  - "けいれん初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "けいれん発作を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# けいれん発作を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++けいれん発作を見たら最初に何をするか。
++
++## まず結論
++
++- 最初は「発作を止める薬」より先に、安全確保、開始時刻の確認、応援要請、気道・呼吸・循環の評価を行う。舌を噛まないように物を口へ入れる処置は避ける。
++- けいれんが続いている間に、SpO2、心電図、血圧をモニターし、酸素、吸引、バッグバルブマスク、静脈路を準備する。呼吸抑制は発作自体でもベンゾジアゼピンでも起こり得るため、投与前から備える[1][6][8]。
++- 血糖は早く測る。低血糖は可逆的で、発作・意識障害の原因として見逃せない。栄養不良、アルコール使用、妊娠悪阻などが疑われる場合はチアミンも考慮する。
++- 全身けいれんが5分以上続く、または回復前に反復する場合は、けいれん性てんかん重積状態として扱い、上級医とともにベンゾジアゼピン投与を急ぐ[1][2][6][7]。
++- 発作が止まっても終わりではない。低血糖、低Na血症、低酸素、頭蓋内出血・脳卒中、髄膜炎・脳炎、中毒・離脱、妊娠関連、外傷を並行して探す[6][8][9]。
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. まず「今、危ないか」を見る。周囲の危険物、転落、外傷、嘔吐、気道閉塞、低酸素、チアノーゼ、ショック、妊娠、発熱、頭部外傷を同時に確認する。
++2. 次に「いつ始まったか」を確認する。開始時刻が不明なら、発見時刻ではなく「最終正常時刻」と「見つけた時刻」を分けて記録する。
++3. 5分を区切りにする。多くのけいれんは自然停止するが、5分以上続く全身けいれんは自然停止しにくく、早期治療が推奨される[2][6][7]。
++4. 発作が止まったら「原因検索」に切り替える。発作後もうろう、Todd麻痺、非けいれん性てんかん重積、薬剤・中毒、感染、脳卒中を意識する。
++5. 一人で薬剤を決めない。ベンゾジアゼピン、第2段階抗けいれん薬、挿管・ICU、画像・髄液検査は施設手順と上級医判断を早期に合わせる。
++
++## 初期対応
++
++- 安全確保: ベッド柵、酸素チューブ、点滴ルート、周囲の硬い物を確認し、転落・打撲を防ぐ。四肢を強く押さえつけない。口腔内へ指、舌圧子、ガーゼなどを入れない。
++- 時間を測る: 発作開始時刻、発見時刻、発作の型、左右差、眼球偏位、失禁、外傷、投与薬、発作停止時刻を記録する。動画記録は施設ルールとプライバシーに従う。
++- 応援要請: 「けいれんが続いています。開始から何分です。上級医、救急カート、酸素、吸引、モニター、血糖測定をお願いします」と具体的に声を出す。
++- A/B: 気道開通、嘔吐・分泌物、誤嚥リスクを確認し、側臥位、吸引、酸素投与を行う。呼吸不全、SpO2低下、循環不安定、鎮静薬投与が予想される場合はバッグバルブマスクと挿管応援を準備する[6][8]。
++- C/D: 心電図、SpO2、血圧を装着し、血糖を測定する。可能なら静脈路を確保し、採血、血液ガス、電解質、腎肝機能、抗てんかん薬濃度、薬毒物検査を状況に応じて進める。
++- 5分以上: 上級医とともにベンゾジアゼピンを投与する。国内ではジアゼパム注射液や、成人のてんかん重積状態に適応を持つミダゾラム静注製剤などが使われるが、用量・濃度・投与経路・反復可否は添付文書と院内プロトコルで確認する[3][4]。
++- 止まらない場合: ベンゾジアゼピンを漫然と反復せず、第2段階抗けいれん薬、気管挿管、ICU、神経内科/脳神経外科、小児・産婦人科などへ早期にエスカレーションする[1][6][8][9]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 低血糖 | すぐ補正でき、遅れると脳障害リスクがある | 糖尿病薬、食事摂取不良、アルコール、発汗、血糖低値 |
++| 高 | 低Na血症・電解質異常 | 発作の直接原因になり、補正速度にも注意が必要 | 利尿薬、水中毒、嘔吐下痢、SIADH、Na低値 |
++| 高 | 頭蓋内出血・脳卒中 | 発作で始まる脳血管障害がある | 突然発症、頭痛、片麻痺、共同偏視、抗凝固薬 |
++| 高 | 頭部外傷 | 出血、頸椎損傷、低酸素を伴う | 転倒、外傷痕、飲酒、抗血栓薬 |
++| 高 | 髄膜炎・脳炎・敗血症 | 抗菌薬・抗ウイルス薬、髄液検査、集中治療が必要 | 発熱、項部硬直、意識障害、免疫不全、皮疹 |
++| 高 | 中毒・離脱 | 解毒、拮抗、集中治療が必要なことがある | アルコール離脱、薬剤変更、過量服薬、散瞳/縮瞳 |
++| 高 | 妊娠関連・子癇 | 母体・胎児双方の緊急対応が必要 | 妊娠後半から産褥、頭痛、血圧高値、蛋白尿 |
++| 中 | 心因性非てんかん発作 | 初期は安全確保を優先し、決めつけない | 長い発作様運動、閉眼、経過の不一致。ただし併存もあり得る |
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血糖 | 低血糖の即時除外 | 発作中でも早く測る。低値なら原因検索と補正を並行する |
++| 血液ガス | 低酸素、高CO2、乳酸、酸塩基、Kを把握 | 発作後乳酸上昇だけで敗血症と決めつけない |
++| 電解質、Ca、Mg | 低Na、低Ca、低Mgなどを確認 | 補正速度や心電図変化に注意する |
++| 血算、CRP、培養 | 感染、敗血症、髄膜炎・脳炎を疑う | 抗菌薬を不必要に遅らせない |
++| 腎肝機能、CK、尿検査 | 薬剤選択、横紋筋融解、腎障害評価 | 長時間発作ではCK、K、腎機能を経時で見る |
++| 薬剤濃度・薬毒物 | 抗てんかん薬不足、中毒、離脱を確認 | 結果を待って初期治療を遅らせない |
++| 頭部CT/MRI | 出血、梗塞、腫瘍、外傷を評価 | 循環・呼吸が不安定ならベッドサイド蘇生を優先 |
++| 髄液検査 | 髄膜炎・脳炎を評価 | 頭蓋内圧亢進や局在徴候があれば画像・上級医判断を先行 |
++| 脳波 | 非けいれん性てんかん重積、発作後もうろうの鑑別 | けいれんが止まっても意識が戻らない時に重要[2][6] |
++
++## 治療・マネジメント
++
++- 発作中の身体保護: 転落・外傷を避け、頭部を守り、締め付けを緩める。四肢を押さえつける、口へ物を入れる、無理に飲ませる行為は避ける。
++- 呼吸管理: 酸素投与、吸引、側臥位、バッグバルブマスクを準備する。発作が止まった直後も呼吸抑制、誤嚥、低酸素を観察する[6][8]。
++- 低血糖補正: 血糖低値ならブドウ糖で補正する。栄養不良やアルコール関連が疑われる場合は、ウェルニッケ脳症予防の観点からチアミン投与も上級医と確認する。
++- ベンゾジアゼピン: 5分以上続く全身けいれん、または発作間で意識が戻らない反復発作では、第1段階治療としてベンゾジアゼピンを用いる。呼吸抑制、血圧低下、過鎮静に備えてから投与する[1][3][4][6]。
++- 第2段階治療: ベンゾジアゼピンで止まらない場合は、ホスフェニトイン、レベチラセタム、バルプロ酸、フェノバルビタールなどを施設方針に従って検討する。薬剤選択は妊娠、肝障害、心伝導障害、内服歴、禁忌を確認して上級医と決める[1][6][8][9]。
++- 原因治療: 低Na血症、感染、中毒・離脱、頭蓋内病変、外傷、子癇などは、発作停止薬だけでは解決しない。抗菌薬、抗ウイルス薬、降圧・硫酸Mg、解毒、外科的処置など原因別治療へつなぐ。
++
++### 日本での注意
++
++- 日本神経学会のてんかん診療ガイドラインと追補版は、てんかん重積状態の段階的治療と、国内で使用可能な薬剤の更新を示している。古い海外アルゴリズムをそのまま日本の製剤・適応へ置き換えない[1][2]。
++- PMDA医療用医薬品情報では、ミダフレッサ静注0.1%は成人のてんかん重積状態での使用上の注意資料があり、ジアゼパム注射液も国内添付文書を確認できる。製剤ごとに濃度、投与経路、警告、禁忌、併用注意が異なる[3][4]。
++- 海外ガイドラインではロラゼパム静注や頬粘膜/鼻腔ミダゾラムが前面に出ることがあるが、日本では採用品、適応、剤形、保険適用、院内手順が異なる。救急外来では「海外推奨薬だから使える」と考えず、院内プロトコルを確認する[5][6]。
++- 妊娠関連発作、子癇、小児、頭部外傷、低Na血症、薬毒物は、成人てんかん重積の標準アルゴリズムだけでは足りない。産婦人科、小児科、脳神経外科、集中治療、救急科へ早めに相談する。
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 図解
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- 発作開始から何分か。5分以上、または回復前に反復しているか。
++- 気道・呼吸・循環は安定しているか。酸素、吸引、バッグバルブマスク、挿管応援は必要か。
++- 血糖、Na、低酸素、頭蓋内病変、感染、中毒・離脱、妊娠関連のどれを最優先に疑うか。
++- 使うベンゾジアゼピンは何か。用量、投与経路、反復可否、呼吸抑制時の対応は院内プロトコル上どうなっているか。
++- 止まらない場合の第2段階薬、ICU、脳波、頭部画像、髄液検査、専門科相談をいつ起動するか。
++
++## 患者説明
++
++- 「けいれんが続くと呼吸や脳に負担がかかるため、まず安全を確保し、酸素、血糖測定、点滴、必要な薬を準備しています。」
++- 「多くの発作は短時間で止まりますが、5分以上続く場合や繰り返す場合は、発作を止める薬を使い、原因を急いで調べます。」
++- 「原因には血糖や電解質の異常、感染、脳の病気、薬やアルコール、妊娠に関連するものなどがあります。発作が止まった後も検査と経過観察が必要です。」
++
++## ピットフォール
++
++- 開始時刻を確認せず、「まだ様子を見よう」と待ち続ける。
++- 口へ物を入れる、無理に押さえつける、飲水・内服をさせる。
++- ベンゾジアゼピン投与の準備だけを急ぎ、酸素、吸引、バッグバルブマスク、モニターを準備しない。
++- 血糖測定を後回しにする。低血糖は発作の可逆的原因で、最初に拾う価値が高い。
++- 発作が止まったため、頭部外傷、脳卒中、髄膜炎・脳炎、中毒、妊娠関連を見逃す。
++- ベンゾジアゼピンを反復し続け、第2段階薬、挿管、ICU、専門科相談が遅れる。
++- 海外の薬剤名・投与経路を国内の採用品や添付文書確認なしに当てはめる。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- [[MOC｜神経]]
++- 関連ノート候補: 「意識障害を見たら最初に何をするか」「低血糖を見たらどう補正するか」「低Na血症でけいれんしたらどう対応するか」「髄膜炎・脳炎を疑う意識障害をどう診るか」「頭部外傷後けいれんをどう考えるか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「意識障害・けいれん」項目として本記事を追加候補。
++- `content/00_MOC/MOC｜神経.md` に「けいれん・てんかん重積」関連として本記事を追加候補。
++
++## 参考文献
++
++[1] 日本神経学会. てんかん診療ガイドライン2018. https://www.neurology-jp.org/guidelinem/tenkan_2018.html
++
++[2] 日本神経学会. てんかん診療ガイドライン2018追補版2022. https://www.neurology-jp.org/guidelinem/tenkan_tuiho_2018_ver2022.html
++
++[3] PMDA. ミダフレッサ静注0.1% 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1139401A1020?user=1
++
++[4] PMDA. ジアゼパム注射液10mg「NIG」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1124402A2070?user=1
++
++[5] National Institute for Health and Care Excellence. Epilepsies in children, young people and adults: NICE guideline NG217, section 7. Treating status epilepticus. Updated 2025. https://www.nice.org.uk/guidance/NG217/chapter/7-Treating-status-epilepticus
++
++[6] Glauser T, Shinnar S, Gloss D, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults. Epilepsy Currents. 2016;16(1):48-61. DOI: https://doi.org/10.5698/1535-7597-16.1.48
++
++[7] Trinka E, Cock H, Hesdorffer D, et al. A definition and classification of status epilepticus: Report of the ILAE Task Force. Epilepsia. 2015;56(10):1515-1523. DOI: https://doi.org/10.1111/epi.13121
++
++[8] American College of Emergency Physicians. Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Seizure. Annals of Emergency Medicine. 2024;84:1-6. https://www.acep.org/siteassets/new-pdfs/clinical-policies/seizures.pdf
++
++[9] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。国内外ガイドライン、PMDA医療用医薬品情報、救急関連ガイドラインを確認し、imagegen由来のPNG図解3枚を添付。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..890f4d97a2c2e9515fe07875e0bee3d1d31d0799
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+@@ -0,0 +1,167 @@
++---
++title: "けいれん発作を見たら最初に何をするか"
++description: "安全確保、気道・酸素、血糖測定、ベンゾジアゼピン投与、原因検索の基本を整理する。"
++aliases:
++  - "けいれん初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "けいれん発作を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# けいれん発作を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++けいれん発作を見たら最初に何をするか。
++
++## まず結論
++
++- 最初は「発作を止める薬」より先に、安全確保、開始時刻の確認、応援要請、気道・呼吸・循環の評価を行う。舌を噛まないように物を口へ入れる処置は避ける。
++- けいれんが続いている間に、SpO2、心電図、血圧をモニターし、酸素、吸引、バッグバルブマスク、静脈路を準備する。呼吸抑制は発作自体でもベンゾジアゼピンでも起こり得るため、投与前から備える[1][6][8]。
++- 血糖は早く測る。低血糖は可逆的で、発作・意識障害の原因として見逃せない。栄養不良、アルコール使用、妊娠悪阻などが疑われる場合はチアミンも考慮する。
++- 全身けいれんが5分以上続く、または回復前に反復する場合は、けいれん性てんかん重積状態として扱い、上級医とともにベンゾジアゼピン投与を急ぐ[1][2][6][7]。
++- 発作が止まっても終わりではない。低血糖、低Na血症、低酸素、頭蓋内出血・脳卒中、髄膜炎・脳炎、中毒・離脱、妊娠関連、外傷を並行して探す[6][8][9]。
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. まず「今、危ないか」を見る。周囲の危険物、転落、外傷、嘔吐、気道閉塞、低酸素、チアノーゼ、ショック、妊娠、発熱、頭部外傷を同時に確認する。
++2. 次に「いつ始まったか」を確認する。開始時刻が不明なら、発見時刻ではなく「最終正常時刻」と「見つけた時刻」を分けて記録する。
++3. 5分を区切りにする。多くのけいれんは自然停止するが、5分以上続く全身けいれんは自然停止しにくく、早期治療が推奨される[2][6][7]。
++4. 発作が止まったら「原因検索」に切り替える。発作後もうろう、Todd麻痺、非けいれん性てんかん重積、薬剤・中毒、感染、脳卒中を意識する。
++5. 一人で薬剤を決めない。ベンゾジアゼピン、第2段階抗けいれん薬、挿管・ICU、画像・髄液検査は施設手順と上級医判断を早期に合わせる。
++
++## 初期対応
++
++- 安全確保: ベッド柵、酸素チューブ、点滴ルート、周囲の硬い物を確認し、転落・打撲を防ぐ。四肢を強く押さえつけない。口腔内へ指、舌圧子、ガーゼなどを入れない。
++- 時間を測る: 発作開始時刻、発見時刻、発作の型、左右差、眼球偏位、失禁、外傷、投与薬、発作停止時刻を記録する。動画記録は施設ルールとプライバシーに従う。
++- 応援要請: 「けいれんが続いています。開始から何分です。上級医、救急カート、酸素、吸引、モニター、血糖測定をお願いします」と具体的に声を出す。
++- A/B: 気道開通、嘔吐・分泌物、誤嚥リスクを確認し、側臥位、吸引、酸素投与を行う。呼吸不全、SpO2低下、循環不安定、鎮静薬投与が予想される場合はバッグバルブマスクと挿管応援を準備する[6][8]。
++- C/D: 心電図、SpO2、血圧を装着し、血糖を測定する。可能なら静脈路を確保し、採血、血液ガス、電解質、腎肝機能、抗てんかん薬濃度、薬毒物検査を状況に応じて進める。
++- 5分以上: 上級医とともにベンゾジアゼピンを投与する。国内ではジアゼパム注射液や、成人のてんかん重積状態に適応を持つミダゾラム静注製剤などが使われるが、用量・濃度・投与経路・反復可否は添付文書と院内プロトコルで確認する[3][4]。
++- 止まらない場合: ベンゾジアゼピンを漫然と反復せず、第2段階抗けいれん薬、気管挿管、ICU、神経内科/脳神経外科、小児・産婦人科などへ早期にエスカレーションする[1][6][8][9]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 低血糖 | すぐ補正でき、遅れると脳障害リスクがある | 糖尿病薬、食事摂取不良、アルコール、発汗、血糖低値 |
++| 高 | 低Na血症・電解質異常 | 発作の直接原因になり、補正速度にも注意が必要 | 利尿薬、水中毒、嘔吐下痢、SIADH、Na低値 |
++| 高 | 頭蓋内出血・脳卒中 | 発作で始まる脳血管障害がある | 突然発症、頭痛、片麻痺、共同偏視、抗凝固薬 |
++| 高 | 頭部外傷 | 出血、頸椎損傷、低酸素を伴う | 転倒、外傷痕、飲酒、抗血栓薬 |
++| 高 | 髄膜炎・脳炎・敗血症 | 抗菌薬・抗ウイルス薬、髄液検査、集中治療が必要 | 発熱、項部硬直、意識障害、免疫不全、皮疹 |
++| 高 | 中毒・離脱 | 解毒、拮抗、集中治療が必要なことがある | アルコール離脱、薬剤変更、過量服薬、散瞳/縮瞳 |
++| 高 | 妊娠関連・子癇 | 母体・胎児双方の緊急対応が必要 | 妊娠後半から産褥、頭痛、血圧高値、蛋白尿 |
++| 中 | 心因性非てんかん発作 | 初期は安全確保を優先し、決めつけない | 長い発作様運動、閉眼、経過の不一致。ただし併存もあり得る |
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血糖 | 低血糖の即時除外 | 発作中でも早く測る。低値なら原因検索と補正を並行する |
++| 血液ガス | 低酸素、高CO2、乳酸、酸塩基、Kを把握 | 発作後乳酸上昇だけで敗血症と決めつけない |
++| 電解質、Ca、Mg | 低Na、低Ca、低Mgなどを確認 | 補正速度や心電図変化に注意する |
++| 血算、CRP、培養 | 感染、敗血症、髄膜炎・脳炎を疑う | 抗菌薬を不必要に遅らせない |
++| 腎肝機能、CK、尿検査 | 薬剤選択、横紋筋融解、腎障害評価 | 長時間発作ではCK、K、腎機能を経時で見る |
++| 薬剤濃度・薬毒物 | 抗てんかん薬不足、中毒、離脱を確認 | 結果を待って初期治療を遅らせない |
++| 頭部CT/MRI | 出血、梗塞、腫瘍、外傷を評価 | 循環・呼吸が不安定ならベッドサイド蘇生を優先 |
++| 髄液検査 | 髄膜炎・脳炎を評価 | 頭蓋内圧亢進や局在徴候があれば画像・上級医判断を先行 |
++| 脳波 | 非けいれん性てんかん重積、発作後もうろうの鑑別 | けいれんが止まっても意識が戻らない時に重要[2][6] |
++
++## 治療・マネジメント
++
++- 発作中の身体保護: 転落・外傷を避け、頭部を守り、締め付けを緩める。四肢を押さえつける、口へ物を入れる、無理に飲ませる行為は避ける。
++- 呼吸管理: 酸素投与、吸引、側臥位、バッグバルブマスクを準備する。発作が止まった直後も呼吸抑制、誤嚥、低酸素を観察する[6][8]。
++- 低血糖補正: 血糖低値ならブドウ糖で補正する。栄養不良やアルコール関連が疑われる場合は、ウェルニッケ脳症予防の観点からチアミン投与も上級医と確認する。
++- ベンゾジアゼピン: 5分以上続く全身けいれん、または発作間で意識が戻らない反復発作では、第1段階治療としてベンゾジアゼピンを用いる。呼吸抑制、血圧低下、過鎮静に備えてから投与する[1][3][4][6]。
++- 第2段階治療: ベンゾジアゼピンで止まらない場合は、ホスフェニトイン、レベチラセタム、バルプロ酸、フェノバルビタールなどを施設方針に従って検討する。薬剤選択は妊娠、肝障害、心伝導障害、内服歴、禁忌を確認して上級医と決める[1][6][8][9]。
++- 原因治療: 低Na血症、感染、中毒・離脱、頭蓋内病変、外傷、子癇などは、発作停止薬だけでは解決しない。抗菌薬、抗ウイルス薬、降圧・硫酸Mg、解毒、外科的処置など原因別治療へつなぐ。
++
++### 日本での注意
++
++- 日本神経学会のてんかん診療ガイドラインと追補版は、てんかん重積状態の段階的治療と、国内で使用可能な薬剤の更新を示している。古い海外アルゴリズムをそのまま日本の製剤・適応へ置き換えない[1][2]。
++- PMDA医療用医薬品情報では、ミダフレッサ静注0.1%は成人のてんかん重積状態での使用上の注意資料があり、ジアゼパム注射液も国内添付文書を確認できる。製剤ごとに濃度、投与経路、警告、禁忌、併用注意が異なる[3][4]。
++- 海外ガイドラインではロラゼパム静注や頬粘膜/鼻腔ミダゾラムが前面に出ることがあるが、日本では採用品、適応、剤形、保険適用、院内手順が異なる。救急外来では「海外推奨薬だから使える」と考えず、院内プロトコルを確認する[5][6]。
++- 妊娠関連発作、子癇、小児、頭部外傷、低Na血症、薬毒物は、成人てんかん重積の標準アルゴリズムだけでは足りない。産婦人科、小児科、脳神経外科、集中治療、救急科へ早めに相談する。
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 図解
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- 発作開始から何分か。5分以上、または回復前に反復しているか。
++- 気道・呼吸・循環は安定しているか。酸素、吸引、バッグバルブマスク、挿管応援は必要か。
++- 血糖、Na、低酸素、頭蓋内病変、感染、中毒・離脱、妊娠関連のどれを最優先に疑うか。
++- 使うベンゾジアゼピンは何か。用量、投与経路、反復可否、呼吸抑制時の対応は院内プロトコル上どうなっているか。
++- 止まらない場合の第2段階薬、ICU、脳波、頭部画像、髄液検査、専門科相談をいつ起動するか。
++
++## 患者説明
++
++- 「けいれんが続くと呼吸や脳に負担がかかるため、まず安全を確保し、酸素、血糖測定、点滴、必要な薬を準備しています。」
++- 「多くの発作は短時間で止まりますが、5分以上続く場合や繰り返す場合は、発作を止める薬を使い、原因を急いで調べます。」
++- 「原因には血糖や電解質の異常、感染、脳の病気、薬やアルコール、妊娠に関連するものなどがあります。発作が止まった後も検査と経過観察が必要です。」
++
++## ピットフォール
++
++- 開始時刻を確認せず、「まだ様子を見よう」と待ち続ける。
++- 口へ物を入れる、無理に押さえつける、飲水・内服をさせる。
++- ベンゾジアゼピン投与の準備だけを急ぎ、酸素、吸引、バッグバルブマスク、モニターを準備しない。
++- 血糖測定を後回しにする。低血糖は発作の可逆的原因で、最初に拾う価値が高い。
++- 発作が止まったため、頭部外傷、脳卒中、髄膜炎・脳炎、中毒、妊娠関連を見逃す。
++- ベンゾジアゼピンを反復し続け、第2段階薬、挿管、ICU、専門科相談が遅れる。
++- 海外の薬剤名・投与経路を国内の採用品や添付文書確認なしに当てはめる。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- [[MOC｜神経]]
++- 関連ノート候補: 「意識障害を見たら最初に何をするか」「低血糖を見たらどう補正するか」「低Na血症でけいれんしたらどう対応するか」「髄膜炎・脳炎を疑う意識障害をどう診るか」「頭部外傷後けいれんをどう考えるか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「意識障害・けいれん」項目として本記事を追加候補。
++- `content/00_MOC/MOC｜神経.md` に「けいれん・てんかん重積」関連として本記事を追加候補。
++
++## 参考文献
++
++[1] 日本神経学会. てんかん診療ガイドライン2018. https://www.neurology-jp.org/guidelinem/tenkan_2018.html
++
++[2] 日本神経学会. てんかん診療ガイドライン2018追補版2022. https://www.neurology-jp.org/guidelinem/tenkan_tuiho_2018_ver2022.html
++
++[3] PMDA. ミダフレッサ静注0.1% 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1139401A1020?user=1
++
++[4] PMDA. ジアゼパム注射液10mg「NIG」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1124402A2070?user=1
++
++[5] National Institute for Health and Care Excellence. Epilepsies in children, young people and adults: NICE guideline NG217, section 7. Treating status epilepticus. Updated 2025. https://www.nice.org.uk/guidance/NG217/chapter/7-Treating-status-epilepticus
++
++[6] Glauser T, Shinnar S, Gloss D, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults. Epilepsy Currents. 2016;16(1):48-61. DOI: https://doi.org/10.5698/1535-7597-16.1.48
++
++[7] Trinka E, Cock H, Hesdorffer D, et al. A definition and classification of status epilepticus: Report of the ILAE Task Force. Epilepsia. 2015;56(10):1515-1523. DOI: https://doi.org/10.1111/epi.13121
++
++[8] American College of Emergency Physicians. Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Seizure. Annals of Emergency Medicine. 2024;84:1-6. https://www.acep.org/siteassets/new-pdfs/clinical-policies/seizures.pdf
++
++[9] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。国内外ガイドライン、PMDA医療用医薬品情報、救急関連ガイドラインを確認し、imagegen由来のPNG図解3枚を添付。
+
+codex
+記事と図解の配置まで完了しました。最後に、見出し・frontmatter・画像リンク実在・禁止形式混入・文字化けを機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/.agents/skills/Quartz公開前チェック/SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md' | Select-String -Pattern '"'```|mermaid|<svg|<canvas|graphviz|plantuml|�|ã|縺|荳|譁'"' -SimpleMatch" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/assets/diagrams/けいれん発作を見たら最初に何をするか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md'; "'$text=Get-Content -Raw -Encoding UTF8 $p; @('"'## クリニカルクエスチョン','## まず結論','## 判断の型','## 初期対応','## 鑑別・見逃し','## 検査','## 治療・マネジメント','## 図解','## 指導医に確認するポイント','## 患者説明','## ピットフォール','## 関連ノート','## MOC更新候補','## 参考文献','## 更新ログ') | ForEach-Object { [pscustomobject]@{Heading="'$_; Present=$text.Contains($_)} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1400ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 目的
+
+研修医向けクリニカルクエスチョンノートを、Obsidian / Quartz で公開できる状態か確認する。
+
+## チェック項目
+
+- frontmatter が標準形式か。
+- 必須見出しが揃っているか。
+- 医療安全の免責・相談表現があるか。
+- 「まず結論」があるか。
+- 「鑑別・見逃し」「指導医に確認するポイント」「ピットフォール」が空でないか。
+- 本文中引用と参考文献番号が対応しているか。
+- 参考文献にURLまたはDOIがあるか。
+- 未作成ノートへの wikilink がないか。
+- Obsidian/Quartzで扱いにくいパスや添付参照がないか。
+- 文字化け、mojibake、読めない日本語が混入していないか。
+- `$imagegen` で生成した関連図解が2-3個あり、`content/assets/diagrams/` 配下の実在ファイルを参照しているか。
+- 図解が必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像になっているか。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、その他コードネイティブ/ベクター図解が混入していないか。
+- 日本のガイドライン・基準・公的資料と、英語圏または国際資料の両方を確認しているか。
+
+## 出力形式
+
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+ succeeded in 1448ms:
+
+Heading         Present
+-------         -------
+## クリニカルクエスチョン     True
+## まず結論            True
+## 判断の型            True
+## 初期対応            True
+## 鑑別・見逃し          True
+## 検査              True
+## 治療・マネジメント       True
+## 図解              True
+## 指導医に確認するポイント    True
+## 患者説明            True
+## ピットフォール         True
+## 関連ノート           True
+## MOC更新候補         True
+## 参考文献            True
+## 更新ログ            True
+
+
+
+ succeeded in 1483ms:
+ succeeded in 1497ms:
+
+Name                       Length
+----                       ------
+けいれん発作を見たら最初に何をするか_01.png 1775901
+けいれん発作を見たら最初に何をするか_02.png 1720805
+けいれん発作を見たら最初に何をするか_03.png 1660245
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..890f4d97a2c2e9515fe07875e0bee3d1d31d0799
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+@@ -0,0 +1,167 @@
++---
++title: "けいれん発作を見たら最初に何をするか"
++description: "安全確保、気道・酸素、血糖測定、ベンゾジアゼピン投与、原因検索の基本を整理する。"
++aliases:
++  - "けいれん初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "けいれん発作を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# けいれん発作を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++けいれん発作を見たら最初に何をするか。
++
++## まず結論
++
++- 最初は「発作を止める薬」より先に、安全確保、開始時刻の確認、応援要請、気道・呼吸・循環の評価を行う。舌を噛まないように物を口へ入れる処置は避ける。
++- けいれんが続いている間に、SpO2、心電図、血圧をモニターし、酸素、吸引、バッグバルブマスク、静脈路を準備する。呼吸抑制は発作自体でもベンゾジアゼピンでも起こり得るため、投与前から備える[1][6][8]。
++- 血糖は早く測る。低血糖は可逆的で、発作・意識障害の原因として見逃せない。栄養不良、アルコール使用、妊娠悪阻などが疑われる場合はチアミンも考慮する。
++- 全身けいれんが5分以上続く、または回復前に反復する場合は、けいれん性てんかん重積状態として扱い、上級医とともにベンゾジアゼピン投与を急ぐ[1][2][6][7]。
++- 発作が止まっても終わりではない。低血糖、低Na血症、低酸素、頭蓋内出血・脳卒中、髄膜炎・脳炎、中毒・離脱、妊娠関連、外傷を並行して探す[6][8][9]。
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. まず「今、危ないか」を見る。周囲の危険物、転落、外傷、嘔吐、気道閉塞、低酸素、チアノーゼ、ショック、妊娠、発熱、頭部外傷を同時に確認する。
++2. 次に「いつ始まったか」を確認する。開始時刻が不明なら、発見時刻ではなく「最終正常時刻」と「見つけた時刻」を分けて記録する。
++3. 5分を区切りにする。多くのけいれんは自然停止するが、5分以上続く全身けいれんは自然停止しにくく、早期治療が推奨される[2][6][7]。
++4. 発作が止まったら「原因検索」に切り替える。発作後もうろう、Todd麻痺、非けいれん性てんかん重積、薬剤・中毒、感染、脳卒中を意識する。
++5. 一人で薬剤を決めない。ベンゾジアゼピン、第2段階抗けいれん薬、挿管・ICU、画像・髄液検査は施設手順と上級医判断を早期に合わせる。
++
++## 初期対応
++
++- 安全確保: ベッド柵、酸素チューブ、点滴ルート、周囲の硬い物を確認し、転落・打撲を防ぐ。四肢を強く押さえつけない。口腔内へ指、舌圧子、ガーゼなどを入れない。
++- 時間を測る: 発作開始時刻、発見時刻、発作の型、左右差、眼球偏位、失禁、外傷、投与薬、発作停止時刻を記録する。動画記録は施設ルールとプライバシーに従う。
++- 応援要請: 「けいれんが続いています。開始から何分です。上級医、救急カート、酸素、吸引、モニター、血糖測定をお願いします」と具体的に声を出す。
++- A/B: 気道開通、嘔吐・分泌物、誤嚥リスクを確認し、側臥位、吸引、酸素投与を行う。呼吸不全、SpO2低下、循環不安定、鎮静薬投与が予想される場合はバッグバルブマスクと挿管応援を準備する[6][8]。
++- C/D: 心電図、SpO2、血圧を装着し、血糖を測定する。可能なら静脈路を確保し、採血、血液ガス、電解質、腎肝機能、抗てんかん薬濃度、薬毒物検査を状況に応じて進める。
++- 5分以上: 上級医とともにベンゾジアゼピンを投与する。国内ではジアゼパム注射液や、成人のてんかん重積状態に適応を持つミダゾラム静注製剤などが使われるが、用量・濃度・投与経路・反復可否は添付文書と院内プロトコルで確認する[3][4]。
++- 止まらない場合: ベンゾジアゼピンを漫然と反復せず、第2段階抗けいれん薬、気管挿管、ICU、神経内科/脳神経外科、小児・産婦人科などへ早期にエスカレーションする[1][6][8][9]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 低血糖 | すぐ補正でき、遅れると脳障害リスクがある | 糖尿病薬、食事摂取不良、アルコール、発汗、血糖低値 |
++| 高 | 低Na血症・電解質異常 | 発作の直接原因になり、補正速度にも注意が必要 | 利尿薬、水中毒、嘔吐下痢、SIADH、Na低値 |
++| 高 | 頭蓋内出血・脳卒中 | 発作で始まる脳血管障害がある | 突然発症、頭痛、片麻痺、共同偏視、抗凝固薬 |
++| 高 | 頭部外傷 | 出血、頸椎損傷、低酸素を伴う | 転倒、外傷痕、飲酒、抗血栓薬 |
++| 高 | 髄膜炎・脳炎・敗血症 | 抗菌薬・抗ウイルス薬、髄液検査、集中治療が必要 | 発熱、項部硬直、意識障害、免疫不全、皮疹 |
++| 高 | 中毒・離脱 | 解毒、拮抗、集中治療が必要なことがある | アルコール離脱、薬剤変更、過量服薬、散瞳/縮瞳 |
++| 高 | 妊娠関連・子癇 | 母体・胎児双方の緊急対応が必要 | 妊娠後半から産褥、頭痛、血圧高値、蛋白尿 |
++| 中 | 心因性非てんかん発作 | 初期は安全確保を優先し、決めつけない | 長い発作様運動、閉眼、経過の不一致。ただし併存もあり得る |
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血糖 | 低血糖の即時除外 | 発作中でも早く測る。低値なら原因検索と補正を並行する |
++| 血液ガス | 低酸素、高CO2、乳酸、酸塩基、Kを把握 | 発作後乳酸上昇だけで敗血症と決めつけない |
++| 電解質、Ca、Mg | 低Na、低Ca、低Mgなどを確認 | 補正速度や心電図変化に注意する |
++| 血算、CRP、培養 | 感染、敗血症、髄膜炎・脳炎を疑う | 抗菌薬を不必要に遅らせない |
++| 腎肝機能、CK、尿検査 | 薬剤選択、横紋筋融解、腎障害評価 | 長時間発作ではCK、K、腎機能を経時で見る |
++| 薬剤濃度・薬毒物 | 抗てんかん薬不足、中毒、離脱を確認 | 結果を待って初期治療を遅らせない |
++| 頭部CT/MRI | 出血、梗塞、腫瘍、外傷を評価 | 循環・呼吸が不安定ならベッドサイド蘇生を優先 |
++| 髄液検査 | 髄膜炎・脳炎を評価 | 頭蓋内圧亢進や局在徴候があれば画像・上級医判断を先行 |
++| 脳波 | 非けいれん性てんかん重積、発作後もうろうの鑑別 | けいれんが止まっても意識が戻らない時に重要[2][6] |
++
++## 治療・マネジメント
++
++- 発作中の身体保護: 転落・外傷を避け、頭部を守り、締め付けを緩める。四肢を押さえつける、口へ物を入れる、無理に飲ませる行為は避ける。
++- 呼吸管理: 酸素投与、吸引、側臥位、バッグバルブマスクを準備する。発作が止まった直後も呼吸抑制、誤嚥、低酸素を観察する[6][8]。
++- 低血糖補正: 血糖低値ならブドウ糖で補正する。栄養不良やアルコール関連が疑われる場合は、ウェルニッケ脳症予防の観点からチアミン投与も上級医と確認する。
++- ベンゾジアゼピン: 5分以上続く全身けいれん、または発作間で意識が戻らない反復発作では、第1段階治療としてベンゾジアゼピンを用いる。呼吸抑制、血圧低下、過鎮静に備えてから投与する[1][3][4][6]。
++- 第2段階治療: ベンゾジアゼピンで止まらない場合は、ホスフェニトイン、レベチラセタム、バルプロ酸、フェノバルビタールなどを施設方針に従って検討する。薬剤選択は妊娠、肝障害、心伝導障害、内服歴、禁忌を確認して上級医と決める[1][6][8][9]。
++- 原因治療: 低Na血症、感染、中毒・離脱、頭蓋内病変、外傷、子癇などは、発作停止薬だけでは解決しない。抗菌薬、抗ウイルス薬、降圧・硫酸Mg、解毒、外科的処置など原因別治療へつなぐ。
++
++### 日本での注意
++
++- 日本神経学会のてんかん診療ガイドラインと追補版は、てんかん重積状態の段階的治療と、国内で使用可能な薬剤の更新を示している。古い海外アルゴリズムをそのまま日本の製剤・適応へ置き換えない[1][2]。
++- PMDA医療用医薬品情報では、ミダフレッサ静注0.1%は成人のてんかん重積状態での使用上の注意資料があり、ジアゼパム注射液も国内添付文書を確認できる。製剤ごとに濃度、投与経路、警告、禁忌、併用注意が異なる[3][4]。
++- 海外ガイドラインではロラゼパム静注や頬粘膜/鼻腔ミダゾラムが前面に出ることがあるが、日本では採用品、適応、剤形、保険適用、院内手順が異なる。救急外来では「海外推奨薬だから使える」と考えず、院内プロトコルを確認する[5][6]。
++- 妊娠関連発作、子癇、小児、頭部外傷、低Na血症、薬毒物は、成人てんかん重積の標準アルゴリズムだけでは足りない。産婦人科、小児科、脳神経外科、集中治療、救急科へ早めに相談する。
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 図解
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- 発作開始から何分か。5分以上、または回復前に反復しているか。
++- 気道・呼吸・循環は安定しているか。酸素、吸引、バッグバルブマスク、挿管応援は必要か。
++- 血糖、Na、低酸素、頭蓋内病変、感染、中毒・離脱、妊娠関連のどれを最優先に疑うか。
++- 使うベンゾジアゼピンは何か。用量、投与経路、反復可否、呼吸抑制時の対応は院内プロトコル上どうなっているか。
++- 止まらない場合の第2段階薬、ICU、脳波、頭部画像、髄液検査、専門科相談をいつ起動するか。
++
++## 患者説明
++
++- 「けいれんが続くと呼吸や脳に負担がかかるため、まず安全を確保し、酸素、血糖測定、点滴、必要な薬を準備しています。」
++- 「多くの発作は短時間で止まりますが、5分以上続く場合や繰り返す場合は、発作を止める薬を使い、原因を急いで調べます。」
++- 「原因には血糖や電解質の異常、感染、脳の病気、薬やアルコール、妊娠に関連するものなどがあります。発作が止まった後も検査と経過観察が必要です。」
++
++## ピットフォール
++
++- 開始時刻を確認せず、「まだ様子を見よう」と待ち続ける。
++- 口へ物を入れる、無理に押さえつける、飲水・内服をさせる。
++- ベンゾジアゼピン投与の準備だけを急ぎ、酸素、吸引、バッグバルブマスク、モニターを準備しない。
++- 血糖測定を後回しにする。低血糖は発作の可逆的原因で、最初に拾う価値が高い。
++- 発作が止まったため、頭部外傷、脳卒中、髄膜炎・脳炎、中毒、妊娠関連を見逃す。
++- ベンゾジアゼピンを反復し続け、第2段階薬、挿管、ICU、専門科相談が遅れる。
++- 海外の薬剤名・投与経路を国内の採用品や添付文書確認なしに当てはめる。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- [[MOC｜神経]]
++- 関連ノート候補: 「意識障害を見たら最初に何をするか」「低血糖を見たらどう補正するか」「低Na血症でけいれんしたらどう対応するか」「髄膜炎・脳炎を疑う意識障害をどう診るか」「頭部外傷後けいれんをどう考えるか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「意識障害・けいれん」項目として本記事を追加候補。
++- `content/00_MOC/MOC｜神経.md` に「けいれん・てんかん重積」関連として本記事を追加候補。
++
++## 参考文献
++
++[1] 日本神経学会. てんかん診療ガイドライン2018. https://www.neurology-jp.org/guidelinem/tenkan_2018.html
++
++[2] 日本神経学会. てんかん診療ガイドライン2018追補版2022. https://www.neurology-jp.org/guidelinem/tenkan_tuiho_2018_ver2022.html
++
++[3] PMDA. ミダフレッサ静注0.1% 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1139401A1020?user=1
++
++[4] PMDA. ジアゼパム注射液10mg「NIG」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1124402A2070?user=1
++
++[5] National Institute for Health and Care Excellence. Epilepsies in children, young people and adults: NICE guideline NG217, section 7. Treating status epilepticus. Updated 2025. https://www.nice.org.uk/guidance/NG217/chapter/7-Treating-status-epilepticus
++
++[6] Glauser T, Shinnar S, Gloss D, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults. Epilepsy Currents. 2016;16(1):48-61. DOI: https://doi.org/10.5698/1535-7597-16.1.48
++
++[7] Trinka E, Cock H, Hesdorffer D, et al. A definition and classification of status epilepticus: Report of the ILAE Task Force. Epilepsia. 2015;56(10):1515-1523. DOI: https://doi.org/10.1111/epi.13121
++
++[8] American College of Emergency Physicians. Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Seizure. Annals of Emergency Medicine. 2024;84:1-6. https://www.acep.org/siteassets/new-pdfs/clinical-policies/seizures.pdf
++
++[9] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。国内外ガイドライン、PMDA医療用医薬品情報、救急関連ガイドラインを確認し、imagegen由来のPNG図解3枚を添付。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$paths=@('"'content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png','content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png','content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png'); "'$paths | ForEach-Object { [pscustomobject]@{Path=$_; Exists=(Test-Path -LiteralPath $_)} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md'; "'$refs=[regex]::Matches((Get-Content -Raw -Encoding UTF8 $p),'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; $bib=[regex]::Matches((Get-Content -Raw -Encoding UTF8 $p),'"'"'^'"\\[(\\d+)\\] ', 'Multiline') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; [pscustomobject]@{CitationNumbers=($refs -join '"','); ReferenceNumbers=("'$bib -join '"','); MissingInReferences=(Compare-Object "'$refs $bib -PassThru | Where-Object {$_ -in $refs} | ForEach-Object {$_}) -join '"','}" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "git status --short -- 'content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md' 'content/assets/diagrams/けいれん発作を見たら最初に何をするか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:17:47.232091Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.3 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1274ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1352ms:
+
+Path                                                                 Exists
+----                                                                 ------
+content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png   True
+content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png   True
+content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png   True
+
+
+
+ succeeded in 1468ms:
+
+CitationNumbers   ReferenceNumbers  MissingInReferences
+---------------   ----------------  -------------------
+1,2,3,4,5,6,7,8,9 1,2,3,4,5,6,7,8,9                    
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..890f4d97a2c2e9515fe07875e0bee3d1d31d0799
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+@@ -0,0 +1,167 @@
++---
++title: "けいれん発作を見たら最初に何をするか"
++description: "安全確保、気道・酸素、血糖測定、ベンゾジアゼピン投与、原因検索の基本を整理する。"
++aliases:
++  - "けいれん初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "けいれん発作を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# けいれん発作を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++けいれん発作を見たら最初に何をするか。
++
++## まず結論
++
++- 最初は「発作を止める薬」より先に、安全確保、開始時刻の確認、応援要請、気道・呼吸・循環の評価を行う。舌を噛まないように物を口へ入れる処置は避ける。
++- けいれんが続いている間に、SpO2、心電図、血圧をモニターし、酸素、吸引、バッグバルブマスク、静脈路を準備する。呼吸抑制は発作自体でもベンゾジアゼピンでも起こり得るため、投与前から備える[1][6][8]。
++- 血糖は早く測る。低血糖は可逆的で、発作・意識障害の原因として見逃せない。栄養不良、アルコール使用、妊娠悪阻などが疑われる場合はチアミンも考慮する。
++- 全身けいれんが5分以上続く、または回復前に反復する場合は、けいれん性てんかん重積状態として扱い、上級医とともにベンゾジアゼピン投与を急ぐ[1][2][6][7]。
++- 発作が止まっても終わりではない。低血糖、低Na血症、低酸素、頭蓋内出血・脳卒中、髄膜炎・脳炎、中毒・離脱、妊娠関連、外傷を並行して探す[6][8][9]。
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. まず「今、危ないか」を見る。周囲の危険物、転落、外傷、嘔吐、気道閉塞、低酸素、チアノーゼ、ショック、妊娠、発熱、頭部外傷を同時に確認する。
++2. 次に「いつ始まったか」を確認する。開始時刻が不明なら、発見時刻ではなく「最終正常時刻」と「見つけた時刻」を分けて記録する。
++3. 5分を区切りにする。多くのけいれんは自然停止するが、5分以上続く全身けいれんは自然停止しにくく、早期治療が推奨される[2][6][7]。
++4. 発作が止まったら「原因検索」に切り替える。発作後もうろう、Todd麻痺、非けいれん性てんかん重積、薬剤・中毒、感染、脳卒中を意識する。
++5. 一人で薬剤を決めない。ベンゾジアゼピン、第2段階抗けいれん薬、挿管・ICU、画像・髄液検査は施設手順と上級医判断を早期に合わせる。
++
++## 初期対応
++
++- 安全確保: ベッド柵、酸素チューブ、点滴ルート、周囲の硬い物を確認し、転落・打撲を防ぐ。四肢を強く押さえつけない。口腔内へ指、舌圧子、ガーゼなどを入れない。
++- 時間を測る: 発作開始時刻、発見時刻、発作の型、左右差、眼球偏位、失禁、外傷、投与薬、発作停止時刻を記録する。動画記録は施設ルールとプライバシーに従う。
++- 応援要請: 「けいれんが続いています。開始から何分です。上級医、救急カート、酸素、吸引、モニター、血糖測定をお願いします」と具体的に声を出す。
++- A/B: 気道開通、嘔吐・分泌物、誤嚥リスクを確認し、側臥位、吸引、酸素投与を行う。呼吸不全、SpO2低下、循環不安定、鎮静薬投与が予想される場合はバッグバルブマスクと挿管応援を準備する[6][8]。
++- C/D: 心電図、SpO2、血圧を装着し、血糖を測定する。可能なら静脈路を確保し、採血、血液ガス、電解質、腎肝機能、抗てんかん薬濃度、薬毒物検査を状況に応じて進める。
++- 5分以上: 上級医とともにベンゾジアゼピンを投与する。国内ではジアゼパム注射液や、成人のてんかん重積状態に適応を持つミダゾラム静注製剤などが使われるが、用量・濃度・投与経路・反復可否は添付文書と院内プロトコルで確認する[3][4]。
++- 止まらない場合: ベンゾジアゼピンを漫然と反復せず、第2段階抗けいれん薬、気管挿管、ICU、神経内科/脳神経外科、小児・産婦人科などへ早期にエスカレーションする[1][6][8][9]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 低血糖 | すぐ補正でき、遅れると脳障害リスクがある | 糖尿病薬、食事摂取不良、アルコール、発汗、血糖低値 |
++| 高 | 低Na血症・電解質異常 | 発作の直接原因になり、補正速度にも注意が必要 | 利尿薬、水中毒、嘔吐下痢、SIADH、Na低値 |
++| 高 | 頭蓋内出血・脳卒中 | 発作で始まる脳血管障害がある | 突然発症、頭痛、片麻痺、共同偏視、抗凝固薬 |
++| 高 | 頭部外傷 | 出血、頸椎損傷、低酸素を伴う | 転倒、外傷痕、飲酒、抗血栓薬 |
++| 高 | 髄膜炎・脳炎・敗血症 | 抗菌薬・抗ウイルス薬、髄液検査、集中治療が必要 | 発熱、項部硬直、意識障害、免疫不全、皮疹 |
++| 高 | 中毒・離脱 | 解毒、拮抗、集中治療が必要なことがある | アルコール離脱、薬剤変更、過量服薬、散瞳/縮瞳 |
++| 高 | 妊娠関連・子癇 | 母体・胎児双方の緊急対応が必要 | 妊娠後半から産褥、頭痛、血圧高値、蛋白尿 |
++| 中 | 心因性非てんかん発作 | 初期は安全確保を優先し、決めつけない | 長い発作様運動、閉眼、経過の不一致。ただし併存もあり得る |
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血糖 | 低血糖の即時除外 | 発作中でも早く測る。低値なら原因検索と補正を並行する |
++| 血液ガス | 低酸素、高CO2、乳酸、酸塩基、Kを把握 | 発作後乳酸上昇だけで敗血症と決めつけない |
++| 電解質、Ca、Mg | 低Na、低Ca、低Mgなどを確認 | 補正速度や心電図変化に注意する |
++| 血算、CRP、培養 | 感染、敗血症、髄膜炎・脳炎を疑う | 抗菌薬を不必要に遅らせない |
++| 腎肝機能、CK、尿検査 | 薬剤選択、横紋筋融解、腎障害評価 | 長時間発作ではCK、K、腎機能を経時で見る |
++| 薬剤濃度・薬毒物 | 抗てんかん薬不足、中毒、離脱を確認 | 結果を待って初期治療を遅らせない |
++| 頭部CT/MRI | 出血、梗塞、腫瘍、外傷を評価 | 循環・呼吸が不安定ならベッドサイド蘇生を優先 |
++| 髄液検査 | 髄膜炎・脳炎を評価 | 頭蓋内圧亢進や局在徴候があれば画像・上級医判断を先行 |
++| 脳波 | 非けいれん性てんかん重積、発作後もうろうの鑑別 | けいれんが止まっても意識が戻らない時に重要[2][6] |
++
++## 治療・マネジメント
++
++- 発作中の身体保護: 転落・外傷を避け、頭部を守り、締め付けを緩める。四肢を押さえつける、口へ物を入れる、無理に飲ませる行為は避ける。
++- 呼吸管理: 酸素投与、吸引、側臥位、バッグバルブマスクを準備する。発作が止まった直後も呼吸抑制、誤嚥、低酸素を観察する[6][8]。
++- 低血糖補正: 血糖低値ならブドウ糖で補正する。栄養不良やアルコール関連が疑われる場合は、ウェルニッケ脳症予防の観点からチアミン投与も上級医と確認する。
++- ベンゾジアゼピン: 5分以上続く全身けいれん、または発作間で意識が戻らない反復発作では、第1段階治療としてベンゾジアゼピンを用いる。呼吸抑制、血圧低下、過鎮静に備えてから投与する[1][3][4][6]。
++- 第2段階治療: ベンゾジアゼピンで止まらない場合は、ホスフェニトイン、レベチラセタム、バルプロ酸、フェノバルビタールなどを施設方針に従って検討する。薬剤選択は妊娠、肝障害、心伝導障害、内服歴、禁忌を確認して上級医と決める[1][6][8][9]。
++- 原因治療: 低Na血症、感染、中毒・離脱、頭蓋内病変、外傷、子癇などは、発作停止薬だけでは解決しない。抗菌薬、抗ウイルス薬、降圧・硫酸Mg、解毒、外科的処置など原因別治療へつなぐ。
++
++### 日本での注意
++
++- 日本神経学会のてんかん診療ガイドラインと追補版は、てんかん重積状態の段階的治療と、国内で使用可能な薬剤の更新を示している。古い海外アルゴリズムをそのまま日本の製剤・適応へ置き換えない[1][2]。
++- PMDA医療用医薬品情報では、ミダフレッサ静注0.1%は成人のてんかん重積状態での使用上の注意資料があり、ジアゼパム注射液も国内添付文書を確認できる。製剤ごとに濃度、投与経路、警告、禁忌、併用注意が異なる[3][4]。
++- 海外ガイドラインではロラゼパム静注や頬粘膜/鼻腔ミダゾラムが前面に出ることがあるが、日本では採用品、適応、剤形、保険適用、院内手順が異なる。救急外来では「海外推奨薬だから使える」と考えず、院内プロトコルを確認する[5][6]。
++- 妊娠関連発作、子癇、小児、頭部外傷、低Na血症、薬毒物は、成人てんかん重積の標準アルゴリズムだけでは足りない。産婦人科、小児科、脳神経外科、集中治療、救急科へ早めに相談する。
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 図解
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- 発作開始から何分か。5分以上、または回復前に反復しているか。
++- 気道・呼吸・循環は安定しているか。酸素、吸引、バッグバルブマスク、挿管応援は必要か。
++- 血糖、Na、低酸素、頭蓋内病変、感染、中毒・離脱、妊娠関連のどれを最優先に疑うか。
++- 使うベンゾジアゼピンは何か。用量、投与経路、反復可否、呼吸抑制時の対応は院内プロトコル上どうなっているか。
++- 止まらない場合の第2段階薬、ICU、脳波、頭部画像、髄液検査、専門科相談をいつ起動するか。
++
++## 患者説明
++
++- 「けいれんが続くと呼吸や脳に負担がかかるため、まず安全を確保し、酸素、血糖測定、点滴、必要な薬を準備しています。」
++- 「多くの発作は短時間で止まりますが、5分以上続く場合や繰り返す場合は、発作を止める薬を使い、原因を急いで調べます。」
++- 「原因には血糖や電解質の異常、感染、脳の病気、薬やアルコール、妊娠に関連するものなどがあります。発作が止まった後も検査と経過観察が必要です。」
++
++## ピットフォール
++
++- 開始時刻を確認せず、「まだ様子を見よう」と待ち続ける。
++- 口へ物を入れる、無理に押さえつける、飲水・内服をさせる。
++- ベンゾジアゼピン投与の準備だけを急ぎ、酸素、吸引、バッグバルブマスク、モニターを準備しない。
++- 血糖測定を後回しにする。低血糖は発作の可逆的原因で、最初に拾う価値が高い。
++- 発作が止まったため、頭部外傷、脳卒中、髄膜炎・脳炎、中毒、妊娠関連を見逃す。
++- ベンゾジアゼピンを反復し続け、第2段階薬、挿管、ICU、専門科相談が遅れる。
++- 海外の薬剤名・投与経路を国内の採用品や添付文書確認なしに当てはめる。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- [[MOC｜神経]]
++- 関連ノート候補: 「意識障害を見たら最初に何をするか」「低血糖を見たらどう補正するか」「低Na血症でけいれんしたらどう対応するか」「髄膜炎・脳炎を疑う意識障害をどう診るか」「頭部外傷後けいれんをどう考えるか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「意識障害・けいれん」項目として本記事を追加候補。
++- `content/00_MOC/MOC｜神経.md` に「けいれん・てんかん重積」関連として本記事を追加候補。
++
++## 参考文献
++
++[1] 日本神経学会. てんかん診療ガイドライン2018. https://www.neurology-jp.org/guidelinem/tenkan_2018.html
++
++[2] 日本神経学会. てんかん診療ガイドライン2018追補版2022. https://www.neurology-jp.org/guidelinem/tenkan_tuiho_2018_ver2022.html
++
++[3] PMDA. ミダフレッサ静注0.1% 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1139401A1020?user=1
++
++[4] PMDA. ジアゼパム注射液10mg「NIG」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1124402A2070?user=1
++
++[5] National Institute for Health and Care Excellence. Epilepsies in children, young people and adults: NICE guideline NG217, section 7. Treating status epilepticus. Updated 2025. https://www.nice.org.uk/guidance/NG217/chapter/7-Treating-status-epilepticus
++
++[6] Glauser T, Shinnar S, Gloss D, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults. Epilepsy Currents. 2016;16(1):48-61. DOI: https://doi.org/10.5698/1535-7597-16.1.48
++
++[7] Trinka E, Cock H, Hesdorffer D, et al. A definition and classification of status epilepticus: Report of the ILAE Task Force. Epilepsia. 2015;56(10):1515-1523. DOI: https://doi.org/10.1111/epi.13121
++
++[8] American College of Emergency Physicians. Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Seizure. Annals of Emergency Medicine. 2024;84:1-6. https://www.acep.org/siteassets/new-pdfs/clinical-policies/seizures.pdf
++
++[9] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。国内外ガイドライン、PMDA医療用医薬品情報、救急関連ガイドラインを確認し、imagegen由来のPNG図解3枚を添付。
+
+codex
+作成しました。
+
+**記事ファイル**
+- [けいれん発作を見たら最初に何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md)
+
+**作成した図解ファイル**
+- `content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png`
+- `content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png`
+- `content/assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png`
+
+**確認した日本の主要ソース**
+- 日本神経学会 てんかん診療ガイドライン2018: https://www.neurology-jp.org/guidelinem/tenkan_2018.html
+- 日本神経学会 てんかん診療ガイドライン2018追補版2022: https://www.neurology-jp.org/guidelinem/tenkan_tuiho_2018_ver2022.html
+- PMDA ミダフレッサ静注0.1%: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1139401A1020?user=1
+- PMDA ジアゼパム注射液10mg「NIG」: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1124402A2070?user=1
+- JRC蘇生ガイドライン2020: https://www.jrc-cpr.org/jrc-guideline-2020/
+
+**確認した海外・国際主要ソース**
+- NICE NG217 status epilepticus section: https://www.nice.org.uk/guidance/NG217/chapter/7-Treating-status-epilepticus
+- American Epilepsy Society guideline, DOI: https://doi.org/10.5698/1535-7597-16.1.48
+- ILAE status epilepticus definition, DOI: https://doi.org/10.1111/epi.13121
+- ACEP seizure clinical policy PDF: https://www.acep.org/siteassets/new-pdfs/clinical-policies/seizures.pdf
+
+確認済み: 標準frontmatter・見出し、引用番号対応、参考文献URL/DOI、画像3ファイルの実在、禁止形式混入なし、明らかな文字化けなし。MOCは大規模更新せず、本文末尾の更新候補に留めています。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..890f4d97a2c2e9515fe07875e0bee3d1d31d0799
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/意識障害・けいれん/けいれん発作を見たら最初に何をするか.md
+@@ -0,0 +1,167 @@
++---
++title: "けいれん発作を見たら最初に何をするか"
++description: "安全確保、気道・酸素、血糖測定、ベンゾジアゼピン投与、原因検索の基本を整理する。"
++aliases:
++  - "けいれん初期対応"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "けいれん発作を見たら最初に何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# けいれん発作を見たら最初に何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++けいれん発作を見たら最初に何をするか。
++
++## まず結論
++
++- 最初は「発作を止める薬」より先に、安全確保、開始時刻の確認、応援要請、気道・呼吸・循環の評価を行う。舌を噛まないように物を口へ入れる処置は避ける。
++- けいれんが続いている間に、SpO2、心電図、血圧をモニターし、酸素、吸引、バッグバルブマスク、静脈路を準備する。呼吸抑制は発作自体でもベンゾジアゼピンでも起こり得るため、投与前から備える[1][6][8]。
++- 血糖は早く測る。低血糖は可逆的で、発作・意識障害の原因として見逃せない。栄養不良、アルコール使用、妊娠悪阻などが疑われる場合はチアミンも考慮する。
++- 全身けいれんが5分以上続く、または回復前に反復する場合は、けいれん性てんかん重積状態として扱い、上級医とともにベンゾジアゼピン投与を急ぐ[1][2][6][7]。
++- 発作が止まっても終わりではない。低血糖、低Na血症、低酸素、頭蓋内出血・脳卒中、髄膜炎・脳炎、中毒・離脱、妊娠関連、外傷を並行して探す[6][8][9]。
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++## 判断の型
++
++1. まず「今、危ないか」を見る。周囲の危険物、転落、外傷、嘔吐、気道閉塞、低酸素、チアノーゼ、ショック、妊娠、発熱、頭部外傷を同時に確認する。
++2. 次に「いつ始まったか」を確認する。開始時刻が不明なら、発見時刻ではなく「最終正常時刻」と「見つけた時刻」を分けて記録する。
++3. 5分を区切りにする。多くのけいれんは自然停止するが、5分以上続く全身けいれんは自然停止しにくく、早期治療が推奨される[2][6][7]。
++4. 発作が止まったら「原因検索」に切り替える。発作後もうろう、Todd麻痺、非けいれん性てんかん重積、薬剤・中毒、感染、脳卒中を意識する。
++5. 一人で薬剤を決めない。ベンゾジアゼピン、第2段階抗けいれん薬、挿管・ICU、画像・髄液検査は施設手順と上級医判断を早期に合わせる。
++
++## 初期対応
++
++- 安全確保: ベッド柵、酸素チューブ、点滴ルート、周囲の硬い物を確認し、転落・打撲を防ぐ。四肢を強く押さえつけない。口腔内へ指、舌圧子、ガーゼなどを入れない。
++- 時間を測る: 発作開始時刻、発見時刻、発作の型、左右差、眼球偏位、失禁、外傷、投与薬、発作停止時刻を記録する。動画記録は施設ルールとプライバシーに従う。
++- 応援要請: 「けいれんが続いています。開始から何分です。上級医、救急カート、酸素、吸引、モニター、血糖測定をお願いします」と具体的に声を出す。
++- A/B: 気道開通、嘔吐・分泌物、誤嚥リスクを確認し、側臥位、吸引、酸素投与を行う。呼吸不全、SpO2低下、循環不安定、鎮静薬投与が予想される場合はバッグバルブマスクと挿管応援を準備する[6][8]。
++- C/D: 心電図、SpO2、血圧を装着し、血糖を測定する。可能なら静脈路を確保し、採血、血液ガス、電解質、腎肝機能、抗てんかん薬濃度、薬毒物検査を状況に応じて進める。
++- 5分以上: 上級医とともにベンゾジアゼピンを投与する。国内ではジアゼパム注射液や、成人のてんかん重積状態に適応を持つミダゾラム静注製剤などが使われるが、用量・濃度・投与経路・反復可否は添付文書と院内プロトコルで確認する[3][4]。
++- 止まらない場合: ベンゾジアゼピンを漫然と反復せず、第2段階抗けいれん薬、気管挿管、ICU、神経内科/脳神経外科、小児・産婦人科などへ早期にエスカレーションする[1][6][8][9]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 低血糖 | すぐ補正でき、遅れると脳障害リスクがある | 糖尿病薬、食事摂取不良、アルコール、発汗、血糖低値 |
++| 高 | 低Na血症・電解質異常 | 発作の直接原因になり、補正速度にも注意が必要 | 利尿薬、水中毒、嘔吐下痢、SIADH、Na低値 |
++| 高 | 頭蓋内出血・脳卒中 | 発作で始まる脳血管障害がある | 突然発症、頭痛、片麻痺、共同偏視、抗凝固薬 |
++| 高 | 頭部外傷 | 出血、頸椎損傷、低酸素を伴う | 転倒、外傷痕、飲酒、抗血栓薬 |
++| 高 | 髄膜炎・脳炎・敗血症 | 抗菌薬・抗ウイルス薬、髄液検査、集中治療が必要 | 発熱、項部硬直、意識障害、免疫不全、皮疹 |
++| 高 | 中毒・離脱 | 解毒、拮抗、集中治療が必要なことがある | アルコール離脱、薬剤変更、過量服薬、散瞳/縮瞳 |
++| 高 | 妊娠関連・子癇 | 母体・胎児双方の緊急対応が必要 | 妊娠後半から産褥、頭痛、血圧高値、蛋白尿 |
++| 中 | 心因性非てんかん発作 | 初期は安全確保を優先し、決めつけない | 長い発作様運動、閉眼、経過の不一致。ただし併存もあり得る |
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血糖 | 低血糖の即時除外 | 発作中でも早く測る。低値なら原因検索と補正を並行する |
++| 血液ガス | 低酸素、高CO2、乳酸、酸塩基、Kを把握 | 発作後乳酸上昇だけで敗血症と決めつけない |
++| 電解質、Ca、Mg | 低Na、低Ca、低Mgなどを確認 | 補正速度や心電図変化に注意する |
++| 血算、CRP、培養 | 感染、敗血症、髄膜炎・脳炎を疑う | 抗菌薬を不必要に遅らせない |
++| 腎肝機能、CK、尿検査 | 薬剤選択、横紋筋融解、腎障害評価 | 長時間発作ではCK、K、腎機能を経時で見る |
++| 薬剤濃度・薬毒物 | 抗てんかん薬不足、中毒、離脱を確認 | 結果を待って初期治療を遅らせない |
++| 頭部CT/MRI | 出血、梗塞、腫瘍、外傷を評価 | 循環・呼吸が不安定ならベッドサイド蘇生を優先 |
++| 髄液検査 | 髄膜炎・脳炎を評価 | 頭蓋内圧亢進や局在徴候があれば画像・上級医判断を先行 |
++| 脳波 | 非けいれん性てんかん重積、発作後もうろうの鑑別 | けいれんが止まっても意識が戻らない時に重要[2][6] |
++
++## 治療・マネジメント
++
++- 発作中の身体保護: 転落・外傷を避け、頭部を守り、締め付けを緩める。四肢を押さえつける、口へ物を入れる、無理に飲ませる行為は避ける。
++- 呼吸管理: 酸素投与、吸引、側臥位、バッグバルブマスクを準備する。発作が止まった直後も呼吸抑制、誤嚥、低酸素を観察する[6][8]。
++- 低血糖補正: 血糖低値ならブドウ糖で補正する。栄養不良やアルコール関連が疑われる場合は、ウェルニッケ脳症予防の観点からチアミン投与も上級医と確認する。
++- ベンゾジアゼピン: 5分以上続く全身けいれん、または発作間で意識が戻らない反復発作では、第1段階治療としてベンゾジアゼピンを用いる。呼吸抑制、血圧低下、過鎮静に備えてから投与する[1][3][4][6]。
++- 第2段階治療: ベンゾジアゼピンで止まらない場合は、ホスフェニトイン、レベチラセタム、バルプロ酸、フェノバルビタールなどを施設方針に従って検討する。薬剤選択は妊娠、肝障害、心伝導障害、内服歴、禁忌を確認して上級医と決める[1][6][8][9]。
++- 原因治療: 低Na血症、感染、中毒・離脱、頭蓋内病変、外傷、子癇などは、発作停止薬だけでは解決しない。抗菌薬、抗ウイルス薬、降圧・硫酸Mg、解毒、外科的処置など原因別治療へつなぐ。
++
++### 日本での注意
++
++- 日本神経学会のてんかん診療ガイドラインと追補版は、てんかん重積状態の段階的治療と、国内で使用可能な薬剤の更新を示している。古い海外アルゴリズムをそのまま日本の製剤・適応へ置き換えない[1][2]。
++- PMDA医療用医薬品情報では、ミダフレッサ静注0.1%は成人のてんかん重積状態での使用上の注意資料があり、ジアゼパム注射液も国内添付文書を確認できる。製剤ごとに濃度、投与経路、警告、禁忌、併用注意が異なる[3][4]。
++- 海外ガイドラインではロラゼパム静注や頬粘膜/鼻腔ミダゾラムが前面に出ることがあるが、日本では採用品、適応、剤形、保険適用、院内手順が異なる。救急外来では「海外推奨薬だから使える」と考えず、院内プロトコルを確認する[5][6]。
++- 妊娠関連発作、子癇、小児、頭部外傷、低Na血症、薬毒物は、成人てんかん重積の標準アルゴリズムだけでは足りない。産婦人科、小児科、脳神経外科、集中治療、救急科へ早めに相談する。
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 図解
++
++![けいれん発作初期対応の全体フロー](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_01.png)
++
++![けいれんの見逃し・検査・治療アルゴリズム](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_02.png)
++
++![けいれん発作の薬剤と日本での注意](../../assets/diagrams/けいれん発作を見たら最初に何をするか/けいれん発作を見たら最初に何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- 発作開始から何分か。5分以上、または回復前に反復しているか。
++- 気道・呼吸・循環は安定しているか。酸素、吸引、バッグバルブマスク、挿管応援は必要か。
++- 血糖、Na、低酸素、頭蓋内病変、感染、中毒・離脱、妊娠関連のどれを最優先に疑うか。
++- 使うベンゾジアゼピンは何か。用量、投与経路、反復可否、呼吸抑制時の対応は院内プロトコル上どうなっているか。
++- 止まらない場合の第2段階薬、ICU、脳波、頭部画像、髄液検査、専門科相談をいつ起動するか。
++
++## 患者説明
++
++- 「けいれんが続くと呼吸や脳に負担がかかるため、まず安全を確保し、酸素、血糖測定、点滴、必要な薬を準備しています。」
++- 「多くの発作は短時間で止まりますが、5分以上続く場合や繰り返す場合は、発作を止める薬を使い、原因を急いで調べます。」
++- 「原因には血糖や電解質の異常、感染、脳の病気、薬やアルコール、妊娠に関連するものなどがあります。発作が止まった後も検査と経過観察が必要です。」
++
++## ピットフォール
++
++- 開始時刻を確認せず、「まだ様子を見よう」と待ち続ける。
++- 口へ物を入れる、無理に押さえつける、飲水・内服をさせる。
++- ベンゾジアゼピン投与の準備だけを急ぎ、酸素、吸引、バッグバルブマスク、モニターを準備しない。
++- 血糖測定を後回しにする。低血糖は発作の可逆的原因で、最初に拾う価値が高い。
++- 発作が止まったため、頭部外傷、脳卒中、髄膜炎・脳炎、中毒、妊娠関連を見逃す。
++- ベンゾジアゼピンを反復し続け、第2段階薬、挿管、ICU、専門科相談が遅れる。
++- 海外の薬剤名・投与経路を国内の採用品や添付文書確認なしに当てはめる。
++
++## 関連ノート
++
++- [[MOC｜救急・初期対応]]
++- [[MOC｜神経]]
++- 関連ノート候補: 「意識障害を見たら最初に何をするか」「低血糖を見たらどう補正するか」「低Na血症でけいれんしたらどう対応するか」「髄膜炎・脳炎を疑う意識障害をどう診るか」「頭部外傷後けいれんをどう考えるか」
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「意識障害・けいれん」項目として本記事を追加候補。
++- `content/00_MOC/MOC｜神経.md` に「けいれん・てんかん重積」関連として本記事を追加候補。
++
++## 参考文献
++
++[1] 日本神経学会. てんかん診療ガイドライン2018. https://www.neurology-jp.org/guidelinem/tenkan_2018.html
++
++[2] 日本神経学会. てんかん診療ガイドライン2018追補版2022. https://www.neurology-jp.org/guidelinem/tenkan_tuiho_2018_ver2022.html
++
++[3] PMDA. ミダフレッサ静注0.1% 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1139401A1020?user=1
++
++[4] PMDA. ジアゼパム注射液10mg「NIG」医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1124402A2070?user=1
++
++[5] National Institute for Health and Care Excellence. Epilepsies in children, young people and adults: NICE guideline NG217, section 7. Treating status epilepticus. Updated 2025. https://www.nice.org.uk/guidance/NG217/chapter/7-Treating-status-epilepticus
++
++[6] Glauser T, Shinnar S, Gloss D, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults. Epilepsy Currents. 2016;16(1):48-61. DOI: https://doi.org/10.5698/1535-7597-16.1.48
++
++[7] Trinka E, Cock H, Hesdorffer D, et al. A definition and classification of status epilepticus: Report of the ILAE Task Force. Epilepsia. 2015;56(10):1515-1523. DOI: https://doi.org/10.1111/epi.13121
++
++[8] American College of Emergency Physicians. Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Seizure. Annals of Emergency Medicine. 2024;84:1-6. https://www.acep.org/siteassets/new-pdfs/clinical-policies/seizures.pdf
++
++[9] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。国内外ガイドライン、PMDA医療用医薬品情報、救急関連ガイドラインを確認し、imagegen由来のPNG図解3枚を添付。
+
+2026-04-27T10:18:08.330882Z ERROR codex_core::session: failed to record rollout items: thread 019dce67-69fe-71e1-bb26-681deec3fbf9 not found
+tokens used
+238,579
+

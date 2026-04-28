@@ -1,0 +1,2692 @@
+[START] 2026-04-27 19:52:27
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 終末期患者の救急搬送でどこまで治療するかどう考えるか
+- 実タイトル: 終末期患者の救急搬送でどこまで治療するかどう考えるか
+- 説明: 本人意思、ACP、医学的適応、家族の理解を踏まえて治療方針を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/DNAR・急変時コミュニケーション
+- 記事ファイル: content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+- 図解保存先: content/assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか
+- 図解ファイル接頭辞: 終末期患者の救急搬送でどこまで治療するかどう考えるか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png`, `終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png`, `終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。公開前チェック観点では blocking issue なしです。
+
+**作成・更新した記事**
+- [終末期患者の救急搬送でどこまで治療するかどう考えるか.md](</mnt/c/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md>)
+
+**作成した図解**
+- `content/assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png`
+- `content/assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png`
+- `content/assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png`
+
+確認済み:
+- テンプレート準拠のfrontmatter・見出しあり
+- 本文引用 `[1]`〜`[10]` と参考文献が対応
+- 画像リンク3件が実在ファイルを参照
+- SVG / Mermaid / HTML / Canvas 等の図解代替なし
+- 文字化け検出なし
+
+**確認した日本の主要ソース**
+- 厚生労働省「人生の最終段階における医療・ケアの決定プロセスに関するガイドライン」
+- 厚生労働省「人生会議」ポータル
+- 日本救急医学会・日本集中治療医学会・日本循環器学会 3学会提言
+- 日本集中治療医学会 DNAR指示の勧告
+- 日本緩和医療学会 呼吸困難緩和ガイドライン
+- PMDA モルヒネ塩酸塩注射液 添付文書情報
+
+**確認した海外・国際主要ソース**
+- ACEP End-of-Life Care / Resuscitation ethics
+- AMA Code of Medical Ethics DNAR
+- NICE End of life care for adults: service delivery
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce91-b1af-71f0-a8a2-f8b06541609e
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 終末期患者の救急搬送でどこまで治療するかどう考えるか
+- 実タイトル: 終末期患者の救急搬送でどこまで治療するかどう考えるか
+- 説明: 本人意思、ACP、医学的適応、家族の理解を踏まえて治療方針を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/DNAR・急変時コミュニケーション
+- 記事ファイル: content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+- 図解保存先: content/assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか
+- 図解ファイル接頭辞: 終末期患者の救急搬送でどこまで治療するかどう考えるか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png`, `終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png`, `終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:52:28.132705Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用するスキルは `clinical-evidence-curator`、`resident-clinical-question-writer`、`imagegen` です。まずテンプレートと既存記事の書式を確認し、同時に国内外の一次・主要資料を確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応' -Recurse -Filter '*.md' | Select-Object -First 10 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\80_テンプレート\\Template｜クリニカルクエスチョン.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1201ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+├── 06_消化器/
+├── 07_腎臓・泌尿器/
+├── 08_内分泌・代謝/
+├── 09_神経/
+├── 10_精神・せん妄・睡眠/
+├── 11_血液・腫瘍・輸血/
+├── 12_膠原病・免疫・アレルギー/
+├── 13_小児・産婦人科/
+├── 14_外科・整形・皮膚/
+├── 15_検査・画像・手技/
+├── 16_薬剤・処方・副作用/
+├── 17_病棟管理・退院支援/
+├── 18_医療安全・法律・倫理/
+├── 19_研修医の働き方・学習法/
+├── 80_テンプレート/
+└── 90_未分類・インボックス/
+```
+
+## 標準frontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 標準見出し
+
+```markdown
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+```
+
+## 書き方
+
+- 「まず結論」は5-8行程度で、最初に読む価値を作る。
+- 「判断の型」は、研修医がベッドサイドで使える順序にする。
+- 「初期対応」は ABCDE、バイタル、重症度、隔離、安全確保などを必要に応じて含める。
+- 「鑑別・見逃し」は重症疾患を先に置く。
+- 「検査」は目的別に書き、ルーチン検査の羅列にしない。
+- 「治療・マネジメント」は一般原則、禁忌、相談基準を中心にする。
+- 「図解」には `$imagegen` で生成した2-3個のラスター画像を添付する。画像ファイルは `content/assets/diagrams/{{note_slug}}/` に置き、存在確認後にリンクする。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUMLなどで図解を作らない。
+- 「患者説明」は短い日本語で、過度な安心や断定を避ける。
+- 「ピットフォール」は研修医が実際に間違えやすい点に絞る。
+
+ succeeded in 1410ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+
+ succeeded in 1475ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+ succeeded in 1474ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 目的
+
+研修医向けクリニカルクエスチョンの前工程として、使うべき根拠を選び、本文に入れる主張と引用番号を整理する。
+
+文字化けを避ける。検索語、引用、文献名、ログ、Markdownには UTF-8 で読める日本語・英語だけを残し、mojibake が見えた場合は一次情報に戻って修正する。
+
+## ソース優先順位
+
+1. 日本の診療ガイドライン、国内学会声明、厚生労働省、PMDA、医薬品添付文書
+2. 英語圏・国際ガイドライン、WHO、CDC、NICE、IDSA、AHA/ACC、ESCなどの公的資料
+3. システマティックレビュー、メタ解析
+4. 大規模RCT、重要な観察研究
+5. 主要レビュー、教科書的総説
+6. FDA/EMAなどの海外規制当局情報
+7. 主要原著論文
+
+## 評価軸
+
+- その根拠が何の臨床判断を支えるか。
+- 対象患者が研修医の現場と近いか。
+- 効果だけでなく害、禁忌、限界が分かるか。
+- 推奨の強さとエビデンスの質が明示されているか。
+- DOI URL または公式URLを確認できるか。
+- 日本の研修医が使う際に、国内適応、用量、製剤、制度、保険、施設運用の差が問題にならないか。
+
+## 出力形式
+
+```markdown
+## Evidence brief
+
+- 中心CQ:
+- 対象読者:
+- 重要な安全論点:
+- 確立している点:
+- 議論中の点:
+- 避けるべき断定:
+- 日本の資料:
+- 海外の資料:
+- 日本と海外の違い:
+
+## Claim-evidence table
+
+| citation_no | section | 主張 | 根拠 | ソース種別 | 確信度 | 注意点 |
+|---|---|---|---|---|---|---|
+| [1] | まず結論 |  |  | guideline/review/original | 高/中/低 |  |
+
+## 参考文献
+
+[1] 著者または組織. (年). タイトル. URL
+```
+
+## 医療安全
+
+根拠が不十分な介入、施設差の大きい運用、専門科判断が必要な内容は、本文では「上級医・専門科に相談」と明示する。
+
+web search: 
+web search: 厚生労働省 人生の最終段階 医療 ケア 決定プロセス ガイドライン PDF 2018
+web search: 
+web search: AMA Code of Medical Ethics medically ineffective interventions end of life
+web search: 
+web search: PMDA モルヒネ塩酸塩 注射液 添付文書 呼吸困難 終末期
+web search: 
+web search: https://www.mhlw.go.jp/stf/houdou/0000197665.html
+web search: 
+web search: 日本集中治療医学会 DNAR指示のあり方について 勧告 PDF
+codex
+確認した国内資料では、厚労省の最終段階ガイドライン、3学会の救急・集中治療終末期提言、集中治療医学会DNAR勧告が中核になります。海外資料はACEP、NICE、AMAを使い、薬剤は日本緩和医療学会とPMDA添付文書を「日本での注意」に寄せます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応\\DNAR・急変時コミュニケーション' -Force | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg --files content | rg 'DNAR|終末期|ACP|急変|コミュニケーション|緩和|MOC'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\00_MOC' -Force -ErrorAction SilentlyContinue | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 842ms:
+content\80_??????\Template?MOC.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC?????????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC?????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC???.md
+content\00_MOC\MOC????????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC???????.md
+
+ succeeded in 860ms:
+
+Name                Length
+----                ------
+MOC｜内分泌・代謝.md          472
+MOC｜医療安全・法律・倫理.md      533
+MOC｜呼吸器.md             439
+MOC｜外科・整形・皮膚.md        526
+MOC｜小児・産婦人科.md         502
+MOC｜心電図・循環器.md         499
+MOC｜感染症・抗菌薬.md         538
+MOC｜救急・初期対応.md         505
+MOC｜未分類・インボックス.md      444
+MOC｜検査・画像・手技.md        507
+MOC｜消化器.md             439
+MOC｜病棟管理・退院支援.md       541
+MOC｜研修医の働き方・学習法.md     547
+MOC｜神経.md              415
+MOC｜精神・せん妄・睡眠.md       553
+MOC｜総合入口.md           1615
+MOC｜腎臓・泌尿器.md          475
+MOC｜膠原病・免疫・アレルギー.md    583
+MOC｜薬剤・処方・副作用.md       535
+MOC｜血液・腫瘍・輸血.md        517
+MOC｜輸液・電解質・酸塩基.md      581
+
+
+
+ succeeded in 886ms:
+codex
+これから本文と図解を作ります。図解は指定どおり `$imagegen` の組み込み生成を使い、生成後にプロジェクト内の `content/assets/diagrams/...` へコピーして実在確認してから本文にリンクします。
+codex
+図解3枚は生成できています。次に既定保存先から最新のPNGを確認し、指定された図解ディレクトリへリネームしてコピーします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\" -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:58:11.141058Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 3.8 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef40f9aca88191951...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef40db63148191a87...
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949\ig_0f44dece435770b60169ef408ad9108191958...
+C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce\ig_01165712441fd4170169ef40d7d4e48191b1f...
+C:\Users\mtmoi\.codex\generated_images\019dce94-4efc-7f63-b0e6-368ed2aba8a1\ig_0da0ff9a5e55f7020169ef40e18b488191b65...
+C:\Users\mtmoi\.codex\generated_images\019dce94-6583-78c2-9ef2-2d4a06e687c0\ig_074c00ed2e17b9040169ef40d14c348191b5f...
+C:\Users\mtmoi\.codex\generated_images\019dce92-db34-7071-b622-7d62434d85b6\ig_0db11051cf7ce7c40169ef40d826488191b40...
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef40703ea481918c2...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef40a146cc8191a80...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef408ca81081919a5...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 3840ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef40f9aca88191951...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef40db63148191a87...
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949\ig_0f44dece435770b60169ef408ad9108191958...
+C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce\ig_01165712441fd4170169ef40d7d4e48191b1f...
+C:\Users\mtmoi\.codex\generated_images\019dce94-4efc-7f63-b0e6-368ed2aba8a1\ig_0da0ff9a5e55f7020169ef40e18b488191b65...
+C:\Users\mtmoi\.codex\generated_images\019dce94-6583-78c2-9ef2-2d4a06e687c0\ig_074c00ed2e17b9040169ef40d14c348191b5f...
+C:\Users\mtmoi\.codex\generated_images\019dce92-db34-7071-b622-7d62434d85b6\ig_0db11051cf7ce7c40169ef40d826488191b40...
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef40703ea481918c2...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef40a146cc8191a80...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef408ca81081919a5...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Include *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 6 @{Name='FullName';Expression={"'$_.FullName}},@{Name='"'LastWriteTime';Expression={"'$_.LastWriteTime.ToString('"'s')}},Length | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1273ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef40
+                f9aca881919512d6c4cb1b368a.png
+LastWriteTime : 2026-04-27T19:58:04
+Length        : 1551945
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef40
+                db63148191a87c1bc6b32a9340.png
+LastWriteTime : 2026-04-27T19:57:58
+Length        : 1574809
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949\ig_0f44dece435770b60169ef40
+                8ad91081919580b34bd3a18ade.png
+LastWriteTime : 2026-04-27T19:57:41
+Length        : 1702651
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce\ig_01165712441fd4170169ef40
+                d7d4e48191b1f611fdf0e5b90d.png
+LastWriteTime : 2026-04-27T19:57:38
+Length        : 1797385
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce94-4efc-7f63-b0e6-368ed2aba8a1\ig_0da0ff9a5e55f7020169ef40
+                e18b488191b65b888d6894d472.png
+LastWriteTime : 2026-04-27T19:57:36
+Length        : 1332394
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce94-6583-78c2-9ef2-2d4a06e687c0\ig_074c00ed2e17b9040169ef40
+                d14c348191b5f455f89d328506.png
+LastWriteTime : 2026-04-27T19:57:33
+Length        : 1663272
+
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 12 Name,@{Name='LastWriteTime';Expression={"'$_.LastWriteTime.ToString('"'s')}} | Format-Table -AutoSize" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 709ms:
+
+Name                                 LastWriteTime      
+----                                 -------------      
+019dce91-b1af-71f0-a8a2-f8b06541609e 2026-04-27T19:58:04
+019dce86-db4e-7961-a128-2d2b4c1c15ba 2026-04-27T19:57:58
+019dce91-c6fc-7c12-ba1d-d143cb6fe949 2026-04-27T19:57:41
+019dce91-8f59-7200-bd18-d483fe6dc7ce 2026-04-27T19:57:38
+019dce94-4efc-7f63-b0e6-368ed2aba8a1 2026-04-27T19:57:36
+019dce94-6583-78c2-9ef2-2d4a06e687c0 2026-04-27T19:57:33
+019dce92-db34-7071-b622-7d62434d85b6 2026-04-27T19:57:25
+019dce90-497f-72d1-83b2-8f1970587605 2026-04-27T19:56:33
+019dce90-d2ff-7611-91bf-a8b3ce75101e 2026-04-27T19:55:49
+019dce8b-d446-71d0-a060-e1f5fbb1b5be 2026-04-27T19:55:46
+019dce8e-8a23-7ad0-b525-d22e79bd593e 2026-04-27T19:55:42
+019dce8b-8d21-7263-b06d-ecdbae940c27 2026-04-27T19:55:12
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce91-b1af-71f0-a8a2-f8b06541609e\" -File | Select-Object Name,@{Name='LastWriteTime';Expression={"'$_.LastWriteTime.ToString('"'s')}},Length | Format-Table -AutoSize" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 723ms:
+
+Name                                                      LastWriteTime        Length
+----                                                      -------------        ------
+ig_01e9fc7020acdb220169ef4020c0908191a2bb74429a9d4802.png 2026-04-27T19:54:39 1237840
+ig_01e9fc7020acdb220169ef40703ea481918c27732f566bf1bd.png 2026-04-27T19:56:56 1264910
+ig_01e9fc7020acdb220169ef40f9aca881919512d6c4cb1b368a.png 2026-04-27T19:58:04 1551945
+
+
+
+web search: 
+web search: 
+web search: 
+web search: 厚生労働省 人生の最終段階 医療 ケア 決定プロセス ガイドライン PDF 2018
+web search: 
+web search: NICE guideline end of life care for adults emergency department advance care planning DNACPR
+web search: 
+web search: site:mhlw.go.jp 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン PDF
+web search: 
+web search: site:jspm.ne.jp ガイドライン 呼吸器症状 がん患者 モルヒネ 呼吸困難 PDF
+codex
+図解の中身を確認しました。3枚とも日本語テキストが読めるため、指定ファイル名で保存し、その後に記事本文を追加します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$diagramDir = '"'content\\assets\\diagrams\\終末期患者の救急搬送でどこまで治療するかどう考えるか'
+"'$articleDir = '"'content\\01_救急・初期対応\\DNAR・急変時コミュニケーション'
+New-Item -ItemType Directory -Force -LiteralPath "'$diagramDir | Out-Null
+New-Item -ItemType Directory -Force -LiteralPath $articleDir | Out-Null
+Copy-Item -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce91-b1af-71f0-a8a2-f8b06541609e\\ig_01e9fc7020acdb220169ef4020c0908191a2bb74429a9d4802.png\" -Destination (Join-Path "'$diagramDir '"'終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png') -Force
+Copy-Item -LiteralPath \""'$env:USERPROFILE'"\\.codex\\generated_images\\019dce91-b1af-71f0-a8a2-f8b06541609e\\ig_01e9fc7020acdb220169ef40703ea481918c27732f566bf1bd.png\" -Destination (Join-Path "'$diagramDir '"'終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png') -Force
+Copy-Item -LiteralPath \""'$env:USERPROFILE'"\\.codex\\generated_images\\019dce91-b1af-71f0-a8a2-f8b06541609e\\ig_01e9fc7020acdb220169ef40f9aca881919512d6c4cb1b368a.png\" -Destination (Join-Path "'$diagramDir '"'終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png') -Force
+Get-ChildItem -LiteralPath "'$diagramDir -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 860ms:
+
+Name                               Length
+----                               ------
+終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png 1237840
+終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png 1264910
+終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png 1551945
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:4 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath $diagramDir | Out-Nu ...
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:5 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath $articleDir | Out-Nu ...
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+codex
+本文はテンプレートと同じfrontmatter・見出しに合わせ、引用番号と参考文献を対応させます。MOCは大規模更新せず、末尾に更新候補だけ残します。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\DNAR・急変時コミュニケーション\終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..f8b97e93875c2fab7f5ce93c6a074256b8c5a010
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,168 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..f8b97e93875c2fab7f5ce93c6a074256b8c5a010
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,168 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+記事ファイルを追加しました。仕上げに、画像リンクの実在、引用番号の対応、テンプレート見出し、文字化けの有無を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath 'content\\01_救急・初期対応\\DNAR・急変時コミュニケーション\\終末期患者の救急搬送でどこまで治療するかどう考えるか.md'; Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\終末期患者の救急搬送でどこまで治療するかどう考えるか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\DNAR・急変時コミュニケーション\\終末期患者の救急搬送でどこまで治療するかどう考えるか.md'; Select-String -LiteralPath "'$p -Pattern '"'�|mojibake|ã|Ã|????' -SimpleMatch" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\DNAR・急変時コミュニケーション\\終末期患者の救急搬送でどこまで治療するかどう考えるか.md'; Select-String -LiteralPath "'$p -Pattern '"'"'^## '"' | ForEach-Object { "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\DNAR・急変時コミュニケーション\\終末期患者の救急搬送でどこまで治療するかどう考えるか.md'; Select-String -LiteralPath "'$p -Pattern '"'\\[[0-9]+\\]' | Select-Object -First 60 Line" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1056ms:
+
+Line                                                                                                                   
+----                                                                                                                   
+- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。        
+- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。                                        
+- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。                   
+- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。                          
+- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。                                                            
+   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。                                
+   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。                        
+- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集す...
+  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。                                                         
+  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。                                 
+  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院...
+  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。   
+- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。                                                                               
+[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html           
+[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/                                     
+[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141...
+[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html       
+[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.ht...
+[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1           
+[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-...
+[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/pa...
+[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). ht...
+[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guidelin...
+
+
+
+ succeeded in 1072ms:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+ succeeded in 1101ms:
+True
+
+Name                               Length
+----                               ------
+終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png 1237840
+終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png 1264910
+終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png 1551945
+
+
+
+ succeeded in 1112ms:
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..f8b97e93875c2fab7f5ce93c6a074256b8c5a010
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,168 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+確認で、参考文献 [3] と [10] が本文中引用として未使用でした。本文の該当箇所へ引用を追加して、参考文献と本文引用を対応させます。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\DNAR・急変時コミュニケーション\終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8e3d7b7a76e233245a199e93178bf8ab7fbe207e
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,169 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。救急・集中治療領域の国内3学会提言も、救急現場の終末期対応では患者の尊厳と慎重な合意形成を重視している [3]。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++- **退院・帰宅・施設帰所まで見越す**: 終末期ケアは救急外来内で完結しない。NICEは、本人が必要とし望むケアへ全ての場でアクセスできるよう、サービス提供と介護者支援を含めた体制整備を扱っている [10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8e3d7b7a76e233245a199e93178bf8ab7fbe207e
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,169 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。救急・集中治療領域の国内3学会提言も、救急現場の終末期対応では患者の尊厳と慎重な合意形成を重視している [3]。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++- **退院・帰宅・施設帰所まで見越す**: 終末期ケアは救急外来内で完結しない。NICEは、本人が必要とし望むケアへ全ての場でアクセスできるよう、サービス提供と介護者支援を含めた体制整備を扱っている [10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+本文引用の対応を直しました。最後に公開前チェック用のスキル観点で、frontmatter、見出し、画像リンク、引用、禁止形式の混入を確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 643ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 目的
+
+研修医向けクリニカルクエスチョンノートを、Obsidian / Quartz で公開できる状態か確認する。
+
+## チェック項目
+
+- frontmatter が標準形式か。
+- 必須見出しが揃っているか。
+- 医療安全の免責・相談表現があるか。
+- 「まず結論」があるか。
+- 「鑑別・見逃し」「指導医に確認するポイント」「ピットフォール」が空でないか。
+- 本文中引用と参考文献番号が対応しているか。
+- 参考文献にURLまたはDOIがあるか。
+- 未作成ノートへの wikilink がないか。
+- Obsidian/Quartzで扱いにくいパスや添付参照がないか。
+- 文字化け、mojibake、読めない日本語が混入していないか。
+- `$imagegen` で生成した関連図解が2-3個あり、`content/assets/diagrams/` 配下の実在ファイルを参照しているか。
+- 図解が必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像になっているか。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、その他コードネイティブ/ベクター図解が混入していないか。
+- 日本のガイドライン・基準・公的資料と、英語圏または国際資料の両方を確認しているか。
+
+## 出力形式
+
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8e3d7b7a76e233245a199e93178bf8ab7fbe207e
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,169 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。救急・集中治療領域の国内3学会提言も、救急現場の終末期対応では患者の尊厳と慎重な合意形成を重視している [3]。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++- **退院・帰宅・施設帰所まで見越す**: 終末期ケアは救急外来内で完結しない。NICEは、本人が必要とし望むケアへ全ての場でアクセスできるよう、サービス提供と介護者支援を含めた体制整備を扱っている [10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\DNAR・急変時コミュニケーション\\終末期患者の救急搬送でどこまで治療するかどう考えるか.md'
+"'$text = Get-Content -LiteralPath $p -Raw -Encoding UTF8
+'"'FORBIDDEN_DIAGRAM_TOKENS:'
+("'$text | Select-String -Pattern '"'"'```mermaid|<svg|canvas|graphviz|plantuml|ASCIIアート'"' -AllMatches).Matches.Value
+'MOJIBAKE:'
+("'$text | Select-String -Pattern '"'�|Ã|ã\\u|mojibake' -AllMatches).Matches.Value
+'CITATIONS_IN_BODY:'
+("'$text.Substring(0, $text.IndexOf('"'## 参考文献')) | Select-String -Pattern '\\[[0-9]+\\]' -AllMatches).Matches.Value | Sort-Object -Unique
+'REFS:'
+("'$text.Substring($text.IndexOf('"'## 参考文献')) | Select-String -Pattern '"'^'"\\[[0-9]+\\]' -AllMatches).Matches.Value | Sort-Object -Unique
+'IMAGE_LINK_TARGETS:'
+[regex]::Matches("'$text,'"'\\"'!'"\\[["'^'"\\]]+\\]\\((["'^'"\\)]+)\\)') | ForEach-Object { "'$_.Groups[1].Value }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 956ms:
+FORBIDDEN_DIAGRAM_TOKENS:
+MOJIBAKE:
+CITATIONS_IN_BODY:
+[1]
+[10]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+REFS:
+IMAGE_LINK_TARGETS:
+../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png
+../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png
+../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png
+Select-String : 文字列 �|Ã|ã\u|mojibake は有効な正規表現ではありません: 解析中 "�|Ã|ã\u|mojibake" - 16 進数の数字が正しくありません。
+発生場所 行:7 文字:10
++ ($text | Select-String -Pattern '�|Ã|ã\u|mojibake' -AllMatches).Match ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Select-String]、ArgumentException
+    + FullyQualifiedErrorId : InvalidRegex,Microsoft.PowerShell.Commands.SelectStringCommand
+ 
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8e3d7b7a76e233245a199e93178bf8ab7fbe207e
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,169 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。救急・集中治療領域の国内3学会提言も、救急現場の終末期対応では患者の尊厳と慎重な合意形成を重視している [3]。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++- **退院・帰宅・施設帰所まで見越す**: 終末期ケアは救急外来内で完結しない。NICEは、本人が必要とし望むケアへ全ての場でアクセスできるよう、サービス提供と介護者支援を含めた体制整備を扱っている [10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\DNAR・急変時コミュニケーション\\終末期患者の救急搬送でどこまで治療するかどう考えるか.md'
+"'$articleDir = Split-Path -Parent (Resolve-Path -LiteralPath $p)
+'"'REFS:'
+Select-String -LiteralPath "'$p -Pattern '"'"'^'"\\[[0-9]+\\]' | ForEach-Object { "'$_.Matches.Value }
+'"'MOJIBAKE:'
+Select-String -LiteralPath "'$p -Pattern '"'�|Ã|mojibake' | ForEach-Object { "'$_.Line }
+'"'IMAGE_EXISTS:'
+[regex]::Matches((Get-Content -LiteralPath "'$p -Raw -Encoding UTF8),'"'\\"'!'"\\[["'^'"\\]]+\\]\\((["'^'"\\)]+)\\)') | ForEach-Object { "'$target = $_.Groups[1].Value; $resolved = Resolve-Path -LiteralPath (Join-Path $articleDir $target) -ErrorAction SilentlyContinue; "$target => $([bool]$resolved)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 809ms:
+REFS:
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+MOJIBAKE:
+IMAGE_EXISTS:
+../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png => True
+../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png => True
+../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png => True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8e3d7b7a76e233245a199e93178bf8ab7fbe207e
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,169 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。救急・集中治療領域の国内3学会提言も、救急現場の終末期対応では患者の尊厳と慎重な合意形成を重視している [3]。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++- **退院・帰宅・施設帰所まで見越す**: 終末期ケアは救急外来内で完結しない。NICEは、本人が必要とし望むケアへ全ての場でアクセスできるよう、サービス提供と介護者支援を含めた体制整備を扱っている [10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "git status --short -- 'content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md' 'content/assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T11:04:42.231407Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.7 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 669ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8e3d7b7a76e233245a199e93178bf8ab7fbe207e
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,169 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。救急・集中治療領域の国内3学会提言も、救急現場の終末期対応では患者の尊厳と慎重な合意形成を重視している [3]。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++- **退院・帰宅・施設帰所まで見越す**: 終末期ケアは救急外来内で完結しない。NICEは、本人が必要とし望むケアへ全ての場でアクセスできるよう、サービス提供と介護者支援を含めた体制整備を扱っている [10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成しました。公開前チェック観点では blocking issue なしです。
+
+**作成・更新した記事**
+- [終末期患者の救急搬送でどこまで治療するかどう考えるか.md](</mnt/c/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md>)
+
+**作成した図解**
+- `content/assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png`
+- `content/assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png`
+- `content/assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png`
+
+確認済み:
+- テンプレート準拠のfrontmatter・見出しあり
+- 本文引用 `[1]`〜`[10]` と参考文献が対応
+- 画像リンク3件が実在ファイルを参照
+- SVG / Mermaid / HTML / Canvas 等の図解代替なし
+- 文字化け検出なし
+
+**確認した日本の主要ソース**
+- 厚生労働省「人生の最終段階における医療・ケアの決定プロセスに関するガイドライン」
+- 厚生労働省「人生会議」ポータル
+- 日本救急医学会・日本集中治療医学会・日本循環器学会 3学会提言
+- 日本集中治療医学会 DNAR指示の勧告
+- 日本緩和医療学会 呼吸困難緩和ガイドライン
+- PMDA モルヒネ塩酸塩注射液 添付文書情報
+
+**確認した海外・国際主要ソース**
+- ACEP End-of-Life Care / Resuscitation ethics
+- AMA Code of Medical Ethics DNAR
+- NICE End of life care for adults: service delivery
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8e3d7b7a76e233245a199e93178bf8ab7fbe207e
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md
+@@ -0,0 +1,169 @@
++---
++title: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++description: "本人意思、ACP、医学的適応、家族等の理解を踏まえて、救急外来で治療目標と治療範囲を整理する。"
++aliases:
++  - "終末期救急搬送の治療方針"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "終末期患者の救急搬送でどこまで治療するかどう考えるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 終末期患者の救急搬送でどこまで治療するかどう考えるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++終末期患者が救急搬送されたとき、本人意思、ACP、医学的適応、家族等の理解を踏まえて、どこまで治療するかをどう考えるか。
++
++## まず結論
++
++- まずは「終末期だから何もしない」ではなく、ABCDEで苦痛と危険を評価し、可逆的な原因があるかを同時に見る。救急・集中治療領域の国内3学会提言も、救急現場の終末期対応では患者の尊厳と慎重な合意形成を重視している [3]。
++- 治療方針は、本人の意思・価値観、ACPや事前指示、医学的妥当性、家族等の理解を分けて確認する。厚生労働省ガイドラインは、本人の意思決定を基本に、医療・ケアチームとの十分な話し合いで方針を決めることを求めている [1]。
++- DNARは「心停止時にCPRを試みない」という指示であり、酸素、輸液、抗菌薬、鎮痛、鎮静、ICU入室などを一括して中止する指示ではない [4], [9]。
++- 救急外来では「フルコードか看取りか」の二択ではなく、苦痛緩和、限定的治療、可逆的病態への治療、侵襲的生命維持治療を分けて提示する。
++- 医学的に利益が見込めない介入は、患者・家族が希望してもそのまま実施義務があるわけではない。ただし、一方的に拒否せず、根拠、目標、代替の緩和ケアを説明し、上級医・倫理支援へつなぐ [8], [9]。
++- 家族等は「決定者」ではなく、本人の意思を推定する重要な情報源として関わる。本人が意思表示できない場合は、ACP記録、かかりつけ医、施設職員、救急隊情報を早く集める [1], [7]。
++- 方針は1回で固定しない。病状、反応、本人・家族等の理解が変われば、治療範囲を再評価して記録する [1], [9]。
++
++## 判断の型
++
++1. **今すぐの安全と苦痛を取る**  
++   気道閉塞、低酸素、ショック、けいれん、激痛、せん妄、出血などは、治療方針の確認と同時に安定化・緩和を始める。終末期でも苦痛緩和と基本的ケアは継続する [1], [5]。
++2. **本人意思を最優先で探す**  
++   意識があり判断能力があるなら、本人に「何を大切にしたいか」「避けたい治療は何か」を短く確認する。意思は変わりうるため、過去のACP記録だけで現在の希望を上書きしない [1], [2]。
++3. **医学的適応を分けて評価する**  
++   CPR、挿管、人工呼吸、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静を一括で扱わず、各介入の期待利益、負担、本人の目標との一致を考える。
++4. **家族等には「本人ならどう考えるか」を聞く**  
++   「ご家族はどうしたいですか」だけでは、家族に過剰な決定責任を負わせる。本人の言葉、生活歴、価値観、以前の医療への態度を尋ねる。
++5. **合意した治療目標を記録し、再評価する**  
++   例: 「可逆的な感染症は治療するが、心停止時CPRと挿管は行わない」「苦痛緩和を最優先し、ICU入室はしない」など、具体的に書く。
++
++## 初期対応
++
++- **ABCDEと苦痛評価**: 気道、呼吸、循環、意識、体温、痛み、呼吸困難、不穏を確認する。救命処置が本人意思と矛盾する可能性があっても、情報が不明で可逆性があり、医学的に適応がある場合は、短時間の安定化を行いながら情報収集する考え方が現実的である [7], [8]。
++- **情報源を並行して集める**: ACP文書、DNAR指示書、施設サマリー、訪問診療指示書、緩和ケア計画、薬剤情報、救急隊記録、かかりつけ医連絡先を確認する。
++- **本人に聞ける場合の最小セット**: 「今いちばんつらいこと」「避けたい治療」「入院・ICU・人工呼吸への希望」「大切な人に伝えてほしいこと」を短く確認する。
++- **家族等への最初の共有**: 「まず苦痛を取ります」「同時に、本人が望んでいた医療と、医学的に役立つ治療を確認します」と説明する。
++- **早めに呼ぶ人**: 上級医、救急責任医、主治医・訪問診療医、緩和ケア、集中治療、看護師長、医療ソーシャルワーカー、必要時は倫理支援。
++- **退院・帰宅・施設帰所まで見越す**: 終末期ケアは救急外来内で完結しない。NICEは、本人が必要とし望むケアへ全ての場でアクセスできるよう、サービス提供と介護者支援を含めた体制整備を扱っている [10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 気道閉塞・窒息・誤嚥 | 苦痛が強く、短時間で死亡しうる。緩和目的でも吸引・体位・酸素などの介入余地がある。 | 喘鳴、湿性嗄声、チアノーゼ、食事中発症 |
++| 高 | 敗血症・肺炎・尿路感染 | 終末期でも抗菌薬や輸液が目標に合う場合がある一方、負担が大きい場合もある。 | 発熱、低体温、頻呼吸、血圧低下、意識変容 |
++| 高 | 急性冠症候群・致死的不整脈・心不全増悪 | 呼吸困難・胸痛の緩和、利尿、酸素、NPPVなど、目標に応じた選択が必要。 | 胸痛、冷汗、心電図変化、肺うっ血 |
++| 高 | 脳卒中・けいれん・低血糖 | 可逆性や苦痛緩和の介入がある。意思確認不能の原因にもなる。 | 片麻痺、共同偏視、けいれん、血糖異常 |
++| 中 | 薬剤性過鎮静・オピオイド過量 | 終末期症状と誤認しやすく、調整可能な場合がある。 | 新規増量、縮瞳、呼吸数低下、腎機能悪化 |
++| 中 | 尿閉・便秘・疼痛・せん妄 | 生命維持治療の議論の前に、強い苦痛の原因として対応できる。 | 下腹部膨満、便秘、不穏、体動時痛 |
++| 中 | 虐待・ネグレクト・搬送背景の不一致 | 「終末期」という説明で医療安全・権利擁護の問題を見逃す危険がある。 | 説明不一致、外傷、介護疲弊、受診遅れ |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・血糖 | すぐ対応できる可逆的異常を拾う。 | 数値だけで治療強度を決めず、苦痛と本人目標を合わせて見る。 |
++| 心電図 | 致死的不整脈、急性冠症候群、電解質異常の手がかり。 | 侵襲治療を望まない場合も、症状緩和や説明に役立つことがある。 |
++| 血算・電解質・腎機能・肝機能・CRP | 感染、貧血、腎不全、薬剤蓄積などを評価する。 | 検査結果が治療方針を変えないなら採血の負担を考える。 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝性異常の重症度を見る。 | 挿管・ICUをしない方針でも、酸素・NPPV・緩和薬調整の参考になる。 |
++| 胸部X線・超音波 | 肺炎、心不全、胸水、気胸、尿閉などを評価する。 | ベッドサイドで負担を抑えられる検査を優先する。 |
++| CT | 脳卒中、出血、肺塞栓、腹部急症などの診断。 | 搬送・造影・待機の負担が本人目標に合うかを事前に考える。 |
++
++## 治療・マネジメント
++
++- **治療範囲を4層で考える**  
++  1) 苦痛緩和と基本ケア、2) 可逆的原因への低侵襲治療、3) 入院・ICUを含む限定的生命維持治療、4) CPR・挿管・人工呼吸・透析・補助循環などの侵襲的生命維持治療、に分ける。
++- **DNARを拡大解釈しない**  
++  DNARは心停止時CPRの不開始に関する指示であり、その他の治療や看護を自動的に制限するものではない [4], [9]。
++- **医学的適応が乏しい治療は、代替案とセットで説明する**  
++  「挿管はしません」ではなく、「人工呼吸器で元の生活に戻る見込みは極めて低く、苦痛と負担が大きいと判断します。その代わり呼吸苦を和らげる酸素、体位、薬剤、そばにいる環境を整えます」と説明する。
++- **緩和ケアは早く始める**  
++  呼吸困難には体位調整、送風、酸素の適応評価、原因治療、薬物療法を組み合わせる。進行性疾患の呼吸困難では、病態と目標に応じてオピオイドを含む薬物療法が検討される [5]。
++- **日本での注意**  
++  オピオイド、鎮静薬、抗菌薬、輸液、NPPV、在宅酸素・在宅医療資源は、国内添付文書、保険適用、院内規定、麻薬管理、施設間連携に従う。モルヒネ注射剤は呼吸抑制など重大な副作用に注意し、投与量・投与経路は添付文書、緩和ケア専門家、院内プロトコルに沿って調整する [5], [6]。
++- **始めた治療を見直してよい**  
++  海外倫理指針では、治療を開始した後でも、反応や本人の目標が明らかになった時点で中止・差し控えを再検討できるとされる [8], [9]。日本でも、本人意思と医療・ケアチームの話し合い、医学的妥当性を踏まえて慎重に判断する [1]。
++- **記録する内容**  
++  本人の意思、判断能力、ACP文書の有無、家族等から得た本人価値観、医学的判断、合意した治療範囲、説明者・同席者、再評価時点を書く。
++
++## 図解
++
++![終末期患者の救急搬送における治療方針の判断フロー](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_01.png)
++
++![救急外来で終末期患者を診る時の見逃し・検査・治療アルゴリズム](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_02.png)
++
++![家族説明とDNARの注意点](../../assets/diagrams/終末期患者の救急搬送でどこまで治療するかどう考えるか/終末期患者の救急搬送でどこまで治療するかどう考えるか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は医学的に「終末期」または生命維持治療の限界に近い状態といえるか。可逆的病態はどこまで評価済みか。
++- 本人の判断能力は現在あるか。過去のACPやDNAR記録は、今の状況に適用できる内容か。
++- CPR、挿管、人工呼吸、ICU、昇圧薬、透析、輸血、抗菌薬、輸液、酸素、鎮痛・鎮静をそれぞれどう扱うか。
++- 家族等の発言は本人意思の推定か、家族自身の希望か。意見不一致がある場合、誰が調整するか。
++- 院内のDNAR書式、倫理コンサルト、緩和ケア、在宅主治医連絡、死亡確認後の手続きはどう進めるか。
++
++## 患者説明
++
++- 「まず、息苦しさや痛みを和らげる対応をすぐに行います。」
++- 「同時に、ご本人が大切にしてきたこと、以前に話していた希望、今の医学的な見通しを確認して、治療の範囲を一緒に整理します。」
++- 「心臓が止まった時の心肺蘇生を行わない方針と、今できる治療や緩和ケアを行わないことは同じではありません。」
++- 「人工呼吸器や心肺蘇生のような強い治療が、回復よりも苦痛を増やす可能性が高い場合があります。その場合も、苦しさを取る医療は続けます。」
++- 「今決めた方針は、状態の変化や新しい情報に応じて見直します。」
++
++## ピットフォール
++
++- 「終末期」「DNAR」と聞いた瞬間に、ABCDE、鎮痛、呼吸困難緩和、可逆的原因検索を止めてしまう。
++- DNARを「酸素も輸液も抗菌薬も入院も不要」という包括指示として扱う。
++- 家族に「どうしますか」と丸投げし、本人の価値観を確認しない。
++- ACP文書の存在だけで現在の本人意思を確認しない。意思は変わりうる [1]。
++- 医学的適応が乏しい治療を「家族が希望したから」と無批判に開始する、または逆に一方的に拒否する。
++- 「治療中止」と「苦痛緩和」を対立させて説明し、患者・家族に見捨てられ感を与える。
++- 説明内容、合意した治療範囲、再評価予定を記録しない。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で病歴聴取が難しい患者から何を聞くべきか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドラインの改訂について. 2018. https://www.mhlw.go.jp/stf/houdou/0000197665.html
++
++[2] 厚生労働省. 自分らしく生きるための「人生会議」ポータルサイト. 2026. https://www.mhlw.go.jp/acp-jinseikaigi/
++
++[3] 日本救急医学会・日本集中治療医学会・日本循環器学会. 救急・集中治療における終末期医療に関するガイドライン ～3学会からの提言～. 2014. https://www.jaam.jp/info/2014/info-20141104_02.html
++
++[4] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2017. https://www.jsicm.org/news/news170316.html
++
++[5] 日本緩和医療学会. 進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン（2023年版）. 2023. https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=1390
++
++[6] 医薬品医療機器総合機構. モルヒネ塩酸塩注射液 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/8114401A3093_2?user=1
++
++[7] American College of Emergency Physicians. Ethical Issues at the End of Life. 2020. https://www.acep.org/patient-care/policy-statements/ethical-issues-at-the-end-of-life
++
++[8] American College of Emergency Physicians. Ethical Issues of Resuscitation. Revised 2021. https://www.acep.org/patient-care/policy-statements/ethical-issues-of-resuscitation/
++
++[9] American Medical Association. Code of Medical Ethics Opinion 5.4: Orders Not to Attempt Resuscitation (DNAR). https://code-medical-ethics.ama-assn.org/ethics-opinions/orders-not-attempt-resuscitation-dnar
++
++[10] National Institute for Health and Care Excellence. End of life care for adults: service delivery (NICE Guideline NG142). 2019. https://www.ncbi.nlm.nih.gov/books/NBK547815/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T11:05:02.900454Z ERROR codex_core::session: failed to record rollout items: thread 019dce91-b1af-71f0-a8a2-f8b06541609e not found
+tokens used
+296,122
+

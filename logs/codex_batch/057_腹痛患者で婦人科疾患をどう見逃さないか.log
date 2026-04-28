@@ -1,0 +1,3566 @@
+[START] 2026-04-27 19:23:03
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 腹痛患者で婦人科疾患をどう見逃さないか
+- 実タイトル: 腹痛患者で婦人科疾患をどう見逃さないか
+- 説明: 妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を考える習慣を身につける。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/腹痛・消化管出血
+- 記事ファイル: content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+- 図解保存先: content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか
+- 図解ファイル接頭辞: 腹痛患者で婦人科疾患をどう見逃さないか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `腹痛患者で婦人科疾患をどう見逃さないか_01.png`, `腹痛患者で婦人科疾患をどう見逃さないか_02.png`, `腹痛患者で婦人科疾患をどう見逃さないか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+**作成・更新した記事**
+- [腹痛患者で婦人科疾患をどう見逃さないか.md](</c/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md>)
+
+**作成した図解ファイル**
+- `content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png`
+- `content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png`
+- `content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png`
+
+`$imagegen` の組み込みモードでPNGラスター図解を3枚生成し、プロジェクト内へコピーしてからMarkdownリンクを挿入しました。
+
+**確認した日本の主要ソース**
+- 日本産科婦人科学会・日本産婦人科医会：産婦人科診療ガイドライン 産科編2023
+- 日本産科婦人科学会・日本産婦人科医会：産婦人科診療ガイドライン 婦人科外来編2023
+- 日本性感染症学会：性感染症診断・治療ガイドライン2020
+- PMDA：セフトリアキソン、メトロニダゾール、メトトレキサート関連情報
+
+**確認した海外・国際主要ソース**
+- ACOG：Adnexal Torsion in Adolescents
+- CDC：STI Treatment Guidelines 2021, PID
+- ACR：Acute Pelvic Pain in the Reproductive Age Group
+- NICE：Ectopic pregnancy and miscarriage
+
+**確認結果**
+- UTF-8指定でmojibake検索: 問題なし
+- 画像リンク実在確認: 5リンクすべてTrue
+- SVG / Mermaid / HTML/CSS / Canvas / Graphviz / PlantUML等の図解代替: 混入なし
+- 既存ノートへのwikilink: 実在確認済み
+- 参考文献: 10件、URL付き、本文引用あり
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce76-c93d-7d53-963a-d077e1c5be98
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 腹痛患者で婦人科疾患をどう見逃さないか
+- 実タイトル: 腹痛患者で婦人科疾患をどう見逃さないか
+- 説明: 妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を考える習慣を身につける。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/腹痛・消化管出血
+- 記事ファイル: content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+- 図解保存先: content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか
+- 図解ファイル接頭辞: 腹痛患者で婦人科疾患をどう見逃さないか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `腹痛患者で婦人科疾患をどう見逃さないか_01.png`, `腹痛患者で婦人科疾患をどう見逃さないか_02.png`, `腹痛患者で婦人科疾患をどう見逃さないか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:23:04.675274Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用するスキルは、臨床エビデンス評価、研修医クリニカルクエスチョン作成、imagegen の3つです。まずテンプレートと既存記事の書式を確認し、その後に日英の根拠資料を確認して本文と図解を作ります。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw '.agents/skills/研修医クリニカルクエスチョン作成/SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'content/80_テンプレート/Template｜クリニカルクエスチョン.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw '.agents/skills/臨床エビデンス評価/SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'C:\\Users\\mtmoi\\.codex\\skills\\.system\\imagegen\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 980ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 982ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 1008ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 1089ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for normal image generation, editing, and simple transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for the CLI/API/model path, or after the user explicitly confirms a true model-native transparency fallback with `gpt-image-1.5`. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- If the user explicitly asks for a transparent image/background, stay on built-in `image_gen` first: prompt for a flat removable chroma-key background, then remove it locally with the installed helper at `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`. Treat this as a model/path downgrade and ask the user before doing it, unless the user has already explicitly requested `gpt-image-1.5`, `scripts/image_gen.py`, or CLI fallback.
+- If a transparent request appears too complex for clean chroma-key removal, asks for true/native transparency, or local removal fails validation, explain that true transparency requires CLI `gpt-image-1.5 --background transparent --output-format png` because `gpt-image-2` does not support `background=transparent`, then ask whether to proceed. Run the CLI fallback only after the user confirms.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+Local post-processing helper:
+- `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`: removes a flat chroma-key background from a generated image and writes a PNG/WebP with alpha. Prefer auto-key sampling, soft matte, and despill for antialiased edges.
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including simple transparent-output requests; fallback CLI only if explicitly requested or after the user explicitly confirms a transparent-output fallback.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, follow the transparent image guidance below: generate with built-in `image_gen` on a flat chroma-key background, copy the selected output into the workspace or `tmp/imagegen/`, run the installed `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py` helper, and validate the alpha result before using it. If this path looks unsuitable or fails, ask before switching to CLI `gpt-image-1.5`.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Transparent-image requests still use built-in `image_gen` first. Because the built-in tool does not expose a true transparent-background control, create a removable chroma-key source image and then convert the key color to alpha locally.
+
+Default sequence:
+1. Use built-in `image_gen` to generate the requested subject on a perfectly flat solid chroma-key background.
+2. Choose a key color that is unlikely to appear in the subject: default `#00ff00`, use `#ff00ff` for green subjects, and avoid `#0000ff` for blue subjects.
+3. After generation, move or copy the selected source image from `$CODEX_HOME/generated_images/...` into the workspace or `tmp/imagegen/`.
+4. Run the installed helper path, not a project-relative script path:
+   ```bash
+   python "${CODEX_HOME:-$HOME/.codex}/skills/.system/imagegen/scripts/remove_chroma_key.py" \
+     --input <source> \
+     --out <final.png> \
+     --auto-key border \
+     --soft-matte \
+     --transparent-threshold 12 \
+     --opaque-threshold 220 \
+     --despill
+   ```
+5. Validate that the output has an alpha channel, transparent corners, plausible subject coverage, and no obvious key-color fringe. If a thin fringe remains, retry once with `--edge-contract 1`; use `--edge-feather 0.25` only when the edge is visibly stair-stepped and the subject is not shiny or reflective.
+6. Save the final alpha PNG/WebP in the project if the asset is project-bound. Never leave a project-referenced transparent asset only under `$CODEX_HOME/*`.
+
+Prompt transparent requests like this:
+
+```text
+Create the requested subject on a perfectly flat solid #00ff00 chroma-key background for background removal.
+The background must be one uniform color with no shadows, gradients, texture, reflections, floor plane, or lighting variation.
+Keep the subject fully separated from the background with crisp edges and generous padding.
+Do not use #00ff00 anywhere in the subject.
+No cast shadow, no contact shadow, no reflection, no watermark, and no text unless explicitly requested.
+```
+
+Do not automatically use CLI `gpt-image-1.5 --background transparent --output-format png` instead of chroma keying. Ask the user first when the user asks for true/native transparency, when local removal fails validation, or when the requested image is complex: hair, fur, feathers, smoke, glass, liquids, translucent materials, reflective objects, soft shadows, realistic product grounding, or subject colors that conflict with all practical key colors.
+
+Use a concise confirmation like:
+
+```text
+This likely needs true native transparency. The default built-in path uses a chroma-key background plus local removal, but true transparency requires the CLI fallback with gpt-image-1.5 because gpt-image-2 does not support background=transparent. It also requires OPENAI_API_KEY. Should I proceed with that CLI fallback?
+```
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural 窶・candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup 窶・product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup 窶・app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram 窶・diagrams/infographics with structured layout and text.
+- scientific-educational 窶・classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing 窶・campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual 窶・slide, chart, workflow, and data-heavy business visuals.
+- logo-brand 窶・logo/mark exploration, vector-friendly.
+- illustration-story 窶・comics, children窶冱 book art, narrative scenes.
+- stylized-concept 窶・style-driven concept art, 3D/stylized renders.
+- historical-scene 窶・period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization 窶・translate/replace in-image text, preserve layout.
+- identity-preserve 窶・try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit 窶・remove/replace a specific element (including interior swaps).
+- lighting-weather 窶・time-of-day/season/atmosphere changes only.
+- background-extraction 窶・transparent background / clean cutout. Use built-in `image_gen` with chroma-key removal first for simple opaque subjects; ask before using CLI true transparency for complex subjects.
+- style-transfer 窶・apply reference style while changing subject/scene.
+- compositing 窶・multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render 窶・drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, use the built-in-first chroma-key workflow unless the request is complex enough to need true CLI transparency; ask before switching to CLI `gpt-image-1.5`.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the request needs true model-native transparent output.
+- If a transparent request may need CLI fallback, ask before using `gpt-image-1.5` unless the user already explicitly requested `gpt-image-1.5`, `scripts/image_gen.py`, or CLI fallback. Explain that the built-in chroma-key path is the default, but true transparency requires `gpt-image-1.5` because `gpt-image-2` does not support `background=transparent`.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Required for local chroma-key removal and optional downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Do not load or use it unless the user explicitly chooses CLI mode or explicitly confirms a transparent request's true CLI transparency fallback.
+- `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`: local post-processing helper for built-in transparent-image requests.
+
+
+codex
+テンプレートファイル自体に mojibake が混じっているため、その文字列は踏襲せず、AGENTS.md にある標準ヘッダーと同じ構造を日本語で復元して使います。次に既存記事の実運用フォーマットと関連ノート候補を確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | Select-Object -First 80' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "婦人科|妊娠|異所性|卵巣|骨盤内炎症|腹痛" content' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Force 'content/01_救急・初期対応/腹痛・消化管出血' | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 915ms:
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:59:| 高 | 大動脈解離/急性大動脈症候群 | 破裂、心タンポナーデ、脳梗塞、臓器虚血を来す | 突然発症、最大強度で開始、背部痛、移動痛、血圧左右差、神経症状、Marfan症候群、妊娠・産褥[4][5] |
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:60:| 高 | 肺塞栓 | ショック、低酸素、突然死につながる | 呼吸困難、胸膜痛、失神、頻脈、低酸素、DVT症状、手術・長期臥床・悪性腫瘍・妊娠産褥[6][7][8] |
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:76:| 造影CT | 大動脈解離、肺塞栓、他の胸腹部疾患の評価 | 腎機能、造影剤アレルギー、妊娠可能性、搬送中の安全性を確認する[4][6] |
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者で心電図はいつ取るべきか.md:96:- 抗血小板薬・抗凝固薬を開始する前に、大動脈解離や出血リスク、アレルギー、妊娠可能性をどう確認するか。
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者で心電図はいつ取るべきか.md:103:- 「薬を使う場合は、アレルギー、出血しやすさ、胃潰瘍、喘息、妊娠の可能性などを確認してから判断します。」
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:63:| 高 | 出血・脱水・敗血症 | 代償性洞性頻脈を止めると循環が悪化しうる | 発熱、感染巣、出血、腹痛、皮膚冷感、乳酸上昇 |
+content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md:54:- **出血・閉塞性ショックを見逃さない。** 外傷、消化管出血、腹腔内出血、産婦人科出血、大動脈疾患、肺塞栓、緊張性気胸、心タンポナーデは、皮膚所見が悪くなってからでは遅い。
+content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md:61:| 高 | 出血性ショック | 若年者や代償期では血圧低下が遅れる | 頻脈、脈圧狭小、冷汗、腹痛、下血、外傷、抗凝固薬 |
+content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md:61:| 高 | 出血性ショック | 輸液・昇圧薬だけでは悪化し、輸血・止血が必要 | 外傷、吐下血、腹痛、貧血進行、FAST陽性、抗凝固薬 |
+content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:57:| 高 | 出血性ショック | 昇圧薬だけでは組織酸素供給を改善しにくく、止血・輸血が遅れる | 外傷、消化管出血、腹痛、Hb低下、FAST陽性、抗凝固薬 |
+content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:101:- MAP目標を 65 mmHg でよいか、慢性高血圧、頭部病変、心筋虚血、妊娠などで調整が必要か。
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:32:- 大量輸血があり得ると感じた時点で、上級医、救急、外科、産婦人科、内視鏡、IVR、麻酔科、輸血部へ同時に連絡する。[1],[2],[3]
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:60:| 高 | 破裂性大動脈瘤・大動脈解離破裂 | 輸血と同時に外科・血管内治療へ直結する。 | 突然の腹痛・背部痛、拍動性腫瘤、高齢、循環虚脱 |
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:129:- `content/00_MOC/MOC｜小児・産婦人科.md`
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:137:[3] 日本産科婦人科学会. 産科危機的出血への対応指針 2022 のお知らせ. 2022-06-03. https://www.jsog.or.jp/medical/867/
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:67:| 中 | チアミン欠乏・ウェルニッケ脳症 | ブドウ糖投与だけで背景を見逃すと遷延する | アルコール、低栄養、妊娠悪阻、眼球運動障害、失調 [8] |
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:91:- **チアミン欠乏リスク:** アルコール使用、低栄養、妊娠悪阻、長期絶食、担癌、透析などではチアミン欠乏を考える。日本のチアミン製剤添付文書ではウェルニッケ脳炎/脳症が効能に含まれる製剤がある [8]。
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:44:5. 挿管の前に「この患者は挿管で悪くならないか」を見る。ショック、重度低酸素、重症喘息・COPD、頭蓋内圧亢進疑い、妊娠、肥満、頸椎損傷疑い、困難気道では、準備不足の挿管が危険になる。[2],[4],[9]
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:102:- 困難気道、頸椎損傷、ショック、頭蓋内圧亢進、妊娠、肥満、上気道病変のリスクはあるか。
+content\01_救急・初期対応\意識障害・けいれん\失神とけいれんをどう見分けるか.md:81:- てんかん発作が疑わしい場合：発作持続、反復、外傷、妊娠、感染、中毒、初発、高齢発症、神経脱落症状を確認し、神経内科・救急上級医へ相談する[3,4,6]。
+content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md:51:- **応援を呼ぶ基準**: GCS 8以下、気道保持困難、嘔吐反復、SpO2低下、呼吸数低下、低血圧、低体温、けいれん、外傷疑い、暴力・自傷他害リスク、妊娠可能性、未成年、同伴者不在では早めに上級医へ共有する。
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:32:- ベンゾジアゼピンで止まらない、または再燃する場合は、30分を待たずに第2段階薬へ進む。候補はホスフェニトイン、フェノバルビタール、レベチラセタムなどで、禁忌、妊娠可能性、肝機能、心伝導障害、腎機能、院内採用薬を確認する [1,7-9]。
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:34:- 治療と同時に原因検索を行う。低血糖、低Na血症、脳卒中、頭部外傷、中枢神経感染症、中毒、抗発作薬中断、妊娠関連、非けいれん性重積を見逃さない [1,3,4]。
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:54:- 発作開始時刻、既往、抗発作薬内服、飲酒・離脱、妊娠可能性、感染徴候、頭部外傷、中毒・服薬内容、透析や電解質異常の背景を確認する。
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:66:| 中 | 妊娠関連、子癇 | 母体・胎児双方の緊急対応が必要 | 妊娠可能年齢、高血圧、蛋白尿、産褥期 |
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:80:| 妊娠反応、毒物スクリーニング | 妊娠関連、中毒の拾い上げ | 結果を待たずに救命処置を進める |
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:114:- 妊娠可能性、重症肝疾患、心伝導障害、腎機能障害、薬物中毒、オピオイド併用、人工呼吸管理の可否は薬剤選択に影響する。
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:131:- 第2段階薬の選択。心疾患、肝疾患、腎機能、妊娠可能性、中毒、既服薬を踏まえて確認する。
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:31:- 血糖は早く測る。低血糖は可逆的で、発作・意識障害の原因として見逃せない。栄養不良、アルコール使用、妊娠悪阻などが疑われる場合はチアミンも考慮する。
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:33:- 発作が止まっても終わりではない。低血糖、低Na血症、低酸素、頭蓋内出血・脳卒中、髄膜炎・脳炎、中毒・離脱、妊娠関連、外傷を並行して探す[6][8][9]。
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:39:1. まず「今、危ないか」を見る。周囲の危険物、転落、外傷、嘔吐、気道閉塞、低酸素、チアノーゼ、ショック、妊娠、発熱、頭部外傷を同時に確認する。
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:53:- 止まらない場合: ベンゾジアゼピンを漫然と反復せず、第2段階抗けいれん薬、気管挿管、ICU、神経内科/脳神経外科、小児・産婦人科などへ早期にエスカレーションする[1][6][8][9]。
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:65:| 高 | 妊娠関連・子癇 | 母体・胎児双方の緊急対応が必要 | 妊娠後半から産褥、頭痛、血圧高値、蛋白尿 |
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:90:- 第2段階治療: ベンゾジアゼピンで止まらない場合は、ホスフェニトイン、レベチラセタム、バルプロ酸、フェノバルビタールなどを施設方針に従って検討する。薬剤選択は妊娠、肝障害、心伝導障害、内服歴、禁忌を確認して上級医と決める[1][6][8][9]。
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:98:- 妊娠関連発作、子癇、小児、頭部外傷、低Na血症、薬毒物は、成人てんかん重積の標準アルゴリズムだけでは足りない。産婦人科、小児科、脳神経外科、集中治療、救急科へ早めに相談する。
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:114:- 血糖、Na、低酸素、頭蓋内病変、感染、中毒・離脱、妊娠関連のどれを最優先に疑うか。
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:122:- 「原因には血糖や電解質の異常、感染、脳の病気、薬やアルコール、妊娠に関連するものなどがあります。発作が止まった後も検査と経過観察が必要です。」
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:130:- 発作が止まったため、頭部外傷、脳卒中、髄膜炎・脳炎、中毒、妊娠関連を見逃す。
+content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:41:1. **まず危険サインを見る。** 低血圧、頻呼吸、低酸素、意識障害、冷汗・末梢冷感、乏尿、強い胸痛・腹痛、重症感染徴候があれば、乳酸値の理由を詰める前にショック対応として扱う。[1], [2]
+content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:62:| 高 | 腸管虚血・四肢虚血 | 初期所見が乏しくても致命的。乳酸上昇は遅れて出ることもある。 | 強い腹痛、心房細動、血便、代謝性アシドーシス、疼痛と所見の不一致 |
+content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:59:| 高 | 大量出血・外傷・消化管出血 | 輸液だけでは解決せず、止血と輸血が必要 | 外傷、吐下血、腹痛、貧血、FAST陽性、抗凝固薬 |
+content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:66:| 高 | アナフィラキシー | 皮膚症状が乏しくてもあり得る。アドレナリン遅延が危険 | 急な低血圧、喘鳴、腹痛、蕁麻疹、曝露歴[4][5] |
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:46:   外傷、吐下血、黒色便、発熱、悪寒、胸痛、突然の呼吸困難、手術後・長期臥床、透析、心不全、薬剤、アレルゲン曝露、妊娠・産褥を短く拾う。
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:61:- 出血が疑わしければ、輸液だけで時間を使わず、止血、輸血、外科・IVR・産婦人科などの介入先を早く呼ぶ。
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:67:| 高 | 出血性ショック | 初期は血圧が保たれることがある | 外傷、吐下血、黒色便、腹痛、抗凝固薬、Hb低下、腹腔内液体 |
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:30:- 低血圧、失神、意識変容、喘鳴、嗄声、咽頭違和感、持続する強い腹痛・反復嘔吐が急に出たら、まずアナフィラキシーショックを鑑別の上位に置く。[1],[2]
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:77:  喘鳴だけに見えても、食物・薬剤・蜂毒・造影剤後の急な全身症状、低血圧、皮膚粘膜症状、腹痛・嘔吐があればアナフィラキシーを考える。
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:133:- β遮断薬内服、妊娠、高齢、冠動脈疾患、喘息合併などで注意すべき点。
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:39:2. **症候別に「帰せない疾患」を再検索する。** 胸痛ならACS・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら腸管虚血・穿孔・異所性妊娠、発熱なら敗血症など、致死性と時間依存性が高い疾患を先に下げる [1], [3], [5]。
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:48:- まず重症患者として扱うべき所見を探す。意識障害、ショック、呼吸不全、重度疼痛、持続する出血、痙攣、麻痺、敗血症疑い、重症外傷、妊娠関連急症は、帰宅判断より安定化と上級医・専門科相談を優先する [1], [3], [5]。
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:58:| 高 | 大動脈解離 | 痛みが軽くても致死的、神経症状や腹痛で来ることがある | 移動する痛み、左右差、神経症状、失神 |
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:63:| 中 | 異所性妊娠・卵巣捻転 | 若年女性の腹痛では妊娠反応を忘れると危険 | 妊娠可能年齢、下腹部痛、性器出血、失神 |
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:75:| 尿検査・妊娠反応 | 尿路感染、血尿、脱水、妊娠関連急症を確認する | 妊娠可能年齢の腹痛・失神・出血では妊娠反応を省略しない |
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:82:- NSAIDsは便利だが、消化性潰瘍、重篤な腎機能障害、重篤な心機能不全、アスピリン喘息、妊娠後期などで禁忌・注意がある。日本では添付文書と院内採用薬の用法用量を確認する [9]。
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:91:- 処方はPMDA添付文書、院内採用薬、保険適用、妊娠・授乳、腎機能、併用薬を確認する。海外資料の用量やOTC名をそのまま日本の処方に使わない [9], [10]。
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:128:- 帰宅処方でNSAIDsやアセトアミノフェンを出す際、禁忌、腎機能、肝障害、妊娠、OTC重複を確認しない [9], [10]。
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:56:- **最小限の即時検査**: 血糖、12誘導心電図、血液ガス・乳酸、採血、血液培養、尿検査、妊娠反応、必要な画像を目的別に追加する。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:41:2. **「見逃すと死ぬ・障害が残る疾患」を症候別に再検索する。** 非特異的症状ほど、脳卒中、心筋梗塞、大動脈解離、肺塞栓、敗血症、髄膜炎、腹部穿孔、異所性妊娠、中毒、外傷を再確認する[4]。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:51:- **初期検査を目的別に選ぶ。** 心電図、血糖、妊娠反応、尿検査、血液ガス、乳酸、CBC、生化学、凝固、トロポニン、Dダイマー、感染検査、画像は、症候と危険疾患から逆算して選ぶ。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:62:| 高 | 肺塞栓 | 呼吸循環破綻、症状が非特異的 | 息切れ、胸痛、頻脈、低酸素、下肢腫脹、悪性腫瘍、手術・臥床、妊娠・産褥 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:65:| 高 | 異所性妊娠・卵巣茎捻転 | 妊娠可能年齢では診断遅れが危険 | 腹痛、性器出血、失神、妊娠反応、下腹部痛 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:81:| 妊娠反応 | 妊娠関連救急の見逃し防止 | 妊娠可能年齢では症状にかかわらず早めに確認する。 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:82:| 尿検査 | 感染、血尿、ケトン、脱水 | 尿路感染と決めつけず、発熱・腹痛の他疾患を再確認する。 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:144:- 高齢者、免疫不全、妊娠、抗凝固薬内服、認知症、独居を通常リスクと同じに扱う。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:152:- 関連ノート候補（未リンク）: ABCDE評価、ショックの初期対応、胸痛の救急対応、腹痛の救急対応、めまい・頭痛の危険徴候、敗血症の初期対応、造影CTの適応と注意。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:33:- 主訴別には、胸痛なら急性冠症候群・大動脈解離・肺塞栓、頭痛ならくも膜下出血・髄膜炎、腹痛なら虚血・穿孔・出血・妊娠関連疾患、呼吸困難なら気胸・肺塞栓・心不全・敗血症、意識障害なら低血糖・脳卒中・中毒を先に置く[4]-[9]。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:34:- 異常バイタル、突然発症、最大強度まで急速に達する痛み、神経脱落、ショック、免疫不全、抗凝固薬内服、妊娠・産褥、高齢、再診・悪化例は、主訴を問わず上級医相談の閾値を下げる[1],[2],[4]。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:46:   突然発症、最悪の痛み、神経症状、失神、ショック、発熱と項部硬直、腹膜刺激、出血、妊娠可能性、抗凝固薬、免疫抑制、外傷、高齢、再診は、単独でも判断を引き上げる。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:73:| 高 | 急性腹症 | 穿孔、虚血、出血は進行が速い | 腹膜刺激、持続増悪、ショック、血便、吐血、妊娠可能性、高齢[9] |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:87:| 妊娠反応 | 妊娠関連疾患、画像・薬剤選択の前提確認 | 妊娠可能年齢の腹痛・出血・失神では忘れない |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:88:| CT・超音波・X線 | 出血、穿孔、肺炎、気胸、解離、尿路閉塞などの評価 | 画像の種類と造影可否は腎機能、妊娠、緊急度、施設運用で変わる |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:125:- 「胸痛ではない」ACS、「頭痛だけ」のSAH、「腹痛が軽い」腸管虚血、「発熱がない」敗血症を見落とす。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:51:- **採血**: CBC、生化学、腎機能、電解質、肝胆道系、凝固、血液ガス・乳酸、心筋トロポニン、妊娠反応、血液型・交差適合の準備などは、主訴と重症度で目的を持って選ぶ。敗血症疑いでは乳酸測定と血液培養2セットを早期に考える[6,7]。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:65:| 高 | 外傷性出血・内出血 | 低血圧が出る前から循環不全が進むことがある | 受傷機転、腹痛、骨盤痛、抗凝固薬、皮膚冷感、FAST陽性 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:66:| 中 | 異所性妊娠・産婦人科救急 | 妊娠可能年齢では腹痛・失神・出血の鑑別に必須 | 月経遅延、下腹部痛、不正出血、ショック |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:82:| 妊娠反応 | 妊娠関連救急、薬剤、画像検査の判断 | 妊娠可能年齢の腹痛・失神・出血では低い閾値で確認する |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:87:- **初動で進めやすいもの**: 酸素投与の準備、モニター装着、バイタル反復、末梢静脈路、採血、血糖測定、12誘導心電図、尿検査、妊娠反応、血液培養、標準予防策は、患者安全に直結し、後続判断の土台になる[1,2,6]。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md:33:- 最初に聞くのは「主訴」よりも、**発症時刻、最後に普段通りだった時刻、直前の出来事、薬剤、アレルギー、既往、妊娠可能性、最終飲食** である。これは脳卒中、心筋梗塞、敗血症、外傷、中毒、低血糖、緊急手術・鎮静の判断に直結する[3][6][9]。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md:43:4. **症状が話せるならOPQRST**: Onset、Provocation/Palliation、Quality、Region/Radiation、Severity、Time courseを短く聞く。胸痛、腹痛、頭痛、背部痛、四肢痛で特に有用。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md:83:- 鎮痛・鎮静・処置が必要な時は、最終飲食、アレルギー、内服薬、既往、妊娠可能性を確認する。確認できない場合は「不明」と明記し、リスクを上級医と共有する。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md:100:- 高CO2血症リスク、妊娠、小児、高齢者、終末期方針など、通常のABCDEに加えて配慮すべき点があるか。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md:69:| 高 | 大出血・重症外傷 | 見た目以上に出血・臓器損傷が進むことがある | 高エネルギー外傷、抗凝固薬、腹痛、骨盤痛、外出血、意識変容 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md:94:- **薬剤・用量の注意**: 本CQはトリアージの考え方が主題であり、特定薬剤の推奨や用量は扱わない。実際に鎮痛、鎮静、抗菌薬、抗凝固薬、昇圧薬などを使う場合は、PMDA情報、添付文書、院内採用薬、腎機能、妊娠、小児・高齢者、禁忌を確認する。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md:124:- **痛みを軽視する**: 激しい胸痛、頭痛、腹痛、背部痛、精巣痛、四肢虚血痛は、バイタルが安定していても時間依存性疾患を含む。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:31:- 胸痛、呼吸困難、失神、意識障害、ショック、重症感染疑い、急性腹症、外傷、妊娠可能性では、見逃すと時間依存で悪化する疾患を先に置く。[3][5]
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:33:- 尿検査・尿培養は、尿路症状、発熱源検索、妊娠、腎・代謝評価など目的がある時に使う。無症候性細菌尿を拾って抗菌薬過剰につなげない。[9]
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:41:2. **時間依存疾患を先に仮説化する。** ACS、大動脈解離、肺塞栓、脳卒中、敗血症、出血性ショック、異所性妊娠、絞扼・穿孔、髄膜炎、DKA/HHS、中毒を「まず除外したい病態」として置く。[1][3][5]
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:44:5. **再評価でセットを更新する。** 初回で正常でも、胸痛の反復心電図・シリアルトロポニン、敗血症の乳酸再評価、腹痛の経時的診察など、時間で情報量が増える疾患がある。[3][4][5]
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:63:| 高 | 異所性妊娠・婦人科緊急 | 妊娠可能性を聞き漏らすと画像・治療方針を誤る | 下腹痛、不正出血、失神、妊娠反応陽性 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:64:| 中 | DKA/HHS・低血糖 | 意識障害や腹痛の背景に隠れる | 糖尿病、脱水、頻呼吸、血糖異常、ケトン、血ガス |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:78:| Dダイマー | PE・DVT・解離などの低から中等度リスク例で除外補助 | 高齢者、炎症、術後、妊娠で偽陽性が多い。検査前確率なしに出さない。 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:79:| 尿定性・尿沈渣 | 尿路症状、腎疾患、糖・ケトン、妊娠可能性の補助 | 尿路症状なしの陽性だけでUTIと断定しない。[9] |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:80:| 尿/血清hCG | 妊娠可能性がある腹痛、失神、出血、画像・薬剤判断 | 本人申告だけに頼らず、診療上必要な場面では検査を検討する。 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:95:| 腹痛 | 穿孔、腸管虚血、胆道、膵炎、尿路結石、婦人科緊急 | 診察所見、妊娠反応、採血、尿、必要時エコー/CT。鎮痛で再評価を忘れない。 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:104:- 尿培養や広域抗菌薬は「尿が汚い」だけで始めない。症状、発熱、炎症、画像、閉塞、カテーテル、妊娠、免疫不全など、感染として扱う理由を明確にする。[9]
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:134:- 胸痛で初回心電図だけ、敗血症で初回乳酸だけ、腹痛で初回診察だけで安心する。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:137:- 「若い」「元気そう」「検査が正常」を理由に、妊娠、出血、低血糖、中毒、自殺リスクを確認しない。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md:49:- **待機中**: トリアージ時の緊急度が高い、バイタル異常がある、高齢者、免疫不全、妊娠、抗凝固薬内服、独居、症状説明が乏しい場合は、診察待ち・検査待ちの間も観察頻度を上げる。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md:75:| 尿検査・妊娠反応 | 尿路感染、腎泌尿器疾患、妊娠関連疾患の確認 | 妊娠可能年齢では画像・薬剤選択にも影響する |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md:108:- 「帰宅になった場合も、息苦しさ、胸痛、強い腹痛、意識がぼんやりする、ぐったりする、出血が増える、薬を飲んでも症状が悪くなる時は、我慢せず再受診してください。」
+content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:68:| 高 | 出血/循環血液量減少 | 若年者では血圧が保たれる | 頻脈、冷汗、末梢冷感、起立性変化、Hb低下、腹痛、黒色便、外傷 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:94:- **発熱**: 体温の高さだけで緊急度を決めない。意識障害、低血圧、呼吸数増加、皮疹、項部硬直、免疫不全、抗がん薬、妊娠、術後、デバイス感染を組み合わせて判断する。
+content\00_MOC\MOC｜総合入口.md:36:- [[MOC｜小児・産婦人科]]
+content\00_MOC\MOC｜消化器.md:21:- 腹痛で外科疾患をどう見逃さないか
+content\00_MOC\MOC｜小児・産婦人科.md:2:title: "MOC｜小児・産婦人科"
+content\00_MOC\MOC｜小児・産婦人科.md:3:description: "研修医向け小児・産婦人科クリニカルクエスチョンの入口。"
+content\00_MOC\MOC｜小児・産婦人科.md:7:  - 領域/小児・産婦人科
+content\00_MOC\MOC｜小児・産婦人科.md:13:# MOC｜小児・産婦人科
+content\00_MOC\MOC｜小児・産婦人科.md:17:- ここに小児・産婦人科のCQを追加する。
+
+ succeeded in 997ms:
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md
+content\01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md
+content\01_救急・初期対応\意識障害・けいれん\失神とけいれんをどう見分けるか.md
+content\01_救急・初期対応\意識障害・けいれん\低血糖による意識障害を疑ったらどう対応するか.md
+content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md
+content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md
+content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md
+content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md
+content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md
+content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md
+content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md
+content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者で心電図はいつ取るべきか.md
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_03.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_02.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_01.png
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+content\00_MOC\MOC｜輸液・電解質・酸塩基.md
+content\00_MOC\MOC｜血液・腫瘍・輸血.md
+content\00_MOC\MOC｜薬剤・処方・副作用.md
+content\00_MOC\MOC｜膠原病・免疫・アレルギー.md
+content\00_MOC\MOC｜腎臓・泌尿器.md
+content\00_MOC\MOC｜総合入口.md
+content\00_MOC\MOC｜精神・せん妄・睡眠.md
+content\00_MOC\MOC｜神経.md
+content\00_MOC\MOC｜研修医の働き方・学習法.md
+content\00_MOC\MOC｜病棟管理・退院支援.md
+content\00_MOC\MOC｜消化器.md
+content\00_MOC\MOC｜検査・画像・手技.md
+content\00_MOC\MOC｜未分類・インボックス.md
+content\00_MOC\MOC｜救急・初期対応.md
+content\00_MOC\MOC｜感染症・抗菌薬.md
+content\00_MOC\MOC｜心電図・循環器.md
+content\00_MOC\MOC｜小児・産婦人科.md
+content\00_MOC\MOC｜外科・整形・皮膚.md
+content\00_MOC\MOC｜呼吸器.md
+content\00_MOC\MOC｜医療安全・法律・倫理.md
+content\00_MOC\MOC｜内分泌・代謝.md
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_03.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_02.png
+content\assets\diagrams\乳酸値が高い患者をどう解釈するか\乳酸値が高い患者をどう解釈するか_01.png
+content\90_未分類・インボックス\Inbox｜あとで整理.md
+content\90_未分類・インボックス\Draft｜作成中.md
+content\assets\diagrams\けいれん重積状態をどう判断し治療するか\けいれん重積状態をどう判断し治療するか_03.png
+content\assets\diagrams\けいれん重積状態をどう判断し治療するか\けいれん重積状態をどう判断し治療するか_02.png
+content\assets\diagrams\けいれん重積状態をどう判断し治療するか\けいれん重積状態をどう判断し治療するか_01.png
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\assets\diagrams\けいれん発作を見たら最初に何をするか\けいれん発作を見たら最初に何をするか_03.png
+content\assets\diagrams\けいれん発作を見たら最初に何をするか\けいれん発作を見たら最初に何をするか_02.png
+content\assets\diagrams\けいれん発作を見たら最初に何をするか\けいれん発作を見たら最初に何をするか_01.png
+content\assets\diagrams\ショック患者を見たら最初に何をするか\ショック患者を見たら最初に何をするか_03.png
+content\assets\diagrams\ショック患者を見たら最初に何をするか\ショック患者を見たら最初に何をするか_02.png
+content\assets\diagrams\ショック患者を見たら最初に何をするか\ショック患者を見たら最初に何をするか_01.png
+
+ succeeded in 1052ms:
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'content/01_救急・初期対応/ABCDE・一次評価/救急外来で初期検査セットはどのように選ぶか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'content/01_救急・初期対応/ABCDE・一次評価/救急患者の帰宅可否はどう判断するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path 'content/01_救急・初期対応/腹痛・消化管出血'; Test-Path 'content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 792ms:
+---
+title: "謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺・
+description: "陦豸ｲ讀懈渊繝ｻ陦繧ｬ繧ｹ繝ｻ蠢・崕蝗ｳ繝ｻ逕ｻ蜒上・蟆ｿ讀懈渊繧偵∽ｸｻ險ｴ縺ｨ驥咲裸蠎ｦ縺ｫ蠢懊§縺ｦ驕惹ｸ崎ｶｳ縺ｪ縺城∈縺ｶ閠・∴譁ｹ繧呈紛逅・☆繧九・
+aliases:
+  - "謨第･蛻晄悄讀懈渊"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺・
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺・
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂縺ｧ縲∬｡豸ｲ讀懈渊繝ｻ陦繧ｬ繧ｹ繝ｻ蠢・崕蝗ｳ繝ｻ逕ｻ蜒上・蟆ｿ讀懈渊繧偵∽ｸｻ險ｴ縺ｨ驥咲裸蠎ｦ縺ｫ蠢懊§縺ｦ驕惹ｸ崎ｶｳ縺ｪ縺城∈縺ｶ縺ｫ縺ｯ縺ｩ縺・・∴繧九°縲・
+## 縺ｾ縺夂ｵ占ｫ・
+- 蛻晄悄讀懈渊縺ｯ縲悟・萓九そ繝・ヨ縲阪〒縺ｯ縺ｪ縺上√∪縺哂BCDE縲√ヰ繧､繧ｿ繝ｫ縲∵э隴倥ヾpO2縲∽ｽ捺ｸｩ縲∫名逞帙∝・陦縲∵─譟灘ｾｴ蛟吶°繧峨∫ｷ頑･蠎ｦ縺ｨ驥咲裸蠎ｦ繧貞・縺代※驕ｸ縺ｶ縲・1][2]
+- 荳榊ｮ牙ｮ壻ｾ九〒縺ｯ縲∵､懈渊縺ｧ險ｺ譁ｭ繧堤｢ｺ螳壹＠縺ｦ縺九ｉ蜍輔￥縺ｮ縺ｧ縺ｯ縺ｪ縺上∬・逕溘・繝｢繝九ち繝ｼ繝ｻ髱呵ц霍ｯ遒ｺ菫昴・荳顔ｴ壼現繧ｳ繝ｼ繝ｫ縺ｨ荳ｦ陦後＠縺ｦ縲∬｡繧ｬ繧ｹ縲∬｡邉悶∝ｿ・崕蝗ｳ縲∵治陦縲∝ｿ・ｦ∫判蜒上ｒ蜷梧凾縺ｫ襍ｰ繧峨○繧九・1][3][4]
+- 閭ｸ逞帙∝他蜷ｸ蝗ｰ髮｣縲∝､ｱ逾槭∵э隴倬囿螳ｳ縲√す繝ｧ繝・け縲・㍾逞・─譟鍋桝縺・∵･諤ｧ閻ｹ逞・∝､門す縲∝ｦ雁ｨ蜿ｯ閭ｽ諤ｧ縺ｧ縺ｯ縲∬ｦ矩・☆縺ｨ譎る俣萓晏ｭ倥〒謔ｪ蛹悶☆繧狗明謔｣繧貞・縺ｫ鄂ｮ縺上・3][5]
+- 逕ｻ蜒乗､懈渊縺ｯ縲梧聴繧後ｋ縺九ｉ謦ｮ繧九阪〒縺ｯ縺ｪ縺上∵､懈渊邨先棡縺ｧ譁ｹ驥昴′螟峨ｏ繧九°縲∬｢ｫ縺ｰ縺上・騾蠖ｱ蜑､繝ｻ謳ｬ騾√Μ繧ｹ繧ｯ縺ｫ隕句粋縺・°繧堤｢ｺ隱阪☆繧九・6][7][8]
+- 蟆ｿ讀懈渊繝ｻ蟆ｿ蝓ｹ鬢翫・縲∝ｰｿ霍ｯ逞・憾縲∫匱辭ｱ貅先､懃ｴ｢縲∝ｦ雁ｨ縲∬・繝ｻ莉｣隰晁ｩ穂ｾ｡縺ｪ縺ｩ逶ｮ逧・′縺ゅｋ譎ゅ↓菴ｿ縺・ら┌逞・呎ｧ邏ｰ闖悟ｰｿ繧呈鏡縺｣縺ｦ謚苓曙阮ｬ驕主臆縺ｫ縺､縺ｪ縺偵↑縺・・9]
+- 豁｣蟶ｸ縺ｪ蛻晄悄讀懈渊縺ｯ縲悟些髯ｺ逍ｾ謔｣縺ｪ縺励阪・險ｼ譏弱〒縺ｯ縺ｪ縺・ら裸迥ｶ縺ｮ邨梧凾螟牙喧縲∝・險ｺ繝ｪ繧ｹ繧ｯ縲∝・讀懊・蜀崎ｨｺ險育判縺ｾ縺ｧ蜷ｫ繧√※蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｨ閠・∴繧九・2][5]
+
+![謨第･螟匁擂蛻晄悄讀懈渊縺ｮ蜈ｨ菴灘ワ](../../assets/diagrams/謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺・謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺祇01.png)
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. **縺ｾ縺壽ぅ閠・・螳牙ｮ壽ｧ繧呈ｱｺ繧√ｋ縲・* 豌鈴％縲∝他蜷ｸ縲∝ｾｪ迺ｰ縲∵э隴倥∽ｽ捺ｸｩ縲∫名逞帙∝・陦縲ヾpO2縲∽ｽ手｡邉悶ｒ遒ｺ隱阪☆繧九・ICE縺ｯ諤･諤ｧ譛滓ぅ閠・・蛻晄悄隧穂ｾ｡縺ｧ蠢・牛謨ｰ縲∝他蜷ｸ謨ｰ縲∝庶邵ｮ譛溯｡蝨ｧ縲∵э隴倥・・邏鬟ｽ蜥悟ｺｦ縲∽ｽ捺ｸｩ繧呈怙菴朱剞縺ｮ隕ｳ蟇滄・岼縺ｨ縺励※縺・ｋ縲・2]
+2. **譎る俣萓晏ｭ倡明謔｣繧貞・縺ｫ莉ｮ隱ｬ蛹悶☆繧九・* ACS縲∝､ｧ蜍戊ц隗｣髮｢縲∬ぜ蝪樊薙∬┻蜊剃ｸｭ縲∵風陦逞・∝・陦諤ｧ繧ｷ繝ｧ繝・け縲∫焚謇諤ｧ螯雁ｨ縲∫ｵ樊仮繝ｻ遨ｿ蟄斐・ｫ・・轤弱．KA/HHS縲∽ｸｭ豈偵ｒ縲後∪縺夐勁螟悶＠縺溘＞逞・・縲阪→縺励※鄂ｮ縺上・1][3][5]
+3. **荳ｻ險ｴ蛻･縺ｫ縲∵､懈渊繧堤岼逧・〒驕ｸ縺ｶ縲・* 縲悟ｿ・ｭ玖劒陦繧呈鏡縺・ｿ・崕蝗ｳ繝ｻ繝医Ο繝昴ル繝ｳ縲阪御ｽ朱・邏繝ｻ謠帶ｰ励・莉｣隰昴ｒ縺ｿ繧玖｡繧ｬ繧ｹ縲阪梧─譟薙→閾灘勣髫懷ｮｳ繧偵∩繧区治陦繝ｻ荵ｳ驟ｸ縲阪梧婿驥晏､画峩縺ｫ縺､縺ｪ縺後ｋ逕ｻ蜒上阪・繧医≧縺ｫ縲∵､懈渊縺斐→縺ｫ遲斐∴縺溘＞蝠上＞繧呈・遒ｺ縺ｫ縺吶ｋ縲・4. **讀懈渊蜑咲｢ｺ邇・→邨先棡縺ｮ菴ｿ縺・％繧堤｢ｺ隱阪☆繧九・* 菴弱Μ繧ｹ繧ｯ鬆ｭ驛ｨ螟門す繧・撼迚ｹ逡ｰ逧・・逞帙↑縺ｩ縺ｧ縺ｯ縲∵ｱｺ螳壹Ν繝ｼ繝ｫ繧・Ξ繝・ラ繝輔Λ繝・げ縺ｪ縺励↓逕ｻ蜒上ｒ雜ｳ縺吶→蛻ｩ逶翫ｈ繧雁ｮｳ縺悟､ｧ縺阪￥縺ｪ繧雁ｾ励ｋ縲・8]
+5. **蜀崎ｩ穂ｾ｡縺ｧ繧ｻ繝・ヨ繧呈峩譁ｰ縺吶ｋ縲・* 蛻晏屓縺ｧ豁｣蟶ｸ縺ｧ繧ゅ∬・逞帙・蜿榊ｾｩ蠢・崕蝗ｳ繝ｻ繧ｷ繝ｪ繧｢繝ｫ繝医Ο繝昴ル繝ｳ縲∵風陦逞・・荵ｳ驟ｸ蜀崎ｩ穂ｾ｡縲∬・逞帙・邨梧凾逧・ｨｺ蟇溘↑縺ｩ縲∵凾髢薙〒諠・ｱ驥上′蠅励∴繧狗明謔｣縺後≠繧九・3][4][5]
+
+## 蛻晄悄蟇ｾ蠢・
+- **荳榊ｮ牙ｮ壹↑繧画､懈渊繧医ｊ蜈医↓莠ｺ縺ｨ蝣ｴ謇繧堤｢ｺ菫昴☆繧九・* ABCDE縲・・邏縲√Δ繝九ち繝ｼ縲・勁邏ｰ蜍募勣貅門ｙ縲・譛ｬ莉･荳翫・髱呵ц霍ｯ縲√・繝・ラ繧ｵ繧､繝芽｡邉悶∽ｸ顔ｴ壼現繝ｻ逵玖ｭｷ蟶ｫ繝ｻ謾ｾ蟆・ｷ壹・讀懈渊螳､縺ｸ縺ｮ譌ｩ譛溷・譛峨ｒ陦後≧縲・1]
+- **繧ｷ繝ｧ繝・け繝ｻ謨苓｡逞・桝縺・〒縺ｯ蜷梧凾荳ｦ陦後↓縺吶ｋ縲・* 諢滓沒縺ｨ閾灘勣髫懷ｮｳ繧堤桝縺｣縺溘ｉ縲√ヰ繧､繧ｿ繝ｫ縲ヾOFA隧穂ｾ｡縲∽ｹｳ驟ｸ縲∬｡豸ｲ蝓ｹ鬢・繧ｻ繝・ヨ縲∵─譟灘ｷ｣讀應ｽ薙・←蛻・↑謚苓曙阮ｬ縲∬ｼｸ豸ｲ縲∵・蝨ｧ阮ｬ讀懆ｨ弱∵─譟灘ｷ｣讀懃ｴ｢繧帝≦繧峨○縺ｪ縺・・3][4]
+- **閭ｸ逞帙・蜻ｼ蜷ｸ蝗ｰ髮｣縺ｧ縺ｯ蠢・崕蝗ｳ繧貞・縺ｫ鄂ｮ縺上・* AHA/ACC縺ｯ諤･諤ｧ閭ｸ逞帙〒蠢・崕蝗ｳ縺ｨ鬮俶─蠎ｦ繝医Ο繝昴ル繝ｳ繧定ｻｸ縺ｫ縲∵ｧ矩蛹悶Μ繧ｹ繧ｯ隧穂ｾ｡縺ｧ霑ｽ蜉讀懈渊繧呈ｱｺ繧√ｋ縺薙→繧呈耳螂ｨ縺励※縺・ｋ縲・5]
+- **逕ｻ蜒乗成騾∝燕縺ｫ謳ｬ騾∬先ｧ繧堤｢ｺ隱阪☆繧九・* CT螳､縺ｸ陦後￠繧句ｾｪ迺ｰ繝ｻ蜻ｼ蜷ｸ迥ｶ諷九°縲√Δ繝九ち繝ｼ繝ｻ驟ｸ邏繝ｻ阮ｬ蜑､繝ｻ莠ｺ蜩｡縺瑚ｶｳ繧翫ｋ縺九ｒ遒ｺ隱阪☆繧九よ成騾√′蜊ｱ髯ｺ縺ｪ繧峨・繝・ラ繧ｵ繧､繝峨お繧ｳ繝ｼ繧・・繝ｼ繧ｿ繝悶ΝX邱壹ｒ蜈医↓讀懆ｨ弱☆繧九・1][6]
+- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢上・* JTAS繧・劼蜀・ヨ繝ｪ繧｢繝ｼ繧ｸ縲∝､憺俣縺ｮ讀懈渊菴灘宛縲，T繝ｻMRI縺ｮ遞ｼ蜒阪∬｡豸ｲ繧ｬ繧ｹ縺ｮ貂ｬ螳壼ｴ謇縲∬｡豸ｲ蝓ｹ鬢翫・繝医Ν縺ｮ驕狗畑縺ｯ譁ｽ險ｭ蟾ｮ縺悟､ｧ縺阪＞縲よ命險ｭ繧ｻ繝・ヨ繧剃ｽｿ縺・ｴ蜷医ｂ縲∽ｸ崎ｦ・・岼繧貞､悶☆繝ｻ蠢・ｦ・・岼繧定ｶｳ縺呎э隴倥ｒ謖√▽縲・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| ACS | 蠢・崕蝗ｳ繝ｻ繝医Ο繝昴ル繝ｳ縺ｮ蛻晄悄髯ｰ諤ｧ縺縺代〒縺ｯ譌ｩ譛滄勁螟悶〒縺阪↑縺・％縺ｨ縺後≠繧・| 閭ｸ驛ｨ蝨ｧ霑ｫ諢溘∝・豎励∵・蛻・ｌ縲∵が蠢・∫ｳ門ｰｿ逞・・鬮倬ｽ｢閠・・髱槫・蝙狗裸迥ｶ [5] |
+| 鬮・| 謨苓｡逞・・謨苓｡逞・ｧ繧ｷ繝ｧ繝・け | 蛻晄悄謨ｰ譎る俣縺ｮ隱崎ｭ倥→豐ｻ逋る幕蟋九′莠亥ｾ後↓髢｢繧上ｋ | 逋ｺ辭ｱ縺ｾ縺溘・菴惹ｽ捺ｸｩ縲・ｻ蜻ｼ蜷ｸ縲∽ｽ手｡蝨ｧ縲∵э隴伜､牙ｮｹ縲∽ｹｳ驟ｸ鬮伜､ [3][4] |
+| 鬮・| 螟ｧ蜍戊ц隗｣髮｢繝ｻ遐ｴ陬よｧAAA | 骼ｮ逞帙〒關ｽ縺｡逹縺・※繧り・豁ｻ逧・↓騾ｲ陦後＠蠕励ｋ | 遯∫┯逋ｺ逞・∫ｧｻ蜍慕李縲∫･樒ｵ檎裸迥ｶ縲∬｡蝨ｧ蟾ｦ蜿ｳ蟾ｮ縲√す繝ｧ繝・け |
+| 鬮・| 閧ｺ蝪樊・| SpO2菴惹ｸ九′霆ｽ縺上※繧る㍾逞・喧縺吶ｋ縺薙→縺後≠繧・| 蜻ｼ蜷ｸ蝗ｰ髮｣縲∬・逞帙・ｻ閼医．VT繝ｪ繧ｹ繧ｯ縲∝､ｱ逾・|
+| 鬮・| 閼ｳ蜊剃ｸｭ繝ｻ鬆ｭ闢句・蜃ｺ陦 | 譎る俣萓晏ｭ俶ｲｻ逋ゅ・霆｢騾∝愛譁ｭ縺ｫ逶ｴ邨舌☆繧・| FAST髯ｽ諤ｧ縲∫ｪ∫┯縺ｮ鬆ｭ逞帙∵э隴倬囿螳ｳ縲∵蒲蜃晏崋阮ｬ |
+| 鬮・| 逡ｰ謇諤ｧ螯雁ｨ繝ｻ蟀ｦ莠ｺ遘醍ｷ頑･ | 螯雁ｨ蜿ｯ閭ｽ諤ｧ繧定◇縺肴ｼ上ｉ縺吶→逕ｻ蜒上・豐ｻ逋よ婿驥昴ｒ隱､繧・| 荳玖・逞帙∽ｸ肴ｭ｣蜃ｺ陦縲∝､ｱ逾槭∝ｦ雁ｨ蜿榊ｿ憺區諤ｧ |
+| 荳ｭ | DKA/HHS繝ｻ菴手｡邉・| 諢剰ｭ倬囿螳ｳ繧・・逞帙・閭梧勹縺ｫ髫繧後ｋ | 邉門ｰｿ逞・∬┳豌ｴ縲・ｻ蜻ｼ蜷ｸ縲∬｡邉也焚蟶ｸ縲√こ繝医Φ縲∬｡繧ｬ繧ｹ |
+| 荳ｭ | 辟｡逞・呎ｧ邏ｰ闖悟ｰｿ縺ｮ驕主臆險ｺ譁ｭ | 蟆ｿ謇隕九□縺代〒謚苓曙阮ｬ繧貞ｧ九ａ繧九→螳ｳ縺悟・繧・| 蟆ｿ霍ｯ逞・憾縺ｪ縺励∫匱辭ｱ貅蝉ｸ肴・縺ｧ莉匁園隕倶ｸ榊香蛻・[9] |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 繝吶ャ繝峨し繧､繝芽｡邉・| 諢剰ｭ倬囿螳ｳ縲√￠縺・ｌ繧薙∬┳蜉帙√す繝ｧ繝・け讒倡憾諷九・蜿ｯ騾・噪蜴溷屏繧呈鏡縺・| 謗｡陦邨先棡繧貞ｾ・◆縺ｪ縺・ゆｽ手｡邉悶↑繧画ｲｻ逋ゅ→蜴溷屏讀懃ｴ｢繧剃ｸｦ陦後☆繧九・|
+| 12隱伜ｰ主ｿ・崕蝗ｳ | ACS縲∽ｸ肴紛閼医・ｫ婁陦逞・∬ぜ蝪樊薙ｒ逍代≧謇隕九ｒ諡ｾ縺・| 閭ｸ逞帙・蜻ｼ蜷ｸ蝗ｰ髮｣繝ｻ螟ｱ逾槭・荳願・驛ｨ逞帙・鬮倬ｽ｢閠・・髱槫・蝙狗裸迥ｶ縺ｧ縺ｯ譌ｩ繧√↓蜿悶ｋ縲よｭ｣蟶ｸ縺ｧ繧ら桝縺・′鬮倥￠繧後・蜀肴､懊☆繧九・5] |
+| 陦邂・| 蜃ｺ陦縲∵─譟薙∬ｲｧ陦縲∬｡蟆乗攸貂帛ｰ代ｒ隧穂ｾ｡縺吶ｋ | 霆ｽ蠎ｦ逋ｽ陦逅・｢怜､壹□縺代〒邏ｰ闖梧─譟薙→譁ｭ螳壹＠縺ｪ縺・・|
+| 逕溷喧蟄ｦ繝ｻ髮ｻ隗｣雉ｪ繝ｻ閻手・讖溯・ | 閻惹ｸ榊・縲・崕隗｣雉ｪ逡ｰ蟶ｸ縲∬・閭・％逍ｾ謔｣縲・蠖ｱ繧・脈蜑､縺ｮ螳牙・諤ｧ繧偵∩繧・| CT騾蠖ｱ縲¨SAIDs縲∵蒲闖瑚脈縲√Γ繝医・繝ｫ繝溘Φ菴ｿ逕ｨ縺ｮ蛻､譁ｭ縺ｫ髢｢繧上ｋ縲・10] |
+| 蜃晏崋 | 蜃ｺ陦縲∵蒲蜃晏崋阮ｬ縲．IC縲∵焔陦薙・IVR蜑崎ｩ穂ｾ｡ | 繝ｫ繝ｼ繝√Φ縺ｧ縺ｯ縺ｪ縺丞・陦繝ｻ閧晞囿螳ｳ繝ｻ謚怜・蝗ｺ阮ｬ繝ｻ萓ｵ隘ｲ蜃ｦ鄂ｮ縺ｮ譁・ц縺ｧ驕ｸ縺ｶ縲・|
+| 髱呵ц/蜍戊ц陦繧ｬ繧ｹ | 謠帶ｰ励・・蝪ｩ蝓ｺ縲∽ｹｳ驟ｸ縲゜縲？b縲∽ｽ朱・邏繝ｻ繧ｷ繝ｧ繝・け縺ｮ驥咲裸蠎ｦ繧定ｦ九ｋ | 荵ｳ驟ｸ縺ｯ謨苓｡逞・□縺代〒縺ｪ縺上￠縺・ｌ繧薙∬劒陦縲∽ｽ守′豬√∬脈蜑､縺ｧ繧ゆｸ翫′繧九・3][4] |
+| 繝医Ο繝昴ル繝ｳ | 蠢・ｭ句す螳ｳ縺ｮ讀懷・縺ｨ閭ｸ逞帙Μ繧ｹ繧ｯ螻､蛻･蛹・| 蛻晏屓髯ｰ諤ｧ縺ｧ邨ゆｺ・○縺壹∫匱逞・凾蛻ｻ縺ｨ繝励Ο繝医さ繝ｫ縺ｫ蠢懊§縺ｦ繧ｷ繝ｪ繧｢繝ｫ隧穂ｾ｡縺吶ｋ縲・5] |
+| D繝繧､繝槭・ | PE繝ｻDVT繝ｻ隗｣髮｢縺ｪ縺ｩ縺ｮ菴弱°繧我ｸｭ遲牙ｺｦ繝ｪ繧ｹ繧ｯ萓九〒髯､螟冶｣懷勧 | 鬮倬ｽ｢閠・∫ｎ逞・∬｡灘ｾ後∝ｦ雁ｨ縺ｧ蛛ｽ髯ｽ諤ｧ縺悟､壹＞縲よ､懈渊蜑咲｢ｺ邇・↑縺励↓蜃ｺ縺輔↑縺・・|
+| 蟆ｿ螳壽ｧ繝ｻ蟆ｿ豐域ｸ｣ | 蟆ｿ霍ｯ逞・憾縲∬・逍ｾ謔｣縲∫ｳ悶・繧ｱ繝医Φ縲∝ｦ雁ｨ蜿ｯ閭ｽ諤ｧ縺ｮ陬懷勧 | 蟆ｿ霍ｯ逞・憾縺ｪ縺励・髯ｽ諤ｧ縺縺代〒UTI縺ｨ譁ｭ螳壹＠縺ｪ縺・・9] |
+| 蟆ｿ/陦貂・CG | 螯雁ｨ蜿ｯ閭ｽ諤ｧ縺後≠繧玖・逞帙∝､ｱ逾槭∝・陦縲∫判蜒上・阮ｬ蜑､蛻､譁ｭ | 譛ｬ莠ｺ逕ｳ蜻翫□縺代↓鬆ｼ繧峨★縲∬ｨｺ逋ゆｸ雁ｿ・ｦ√↑蝣ｴ髱｢縺ｧ縺ｯ讀懈渊繧呈､懆ｨ弱☆繧九・|
+| 閭ｸ驛ｨX邱・| 閧ｺ轤弱∵ｰ苓・縲∝ｿ・ｸ榊・縲∬ｪ､蝴･縲√ョ繝舌う繧ｹ菴咲ｽｮ | CT繧医ｊ蜈医↓遲斐∴縺悟ｾ励ｉ繧後ｋ縺薙→縺後≠繧九る㍾逞・ｾ九〒縺ｯ繝昴・繧ｿ繝悶Ν繧る∈謚櫁い縲・|
+| CT繝ｻMRI | 蜃ｺ陦縲∵｢怜｡槭∬ｧ｣髮｢縲￣E縲∵･諤ｧ閻ｹ逞・∝､門す縺ｪ縺ｩ縺ｮ譁ｹ驥晄ｱｺ螳・| 讀懈渊邨先棡縺ｧ譁ｹ驥昴′螟峨ｏ繧九°縲・蠖ｱ繝ｻ陲ｫ縺ｰ縺上・謳ｬ騾√Μ繧ｹ繧ｯ繧堤｢ｺ隱阪☆繧九・6][7][8] |
+| 繝吶ャ繝峨し繧､繝峨お繧ｳ繝ｼ | 繧ｷ繝ｧ繝・け縲∝ｿ・圓豸ｲ縲∝承蠢・ｲ闕ｷ縲∵ｰ苓・縲∬・閻泌・豸ｲ菴薙∬ユ驕薙・蟆ｿ霍ｯ髢牙｡・| 髯ｰ諤ｧ縺ｧ髯､螟悶＠縺阪ｌ縺ｪ縺・羅諷九′縺ゅｋ縲り｡楢・ｾ晏ｭ俶ｧ繧堤炊隗｣縺励※菴ｿ縺・・|
+
+![隕矩・＠繧帝亟縺先､懈渊驕ｸ謚槭い繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺・謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺祇02.png)
+
+### 荳ｻ險ｴ蛻･縺ｮ譛蟆上そ繝・ヨ萓・
+| 荳ｻ險ｴ繝ｻ迥ｶ諷・| 縺ｾ縺夊・∴繧句些髯ｺ逍ｾ謔｣ | 蛻晄悄讀懈渊縺ｮ閠・∴譁ｹ |
+|---|---|---|
+| 閭ｸ逞帙・閭碁Κ逞・| ACS縲∬ｧ｣髮｢縲￣E縲∵ｰ苓・縲・｣滄％遐ｴ陬・| 蠢・崕蝗ｳ縲√ヨ繝ｭ繝昴ル繝ｳ縲∬・驛ｨX邱壹ｒ譌ｩ縺上りｧ｣髮｢繝ｻPE縺ｯ繝ｪ繧ｹ繧ｯ縺ｨ謇隕九〒騾蠖ｱCT繧呈､懆ｨ弱・5][6][7] |
+| 蜻ｼ蜷ｸ蝗ｰ髮｣ | ACS縲∝ｿ・ｸ榊・縲￣E縲∵ｰ苓・縲∝迄諱ｯ/COPD縲∬ぜ轤・| SpO2縲∬｡繧ｬ繧ｹ縲∝ｿ・崕蝗ｳ縲∬・驛ｨX邱壹∝ｿ・ｦ∵凾BNP/繝医Ο繝昴ル繝ｳ/D繝繧､繝槭・/CT縲・|
+| 諢剰ｭ倬囿螳ｳ | 菴手｡邉悶∬┻蜊剃ｸｭ縲∵風陦逞・∽ｽ朱・邏縲・崕隗｣雉ｪ縲∽ｸｭ豈・| 陦邉悶∬｡繧ｬ繧ｹ縲∵治陦縲∝ｿ・崕蝗ｳ縲・ｭ驛ｨ逕ｻ蜒上・驕ｩ蠢懊∵─譟捺､懃ｴ｢繧剃ｸｦ陦後・|
+| 逋ｺ辭ｱ繝ｻ諢滓沒逍代＞ | 謨苓｡逞・・ｫ・・轤弱∬ぜ轤弱∬ユ驕捺─譟薙∝ｰｿ霍ｯ髢牙｡樊─譟・| 驥咲裸縺ｪ繧我ｹｳ驟ｸ縲∬｡豸ｲ蝓ｹ鬢・繧ｻ繝・ヨ縲∵─譟灘ｷ｣讀應ｽ薙∫判蜒上ｒ豐ｻ逋ゅ→荳ｦ陦後・3][4] |
+| 閻ｹ逞・| 遨ｿ蟄斐∬・邂｡陌夊｡縲∬ユ驕薙∬・轤弱∝ｰｿ霍ｯ邨千浹縲∝ｩｦ莠ｺ遘醍ｷ頑･ | 險ｺ蟇滓園隕九∝ｦ雁ｨ蜿榊ｿ懊∵治陦縲∝ｰｿ縲∝ｿ・ｦ∵凾繧ｨ繧ｳ繝ｼ/CT縲る式逞帙〒蜀崎ｩ穂ｾ｡繧貞ｿ倥ｌ縺ｪ縺・・|
+| 螟門す | 蜃ｺ陦縲∵ｰ鈴％繝ｻ蜻ｼ蜷ｸ髫懷ｮｳ縲・ｭ闢句・蜃ｺ陦縲∬ш鬮・錐蛯ｷ | ABCDE縲：AST縲々邱・CT繧貞ｾｪ迺ｰ迥ｶ諷九→蜿怜す讖溯ｻ｢縺ｧ驕ｸ縺ｶ縲・|
+| 螟ｱ逾・| 荳肴紛閼医、CS縲￣E縲∝・陦縲ヾAH | 蠢・崕蝗ｳ縺ｯ蝓ｺ譛ｬ縲よ治陦繝ｻ逕ｻ蜒上・逞・ｭｴ縲∬ｨｺ蟇溘√Μ繧ｹ繧ｯ謇隕九↓蝓ｺ縺･縺・※驕ｸ縺ｶ縲・8] |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ豐ｻ逋る幕蟋九ｒ驕・ｉ縺帙ｋ縺溘ａ縺ｮ繧ゅ・縺ｧ縺ｯ縺ｪ縺・ゆｸ榊ｮ牙ｮ壻ｾ九∵風陦逞・ｧ繧ｷ繝ｧ繝・け縲、CS縲∬┻蜊剃ｸｭ縲∝､門す縲∝・陦縺ｧ縺ｯ縲∵ｲｻ逋ゅ・蟆る摩遘鷹｣邨｡繝ｻ霆｢騾∵ｺ門ｙ繧呈､懈渊縺ｨ荳ｦ陦後☆繧九・1][3][4][5]
+- 讀懈渊蛟､縺梧ｭ｣蟶ｸ縺ｧ繧ゅ∫羅豁ｴ縺ｨ霄ｫ菴捺園隕九′蜊ｱ髯ｺ縺ｪ繧芽ｦｳ蟇溘∝・讀懊∫判蜒上∝ｰる摩遘醍嶌隲・ｒ讀懆ｨ弱☆繧九る・↓讀懈渊縺縺題ｻｽ蠎ｦ逡ｰ蟶ｸ縺ｧ縲∫裸迥ｶ繝ｻ謇隕九→蜷医ｏ縺ｪ縺代ｌ縺ｰ蜀崎ｩ穂ｾ｡縺励※驕主臆豐ｻ逋ゅｒ驕ｿ縺代ｋ縲・- 騾蠖ｱCT繧定・∴繧区凾縺ｯ縲∬・讖溯・縲∬┳豌ｴ縲√す繝ｧ繝・け縲√い繝ｬ繝ｫ繧ｮ繝ｼ豁ｴ縲√Γ繝医・繝ｫ繝溘Φ縲∵命險ｭ縺ｮ騾蠖ｱ蜑､閻守裸蟇ｾ遲悶ｒ遒ｺ隱阪☆繧九１MDA縺ｯ繝ｨ繝ｼ繝蛾蠖ｱ蜑､菴ｿ逕ｨ譎ゅ・繝｡繝医・繝ｫ繝溘Φ荳譎ゆｸｭ豁｢縺ｨ騾蠖ｱ蠕・8譎る俣縺ｮ蜀埼幕蝗樣∩繧呈ｳｨ諢丞繭襍ｷ縺励※縺・ｋ縲ゅ◆縺縺礼ｷ頑･讀懈渊縺ｮ蠢・ｦ∵ｧ縺御ｸ雁屓繧句ｴ蜷医′縺ゅｋ縺溘ａ縲∽ｸ顔ｴ壼現繝ｻ謾ｾ蟆・ｷ夂ｧ代→逶ｸ隲・☆繧九・10]
+- 蟆ｿ蝓ｹ鬢翫ｄ蠎・沺謚苓曙阮ｬ縺ｯ縲悟ｰｿ縺梧ｱ壹＞縲阪□縺代〒蟋九ａ縺ｪ縺・ら裸迥ｶ縲∫匱辭ｱ縲∫ｎ逞・∫判蜒上・哩蝪槭√き繝・・繝・Ν縲∝ｦ雁ｨ縲∝・逍ｫ荳榊・縺ｪ縺ｩ縲∵─譟薙→縺励※謇ｱ縺・炊逕ｱ繧呈・遒ｺ縺ｫ縺吶ｋ縲・9]
+- 譌･譛ｬ縺ｧ縺ｮ豕ｨ諢上→縺励※縲・劼蜀・治陦繧ｻ繝・ヨ繧・舞諤･繧ｻ繝・ヨ縺ｯ菫晞匱繝ｻ讀懈渊螳､驕狗畑繝ｻ螟憺俣莠ｺ蜩｡縺ｫ蜷医ｏ縺帙※菴懊ｉ繧後※縺・ｋ縺薙→縺悟､壹＞縲ゅそ繝・ヨ繧呈款縺励◆蠕後ｂ縲∽ｸ崎ｦ√↑閻ｫ逖阪・繝ｼ繧ｫ繝ｼ縲∝・蝗ｺ縲．繝繧､繝槭・縲∝淹鬢翫，T繧定ｦ狗峩縺吶・
+## 蝗ｳ隗｣
+
+![謨第･螟匁擂蛻晄悄讀懈渊縺ｮ蜈ｨ菴灘ワ](../../assets/diagrams/謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺・謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺祇01.png)
+
+![隕矩・＠繧帝亟縺先､懈渊驕ｸ謚槭い繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺・謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺祇02.png)
+
+![讀懈渊繧帝℃荳崎ｶｳ縺ｪ縺城∈縺ｶ蜴溷援](../../assets/diagrams/謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺・謨第･螟匁擂縺ｧ蛻晄悄讀懈渊繧ｻ繝・ヨ縺ｯ縺ｩ縺ｮ繧医≧縺ｫ驕ｸ縺ｶ縺祇03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 縺薙・謔｣閠・・縲梧､懈渊繧貞ｾ・※繧区ぅ閠・阪°縲√梧ｲｻ逋ゅ・蟆る摩遘鷹｣邨｡縺ｨ蜷梧凾縺ｫ讀懈渊縺吶ｋ謔｣閠・阪°縲・- 縺薙・荳ｻ險ｴ縺ｧ縲∵怙蛻昴↓髯､螟悶＠縺溘＞譎る俣萓晏ｭ倡明謔｣縺ｯ菴輔°縲・- 蜃ｺ縺励◆讀懈渊縺ｮ邨先棡縺後∝・髯｢縲∝ｸｰ螳・∝ｰる摩遘代さ繝ｳ繧ｵ繝ｫ繝医∫判蜒剰ｿｽ蜉縲∵蒲闖瑚脈縲∬ｼｸ豸ｲ縲∬ｼｸ陦縲∝・鄂ｮ縺ｮ縺ｩ繧後ｒ螟峨∴繧九・縺九・- CT騾蠖ｱ縲．繝繧､繝槭・縲∝ｰｿ蝓ｹ鬢翫∝・蝗ｺ縲∬｡豸ｲ蝓ｹ鬢翫ｒ蜃ｺ縺咏炊逕ｱ縺ｯ菴輔°縲・- 蛻晄悄讀懈渊縺梧ｭ｣蟶ｸ縺縺｣縺溷ｴ蜷医・隕ｳ蟇滓凾髢薙∝・讀懊∝ｸｰ螳・凾隱ｬ譏弱∝・險ｺ謖・､ｺ縺ｯ蜊∝・縺九・
+## 謔｣閠・ｪｬ譏・
+- 縲梧舞諤･螟匁擂縺ｧ縺ｯ縲√∪縺壼多縺ｫ髢｢繧上ｋ逞・ｰ励′髫繧後※縺・↑縺・°繧貞━蜈医＠縺ｦ讀懈渊繧帝∈縺ｳ縺ｾ縺吶ゅ・- 縲後☆縺ｹ縺ｦ縺ｮ讀懈渊繧剃ｸ蠎ｦ縺ｫ陦後≧繧医ｊ縲∫裸迥ｶ縲∬ｨｺ蟇溘・㍾逞・ｺｦ縺九ｉ蠢・ｦ√↑讀懈渊繧帝∈縺ｶ譁ｹ縺後∽ｸ崎ｦ√↑陲ｫ縺ｰ縺上ｄ蜑ｯ菴懃畑繧帝∩縺代ｉ繧後∪縺吶ゅ・- 縲悟・蝗樊､懈渊縺梧ｭ｣蟶ｸ縺ｧ繧ゅ∵凾髢薙′縺溘▽縺ｨ螟牙喧縺悟・繧狗羅豌励′縺ゅｊ縺ｾ縺吶ら裸迥ｶ縺檎ｶ壹￥繝ｻ謔ｪ蛹悶☆繧句ｴ蜷医・蜀崎ｩ穂ｾ｡縺悟ｿ・ｦ√〒縺吶ゅ・- 縲碁蠖ｱCT繧・脈縺ｮ菴ｿ逕ｨ縺ｯ縲∬・讖溯・縲√い繝ｬ繝ｫ繧ｮ繝ｼ縲∝・譛崎脈繧堤｢ｺ隱阪＠縺ｦ螳牙・諤ｧ繧定ｦ九↑縺後ｉ蛻､譁ｭ縺励∪縺吶ゅ・
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 縲梧舞諤･繧ｻ繝・ヨ縲阪ｒ謚ｼ縺励◆縺薙→縺ｧ縲∵､懈渊繧帝∈繧薙□縺､繧ゅｊ縺ｫ縺ｪ繧九・- D繝繧､繝槭・縲∝ｰｿ讀懈渊縲，T繧呈､懈渊蜑咲｢ｺ邇・↑縺励↓蜃ｺ縺励∝⊃髯ｽ諤ｧ縺ｫ蠑輔▲蠑ｵ繧峨ｌ繧九・- 閭ｸ逞帙〒蛻晏屓蠢・崕蝗ｳ縺縺代∵風陦逞・〒蛻晏屓荵ｳ驟ｸ縺縺代∬・逞帙〒蛻晏屓險ｺ蟇溘□縺代〒螳牙ｿ・☆繧九・- CT螳､謳ｬ騾√・繝ｪ繧ｹ繧ｯ繧定ｦ狗ｩ阪ｂ繧峨★縲∽ｸ榊ｮ牙ｮ壽ぅ閠・ｒ讀懈渊縺ｫ蜃ｺ縺吶・- 蟆ｿ謇隕矩區諤ｧ繧堤匱辭ｱ貅舌→豎ｺ繧√▽縺代∬ぜ轤弱∬ユ驕捺─譟薙∫坩閹夊ｻ滄Κ邨・ｹ疲─譟薙∬脈蜑､辭ｱ縲・撼諢滓沒諤ｧ轤守裸繧定ｦ矩・☆縲・- 縲瑚凶縺・阪悟・豌励◎縺・阪梧､懈渊縺梧ｭ｣蟶ｸ縲阪ｒ逅・罰縺ｫ縲∝ｦ雁ｨ縲∝・陦縲∽ｽ手｡邉悶∽ｸｭ豈偵∬・谿ｺ繝ｪ繧ｹ繧ｯ繧堤｢ｺ隱阪＠縺ｪ縺・・
+## 髢｢騾｣繝弱・繝・
+- 髢｢騾｣繝弱・繝亥呵｣・ `ABCDE縺ｧ菴輔ｒ譛蛻昴↓隕九ｋ縺義
+- 髢｢騾｣繝弱・繝亥呵｣・ `謨第･螟匁擂縺ｧ閭ｸ逞帙ｒ縺ｩ縺・・譛溷ｯｾ蠢懊☆繧九°`
+- 髢｢騾｣繝弱・繝亥呵｣・ `謨苓｡逞・ｒ逍代▲縺滓凾縺ｮ蛻晄悄蟇ｾ蠢彖
+- 髢｢騾｣繝弱・繝亥呵｣・ `D繝繧､繝槭・繧偵＞縺､蜃ｺ縺吶°`
+- 髢｢騾｣繝弱・繝亥呵｣・ `謨第･螟匁擂縺ｧCT繧偵＞縺､萓晞ｼ縺吶ｋ縺義
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md`
+- `content/00_MOC/MOC・懈､懈渊繝ｻ逕ｻ蜒上・謇区橿.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 譌･譛ｬ陂・函蜊碑ｭｰ莨・ JRC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[2] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. NICE Clinical guideline CG50. https://www.nice.org.uk/guidance/cg50
+
+[3] 譌･譛ｬ謨第･蛹ｻ蟄ｦ莨・ 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨・ 譌･譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2024・・-SSCG2024・・ https://doi.org/10.3918/jsicm.2400001
+
+[4] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Medicine. 2021;47:1181-1247. https://doi.org/10.1007/s00134-021-06506-y
+
+[5] Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021;144:e368-e454. https://doi.org/10.1161/CIR.0000000000001029
+
+[6] 譌･譛ｬ蛹ｻ蟄ｦ謾ｾ蟆・ｷ壼ｭｦ莨・ 逕ｻ蜒剰ｨｺ譁ｭ繧ｬ繧､繝峨Λ繧､繝ｳ2021蟷ｴ迚茨ｼ育ｬｬ3迚茨ｼ・ https://www.radiology.jp/guideline/diagnostic_imaging_guideline.html
+
+[7] American College of Radiology. ACR Appropriateness Criteria. https://cs.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria
+
+[8] American College of Emergency Physicians. ACEP Announces List of Tests as Part of Choosing Wisely Campaign. https://www.acep.org/administration/quality/acep-announces-list-of-tests-as-part-of-choosing-wisely-campaign/
+
+[9] Nicolle LE, Gupta K, Bradley SF, et al. Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America. Clinical Infectious Diseases. 2019;68:e83-e110. https://doi.org/10.1093/cid/ciy1121
+
+[10] 迢ｬ遶玖｡梧帆豕穂ｺｺ蛹ｻ阮ｬ蜩∝現逋よｩ溷勣邱丞粋讖滓ｧ・ 菴ｿ逕ｨ荳翫・豕ｨ諢乗隼險よュ蝣ｱ・井ｻ､蜥悟・蟷ｴ6譛・8譌･謖・､ｺ蛻・ｼ会ｼ壹Γ繝医・繝ｫ繝溘Φ蝪ｩ驟ｸ蝪ｩ. https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/revision-of-precautions/0353.html
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲・
+
+ succeeded in 793ms:
+True
+True
+
+ succeeded in 831ms:
+---
+title: "謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・
+description: "險ｺ譁ｭ縺ｮ遒ｺ縺九ｉ縺励＆縲∵が蛹悶Μ繧ｹ繧ｯ縲∝・險ｺ謖・､ｺ縲∫､ｾ莨夊レ譎ｯ繧定ｸ上∪縺医◆螳牙・縺ｪ蟶ｰ螳・愛譁ｭ繧呈紛逅・☆繧九・
+aliases:
+  - "謨第･蟶ｰ螳・愛譁ｭ"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂縺ｧ蛻晄悄隧穂ｾ｡繝ｻ讀懈渊繝ｻ豐ｻ逋ゅｒ邨ゅ∴縺滓ぅ閠・ｒ縲∝ｸｰ螳・→縺励※繧医＞縺九∬ｦｳ蟇溘・蜈･髯｢繝ｻ蟆る摩遘醍嶌隲・↓縺吶∋縺阪°繧偵←縺・愛譁ｭ縺吶ｋ縺九・
+## 縺ｾ縺夂ｵ占ｫ・
+- 蟶ｰ螳・庄蜷ｦ縺ｯ縲檎羅蜷阪′霆ｽ縺・°縲阪〒縺ｯ縺ｪ縺上・) 逕溽炊蟄ｦ逧・↓螳牙ｮ壹＠縺ｦ縺・ｋ縲・) 隕矩・☆縺ｨ蜊ｱ髯ｺ縺ｪ逍ｾ謔｣繧堤裸蛟吶＃縺ｨ縺ｫ蜊∝・縺ｫ荳九￡縺溘・) 逞・憾縺ｨ繝舌う繧ｿ繝ｫ縺檎ｵ梧凾逧・↓謔ｪ蛹悶＠縺ｦ縺・↑縺・・) 蟶ｰ螳・ｾ後↓謔ｪ蛹匁凾縺ｮ蜀榊女險ｺ縺悟ｮ溯｡後〒縺阪ｋ縲√・4譚｡莉ｶ縺ｧ蛻､譁ｭ縺吶ｋ縲・- 蟶ｰ螳・峩蜑阪・繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ縺ｯ霆ｽ隕悶＠縺ｪ縺・るｫ倬ｽ｢閠・・ED蟶ｰ螳・ｾ九〒縺ｯ縲∽ｽ手｡蝨ｧ縲・ｻ閼医∫匱辭ｱ縲∽ｽ朱・邏縺・譌･莉･蜀・・髯｢縺ｨ髢｢騾｣縺励∫焚蟶ｸ縺瑚､・焚縺ゅｋ縺ｻ縺ｩ繝ｪ繧ｹ繧ｯ縺碁ｫ倥＞縺ｨ蝣ｱ蜻翫＆繧後※縺・ｋ [8]縲・- 縲梧､懈渊縺碁匆諤ｧ縲阪・縲悟ｮ牙・縺ｫ蟶ｰ螳・〒縺阪ｋ縲阪→蜷檎ｾｩ縺ｧ縺ｯ縺ｪ縺・よ､懈渊蜑咲｢ｺ邇・∫匱逞・°繧峨・譎る俣縲∵､懈渊縺ｮ髯千阜縲∫裸迥ｶ縺ｮ謗ｨ遘ｻ繧貞粋繧上○縺ｦ蜀崎ｩ穂ｾ｡縺吶ｋ [5]縲・- 險ｺ譁ｭ縺御ｸ咲｢ｺ螳溘↑縺ｾ縺ｾ蟶ｰ螳・☆繧句ｴ蜷医・縲∵尠譏ｧ縺ｪ縲梧ｧ伜ｭ舌ｒ隕九※縲阪〒縺ｯ縺ｪ縺上∵綾繧狗裸迥ｶ縲∵綾繧区悄髯舌∝女險ｺ蜈医∽ｺ､騾壽焔谿ｵ縲∽ｻ倥″豺ｻ縺・∝・譛阪〒縺阪↑縺・ｴ蜷医・蟇ｾ蠢懊ｒ蜈ｷ菴鍋噪縺ｫ譖ｸ髱｢縺ｧ貂｡縺・[4], [6], [7]縲・- 遉ｾ莨夊レ譎ｯ縺ｯ蛹ｻ蟄ｦ逧・愛譁ｭ縺ｮ荳驛ｨ縺ｧ縺ゅｋ縲ら峡螻・∬ｪ咲衍讖溯・菴惹ｸ九∬ｨ隱槭・閨ｴ隕壹・髫懷｣√∫ｵ梧ｸ育噪莠区ュ縲∫ｧｻ蜍墓焔谿ｵ縺ｪ縺励．V繝ｻ陌仙ｾ・桝縺・∽ｻ玖ｭｷ閠・ｸ榊惠縺ｯ縲∬ｦｳ蟇溷ｻｶ髟ｷ繧・・髯｢繝ｻ蝨ｰ蝓滄｣謳ｺ縺ｮ逅・罰縺ｫ縺ｪ繧雁ｾ励ｋ [4], [7]縲・- 譌･譛ｬ縺ｧ縺ｯ縲∵舞諤･蛹ｻ逋ゆｽ灘宛繧・舞諤･逶ｸ隲・・蜿苓ｨｺ蜈医・蝨ｰ蝓溷ｷｮ縺悟､ｧ縺阪＞縲ょｸｰ螳・欠遉ｺ縺ｫ縺ｯ縲瑚・髯｢縺ｸ蜀崎ｨｺ縲阪梧舞諤･霆翫阪・7119縺ｪ縺ｩ蝨ｰ蝓溘・謨第･逶ｸ隲・阪檎ｿ梧律縺九°繧翫▽縺代阪↑縺ｩ縲∵ぅ閠・′螳滄圀縺ｫ菴ｿ縺医ｋ驕ｸ謚櫁い繧呈嶌縺・[1], [2]縲・
+## 蛻､譁ｭ縺ｮ蝙・
+1. **ABCDE縺ｨ繝舌う繧ｿ繝ｫ繧貞ｸｰ螳・峩蜑阪↓蜀咲｢ｺ隱阪☆繧九・* 豌鈴％縲∝他蜷ｸ縲∝ｾｪ迺ｰ縲∵э隴倥∽ｽ捺ｸｩ縲ヾpO2縲∫名逞帙∵ｭｩ陦後∫ｵ悟哨鞫ょ叙縲∝ｰｿ驥上ｒ隕狗峩縺励∝・險ｺ譎ゅ°繧画隼蝟・＠縺ｦ縺・ｋ縺九ｒ遒ｺ隱阪☆繧・[5]縲・2. **逞・吝挨縺ｫ縲悟ｸｰ縺帙↑縺・明謔｣縲阪ｒ蜀肴､懃ｴ｢縺吶ｋ縲・* 閭ｸ逞帙↑繧陰CS繝ｻ螟ｧ蜍戊ц隗｣髮｢繝ｻ閧ｺ蝪樊薙・ｭ逞帙↑繧峨￥繧り・荳句・陦繝ｻ鬮・・轤弱∬・逞帙↑繧芽・邂｡陌夊｡繝ｻ遨ｿ蟄斐・逡ｰ謇諤ｧ螯雁ｨ縲∫匱辭ｱ縺ｪ繧画風陦逞・↑縺ｩ縲∬・豁ｻ諤ｧ縺ｨ譎る俣萓晏ｭ俶ｧ縺碁ｫ倥＞逍ｾ謔｣繧貞・縺ｫ荳九￡繧・[1], [3], [5]縲・3. **險ｺ譁ｭ縺ｮ遒ｺ縺九ｉ縺励＆繧定ｨ隱槫喧縺吶ｋ縲・* 縲檎｢ｺ螳夊ｨｺ譁ｭ縲阪梧圻螳夊ｨｺ譁ｭ縲阪悟些髯ｺ逍ｾ謔｣繧剃ｸ螳夂ｨ句ｺｦ髯､螟悶＠縺溘′譛ｪ遒ｺ螳壹阪・縺ｩ繧後°繧定ｨ倬鹸縺励∵悴遒ｺ螳壹↑繧芽ｦｳ蟇溘・蜀崎ｨｺ險育判繧貞字縺上☆繧九・4. **豐ｻ逋ょ渚蠢懊→邨梧凾螟牙喧繧定ｦ九ｋ縲・* 骼ｮ逞帙∬｣懈ｶｲ縲∬ｧ｣辭ｱ縲∝宛蜷舌∵ｰ礼ｮ｡謾ｯ諡｡蠑ｵ縲∝卸蜃ｦ鄂ｮ縺ｪ縺ｩ縺ｮ蠕後↓縲∫裸迥ｶ繝ｻ繝舌う繧ｿ繝ｫ繝ｻ險ｺ蟇滓園隕九′譛溷ｾ・←縺翫ｊ謾ｹ蝟・＠縺溘°遒ｺ隱阪☆繧九・5. **蟶ｰ螳・ｾ後・螳牙・邯ｲ繧堤｢ｺ隱阪☆繧九・* 譛ｬ莠ｺ縺瑚ｪｬ譏弱ｒ逅・ｧ｣縺怜ｾｩ蜚ｱ縺ｧ縺阪ｋ縺九∽ｻ倥″豺ｻ縺・′縺・ｋ縺九∝､憺俣縺ｫ謌ｻ繧後ｋ縺九∝・譁ｹ繧剃ｽｿ縺医ｋ縺九∫ｿ梧律繝輔か繝ｭ繝ｼ蜈医′縺ゅｋ縺九ｒ遒ｺ隱阪☆繧・[6], [7]縲・
+![謨第･螟匁擂縺ｮ繝ｬ繝・ラ繝輔Λ繝・げ](../../assets/diagrams/謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇01.png)
+
+## 蛻晄悄蟇ｾ蠢・
+- 縺ｾ縺夐㍾逞・ぅ閠・→縺励※謇ｱ縺・∋縺肴園隕九ｒ謗｢縺吶よэ隴倬囿螳ｳ縲√す繝ｧ繝・け縲∝他蜷ｸ荳榊・縲・㍾蠎ｦ逍ｼ逞帙∵戟邯壹☆繧句・陦縲∫吏謾｣縲・ｺｻ逞ｺ縲∵風陦逞・桝縺・・㍾逞・､門す縲∝ｦ雁ｨ髢｢騾｣諤･逞・・縲∝ｸｰ螳・愛譁ｭ繧医ｊ螳牙ｮ壼喧縺ｨ荳顔ｴ壼現繝ｻ蟆る摩遘醍嶌隲・ｒ蜆ｪ蜈医☆繧・[1], [3], [5]縲・- 蛻晁ｨｺ譎ゅ・繝舌う繧ｿ繝ｫ縺縺代〒縺ｪ縺上∝ｸｰ螳・峩蜑阪・繝舌う繧ｿ繝ｫ繧定ｨ倬鹸縺吶ｋ縲るｻ蜻ｼ蜷ｸ縲ヾpO2菴惹ｸ九・ｻ閼医∽ｽ手｡蝨ｧ縲∫匱辭ｱ縲∽ｽ惹ｽ捺ｸｩ縲∵э隴伜､牙ｮｹ縺ｯ縲瑚ｪｬ譏弱〒縺阪※縺・ｋ縺九阪梧隼蝟・＠縺ｦ縺・ｋ縺九阪悟・謔ｪ蛹匁凾縺ｫ謌ｻ繧後ｋ縺九阪ｒ遒ｺ隱阪☆繧・[5], [8]縲・- 鬮倬ｽ｢閠・∽ｹｳ蟷ｼ蜈舌∝ｦ雁ｩｦ縲∝・逍ｫ謚大宛縲・乗梵縲∵蒲蜃晏崋阮ｬ蜀・恪縲・㍾縺・ｽｵ蟄倡裸縲∬ｪ咲衍逞・・縺帙ｓ螯・∵命險ｭ蜈･謇閠・〒縺ｯ縲∝酔縺倡裸迥ｶ縺ｧ繧よが蛹悶・菴呵｣輔′蟆上＆縺・よｶ磯亟蠎√・邱頑･蠎ｦ蛻､螳壹・繝ｭ繝医さ繝ｫ繧ゅ・㍾逞・ｺｦ縺縺代〒縺ｪ縺乗凾髢鍋ｵ碁℃縺ｧ謔ｪ蛹悶☆繧句庄閭ｽ諤ｧ繧帝㍾隕悶＠縺ｦ縺・ｋ [1]縲・- 蟶ｰ螳・呵｣懊〒繧ゅ・式逞帙・陬懈ｶｲ繝ｻ邨悟哨鞫ょ叙繝ｻ豁ｩ陦檎｢ｺ隱阪・謗貞ｰｿ遒ｺ隱阪↑縺ｩ縲∫裸蛟吶↓蠢懊§縺溘悟ｸｰ螳・燕縺ｮ蟆上＆縺ｪ蜀崎ｩ穂ｾ｡縲阪ｒ謖溘・縲・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 諤･諤ｧ蜀逞・咏ｾ､ | 蛻晄悄蠢・崕蝗ｳ繧・腰蝗槭ヨ繝ｭ繝昴ル繝ｳ縺縺代〒縺ｯ荳榊香蛻・↑縺薙→縺後≠繧・| 閭ｸ逞帙∵・蛻・ｌ縲∝・豎励・ｫ倬ｽ｢繝ｻ邉門ｰｿ逞・・髱槫・蝙狗裸迥ｶ |
+| 鬮・| 螟ｧ蜍戊ц隗｣髮｢ | 逞帙∩縺瑚ｻｽ縺上※繧り・豁ｻ逧・∫･樒ｵ檎裸迥ｶ繧・・逞帙〒譚･繧九％縺ｨ縺後≠繧・| 遘ｻ蜍輔☆繧狗李縺ｿ縲∝ｷｦ蜿ｳ蟾ｮ縲∫･樒ｵ檎裸迥ｶ縲∝､ｱ逾・|
+| 鬮・| 閧ｺ蝪樊鍋裸 | 繝舌う繧ｿ繝ｫ縺御ｿ昴◆繧後※繧よ･螟峨＠蠕励ｋ | 諱ｯ蛻・ｌ縲∬・逞帙∽ｽ朱・邏縲・ｻ閼医．VT繝ｪ繧ｹ繧ｯ |
+| 鬮・| 謨苓｡逞・・驥咲裸諢滓沒逞・| 蛻晄悄縺ｯ逋ｺ辭ｱ縺縺代√∪縺溘・菴惹ｽ捺ｸｩ繝ｻ諢剰ｭ伜､牙ｮｹ縺ｮ縺ｿ縺ｮ縺薙→縺後≠繧・| 鬆ｻ蜻ｼ蜷ｸ縲∽ｽ手｡蝨ｧ縲∵э隴伜､牙ｮｹ縲∝・逍ｫ謚大宛縲∽ｹｳ驟ｸ荳頑・ [3] |
+| 鬮・| 鬆ｭ闢句・蜃ｺ陦繝ｻ鬮・・轤・| 蛻晄悄逾樒ｵ梧園隕九′霆ｽ縺上※繧るｲ陦後☆繧九％縺ｨ縺後≠繧・| 遯∫┯逋ｺ逞・ｭ逞帙・・Κ遑ｬ逶ｴ縲∵э隴伜､牙ｮｹ縲∵蒲蜃晏崋阮ｬ縲∝､門す |
+| 鬮・| 閻ｸ邂｡陌夊｡繝ｻ遨ｿ蟄斐・邨樊仮諤ｧ閻ｸ髢牙｡・| 讀懈渊蛟､繧医ｊ逞帙∩繧・ｵ梧凾螟牙喧縺悟・陦後☆繧九％縺ｨ縺後≠繧・| 逞帙∩縺ｮ蠑ｷ縺輔→謇隕九・荵夜屬縲∽ｹｳ驟ｸ荳頑・縲∬・閹懷絢豼縲∝・蜷・|
+| 荳ｭ | 逡ｰ謇諤ｧ螯雁ｨ繝ｻ蜊ｵ蟾｣謐ｻ霆｢ | 闍･蟷ｴ螂ｳ諤ｧ縺ｮ閻ｹ逞帙〒縺ｯ螯雁ｨ蜿榊ｿ懊ｒ蠢倥ｌ繧九→蜊ｱ髯ｺ | 螯雁ｨ蜿ｯ閭ｽ蟷ｴ鮨｢縲∽ｸ玖・驛ｨ逞帙∵ｧ蝎ｨ蜃ｺ陦縲∝､ｱ逾・|
+| 荳ｭ | 陌仙ｾ・・閾ｪ蛯ｷ莉門ｮｳ繝ｻDV | 蛹ｻ蟄ｦ逧・↓霆ｽ逞・〒繧ょｮ牙・縺ｪ蟶ｰ螳・・縺後↑縺・％縺ｨ縺後≠繧・| 蜿怜す讖溯ｻ｢縺ｮ荳堺ｸ閾ｴ縲∝渚蠕ｩ蜿苓ｨｺ縲∝酔莨ｴ閠・→縺ｮ髢｢菫ゅ∝ｸ梧ｭｻ蠢ｵ諷ｮ |
+
+![蟶ｰ螳・燕縺ｮ隕矩・＠繝√ぉ繝・け](../../assets/diagrams/謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇02.png)
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 繝舌う繧ｿ繝ｫ蜀肴ｸｬ螳・| 蟶ｰ螳・峩蜑阪・逕溽炊蟄ｦ逧・ｮ牙ｮ壽ｧ繧堤｢ｺ隱阪☆繧・| 逡ｰ蟶ｸ蛟､繧偵後＞縺､繧ゅ・縺薙→縲阪→豎ｺ繧√▽縺代★縲・℃蜴ｻ蛟､繝ｻ逞・憾繝ｻ豐ｻ逋ょ渚蠢懊→辣ｧ蜷医☆繧・[8] |
+| 蠢・崕蝗ｳ繝ｻ繝医Ο繝昴ル繝ｳ | ACS縲∽ｸ肴紛閼医・崕隗｣雉ｪ逡ｰ蟶ｸ繧呈鏡縺・| 逋ｺ逞・掠譛溘〒縺ｯ髯ｰ諤ｧ縺ｫ縺ｪ繧雁ｾ励ｋ縲り・逞帙・譎る俣霆ｸ縺ｨ蜀肴､懆ｨ育判繧定ｨ倬鹸縺吶ｋ |
+| 陦豸ｲ讀懈渊 | 轤守裸縲∬ｲｧ陦縲∬・讖溯・縲・崕隗｣雉ｪ縲∬・閭・％縲∝・蝗ｺ縲∽ｹｳ驟ｸ縺ｪ縺ｩ繧堤｢ｺ隱阪☆繧・| 縲檎焚蟶ｸ縺ｪ縺励阪ｈ繧翫∫裸蛟吶↓蟇ｾ縺励※菴輔ｒ荳九￡縺溘°繧呈・遒ｺ縺ｫ縺吶ｋ |
+| 蟆ｿ讀懈渊繝ｻ螯雁ｨ蜿榊ｿ・| 蟆ｿ霍ｯ諢滓沒縲∬｡蟆ｿ縲∬┳豌ｴ縲∝ｦ雁ｨ髢｢騾｣諤･逞・ｒ遒ｺ隱阪☆繧・| 螯雁ｨ蜿ｯ閭ｽ蟷ｴ鮨｢縺ｮ閻ｹ逞帙・螟ｱ逾槭・蜃ｺ陦縺ｧ縺ｯ螯雁ｨ蜿榊ｿ懊ｒ逵∫払縺励↑縺・|
+| 逕ｻ蜒乗､懈渊 | 螟門す縲∬ぜ轤弱∵ｰ苓・縲∝・陦縲∫ｩｿ蟄斐・哩蝪槭∫ｵ千浹縺ｪ縺ｩ繧堤｢ｺ隱阪☆繧・| 逕ｻ蜒城匆諤ｧ縺ｧ繧ら匱逞・掠譛溘・隱ｭ蠖ｱ髯千阜繝ｻ謦ｮ蜒冗ｯ・峇螟悶ｒ隱ｬ譏弱☆繧・|
+| 險ｺ蟇溘・蜀崎ｩ穂ｾ｡ | 讀懈渊縺ｧ縺ｯ諡ｾ縺医↑縺・ｵ梧凾螟牙喧繧堤｢ｺ隱阪☆繧・| 閻ｹ閹懷絢豼縲∫･樒ｵ梧園隕九∵ｭｩ陦後∝他蜷ｸ莉穂ｺ矩㍼縲∫名逞帙せ繧ｱ繝ｼ繝ｫ繧貞・遒ｺ隱阪☆繧・|
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 蟶ｰ螳・・譁ｹ縺ｯ縲檎裸迥ｶ繧帝國縺励※謔ｪ蛹悶ｒ驕・ｉ縺帙↑縺・°縲阪ｒ閠・∴繧九ょｼｷ縺・式逞幄脈縲∝宛蜷占脈縲∬ｧ｣辭ｱ阮ｬ繧貞・縺吝ｴ蜷医・縲∵が蛹悶し繧､繝ｳ縺ｨ蜀崎ｨｺ蝓ｺ貅悶ｒ蠢・★繧ｻ繝・ヨ縺ｫ縺吶ｋ縲・- NSAIDs縺ｯ萓ｿ蛻ｩ縺縺後∵ｶ亥喧諤ｧ貎ｰ逖阪・㍾遽､縺ｪ閻取ｩ溯・髫懷ｮｳ縲・㍾遽､縺ｪ蠢・ｩ溯・荳榊・縲√い繧ｹ繝斐Μ繝ｳ蝟俶・縲∝ｦ雁ｨ蠕梧悄縺ｪ縺ｩ縺ｧ遖∝ｿ後・豕ｨ諢上′縺ゅｋ縲よ律譛ｬ縺ｧ縺ｯ豺ｻ莉俶枚譖ｸ縺ｨ髯｢蜀・治逕ｨ阮ｬ縺ｮ逕ｨ豕慕畑驥上ｒ遒ｺ隱阪☆繧・[9]縲・- 繧｢繧ｻ繝医い繝溘ヮ繝輔ぉ繝ｳ繧ゅ悟ｮ牙・縺ｪ阮ｬ縲阪→縺縺題ｪｬ譏弱＠縺ｪ縺・る㍾遽､縺ｪ閧晞囿螳ｳ縲√い繝ｫ繧ｳ繝ｼ繝ｫ螟夐㍼蟶ｸ鬟ｲ縲∽ｽ取・､翫∫ｷ丞粋諢溷・阮ｬ縺ｨ縺ｮ驥崎､・↑縺ｩ縺ｫ豕ｨ諢上＠縲＾TC繧貞性繧√◆驥崎､・恪逕ｨ繧堤｢ｺ隱阪☆繧・[10]縲・- 謚苓曙阮ｬ縲∵蒲蜃晏崋阮ｬ縲√せ繝・Ο繧､繝峨・ｺｻ阮ｬ諤ｧ骼ｮ逞幄脈縲∫擅逵阮ｬ繧貞ｸｰ螳・・譁ｹ縺吶ｋ蝣ｴ蜷医・縲・←蠢懊∫ｦ∝ｿ後∵恪阮ｬ逅・ｧ｣縲√ヵ繧ｩ繝ｭ繝ｼ蜈医ｒ荳顔ｴ壼現縺ｨ遒ｺ隱阪☆繧九・- 險ｺ譁ｭ荳咲｢ｺ螳滓ｧ縺碁ｫ倥＞縺ｨ縺阪・縲∝ｸｰ螳・°蜈･髯｢縺ｮ莠梧萱縺ｫ縺帙★縲∵舞諤･螟匁擂縺ｧ縺ｮ蜀崎ｩ穂ｾ｡縲∫洒譎る俣隕ｳ蟇溘∫ｿ梧律蜀崎ｨｺ莠育ｴ・・崕隧ｱ繝輔か繝ｭ繝ｼ縲∝ｰる摩遘大､匁擂縺ｮ譏守｢ｺ蛹悶ｒ讀懆ｨ弱☆繧九・
+### 譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・
+- 譌･譛ｬ縺ｮ謨第･螟匁擂縺ｧ縺ｯ縲∝慍蝓溘↓繧医ｊ螟憺俣莨第律縺ｮ蜀崎ｨｺ蜈医・7119縺ｪ縺ｩ縺ｮ謨第･逶ｸ隲・∽ｺ梧ｬ｡繝ｻ荳画ｬ｡謨第･縺ｮ蜿励￠蜈･繧後・劼蜀・・隕ｳ蟇溘・繝・ラ驕狗畑縺檎焚縺ｪ繧九ょｸｰ螳・欠遉ｺ縺ｯ荳闊ｬ隲悶〒縺ｪ縺上√◎縺ｮ蝨ｰ蝓溘・譁ｽ險ｭ縺ｧ螳溯｡後〒縺阪ｋ蟆守ｷ壹↓縺吶ｋ [1], [2]縲・- 縲梧舞諤･霆翫ｒ蜻ｼ縺ｶ縺ｻ縺ｩ縺ｧ縺ｯ縺ｪ縺・阪〒縺ｯ縺ｪ縺上√後％縺ｮ逞・憾縺ｪ繧画舞諤･霆翫阪後％縺ｮ逞・憾縺ｪ繧芽・髯｢縺ｸ髮ｻ隧ｱ縲阪後％縺ｮ迥ｶ諷九↑繧臥ｿ梧律蜿苓ｨｺ縲阪→蜈ｷ菴灘喧縺吶ｋ縲よｶ磯亟蠎√・邱頑･蠎ｦ蛻､螳壹・縲∵凾髢鍋ｵ碁℃縺ｧ逕溷多莠亥ｾ後・讖溯・莠亥ｾ後∈蠖ｱ髻ｿ縺吶ｋ縺九ｒ驥崎ｦ悶＠縺ｦ縺・ｋ [1]縲・- 蜃ｦ譁ｹ縺ｯPMDA豺ｻ莉俶枚譖ｸ縲・劼蜀・治逕ｨ阮ｬ縲∽ｿ晞匱驕ｩ逕ｨ縲∝ｦ雁ｨ繝ｻ謗井ｹｳ縲∬・讖溯・縲∽ｽｵ逕ｨ阮ｬ繧堤｢ｺ隱阪☆繧九よｵｷ螟冶ｳ・侭縺ｮ逕ｨ驥上ｄOTC蜷阪ｒ縺昴・縺ｾ縺ｾ譌･譛ｬ縺ｮ蜃ｦ譁ｹ縺ｫ菴ｿ繧上↑縺・[9], [10]縲・
+## 蝗ｳ隗｣
+
+![謨第･螟匁擂縺ｮ繝ｬ繝・ラ繝輔Λ繝・げ](../../assets/diagrams/謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇01.png)
+
+![蟶ｰ螳・燕縺ｮ隕矩・＠繝√ぉ繝・け](../../assets/diagrams/謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇02.png)
+
+![蟶ｰ螳・凾隱ｬ譏弱・4轤ｹ繧ｻ繝・ヨ](../../assets/diagrams/謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 縲後％縺ｮ謔｣閠・ｒ蟶ｰ螳・↓縺吶ｋ譛螟ｧ縺ｮ荳榊ｮ峨・菴輔°縲阪ｒ荳譁・〒隱ｬ譏弱〒縺阪ｋ縺九・- 蟶ｰ螳・峩蜑阪・繝舌う繧ｿ繝ｫ逡ｰ蟶ｸ縲∝ｼｷ縺・名逞帙∵戟邯壼・蜷舌∵ｭｩ陦悟峅髮｣縲∫ｵ悟哨鞫ょ叙荳榊庄縲∝ｰｿ驥丈ｽ惹ｸ九∵э隴倥・隱咲衍縺ｮ蝠城｡後′谿九▲縺ｦ縺・↑縺・°縲・- 隕矩・☆縺ｨ蜊ｱ髯ｺ縺ｪ逍ｾ謔｣縺ｫ縺､縺・※縲√←縺ｮ謇隕九・讀懈渊繝ｻ邨碁℃縺ｧ蜿ｯ閭ｽ諤ｧ繧剃ｸ九￡縺溘°縲・- 險ｺ譁ｭ縺梧悴遒ｺ螳壹・蝣ｴ蜷医∬ｦｳ蟇溷ｻｶ髟ｷ繝ｻ鄙梧律蜀崎ｨｺ繝ｻ蟆る摩遘醍嶌隲・・蜈･髯｢縺ｮ縺ｩ繧後′譛繧ょｮ牙・縺九・- 蟶ｰ螳・ｾ後↓謔｣閠・′謌ｻ繧後ｋ迴ｾ螳溽噪縺ｪ謇区ｮｵ縺後≠繧九°縲ら峡螻・∽ｺ､騾壹∽ｻ玖ｭｷ縲∬ｨ隱槭∬ｲｻ逕ｨ縲∬脈螻縺ｮ蝟ｶ讌ｭ譎る俣繧堤｢ｺ隱阪＠縺溘°縲・- 遐比ｿｮ蛹ｻ蜊倡峡縺ｧ蟶ｰ螳・愛譁ｭ縺励※繧医＞譁ｽ險ｭ驕狗畑縺九ら音縺ｫ蟆丞・縲∝ｦ雁ｩｦ縲・ｫ倬ｽ｢閠・∫ｲｾ逾樒ｧ代Μ繧ｹ繧ｯ縲∵蒲蜃晏崋阮ｬ蜀・恪縲∝､門す縲∝・險ｺ謔｣閠・・遒ｺ隱阪☆繧九・
+## 謔｣閠・ｪｬ譏・
+- 縲御ｻ頑律縺ｮ險ｺ蟇溘〒縺ｯ縲√☆縺仙多縺ｫ髢｢繧上ｋ螟牙喧縺ｯ迴ｾ譎らせ縺ｧ縺ｯ蠑ｷ縺冗桝縺・∪縺帙ｓ縲ゅ◆縺縺励∫羅豌励・蛻晄悄縺ｧ縺ｯ縺ゅ→縺九ｉ螟牙喧縺悟・繧九％縺ｨ縺後≠繧翫∪縺吶ゅ・- 縲梧､懈渊縺ｧ蛻・°縺｣縺溘％縺ｨ縺ｨ縲√∪縺螳悟・縺ｫ縺ｯ蛻・°繧峨↑縺・％縺ｨ繧定ｪｬ譏弱＠縺ｾ縺吶ゅ・- 縲瑚脈縺ｯ逞・憾繧貞柱繧峨￡繧狗岼逧・〒縺吶ら李縺ｿ繧・・縺瑚脈縺ｧ荳譎ら噪縺ｫ荳九′縺｣縺ｦ繧ゅ∵が蛹悶し繧､繝ｳ縺後≠繧後・謌ｻ縺｣縺ｦ縺上□縺輔＞縲ゅ・- 縲梧・闍ｦ縺励＆縲∵э隴倥′縺ｼ繧薙ｄ繧翫☆繧九∫李縺ｿ縺悟ｼｷ縺上↑繧九∝・陦縺檎ｶ壹￥縲∵ｰｴ蛻・′蜿悶ｌ縺ｪ縺・∝ｰｿ縺悟・縺ｪ縺・∵ｭｩ縺代↑縺・∝ｿ・・縺悟ｼｷ縺・ｴ蜷医・縲∝､憺俣縺ｧ繧よ舞諤･螟匁擂縺ｸ騾｣邨｡縺ｾ縺溘・蜿苓ｨｺ縺励※縺上□縺輔＞縲ゅ・- 縲瑚ｪｬ譏弱ｒ遒ｺ隱阪＠縺溘＞縺ｮ縺ｧ縲∝ｮｶ縺ｧ蜈ｷ蜷医′謔ｪ縺上↑縺｣縺溘ｉ縺ｩ縺・☆繧九°縲∵怙蠕後↓荳邱偵↓遒ｺ隱阪＆縺帙※縺上□縺輔＞縲ゅ控each-back繧剃ｽｿ縺・∫炊隗｣繧呈ぅ閠・・螳ｶ譌上↓蠕ｩ蜚ｱ縺励※繧ゅｉ縺・[6], [7]縲・
+![蟶ｰ螳・凾隱ｬ譏弱・4轤ｹ繧ｻ繝・ヨ](../../assets/diagrams/謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・・蟶ｰ螳・庄蜷ｦ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇03.png)
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 縲瑚凶縺・°繧峨阪梧ｭｩ縺・※譚･縺溘°繧峨阪梧､懈渊縺梧ｭ｣蟶ｸ縺縺九ｉ縲阪〒蟶ｰ縺吶よ凾髢謎ｾ晏ｭ俶ｧ縺ｮ逍ｾ謔｣縺ｧ縺ｯ蛻晄悄讀懈渊縺梧ｭ｣蟶ｸ縺ｪ縺薙→縺後≠繧九・- 蟶ｰ螳・峩蜑阪・繝舌う繧ｿ繝ｫ繧呈ｸｬ繧峨★縲∝・險ｺ譎ゅ・謾ｹ蝟・魂雎｡縺縺代〒蛻､譁ｭ縺吶ｋ縲・- 骼ｮ逞帛ｾ後↓閻ｹ驛ｨ謇隕九ｄ豁ｩ陦後∫ｵ悟哨鞫ょ叙繧貞・隧穂ｾ｡縺励↑縺・・- 險ｺ譁ｭ蜷阪ｒ縺､縺代ｋ縺薙→縺ｫ髮・ｸｭ縺励∬ｨｺ譁ｭ荳咲｢ｺ螳滓ｧ縺ｨ蜀崎ｨｺ譚｡莉ｶ繧定ｪｬ譏弱＠縺ｪ縺・・- 謔｣閠・′隱ｬ譏弱ｒ逅・ｧ｣縺励◆縺狗｢ｺ隱阪○縺壹∫ｴ吶□縺第ｸ｡縺吶よ舞諤･螟匁擂縺ｮ騾髯｢隱ｬ譏弱・蜿｣鬆ｭ縺ｮ縺ｿ縺ｧ縺ｯ逅・ｧ｣繝ｻ諠ｳ襍ｷ縺御ｸ榊香蛻・↓縺ｪ繧翫ｄ縺吶＞ [6]縲・- 迢ｬ螻・∬ｪ咲衍逞・∬ｨ隱樣囿螢√∝､憺俣莠､騾壽焔谿ｵ縲∽ｻ倥″豺ｻ縺・ｸ榊惠繧偵悟現蟄ｦ縺ｧ縺ｯ縺ｪ縺・阪→蛻・ｊ髮｢縺吶・- 蟶ｰ螳・・譁ｹ縺ｧNSAIDs繧・い繧ｻ繝医い繝溘ヮ繝輔ぉ繝ｳ繧貞・縺咎圀縲∫ｦ∝ｿ後∬・讖溯・縲∬・髫懷ｮｳ縲∝ｦ雁ｨ縲＾TC驥崎､・ｒ遒ｺ隱阪＠縺ｪ縺・[9], [10]縲・
+## 髢｢騾｣繝弱・繝・
+- 髢｢騾｣繝弱・繝亥呵｣・ 謨第･螟匁擂縺ｧABCDE縺ｯ縺ｩ縺・ｽｿ縺・°
+- 髢｢騾｣繝弱・繝亥呵｣・ SpO2菴惹ｸ九ｒ隕九◆縺ｨ縺埼・邏謚穂ｸ弱ｒ縺ｩ縺・∈縺ｶ縺・- 髢｢騾｣繝弱・繝亥呵｣・ ST荳頑・繧定ｦ九◆繧画舞諤･螟匁擂縺ｧ菴輔ｒ縺吶ｋ縺・- 髢｢騾｣繝弱・繝亥呵｣・ 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｧ繧｢繝峨Ξ繝翫Μ繝ｳ遲区ｳｨ蠕後・菴輔ｒ隕ｳ蟇溘☆繧九°
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md`
+- `content/00_MOC/MOC・懃羅譽溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ.md`
+- `content/00_MOC/MOC・懷現逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・md`
+
+## 蜿り・枚迪ｮ
+
+[1] 邱丞漁逵∵ｶ磯亟蠎・ 邱頑･蠎ｦ蛻､螳壹・繝ｭ繝医さ繝ｫVer.3. https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate002.html
+
+[2] 蜴夂函蜉ｴ蜒咲怐. 謨第･蛹ｻ逋・ https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
+
+[3] 譌･譛ｬ謨第･蛹ｻ蟄ｦ莨・ 縲梧律譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2024 (J-SSCG2024)縲肴ｭ｣蠑冗沿 蜈ｬ髢九・縺顔衍繧峨○. https://www.jaam.jp/info/2024/info-20241118.html
+
+[4] American College of Emergency Physicians. Safe Discharge from the Emergency Department. Revised June 2025. https://www.acep.org/patient-care/policy-statements/safe-discharge-from-the-emergency-department/
+
+[5] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. NICE guideline CG50. https://www.nice.org.uk/guidance/cg50
+
+[6] Hoek AE, Anker SCP, van Beeck EF, Burdorf A, Rood PPM, Haagsma JA. Patient Discharge Instructions in the Emergency Department and Their Effects on Comprehension and Recall of Discharge Instructions: A Systematic Review and Meta-analysis. Ann Emerg Med. 2020;75(3):435-444. https://doi.org/10.1016/j.annemergmed.2019.06.008
+
+[7] Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, 3rd Edition. https://www.ahrq.gov/health-literacy/improve/precautions/index.html
+
+[8] Gabayan GZ, Gould MK, Weiss RE, et al. Emergency Department Vital Signs and Outcomes After Discharge. Acad Emerg Med. 2017;24(7):846-854. https://doi.org/10.1111/acem.13194
+
+[9] PMDA. 繝ｭ繧ｭ繧ｽ繝励Ο繝輔ぉ繝ｳ繝翫ヨ繝ｪ繧ｦ繝豌ｴ蜥檎黄 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ繝ｻ豺ｻ莉俶枚譖ｸ. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/1149019F1617?user=1
+
+[10] PMDA. 繧｢繧ｻ繝医い繝溘ヮ繝輔ぉ繝ｳ 菴ｿ逕ｨ荳翫・豕ｨ諢乗隼險よュ蝣ｱ. https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/revision-of-precautions/0220.html
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲・
+
+web search: 
+web search: 日本産科婦人科学会 異所性妊娠 診療ガイドライン 産婦人科診療ガイドライン 2023 PDF
+web search: 
+web search: https://minds.jcqhc.or.jp/summary/c00802/
+web search: 
+web search: https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
+web search: 
+web search: 'CQ109' in https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
+web search: 
+web search: https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
+web search: 
+web search: ACOG Committee Opinion Adnexal Torsion adolescents abdominal pain nausea vomiting Doppler flow should not guide clinical decision
+web search: 
+web search: ACR Appropriateness Criteria Acute Pelvic Pain Reproductive Age Group 2023 usually appropriate transabdominal transvaginal ultrasound Doppler
+codex
+根拠は、国内は JSOG/JAOG の産科編2023・婦人科外来編2023を軸に、PMDA添付文書の確認を薬剤注意に使います。海外は CDC PID、ACOG卵巣茎捻転、ACEP早期妊娠、ACR急性骨盤痛画像、NICE異所性妊娠を使う構成で進めます。
+codex
+図解3枚を生成しました。本文で参照する前に、既定保存先からプロジェクト内の指定ディレクトリへコピーし、実在確認してからMarkdownを差し込みます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path $env:USERPROFILE'"\\.codex -Recurse -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Force 'content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか' | Select-Object Name,Length,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:27:43.350587Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.5 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1543ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1928ms:
+2026-04-27T10:27:46.360942Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 4.6 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef39d48ce08191b5d...
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef39dfb0988191aee...
+C:\Users\mtmoi\.codex\generated_images\019dce75-3833-7d81-9ebf-5f566f22fd64\ig_09135c9d26d442640169ef39bcbea48191bbe...
+C:\Users\mtmoi\.codex\generated_images\019dce75-e606-75b3-af46-7fdbfdaf2ed4\ig_0719732258596c930169ef39be016c81919a5...
+C:\Users\mtmoi\.codex\generated_images\019dce74-c5e2-7141-9f10-d41ac731bb59\ig_072bf369eef0e5d90169ef39be3f248191a69...
+C:\Users\mtmoi\.codex\generated_images\019dce73-80f2-7613-894d-b6aa3332e27c\ig_0b7d9e38eb4802060169ef39534b888191975...
+C:\Users\mtmoi\.codex\generated_images\019dce77-d7a6-7903-bb96-499ca8635295\ig_0acf9952b52e0fa60169ef39a359e48191a01...
+C:\Users\mtmoi\.codex\generated_images\019dce75-1fb3-7ae2-b20f-5082c1633d13\ig_07a9daef49a65a930169ef398b04748191807...
+C:\Users\mtmoi\.codex\generated_images\019dce75-785c-7c72-80ab-b07cf54259fd\ig_096c747aac3204190169ef399d6f04819188f...
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef39a2c81c8191840...
+C:\Users\mtmoi\.codex\generated_images\019dce76-2ef9-78e3-b361-1b4982f08efa\ig_0fdb6d2f729fef900169ef3961e024819197a...
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef399868f08191aa9...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path $env:USERPROFILE\.codex -Recurse -Include *.png,* ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 4558ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef39d48ce08191b5d...
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef39dfb0988191aee...
+C:\Users\mtmoi\.codex\generated_images\019dce75-3833-7d81-9ebf-5f566f22fd64\ig_09135c9d26d442640169ef39bcbea48191bbe...
+C:\Users\mtmoi\.codex\generated_images\019dce75-e606-75b3-af46-7fdbfdaf2ed4\ig_0719732258596c930169ef39be016c81919a5...
+C:\Users\mtmoi\.codex\generated_images\019dce74-c5e2-7141-9f10-d41ac731bb59\ig_072bf369eef0e5d90169ef39be3f248191a69...
+C:\Users\mtmoi\.codex\generated_images\019dce73-80f2-7613-894d-b6aa3332e27c\ig_0b7d9e38eb4802060169ef39534b888191975...
+C:\Users\mtmoi\.codex\generated_images\019dce77-d7a6-7903-bb96-499ca8635295\ig_0acf9952b52e0fa60169ef39a359e48191a01...
+C:\Users\mtmoi\.codex\generated_images\019dce75-1fb3-7ae2-b20f-5082c1633d13\ig_07a9daef49a65a930169ef398b04748191807...
+C:\Users\mtmoi\.codex\generated_images\019dce75-785c-7c72-80ab-b07cf54259fd\ig_096c747aac3204190169ef399d6f04819188f...
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef39a2c81c8191840...
+C:\Users\mtmoi\.codex\generated_images\019dce76-2ef9-78e3-b361-1b4982f08efa\ig_0fdb6d2f729fef900169ef3961e024819197a...
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef399868f08191aa9...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path $env:USERPROFILE\.codex -Recurse -Include *.png,* ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Include *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 6 | ForEach-Object { "'$_.FullName + "`t" + $_.LastWriteTime.ToString('"'s') + \""'`t" + $_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 11188ms:
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef39d0d9f88191a01dcdb921ba7560.png	2026-04-27T19:28:02	1794736
+C:\Users\mtmoi\.codex\generated_images\019dce77-d7a6-7903-bb96-499ca8635295\ig_0acf9952b52e0fa60169ef39f2c4508191ad61aba25897d7f3.png	2026-04-27T19:28:00	1398981
+C:\Users\mtmoi\.codex\generated_images\019dce76-2ef9-78e3-b361-1b4982f08efa\ig_0fdb6d2f729fef900169ef39ddf0448191ad46f4158060b1a5.png	2026-04-27T19:27:49	1960543
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef39d48ce08191b5d042e3f8ef7c87.png	2026-04-27T19:27:37	1641383
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef39dfb0988191aee35740ec6136d7.png	2026-04-27T19:27:34	1412856
+C:\Users\mtmoi\.codex\generated_images\019dce75-3833-7d81-9ebf-5f566f22fd64\ig_09135c9d26d442640169ef39bcbea48191bbe5e4bcbd740840.png	2026-04-27T19:27:30	1729738
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce76-c93d-7d53-963a-d077e1c5be98' -File | Sort-Object LastWriteTime | ForEach-Object { "'$_.FullName + "`t" + $_.LastWriteTime.ToString('"'s') + \""'`t" + $_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1431ms:
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef395eada48191a5edd6c8d31fc58a.png	2026-04-27T19:25:37	1385914
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef39a2c81c8191840b1c8ef29ace32.png	2026-04-27T19:26:38	1279511
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef39dfb0988191aee35740ec6136d7.png	2026-04-27T19:27:34	1412856
+
+web search: 
+web search: site:jsog.or.jp gl_sanka_2023 ectopic pregnancy PDF JSOG 産科 診療ガイドライン 2023 異所性妊娠
+web search: 
+web search: https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
+web search: 
+web search: https://www.acep.org/patient-care/clinical-policies/early-pregnancy
+web search: 
+web search: '骨盤内炎症性疾患' in https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
+web search: 
+web search: https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
+web search: 
+web search: 'CQ203' in https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
+web search: 
+web search: https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
+web search: 
+web search: PMDA メトトレキサート錠 添付文書 効能 効果 異所性妊娠 適応外
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -Path 'content/01_救急・初期対応/腹痛・消化管出血','content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか' | Out-Null
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce76-c93d-7d53-963a-d077e1c5be98\\ig_01f43225f5b2e9440169ef395eada48191a5edd6c8d31fc58a.png' -Destination 'content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png' -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce76-c93d-7d53-963a-d077e1c5be98\\ig_01f43225f5b2e9440169ef39a2c81c8191840b1c8ef29ace32.png' -Destination 'content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png' -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce76-c93d-7d53-963a-d077e1c5be98\\ig_01f43225f5b2e9440169ef39dfb0988191aee35740ec6136d7.png' -Destination 'content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png' -Force
+Get-ChildItem 'content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか' | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 791ms:
+
+Name                        Length
+----                        ------
+腹痛患者で婦人科疾患をどう見逃さないか_01.png 1385914
+腹痛患者で婦人科疾患をどう見逃さないか_02.png 1279511
+腹痛患者で婦人科疾患をどう見逃さないか_03.png 1412856
+
+
+
+web search: 
+web search: 日本性感染症学会 性感染症 診断・治療 ガイドライン 2020 PDF 下腹痛 PID
+codex
+本文は、日本語のfrontmatterと標準見出しで新規作成します。画像はすでに指定ディレクトリへコピー済みなので、次の編集で実在する3ファイルへの相対リンクを挿入します。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..d60166fd02f5af437df8d125a80f824f90cb5a93
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..d60166fd02f5af437df8d125a80f824f90cb5a93
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+記事ファイルを作成しました。ここから公開前チェックとして、見出し、frontmatter、引用対応、画像リンク実在、mojibake混入を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw '.agents/skills/Quartz公開前チェック/SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; Select-String -Path "'$p -Pattern '"'縺|繧|譁|逕|蜿|鬆|蟆|闕|謨||�' -AllMatches; (Get-Content -Raw "'$p) -match '"'\\[3\\]'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; Select-String -Path "'$p -Pattern '"'"'^## '"' | ForEach-Object { "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$paths = @('"'content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png','content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png','content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png'); foreach ("'$p in $paths) { "$p`t$(Test-Path $p)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1098ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ縲＾bsidian / Quartz 縺ｧ蜈ｬ髢九〒縺阪ｋ迥ｶ諷九°遒ｺ隱阪☆繧九・
+## 繝√ぉ繝・け鬆・岼
+
+- frontmatter 縺梧ｨ呎ｺ門ｽ｢蠑上°縲・- 蠢・郁ｦ句・縺励′謠・▲縺ｦ縺・ｋ縺九・- 蛹ｻ逋ょｮ牙・縺ｮ蜈崎ｲｬ繝ｻ逶ｸ隲・｡ｨ迴ｾ縺後≠繧九°縲・- 縲後∪縺夂ｵ占ｫ悶阪′縺ゅｋ縺九・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪梧欠蟆主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝医阪後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪′遨ｺ縺ｧ縺ｪ縺・°縲・- 譛ｬ譁・ｸｭ蠑慕畑縺ｨ蜿り・枚迪ｮ逡ｪ蜿ｷ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・- 蜿り・枚迪ｮ縺ｫURL縺ｾ縺溘・DOI縺後≠繧九°縲・- 譛ｪ菴懈・繝弱・繝医∈縺ｮ wikilink 縺後↑縺・°縲・- Obsidian/Quartz縺ｧ謇ｱ縺・↓縺上＞繝代せ繧・ｷｻ莉伜盾辣ｧ縺後↑縺・°縲・- 譁・ｭ怜喧縺代［ojibake縲∬ｪｭ繧√↑縺・律譛ｬ隱槭′豺ｷ蜈･縺励※縺・↑縺・°縲・- `$imagegen` 縺ｧ逕滓・縺励◆髢｢騾｣蝗ｳ隗｣縺・-3蛟九≠繧翫～content/assets/diagrams/` 驟堺ｸ九・螳溷惠繝輔ぃ繧､繝ｫ繧貞盾辣ｧ縺励※縺・ｋ縺九・- 蝗ｳ隗｣縺悟ｿ・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺ｪ縺｣縺ｦ縺・ｋ縺九・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蝗ｳ隗｣縺梧ｷｷ蜈･縺励※縺・↑縺・°縲・- 譌･譛ｬ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ蝓ｺ貅悶・蜈ｬ逧・ｳ・侭縺ｨ縲∬恭隱槫恟縺ｾ縺溘・蝗ｽ髫幄ｳ・侭縺ｮ荳｡譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺・ｋ縺九・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+ succeeded in 1135ms:
+content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png	True
+content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png	True
+content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png	True
+
+ succeeded in 1192ms:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+ succeeded in 1196ms:
+True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..d60166fd02f5af437df8d125a80f824f90cb5a93
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md';
+"'$text=Get-Content -Raw $p;
+$body=$text -split '"'## 参考文献',2 | Select-Object -First 1;
+1..10 | ForEach-Object { \"["'$_] body=" + ($body -match "'"\\["'$_'"\\]\") }
+" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1007ms:
+[1] body=True
+[2] body=True
+[3] body=True
+[4] body=True
+[5] body=True
+[6] body=True
+[7] body=True
+[8] body=True
+[9] body=True
+[10] body=True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..d60166fd02f5af437df8d125a80f824f90cb5a93
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md';
+"'$text=Get-Content -Raw $p;
+$body=($text -split '"'## 参考文献',2)[0];
+1..10 | ForEach-Object { "'$needle = '"'[' + "'$_ + '"']'; \"["'$_] body=" + $body.Contains($needle) }
+' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 684ms:
+[1] body=True
+[2] body=True
+[3] body=True
+[4] body=True
+[5] body=True
+[6] body=True
+[7] body=True
+[8] body=True
+[9] body=True
+[10] body=True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..d60166fd02f5af437df8d125a80f824f90cb5a93
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Select-String -Path 'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md' -SimpleMatch '[3]' | ForEach-Object { "'$_.LineNumber.ToString() + '"': ' + "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 704ms:
+141: [3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..d60166fd02f5af437df8d125a80f824f90cb5a93
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..10be57e82a5d9f859c5b1ee58d46cc83b800ed54
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [3], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..10be57e82a5d9f859c5b1ee58d46cc83b800ed54
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [3], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; Select-String -Path "'$p -Pattern '"'縺|繧|譁|逕|蜿|鬆|蟆|闕|謨||�' -AllMatches" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; "'$content=Get-Content -Raw $p; ([regex]'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)').Matches("'$content) | ForEach-Object { $rel=$_.Groups[1].Value; $base=Split-Path $p; $full=Join-Path $base $rel; "$rel`t$(Test-Path $full)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$links = @('"'救急外来で初期検査セットはどのように選ぶか','救急外来で診断がつかない患者をどうマネジメントするか','救急外来で見逃してはいけないレッドフラッグをどう拾うか','救急患者の帰宅可否はどう判断するか','出血性ショックを疑ったとき輸液と輸血をどう考えるか'); foreach ("'$l in $links) { $found = rg --files content | Select-String -SimpleMatch "$l.md"; "$l`t$([bool]$found)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem 'content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか' | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 944ms:
+../../assets/diagrams/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°_01.png	False
+../../assets/diagrams/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°_02.png	False
+../../assets/diagrams/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°_01.png	False
+../../assets/diagrams/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°_02.png	False
+../../assets/diagrams/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°/閻ｹ逞帶ぅ閠・〒蟀ｦ莠ｺ遘醍明謔｣繧偵←縺・ｦ矩・＆縺ｪ縺・°_03.png	False
+
+ succeeded in 949ms:
+ succeeded in 1068ms:
+
+Name                        Length
+----                        ------
+腹痛患者で婦人科疾患をどう見逃さないか_01.png 1385914
+腹痛患者で婦人科疾患をどう見逃さないか_02.png 1279511
+腹痛患者で婦人科疾患をどう見逃さないか_03.png 1412856
+
+
+
+ succeeded in 1131ms:
+救急外来で初期検査セットはどのように選ぶか	True
+救急外来で診断がつかない患者をどうマネジメントするか	True
+救急外来で見逃してはいけないレッドフラッグをどう拾うか	True
+救急患者の帰宅可否はどう判断するか	True
+出血性ショックを疑ったとき輸液と輸血をどう考えるか	True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..10be57e82a5d9f859c5b1ee58d46cc83b800ed54
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [3], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+PowerShellの既定エンコーディングで画像リンク確認が文字化けして見えたため、UTF-8指定で再確認します。ファイル自体の mojibake 検索は通っています。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; "'$content=Get-Content -Raw -Encoding UTF8 $p; ([regex]'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)').Matches("'$content) | ForEach-Object { $rel=$_.Groups[1].Value; $base=Split-Path $p; $full=Join-Path $base $rel; "$rel`t$(Test-Path $full)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; Select-String -Path "'$p -Encoding UTF8 -Pattern '"'縺|繧|譁|逕|蜿|鬆|蟆|闕|謨||�' -AllMatches" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; "'$content=Get-Content -Raw -Encoding UTF8 $p; 1..10 | ForEach-Object { $needle='"'[' + "'$_ + '"']'; \"["'$_]`t$($content.Contains($needle))" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 825ms:
+ succeeded in 834ms:
+[1]	True
+[2]	True
+[3]	True
+[4]	True
+[5]	True
+[6]	True
+[7]	True
+[8]	True
+[9]	True
+[10]	True
+
+ succeeded in 871ms:
+../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png	True
+../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png	True
+../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png	True
+../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png	True
+../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png	True
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..10be57e82a5d9f859c5b1ee58d46cc83b800ed54
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [3], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; Select-String -Path "'$p -Encoding UTF8 -Pattern '"'"'```mermaid|<svg|'"\\.svg|graphviz|plantuml|canvas|ASCIIアート|PowerPoint'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; Select-String -Path "'$p -Encoding UTF8 -Pattern '"'"'^'"\\[[0-9]+\\]' | ForEach-Object { "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md'; (Get-Content -Encoding UTF8 "'$p | Measure-Object -Line).Lines' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 795ms:
+ succeeded in 839ms:
+[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
+[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
+[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
+[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
+[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
+[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
+[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
+[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
+[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
+[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
+
+ succeeded in 869ms:
+114
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..10be57e82a5d9f859c5b1ee58d46cc83b800ed54
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [3], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成しました。
+
+**作成・更新した記事**
+- [腹痛患者で婦人科疾患をどう見逃さないか.md](</c/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md>)
+
+**作成した図解ファイル**
+- `content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png`
+- `content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png`
+- `content/assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png`
+
+`$imagegen` の組み込みモードでPNGラスター図解を3枚生成し、プロジェクト内へコピーしてからMarkdownリンクを挿入しました。
+
+**確認した日本の主要ソース**
+- 日本産科婦人科学会・日本産婦人科医会：産婦人科診療ガイドライン 産科編2023
+- 日本産科婦人科学会・日本産婦人科医会：産婦人科診療ガイドライン 婦人科外来編2023
+- 日本性感染症学会：性感染症診断・治療ガイドライン2020
+- PMDA：セフトリアキソン、メトロニダゾール、メトトレキサート関連情報
+
+**確認した海外・国際主要ソース**
+- ACOG：Adnexal Torsion in Adolescents
+- CDC：STI Treatment Guidelines 2021, PID
+- ACR：Acute Pelvic Pain in the Reproductive Age Group
+- NICE：Ectopic pregnancy and miscarriage
+
+**確認結果**
+- UTF-8指定でmojibake検索: 問題なし
+- 画像リンク実在確認: 5リンクすべてTrue
+- SVG / Mermaid / HTML/CSS / Canvas / Graphviz / PlantUML等の図解代替: 混入なし
+- 既存ノートへのwikilink: 実在確認済み
+- 参考文献: 10件、URL付き、本文引用あり
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..10be57e82a5d9f859c5b1ee58d46cc83b800ed54
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/腹痛・消化管出血/腹痛患者で婦人科疾患をどう見逃さないか.md
+@@ -0,0 +1,159 @@
++---
++title: "腹痛患者で婦人科疾患をどう見逃さないか"
++description: "妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患を腹痛診療の初期から拾い上げるための実践的な型。"
++aliases:
++  - "腹痛と婦人科疾患"
++tags:
++  - 領域/救急・初期対応
++  - 領域/小児・産婦人科
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "腹痛患者で婦人科疾患をどう見逃さないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 腹痛患者で婦人科疾患をどう見逃さないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・産婦人科へ相談してください。
++
++## クリニカルクエスチョン
++
++腹痛患者で、妊娠反応、異所性妊娠、卵巣茎捻転、骨盤内炎症性疾患をどう見逃さないか。
++
++## まず結論
++
++- 妊娠可能性がある腹痛、下腹部痛、失神、不正出血では、本人申告だけで除外せず、尿または血清 hCG を早めに確認する。異所性妊娠は破裂すると急速大量出血と妊産婦死亡につながりうる [1]。
++- hCG陽性なら「子宮内妊娠が見えたか」だけで安心しない。生殖補助医療後などでは正所異所同時妊娠も考慮し、腹痛・出血・ショックがあれば産婦人科へ早期共有する [1]。
++- 突然発症の片側下腹部痛、悪心・嘔吐、付属器腫大では卵巣茎捻転を疑う。超音波ドプラ血流が保たれていても否定できず、疑えば時間依存の外科的疾患として扱う [4]。
++- 発熱、帯下、性交痛、不正出血、子宮頸部移動痛、子宮圧痛、付属器圧痛があれば PID を疑う。PID は不妊症・異所性妊娠などの後遺症につながるため、診断閾値を下げる [2], [3], [5]。
++- 画像は「妊娠反応」と「疑う病態」で選ぶ。婦人科疾患が疑われる急性骨盤痛では、経腹・経腟超音波とドプラが初期画像の中心になる [6]。
++- 日本では抗菌薬、メトトレキサート、鎮痛薬、造影検査の運用が海外資料と異なることがある。処方や適応外使用は、PMDA添付文書、院内採用薬、保険適用、施設方針を確認する [8], [9], [10]。
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++## 判断の型
++
++1. **まず妊娠可能性を検査で確認する。** 月経歴、避妊、最終性交、授乳、産後、流産・中絶後、不妊治療歴を聞くが、検査が必要な場面では本人申告だけで終わらせない。
++2. **hCG陽性なら異所性妊娠を最優先に置く。** 下腹部痛、不正出血、失神、肩痛、頻脈、低血圧、腹膜刺激があれば破裂・腹腔内出血を想定し、静脈路、採血、血液型、超音波、産婦人科コールを並行する [1], [7]。
++3. **hCG陰性でも婦人科疾患は残る。** 卵巣茎捻転、卵巣出血、PID、虫垂炎、尿路結石、腸管疾患は hCG陰性でも起こる。突然の片側痛と嘔吐は卵巣茎捻転、発熱・帯下・頸部移動痛はPIDの入口にする [2], [4], [5]。
++4. **エコーで「否定」しすぎない。** 経腹・経腟超音波は重要だが、卵巣茎捻転は術前に確定できる臨床・画像基準がなく、ドプラ血流だけで判断しない [4]。
++5. **再評価で仮説を更新する。** 鎮痛後、検査待ち、画像後、帰宅前に、痛みの部位、圧痛、バイタル、不正出血、発熱、嘔吐、歩行可否を見直す。
++
++## 初期対応
++
++- ABCDE、バイタル、意識、ショック、腹膜刺激、出血量を先に見る。頻脈、冷汗、失神、肩痛、腹部膨満、Hb低下があれば、婦人科出血も含めた出血性ショックとして扱う。
++- 妊娠可能性がある患者では、尿hCGを早く提出する。尿が出ない、ショック、結果を急ぐ、尿検査が信用しにくい場合は血清hCGを検討する。
++- 静脈路、採血、CBC、生化学、凝固、血液型・不規則抗体、交差適合の準備、尿検査を病態に応じて進める。発熱やPID疑いでは性感染症検査、血液培養、炎症反応を考える。
++- 鎮痛は診断を遅らせる理由にしない。ただし妊娠、腎機能、消化性潰瘍、抗凝固薬、アレルギーを確認し、日本の添付文書と院内採用薬に沿って選ぶ。
++- ショック、妊娠反応陽性の腹痛・出血、強い片側痛と嘔吐、発熱を伴う強い下腹部痛、卵管卵巣膿瘍疑いでは、検査完了を待たず上級医・産婦人科へ共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃せない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 異所性妊娠 | 破裂で急速大量出血、ショック、妊産婦死亡につながる | 妊娠反応陽性、下腹部痛、不正出血、失神、肩痛、腹腔内液体 [1] |
++| 高 | 卵巣茎捻転 | 卵巣機能温存に時間が関わる。画像だけで否定しにくい | 突然の片側下腹部痛、悪心・嘔吐、付属器腫大、間欠痛 [4] |
++| 高 | PID・卵管卵巣膿瘍 | 不妊症、異所性妊娠、慢性骨盤痛、敗血症につながる | 発熱、帯下、性交痛、不正出血、頸部移動痛、子宮・付属器圧痛 [2], [5] |
++| 中 | 卵巣出血・破裂性卵巣嚢胞 | 腹腔内出血や疼痛が強いことがある | 排卵期、突然の下腹痛、腹腔内液体、貧血 |
++| 中 | 虫垂炎・尿路結石・腎盂腎炎 | 婦人科疾患に見えて外科・泌尿器疾患のことがある | 右下腹部痛、CVA叩打痛、血尿、発熱、嘔吐 |
++| 中 | 性暴力・DV・避妊失敗 | 病歴が取りにくく、妊娠・感染・外傷・安全確保に関わる | 説明の不一致、同伴者との関係、外傷、本人が話せる環境 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 尿または血清 hCG | 妊娠関連救急、画像・薬剤選択の前提確認 | 妊娠可能性がある腹痛・失神・出血では省略しない。陰性でも臨床的に矛盾すれば再評価する [1], [7] |
++| 経腹・経腟超音波、ドプラ | 子宮内妊娠、付属器腫瘤、腹腔内液体、卵巣血流、卵管卵巣膿瘍を評価 | hCG陽性の婦人科急性骨盤痛では初期画像として有用。卵巣茎捻転はドプラ血流だけで否定しない [4], [6] |
++| CBC、生化学、凝固、血液型 | 出血、感染、腎機能、手術・輸血準備 | Hb初回値が正常でも急性出血を否定しない。経時変化を見る。 |
++| 尿検査 | 尿路感染、血尿、結石、脱水の補助 | 尿所見だけでUTIと決めず、婦人科疾患・虫垂炎も再確認する。 |
++| CRP、性感染症検査 | PIDの補助、淋菌・クラミジアなどの確認 | CDCはPID診断で単一の病歴・身体所見・検査だけでは十分でないとし、臨床的閾値を下げる考え方を示している [5]。 |
++| CT・MRI | 非婦人科疾患、膿瘍、出血、画像で方針が変わる病態の評価 | hCG陽性では超音波が中心。非婦人科疾患が疑わしい、または超音波で不十分なら、妊娠・被ばく・造影剤・施設運用を踏まえて上級医と選ぶ [6]。 |
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++## 治療・マネジメント
++
++- **異所性妊娠疑い:** ショック、腹膜刺激、失神、腹腔内液体、Hb低下があれば破裂を想定し、輸液・輸血準備、産婦人科、手術室・麻酔科、上級医を早く呼ぶ。薬物療法や待機療法は、緊急対応可能な体制と厳密なhCGフォローが前提であり、救急外来単独で決めない [1]。
++- **卵巣茎捻転疑い:** 画像で確定を待ちすぎない。疑いが残る場合は、卵巣機能温存を目的に診断的腹腔鏡を含めて産婦人科と相談する [4]。
++- **PID疑い:** 外科的緊急疾患を除外できない、妊娠、経口治療不能、悪心・嘔吐や高熱、卵管卵巣膿瘍、外来治療不応では入院適応を考える [2], [5]。
++- **日本での注意:** CDCのPIDレジメンやNICEの異所性妊娠治療条件は、そのまま日本の処方・保険・院内運用に置き換えない。セフトリアキソン、メトロニダゾールなどはPMDA添付文書で適応・用法用量を確認する [8], [9]。
++- **メトトレキサートの注意:** 異所性妊娠へのMTX治療は、施設方針、適応、禁忌、説明同意、フォロー体制が重要である。PMDA上の医薬品情報と産婦人科方針を確認し、救急外来で独断しない [1], [10]。
++
++## 図解
++
++![腹痛患者で婦人科疾患を見逃さない判断フロー](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_01.png)
++
++![下腹部痛で見逃さない検査アルゴリズム](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_02.png)
++
++![婦人科腹痛3疾患の見分け方](../../assets/diagrams/腹痛患者で婦人科疾患をどう見逃さないか/腹痛患者で婦人科疾患をどう見逃さないか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者で妊娠反応を検査で確認すべき理由は何か。尿hCGで十分か、血清hCGが必要か。
++- hCG陽性の場合、異所性妊娠をどの所見で下げたか。子宮内妊娠を確認しても同時妊娠のリスクはないか。
++- 卵巣茎捻転を疑う所見が残っていないか。ドプラ血流だけで安心していないか。
++- PIDとして外来治療できる重症度か。虫垂炎、卵管卵巣膿瘍、妊娠、経口不能、敗血症リスクをどう評価したか。
++- 鎮痛薬、抗菌薬、造影CT、MTXなどについて、日本の添付文書、院内採用薬、保険適用、施設運用を確認したか。
++
++## 患者説明
++
++- 「腹痛の原因には、消化管や尿路だけでなく、妊娠に関連する病気、卵巣のねじれ、骨盤内の感染などもあります。」
++- 「妊娠しているかどうかは、画像検査や薬の選び方、急ぐべき病気の判断に関わるため、検査で確認します。」
++- 「超音波や採血が正常に近くても、時間がたってからはっきりする病気があります。痛みが強くなる、ふらつく、出血が増える、発熱する、吐いて水分が取れない時は再受診が必要です。」
++- 「感染が疑われる場合は、本人だけでなくパートナーの検査・治療が必要になることがあります。説明はプライバシーに配慮して行います。」
++
++## ピットフォール
++
++- 「妊娠していないと思う」という申告だけで、妊娠反応を省略する。
++- hCG陽性の腹痛を「流産かもしれない」で止め、異所性妊娠破裂を下げない。
++- 経腟エコーができない、または結果待ちを理由に、産婦人科相談を遅らせる。
++- 卵巣茎捻転をドプラ血流ありで否定する。
++- 発熱がない、CRPが低い、帯下が目立たないことを理由にPIDを完全に否定する。
++- 尿所見陽性をUTI、右下腹部痛を虫垂炎と決めつけ、婦人科疾患を同時に考えない。
++- 海外ガイドラインの抗菌薬用量やMTX条件を、日本の添付文書・保険適用・院内方針の確認なしに使う。
++
++## 関連ノート
++
++- [[救急外来で初期検査セットはどのように選ぶか]]
++- [[救急外来で診断がつかない患者をどうマネジメントするか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[救急患者の帰宅可否はどう判断するか]]
++- [[出血性ショックを疑ったとき輸液と輸血をどう考えるか]]
++- 関連ノート候補（未作成）: 腹痛で外科疾患をどう見逃さないか、妊娠反応陽性の救急対応、PIDの初期対応、卵巣茎捻転を疑う所見。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++- `content/00_MOC/MOC｜消化器.md`
++
++## 参考文献
++
++[1] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 産科編2023. CQ203 異所性妊娠の取り扱いは？ https://www.jsog.or.jp/activity/pdf/gl_sanka_2023.pdf
++
++[2] 日本産科婦人科学会・日本産婦人科医会. 産婦人科診療ガイドライン 婦人科外来編2023. CQ110 骨盤内炎症性疾患（PID）の治療は？ https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf
++
++[3] 日本性感染症学会. 性感染症診断・治療ガイドライン2020. 診断と治療社. https://www.shindan.co.jp/np/isbn/9784787824677/
++
++[4] American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents. Committee Opinion No. 783. 2019. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents
++
++[5] Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021. https://www.cdc.gov/std/treatment-guidelines/pid.htm
++
++[6] American College of Radiology. ACR Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group. Revised 2023. https://acsearch.acr.org/docs/69503/narrative/
++
++[7] National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management. NICE guideline NG126. https://www.nice.org.uk/guidance/ng126
++
++[8] PMDA. セフトリアキソンナトリウム点滴用 医療用医薬品添付文書情報. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_6132419G1033_7_09
++
++[9] PMDA. メトロニダゾール経口剤等の効能・効果に関する情報（骨盤内炎症性疾患を含む）. https://www.pmda.go.jp/files/000246844.pdf
++
++[10] PMDA. メソトレキセート錠2.5mg 医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/4222001F1027?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:34:24.603186Z ERROR codex_core::session: failed to record rollout items: thread 019dce76-c93d-7d53-963a-d077e1c5be98 not found
+tokens used
+266,095
+

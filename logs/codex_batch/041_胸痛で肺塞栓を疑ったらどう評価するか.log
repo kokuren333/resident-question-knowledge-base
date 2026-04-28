@@ -1,0 +1,2352 @@
+[START] 2026-04-27 19:17:00
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 胸痛で肺塞栓を疑ったらどう評価するか
+- 実タイトル: 胸痛で肺塞栓を疑ったらどう評価するか
+- 説明: リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/胸痛・呼吸困難
+- 記事ファイル: content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+- 図解保存先: content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか
+- 図解ファイル接頭辞: 胸痛で肺塞栓を疑ったらどう評価するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `胸痛で肺塞栓を疑ったらどう評価するか_01.png`, `胸痛で肺塞栓を疑ったらどう評価するか_02.png`, `胸痛で肺塞栓を疑ったらどう評価するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+記事ファイル:
+[胸痛で肺塞栓を疑ったらどう評価するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md)
+
+作成した図解ファイル:
+- `content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png`
+- `content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png`
+- `content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png`
+
+確認した日本の主要ソース:
+- 日本循環器学会/日本肺高血圧・肺循環学会 2025年改訂版ガイドライン
+- 日本血栓止血学会誌の2025年版VTE診断解説
+- 厚生労働省/PMDA 重篤副作用疾患別対応マニュアル「血栓症」
+- PMDA エリキュース電子添文
+
+確認した海外・国際主要ソース:
+- ESC/ERS 2019 acute pulmonary embolism guideline
+- ACEP acute venous thromboembolic disease clinical policy
+- ADJUST-PE study
+- YEARS study
+- simplified PESI 原著
+
+確認済み:
+- テンプレート準拠のfrontmatter・標準見出しあり
+- 本文引用 `[1]`〜`[9]` と参考文献が対応
+- 画像リンク3件すべて実在
+- mojibake候補なし
+- SVG/Mermaid/HTML/CSS/Canvas等の代替図解なし
+- Git 管理外の作業ディレクトリだったため `git status` は実行不可でした。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce71-3cc5-7751-8376-13e08791cca5
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 胸痛で肺塞栓を疑ったらどう評価するか
+- 実タイトル: 胸痛で肺塞栓を疑ったらどう評価するか
+- 説明: リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/胸痛・呼吸困難
+- 記事ファイル: content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+- 図解保存先: content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか
+- 図解ファイル接頭辞: 胸痛で肺塞栓を疑ったらどう評価するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `胸痛で肺塞栓を疑ったらどう評価するか_01.png`, `胸痛で肺塞栓を疑ったらどう評価するか_02.png`, `胸痛で肺塞栓を疑ったらどう評価するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:17:01.111587Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用する Skills は、臨床根拠整理に `clinical-evidence-curator`、記事作成に `resident-clinical-question-writer`、図解生成に `imagegen` です。まずテンプレートと既存ノートの形式を確認し、同時に国内外ソースを確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/01_救急・初期対応/胸痛・呼吸困難' -Force | Select-Object Name,Length,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/80_テンプレート/Template｜クリニカルクエスチョン.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg --files content | rg '肺塞栓|胸痛|呼吸困難|Dダイマー|造影CT|Template'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 934ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+ succeeded in 973ms:
+ succeeded in 995ms:
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template?????.md
+content\80_??????\Template????????????.md
+content\80_??????\Template?MOC.md
+
+codex
+テンプレートは標準ヘッダーに加えて `MOC更新候補` が入る形式でした。この構成に合わせます。`rg` の表示が一部 `????` になっていますが、ファイル本文は UTF-8 として読めています。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath '.agents/skills/臨床エビデンス評価/SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath '.agents/skills/研修医クリニカルクエスチョン作成/SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/00_MOC' -Force | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 847ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 目的
+
+研修医向けクリニカルクエスチョンの前工程として、使うべき根拠を選び、本文に入れる主張と引用番号を整理する。
+
+文字化けを避ける。検索語、引用、文献名、ログ、Markdownには UTF-8 で読める日本語・英語だけを残し、mojibake が見えた場合は一次情報に戻って修正する。
+
+## ソース優先順位
+
+1. 日本の診療ガイドライン、国内学会声明、厚生労働省、PMDA、医薬品添付文書
+2. 英語圏・国際ガイドライン、WHO、CDC、NICE、IDSA、AHA/ACC、ESCなどの公的資料
+3. システマティックレビュー、メタ解析
+4. 大規模RCT、重要な観察研究
+5. 主要レビュー、教科書的総説
+6. FDA/EMAなどの海外規制当局情報
+7. 主要原著論文
+
+## 評価軸
+
+- その根拠が何の臨床判断を支えるか。
+- 対象患者が研修医の現場と近いか。
+- 効果だけでなく害、禁忌、限界が分かるか。
+- 推奨の強さとエビデンスの質が明示されているか。
+- DOI URL または公式URLを確認できるか。
+- 日本の研修医が使う際に、国内適応、用量、製剤、制度、保険、施設運用の差が問題にならないか。
+
+## 出力形式
+
+```markdown
+## Evidence brief
+
+- 中心CQ:
+- 対象読者:
+- 重要な安全論点:
+- 確立している点:
+- 議論中の点:
+- 避けるべき断定:
+- 日本の資料:
+- 海外の資料:
+- 日本と海外の違い:
+
+## Claim-evidence table
+
+| citation_no | section | 主張 | 根拠 | ソース種別 | 確信度 | 注意点 |
+|---|---|---|---|---|---|---|
+| [1] | まず結論 |  |  | guideline/review/original | 高/中/低 |  |
+
+## 参考文献
+
+[1] 著者または組織. (年). タイトル. URL
+```
+
+## 医療安全
+
+根拠が不十分な介入、施設差の大きい運用、専門科判断が必要な内容は、本文では「上級医・専門科に相談」と明示する。
+
+ succeeded in 976ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+├── 06_消化器/
+├── 07_腎臓・泌尿器/
+├── 08_内分泌・代謝/
+├── 09_神経/
+├── 10_精神・せん妄・睡眠/
+├── 11_血液・腫瘍・輸血/
+├── 12_膠原病・免疫・アレルギー/
+├── 13_小児・産婦人科/
+├── 14_外科・整形・皮膚/
+├── 15_検査・画像・手技/
+├── 16_薬剤・処方・副作用/
+├── 17_病棟管理・退院支援/
+├── 18_医療安全・法律・倫理/
+├── 19_研修医の働き方・学習法/
+├── 80_テンプレート/
+└── 90_未分類・インボックス/
+```
+
+## 標準frontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 標準見出し
+
+```markdown
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+```
+
+## 書き方
+
+- 「まず結論」は5-8行程度で、最初に読む価値を作る。
+- 「判断の型」は、研修医がベッドサイドで使える順序にする。
+- 「初期対応」は ABCDE、バイタル、重症度、隔離、安全確保などを必要に応じて含める。
+- 「鑑別・見逃し」は重症疾患を先に置く。
+- 「検査」は目的別に書き、ルーチン検査の羅列にしない。
+- 「治療・マネジメント」は一般原則、禁忌、相談基準を中心にする。
+- 「図解」には `$imagegen` で生成した2-3個のラスター画像を添付する。画像ファイルは `content/assets/diagrams/{{note_slug}}/` に置き、存在確認後にリンクする。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUMLなどで図解を作らない。
+- 「患者説明」は短い日本語で、過度な安心や断定を避ける。
+- 「ピットフォール」は研修医が実際に間違えやすい点に絞る。
+
+ succeeded in 1038ms:
+
+Name                Length
+----                ------
+MOC｜内分泌・代謝.md          472
+MOC｜医療安全・法律・倫理.md      533
+MOC｜呼吸器.md             439
+MOC｜外科・整形・皮膚.md        526
+MOC｜小児・産婦人科.md         502
+MOC｜心電図・循環器.md         499
+MOC｜感染症・抗菌薬.md         538
+MOC｜救急・初期対応.md         505
+MOC｜未分類・インボックス.md      444
+MOC｜検査・画像・手技.md        507
+MOC｜消化器.md             439
+MOC｜病棟管理・退院支援.md       541
+MOC｜研修医の働き方・学習法.md     547
+MOC｜神経.md              415
+MOC｜精神・せん妄・睡眠.md       553
+MOC｜総合入口.md           1615
+MOC｜腎臓・泌尿器.md          475
+MOC｜膠原病・免疫・アレルギー.md    583
+MOC｜薬剤・処方・副作用.md       535
+MOC｜血液・腫瘍・輸血.md        517
+MOC｜輸液・電解質・酸塩基.md      581
+
+
+
+web search: 
+web search: 日本 肺血栓塞栓症 深部静脈血栓症 ガイドライン 2017 肺塞栓 診断 Dダイマー 造影CT
+web search: 
+web search: site:j-circ.or.jp JCS2025_Tamura.pdf 肺血栓塞栓症 深部静脈血栓症 肺高血圧症 ガイドライン 2025
+web search: 
+web search: site:pmda.go.jp PTP リクシアナ 添付文書 静脈血栓塞栓症 PDF
+web search: 
+web search: 厚生労働省 肺血栓塞栓症 深部静脈血栓症 予防 医療安全 対策
+web search: 
+web search: 2019 ESC Guidelines acute pulmonary embolism Eur Heart J DOI 10.1093/eurheartj/ehz405
+codex
+国内では 2025 年改訂版の循環器学会ガイドラインが該当し、Dダイマーは「低〜非高確率の否定」に使い、高確率では画像診断へ進める整理です。海外は ESC 2019 と ACEP 2018 を軸に、年齢調整Dダイマーの根拠も併用します。
+codex
+図解3枚は生成済みです。これから `$CODEX_HOME` 側の生成物を探して、プロジェクト内の指定ディレクトリへコピーし、実在確認後に Markdown へリンクします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path $env:USERPROFILE'"\\.codex -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,Length,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path $env:USERPROFILE -Directory -Force | Where-Object { $_.Name -like '"'*codex*' -or "'$_.Name -like '"'*generated*' } | Select-Object FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1014ms:
+
+FullName                                 
+--------                                 
+C:\Users\mtmoi\.codex                    
+C:\Users\mtmoi\.codex.bak-20260417-153824
+
+
+
+2026-04-27T10:21:45.776639Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 4 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce71-3cc5-7751-8376-13e08791cca5\ig_0c45793588eb67860169ef386bccf48191be0...
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef38329a78819182e...
+C:\Users\mtmoi\.codex\generated_images\019dce6f-8829-7f22-b750-e4c58238b03b\ig_0620d0889865809e0169ef385a70988191b2e...
+C:\Users\mtmoi\.codex\generated_images\019dce72-2dd7-7f50-8958-8d251b33fbaf\ig_0b0faa732a62ee360169ef384980d4819197c...
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef38314cd081919fd...
+C:\Users\mtmoi\.codex\generated_images\019dce69-0682-7a83-b4a2-940ac7afc9b4\ig_0ecdf0be0c57af5f0169ef3839c3748191b7c...
+C:\Users\mtmoi\.codex\generated_images\019dce72-e687-7180-9208-0f5842345cd3\ig_070fcd8d1c0086710169ef383f26c881919ae...
+C:\Users\mtmoi\.codex\generated_images\019dce71-f429-7a60-8fa2-5c7a58c32883\ig_0422cf81b5cae68d0169ef3843b50c8191898...
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef37f2a4d08191a1a...
+C:\Users\mtmoi\.codex\generated_images\019dce71-3cc5-7751-8376-13e08791cca5\ig_0c45793588eb67860169ef381a1d6481919f3...
+C:\Users\mtmoi\.codex\generated_images\019dce6e-ac0e-7e52-8194-ecd45935e8a9\ig_0bcf4f2c10f88bf30169ef380766148191a13...
+C:\Users\mtmoi\.codex\generated_images\019dce6f-8829-7f22-b750-e4c58238b03b\ig_0620d0889865809e0169ef37d51b708191bd5...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path $env:USERPROFILE\.codex -Recurse -File -Include * ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 3963ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce71-3cc5-7751-8376-13e08791cca5\ig_0c45793588eb67860169ef386bccf48191be0...
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef38329a78819182e...
+C:\Users\mtmoi\.codex\generated_images\019dce6f-8829-7f22-b750-e4c58238b03b\ig_0620d0889865809e0169ef385a70988191b2e...
+C:\Users\mtmoi\.codex\generated_images\019dce72-2dd7-7f50-8958-8d251b33fbaf\ig_0b0faa732a62ee360169ef384980d4819197c...
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef38314cd081919fd...
+C:\Users\mtmoi\.codex\generated_images\019dce69-0682-7a83-b4a2-940ac7afc9b4\ig_0ecdf0be0c57af5f0169ef3839c3748191b7c...
+C:\Users\mtmoi\.codex\generated_images\019dce72-e687-7180-9208-0f5842345cd3\ig_070fcd8d1c0086710169ef383f26c881919ae...
+C:\Users\mtmoi\.codex\generated_images\019dce71-f429-7a60-8fa2-5c7a58c32883\ig_0422cf81b5cae68d0169ef3843b50c8191898...
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef37f2a4d08191a1a...
+C:\Users\mtmoi\.codex\generated_images\019dce71-3cc5-7751-8376-13e08791cca5\ig_0c45793588eb67860169ef381a1d6481919f3...
+C:\Users\mtmoi\.codex\generated_images\019dce6e-ac0e-7e52-8194-ecd45935e8a9\ig_0bcf4f2c10f88bf30169ef380766148191a13...
+C:\Users\mtmoi\.codex\generated_images\019dce6f-8829-7f22-b750-e4c58238b03b\ig_0620d0889865809e0169ef37d51b708191bd5...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path $env:USERPROFILE\.codex -Recurse -File -Include * ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce71-3cc5-7751-8376-13e08791cca5\" -File | Sort-Object LastWriteTime | ForEach-Object { "'$_.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 930ms:
+C:\Users\mtmoi\.codex\generated_images\019dce71-3cc5-7751-8376-13e08791cca5\ig_0c45793588eb67860169ef37d97a048191a2697ce88fde5da2.png
+C:\Users\mtmoi\.codex\generated_images\019dce71-3cc5-7751-8376-13e08791cca5\ig_0c45793588eb67860169ef381a1d6481919f35b94d3ecd9d4c.png
+C:\Users\mtmoi\.codex\generated_images\019dce71-3cc5-7751-8376-13e08791cca5\ig_0c45793588eb67860169ef386bccf48191be02edbf9d20e9d4.png
+
+web search: 
+web search: 日本循環器学会 肺血栓塞栓症 深部静脈血栓症 肺高血圧症 ガイドライン 2025 PDF
+web search: 
+web search: site:j-circ.or.jp guideline JCS2025 Tamura 肺血栓塞栓症 PDF
+web search: 
+web search: PMDA リクシアナOD錠 添付文書 静脈血栓塞栓症 PDF
+web search: 
+web search: 厚生労働省 肺血栓塞栓症 予防管理料 静脈血栓塞栓症 医療安全
+web search: 
+web search: YEARS algorithm pulmonary embolism Lancet 2017 DOI 10.1016
+codex
+図解の内容を目視確認しました。日本語の大きな見出し・本文は読める状態で、ベクター代替ではなく PNG 生成物なので、この3枚を指定パスへ保存します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか'
+New-Item -ItemType Directory -Force -Path "'$dest | Out-Null
+$src = @(
+  '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce71-3cc5-7751-8376-13e08791cca5\\ig_0c45793588eb67860169ef37d97a048191a2697ce88fde5da2.png',
+  'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce71-3cc5-7751-8376-13e08791cca5\\ig_0c45793588eb67860169ef381a1d6481919f35b94d3ecd9d4c.png',
+  'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce71-3cc5-7751-8376-13e08791cca5\\ig_0c45793588eb67860169ef386bccf48191be02edbf9d20e9d4.png'
+)
+for ("'$i = 0; $i -lt $src.Count; $i++) {
+  $n = '"'{0:D2}' -f ("'$i + 1)
+  Copy-Item -LiteralPath $src[$i] -Destination (Join-Path $dest "胸痛で肺塞栓を疑ったらどう評価するか_$n.png") -Force
+}
+Get-ChildItem -LiteralPath $dest -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 971ms:
+
+Name                       Length
+----                       ------
+胸痛で肺塞栓を疑ったらどう評価するか_01.png 1254893
+胸痛で肺塞栓を疑ったらどう評価するか_02.png 1279315
+胸痛で肺塞栓を疑ったらどう評価するか_03.png 1544474
+
+
+
+codex
+これから記事本文を作成します。内容は「診断前確率でDダイマーと造影CTを使い分ける」「不安定例は診断と同時に蘇生・専門相談へ寄せる」「日本ではDOAC適応や不安定PEでの扱いを添付文書で確認する」という軸でまとめます。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a8cb231a9af3d0b7a4206aca731b7065d9c390c3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+@@ -0,0 +1,166 @@
++---
++title: "胸痛で肺塞栓を疑ったらどう評価するか"
++description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
++aliases:
++  - "胸痛と肺塞栓"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "胸痛で肺塞栓を疑ったらどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review/mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 胸痛で肺塞栓を疑ったらどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
++
++## まず結論
++
++- 肺塞栓を疑ったら、最初に「血行動態が不安定か」を見る。ショック、失神、低血圧、SpO2低下、呼吸仕事量増大があれば、診断を待たずに酸素、モニター、静脈路、上級医・循環器/救急/集中治療への相談を始める [1,5]。
++- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1,5,6]。
++- Dダイマーは「低〜中等度の検査前確率で陰性なら除外に使う」検査であり、陽性だけで肺塞栓と診断しない。高齢、感染、がん、妊娠、術後、入院中では偽陽性が増える [1,5,7]。
++- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1,5]。
++- 日本で治療へ進む場合、抗凝固薬の選択と用量は国内添付文書、腎機能、体重、出血リスク、妊娠可能性、血栓溶解や塞栓摘除の必要性で変わる。DOACを「不安定な肺塞栓のヘパリン代替」として安易に使わない [4]。
++
++## 判断の型
++
++1. **危険な胸痛として同時並行で見る**  
++   肺塞栓だけに寄せすぎず、ACS、大動脈解離、緊張性気胸、心タンポナーデ、重症肺炎も同時に拾う。バイタル、意識、SpO2、心電図、胸部X線、採血を並行して進める [5]。
++2. **肺塞栓らしさを上げる情報を集める**  
++   VTE既往、最近の手術・外傷・長期臥床、悪性腫瘍、妊娠・産褥、エストロゲン製剤、片側下肢腫脹、突然の呼吸困難、胸膜痛、血痰、頻脈を確認する [1,3]。
++3. **検査前確率で次の検査を選ぶ**  
++   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5,6]。
++4. **診断後は重症度をもう一度見る**  
++   低血圧、SpO2低下、右心負荷、心筋トロポニン上昇、腎機能低下、sPESI項目を確認し、入院先、抗凝固、血栓溶解、カテーテル治療、外科的塞栓摘除の要否を上級医と判断する [5,9]。
++
++## 初期対応
++
++- ABCDEで評価し、SpO2低下や呼吸困難があれば酸素投与、心電図モニター、血圧反復測定、静脈路確保を行う。ショックや意識障害がある場合は初期対応と専門相談を先行する [1,5]。
++- 心電図はACSや頻脈性不整脈の評価にも必要。肺塞栓では洞性頻脈、右心負荷所見などが出ることがあるが、正常でも否定できない。
++- 胸部X線は肺塞栓の除外検査ではないが、気胸、肺炎、心不全、胸水などの鑑別と、換気血流シンチグラフィを考える際の背景評価に役立つ [5]。
++- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
++- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群 | 胸痛の最重要鑑別で、再灌流や抗血栓療法の時間依存性が高い | 圧迫感、冷汗、心電図変化、トロポニン上昇 |
++| 高 | 大動脈解離 | 抗凝固が害になる可能性があり、肺塞栓と初期症状が重なる | 突然の裂ける痛み、左右差、神経症状、縦隔拡大 |
++| 高 | 緊張性気胸 | 画像を待たず処置が必要になることがある | 片側呼吸音低下、低血圧、頸静脈怒張、急な低酸素 |
++| 高 | 肺塞栓 | 胸痛、呼吸困難、失神、頻脈、SpO2低下が非特異的で見逃されやすい | VTEリスク、片側下肢腫脹、突然発症、右心負荷 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と低酸素で肺塞栓に似る | 発熱、咳嗽、炎症反応、浸潤影 |
++| 中 | 心不全・不整脈 | 呼吸困難、低酸素、頻脈を説明しうる | ラ音、浮腫、BNP上昇、心電図異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図 | ACS、不整脈、右心負荷の評価 | 正常でも肺塞栓は否定できない |
++| 胸部X線 | 気胸、肺炎、心不全などの鑑別 | 肺塞栓の感度は不十分 |
++| Dダイマー | 低〜中等度リスクでの除外 | 高確率例の除外には使わない。陽性だけで診断しない [1,5,7] |
++| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1,5] |
++| 下肢静脈エコー | DVTの確認、CT困難時の補助 | 陽性ならVTEとして治療判断に直結しうるが、陰性で肺塞栓は否定できない |
++| 心エコー | 不安定例の右心負荷評価 | 右心負荷は重症度判断に有用。安定例の除外検査ではない [5] |
++| トロポニン、BNP/NT-proBNP | 右心負荷・予後評価 | 診断そのものより重症度層別化に使う |
++
++### Dダイマーの使い方
++
++- 低〜中等度の検査前確率で、感度の高いDダイマーが陰性なら、肺塞栓を除外できる可能性が高い [5,6]。
++- 50歳超では年齢調整カットオフがCT削減に有用とされる。FEU表記の高感度Dダイマーでは「年齢×10 μg/L」が代表的だが、施設の測定単位、基準値、DDU/FEUの違いを必ず確認する [6,7]。
++- YEARSなど、Dダイマー閾値を臨床項目と組み合わせる戦略もあるが、院内で採用されたプロトコルがない場合は独自運用しない [8]。
++
++### 造影CTを強く考える場面
++
++- 検査前確率が高い。
++- Dダイマーが陽性で、肺塞栓を説明しうる症状・所見がある。
++- ショック、低血圧、失神、持続するSpO2低下、右心負荷など、見逃した場合の害が大きい。
++- 代替診断が不十分で、肺塞栓の診断が抗凝固や入院先の判断を変える。
++
++## 治療・マネジメント
++
++- 診断が確定または強く疑われ、出血リスクが許容される場合は、抗凝固の開始時期を上級医と相談する。画像検査が遅れる高リスク例では、施設プロトコルに沿って経験的抗凝固を検討することがある [5]。
++- 血行動態が不安定な肺塞栓では、未分画ヘパリン、血栓溶解、カテーテル治療、外科的塞栓摘除、ECMOなどの選択肢が絡むため、循環器、救急、集中治療、放射線、心臓血管外科に早期相談する [1,5]。
++- 低リスク肺塞栓では外来治療が可能な患者もあるが、PESI/sPESIやHestia基準、出血リスク、社会的背景、フォロー体制を満たすことが前提であり、研修医単独で帰宅判断しない [5,6,9]。
++- **日本での注意:** DOACは国内で静脈血栓塞栓症の治療・再発抑制に使われるが、薬剤ごとに初期用量、腎機能・体重による調整、禁忌・慎重投与が異なる。PMDAの電子添文では、ショックや低血圧が遷延する肺塞栓、血栓溶解や塞栓摘除が必要な肺塞栓では、ヘパリン代替として投与しない旨の注意が示されている薬剤がある [4]。
++- 妊娠、授乳、重度腎機能障害、活動性出血、最近の手術・外傷、頭蓋内病変、抗血小板薬併用では、抗凝固薬の選択とタイミングを必ず上級医と確認する。
++
++## 図解
++
++![胸痛で肺塞栓を疑う評価フロー](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)
++
++![見逃しを防ぐ肺塞栓評価アルゴリズム](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png)
++
++![肺塞栓の患者説明と日本での注意](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者の検査前確率は低、中、高のどれとして扱うか。PERCやDダイマーで止めてよいか。
++- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
++- 不安定例で、心エコー、下肢静脈エコー、抗凝固、血栓溶解、カテーテル治療をどの順に進めるか。
++- 抗凝固開始前に、大動脈解離、活動性出血、頭蓋内病変、最近の手術・外傷をどこまで除外できているか。
++- 入院先、モニター管理、酸素需要、PESI/sPESI、帰宅可否の判断を誰と共有するか。
++
++## 患者説明
++
++- 「肺塞栓は、脚などにできた血のかたまりが肺の血管に流れて詰まる病気です。胸の痛み、息切れ、脈が速い、酸素が低い、失神などで疑います。」
++- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
++- 「治療では血を固まりにくくする薬を使うことがありますが、出血しやすくなるため、腎機能、妊娠、最近の手術、他の薬を確認して選びます。」
++- 「症状が強い、血圧や酸素が不安定、右心臓に負担がある場合は、専門科と相談しながら入院で慎重にみます。」
++
++## ピットフォール
++
++- Dダイマー陽性を肺塞栓診断として扱う。Dダイマーは非特異的で、感染、がん、妊娠、術後、高齢、入院中で上がりやすい [7]。
++- 高確率例でDダイマー陰性を理由に終了する。検査前確率が高い場合は画像診断へ進める [1,5]。
++- SpO2が正常だから肺塞栓を否定する。小〜中等量の肺塞栓では酸素化が保たれることがある。
++- 胸痛を肺塞栓だけで説明し、ACSや大動脈解離を見落とす。抗凝固が害になる鑑別を先に意識する。
++- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
++- DOACを薬剤名だけで選び、国内添付文書の適応、初期用量、腎機能、出血リスク、不安定PEでの注意を確認しない [4]。
++
++## 関連ノート
++
++- 作成候補: 急性胸痛をどう初期評価するか
++- 作成候補: Dダイマーをいつ使うか
++- 作成候補: 造影CT前に確認すること
++- 作成候補: 抗凝固薬開始前の出血リスク評価
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本循環器学会/日本肺高血圧・肺循環学会. 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン. https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf
++
++[2] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[3] 厚生労働省/PMDA. 重篤副作用疾患別対応マニュアル 血栓症. 2021年4月改定. https://www.pmda.go.jp/files/000240127.pdf
++
++[4] PMDA. エリキュース錠2.5mg/5mg 医療用医薬品情報（電子添文）. 2026年3月6日改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[5] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. European Heart Journal. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[6] American College of Emergency Physicians. Clinical Policy: Acute Venous Thromboembolic Disease. https://www.acep.org/patient-care/clinical-policies/acute-venous-thromboembolic-disease/
++
++[7] Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. JAMA. 2014;311(11):1117-1124. https://doi.org/10.1001/jama.2014.2135
++
++[8] van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. The Lancet. 2017;390(10091):289-297. https://doi.org/10.1016/S0140-6736(17)30885-1
++
++[9] Jiménez D, Aujesky D, Moores L, et al. Simplification of the Pulmonary Embolism Severity Index for Prognostication in Patients With Acute Symptomatic Pulmonary Embolism. Archives of Internal Medicine. 2010;170(15):1383-1389. https://doi.org/10.1001/archinternmed.2010.199
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a8cb231a9af3d0b7a4206aca731b7065d9c390c3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+@@ -0,0 +1,166 @@
++---
++title: "胸痛で肺塞栓を疑ったらどう評価するか"
++description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
++aliases:
++  - "胸痛と肺塞栓"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "胸痛で肺塞栓を疑ったらどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review/mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 胸痛で肺塞栓を疑ったらどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
++
++## まず結論
++
++- 肺塞栓を疑ったら、最初に「血行動態が不安定か」を見る。ショック、失神、低血圧、SpO2低下、呼吸仕事量増大があれば、診断を待たずに酸素、モニター、静脈路、上級医・循環器/救急/集中治療への相談を始める [1,5]。
++- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1,5,6]。
++- Dダイマーは「低〜中等度の検査前確率で陰性なら除外に使う」検査であり、陽性だけで肺塞栓と診断しない。高齢、感染、がん、妊娠、術後、入院中では偽陽性が増える [1,5,7]。
++- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1,5]。
++- 日本で治療へ進む場合、抗凝固薬の選択と用量は国内添付文書、腎機能、体重、出血リスク、妊娠可能性、血栓溶解や塞栓摘除の必要性で変わる。DOACを「不安定な肺塞栓のヘパリン代替」として安易に使わない [4]。
++
++## 判断の型
++
++1. **危険な胸痛として同時並行で見る**  
++   肺塞栓だけに寄せすぎず、ACS、大動脈解離、緊張性気胸、心タンポナーデ、重症肺炎も同時に拾う。バイタル、意識、SpO2、心電図、胸部X線、採血を並行して進める [5]。
++2. **肺塞栓らしさを上げる情報を集める**  
++   VTE既往、最近の手術・外傷・長期臥床、悪性腫瘍、妊娠・産褥、エストロゲン製剤、片側下肢腫脹、突然の呼吸困難、胸膜痛、血痰、頻脈を確認する [1,3]。
++3. **検査前確率で次の検査を選ぶ**  
++   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5,6]。
++4. **診断後は重症度をもう一度見る**  
++   低血圧、SpO2低下、右心負荷、心筋トロポニン上昇、腎機能低下、sPESI項目を確認し、入院先、抗凝固、血栓溶解、カテーテル治療、外科的塞栓摘除の要否を上級医と判断する [5,9]。
++
++## 初期対応
++
++- ABCDEで評価し、SpO2低下や呼吸困難があれば酸素投与、心電図モニター、血圧反復測定、静脈路確保を行う。ショックや意識障害がある場合は初期対応と専門相談を先行する [1,5]。
++- 心電図はACSや頻脈性不整脈の評価にも必要。肺塞栓では洞性頻脈、右心負荷所見などが出ることがあるが、正常でも否定できない。
++- 胸部X線は肺塞栓の除外検査ではないが、気胸、肺炎、心不全、胸水などの鑑別と、換気血流シンチグラフィを考える際の背景評価に役立つ [5]。
++- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
++- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群 | 胸痛の最重要鑑別で、再灌流や抗血栓療法の時間依存性が高い | 圧迫感、冷汗、心電図変化、トロポニン上昇 |
++| 高 | 大動脈解離 | 抗凝固が害になる可能性があり、肺塞栓と初期症状が重なる | 突然の裂ける痛み、左右差、神経症状、縦隔拡大 |
++| 高 | 緊張性気胸 | 画像を待たず処置が必要になることがある | 片側呼吸音低下、低血圧、頸静脈怒張、急な低酸素 |
++| 高 | 肺塞栓 | 胸痛、呼吸困難、失神、頻脈、SpO2低下が非特異的で見逃されやすい | VTEリスク、片側下肢腫脹、突然発症、右心負荷 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と低酸素で肺塞栓に似る | 発熱、咳嗽、炎症反応、浸潤影 |
++| 中 | 心不全・不整脈 | 呼吸困難、低酸素、頻脈を説明しうる | ラ音、浮腫、BNP上昇、心電図異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図 | ACS、不整脈、右心負荷の評価 | 正常でも肺塞栓は否定できない |
++| 胸部X線 | 気胸、肺炎、心不全などの鑑別 | 肺塞栓の感度は不十分 |
++| Dダイマー | 低〜中等度リスクでの除外 | 高確率例の除外には使わない。陽性だけで診断しない [1,5,7] |
++| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1,5] |
++| 下肢静脈エコー | DVTの確認、CT困難時の補助 | 陽性ならVTEとして治療判断に直結しうるが、陰性で肺塞栓は否定できない |
++| 心エコー | 不安定例の右心負荷評価 | 右心負荷は重症度判断に有用。安定例の除外検査ではない [5] |
++| トロポニン、BNP/NT-proBNP | 右心負荷・予後評価 | 診断そのものより重症度層別化に使う |
++
++### Dダイマーの使い方
++
++- 低〜中等度の検査前確率で、感度の高いDダイマーが陰性なら、肺塞栓を除外できる可能性が高い [5,6]。
++- 50歳超では年齢調整カットオフがCT削減に有用とされる。FEU表記の高感度Dダイマーでは「年齢×10 μg/L」が代表的だが、施設の測定単位、基準値、DDU/FEUの違いを必ず確認する [6,7]。
++- YEARSなど、Dダイマー閾値を臨床項目と組み合わせる戦略もあるが、院内で採用されたプロトコルがない場合は独自運用しない [8]。
++
++### 造影CTを強く考える場面
++
++- 検査前確率が高い。
++- Dダイマーが陽性で、肺塞栓を説明しうる症状・所見がある。
++- ショック、低血圧、失神、持続するSpO2低下、右心負荷など、見逃した場合の害が大きい。
++- 代替診断が不十分で、肺塞栓の診断が抗凝固や入院先の判断を変える。
++
++## 治療・マネジメント
++
++- 診断が確定または強く疑われ、出血リスクが許容される場合は、抗凝固の開始時期を上級医と相談する。画像検査が遅れる高リスク例では、施設プロトコルに沿って経験的抗凝固を検討することがある [5]。
++- 血行動態が不安定な肺塞栓では、未分画ヘパリン、血栓溶解、カテーテル治療、外科的塞栓摘除、ECMOなどの選択肢が絡むため、循環器、救急、集中治療、放射線、心臓血管外科に早期相談する [1,5]。
++- 低リスク肺塞栓では外来治療が可能な患者もあるが、PESI/sPESIやHestia基準、出血リスク、社会的背景、フォロー体制を満たすことが前提であり、研修医単独で帰宅判断しない [5,6,9]。
++- **日本での注意:** DOACは国内で静脈血栓塞栓症の治療・再発抑制に使われるが、薬剤ごとに初期用量、腎機能・体重による調整、禁忌・慎重投与が異なる。PMDAの電子添文では、ショックや低血圧が遷延する肺塞栓、血栓溶解や塞栓摘除が必要な肺塞栓では、ヘパリン代替として投与しない旨の注意が示されている薬剤がある [4]。
++- 妊娠、授乳、重度腎機能障害、活動性出血、最近の手術・外傷、頭蓋内病変、抗血小板薬併用では、抗凝固薬の選択とタイミングを必ず上級医と確認する。
++
++## 図解
++
++![胸痛で肺塞栓を疑う評価フロー](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)
++
++![見逃しを防ぐ肺塞栓評価アルゴリズム](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png)
++
++![肺塞栓の患者説明と日本での注意](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者の検査前確率は低、中、高のどれとして扱うか。PERCやDダイマーで止めてよいか。
++- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
++- 不安定例で、心エコー、下肢静脈エコー、抗凝固、血栓溶解、カテーテル治療をどの順に進めるか。
++- 抗凝固開始前に、大動脈解離、活動性出血、頭蓋内病変、最近の手術・外傷をどこまで除外できているか。
++- 入院先、モニター管理、酸素需要、PESI/sPESI、帰宅可否の判断を誰と共有するか。
++
++## 患者説明
++
++- 「肺塞栓は、脚などにできた血のかたまりが肺の血管に流れて詰まる病気です。胸の痛み、息切れ、脈が速い、酸素が低い、失神などで疑います。」
++- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
++- 「治療では血を固まりにくくする薬を使うことがありますが、出血しやすくなるため、腎機能、妊娠、最近の手術、他の薬を確認して選びます。」
++- 「症状が強い、血圧や酸素が不安定、右心臓に負担がある場合は、専門科と相談しながら入院で慎重にみます。」
++
++## ピットフォール
++
++- Dダイマー陽性を肺塞栓診断として扱う。Dダイマーは非特異的で、感染、がん、妊娠、術後、高齢、入院中で上がりやすい [7]。
++- 高確率例でDダイマー陰性を理由に終了する。検査前確率が高い場合は画像診断へ進める [1,5]。
++- SpO2が正常だから肺塞栓を否定する。小〜中等量の肺塞栓では酸素化が保たれることがある。
++- 胸痛を肺塞栓だけで説明し、ACSや大動脈解離を見落とす。抗凝固が害になる鑑別を先に意識する。
++- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
++- DOACを薬剤名だけで選び、国内添付文書の適応、初期用量、腎機能、出血リスク、不安定PEでの注意を確認しない [4]。
++
++## 関連ノート
++
++- 作成候補: 急性胸痛をどう初期評価するか
++- 作成候補: Dダイマーをいつ使うか
++- 作成候補: 造影CT前に確認すること
++- 作成候補: 抗凝固薬開始前の出血リスク評価
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本循環器学会/日本肺高血圧・肺循環学会. 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン. https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf
++
++[2] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[3] 厚生労働省/PMDA. 重篤副作用疾患別対応マニュアル 血栓症. 2021年4月改定. https://www.pmda.go.jp/files/000240127.pdf
++
++[4] PMDA. エリキュース錠2.5mg/5mg 医療用医薬品情報（電子添文）. 2026年3月6日改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[5] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. European Heart Journal. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[6] American College of Emergency Physicians. Clinical Policy: Acute Venous Thromboembolic Disease. https://www.acep.org/patient-care/clinical-policies/acute-venous-thromboembolic-disease/
++
++[7] Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. JAMA. 2014;311(11):1117-1124. https://doi.org/10.1001/jama.2014.2135
++
++[8] van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. The Lancet. 2017;390(10091):289-297. https://doi.org/10.1016/S0140-6736(17)30885-1
++
++[9] Jiménez D, Aujesky D, Moores L, et al. Simplification of the Pulmonary Embolism Severity Index for Prognostication in Patients With Acute Symptomatic Pulmonary Embolism. Archives of Internal Medicine. 2010;170(15):1383-1389. https://doi.org/10.1001/archinternmed.2010.199
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+記事本文と画像リンクを挿入しました。次に公開前チェックとして、frontmatter・見出し・画像リンク実在・mojibake混入・禁止図解形式の有無を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath '.agents/skills/Quartz公開前チェック/SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md'; Get-Content -LiteralPath "'$p -Encoding UTF8 | Select-String -Pattern '"'Ã|Â|�|縺|繧|譁|蜷|荳|豁|髯'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md'; "'$base=Split-Path -Parent $p; $links=(Get-Content -LiteralPath $p -Encoding UTF8 | Select-String -Pattern '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)' -AllMatches).Matches | ForEach-Object {"'$_.Groups[1].Value}; foreach($l in $links){ $full=Join-Path $base $l; [pscustomobject]@{Link=$l; Exists=Test-Path -LiteralPath $full; Full=(Resolve-Path -LiteralPath $full -ErrorAction SilentlyContinue).Path }}' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md'; Get-Content -LiteralPath "'$p -Encoding UTF8 | Select-String -Pattern '"'"'```mermaid|<svg|'"\\.svg\\)|graphviz|plantuml|canvas|ASCII|アスキー'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1593ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 目的
+
+研修医向けクリニカルクエスチョンノートを、Obsidian / Quartz で公開できる状態か確認する。
+
+## チェック項目
+
+- frontmatter が標準形式か。
+- 必須見出しが揃っているか。
+- 医療安全の免責・相談表現があるか。
+- 「まず結論」があるか。
+- 「鑑別・見逃し」「指導医に確認するポイント」「ピットフォール」が空でないか。
+- 本文中引用と参考文献番号が対応しているか。
+- 参考文献にURLまたはDOIがあるか。
+- 未作成ノートへの wikilink がないか。
+- Obsidian/Quartzで扱いにくいパスや添付参照がないか。
+- 文字化け、mojibake、読めない日本語が混入していないか。
+- `$imagegen` で生成した関連図解が2-3個あり、`content/assets/diagrams/` 配下の実在ファイルを参照しているか。
+- 図解が必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像になっているか。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、その他コードネイティブ/ベクター図解が混入していないか。
+- 日本のガイドライン・基準・公的資料と、英語圏または国際資料の両方を確認しているか。
+
+## 出力形式
+
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+ succeeded in 2172ms:
+ succeeded in 2341ms:
+ succeeded in 2482ms:
+
+Link                                                               Exists Full                                         
+----                                                               ------ ----                                         
+../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png   True C:\Users\mtmoi\Desktop\evidence-note-gener...
+../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png   True C:\Users\mtmoi\Desktop\evidence-note-gener...
+../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png   True C:\Users\mtmoi\Desktop\evidence-note-gener...
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a8cb231a9af3d0b7a4206aca731b7065d9c390c3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+@@ -0,0 +1,166 @@
++---
++title: "胸痛で肺塞栓を疑ったらどう評価するか"
++description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
++aliases:
++  - "胸痛と肺塞栓"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "胸痛で肺塞栓を疑ったらどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review/mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 胸痛で肺塞栓を疑ったらどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
++
++## まず結論
++
++- 肺塞栓を疑ったら、最初に「血行動態が不安定か」を見る。ショック、失神、低血圧、SpO2低下、呼吸仕事量増大があれば、診断を待たずに酸素、モニター、静脈路、上級医・循環器/救急/集中治療への相談を始める [1,5]。
++- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1,5,6]。
++- Dダイマーは「低〜中等度の検査前確率で陰性なら除外に使う」検査であり、陽性だけで肺塞栓と診断しない。高齢、感染、がん、妊娠、術後、入院中では偽陽性が増える [1,5,7]。
++- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1,5]。
++- 日本で治療へ進む場合、抗凝固薬の選択と用量は国内添付文書、腎機能、体重、出血リスク、妊娠可能性、血栓溶解や塞栓摘除の必要性で変わる。DOACを「不安定な肺塞栓のヘパリン代替」として安易に使わない [4]。
++
++## 判断の型
++
++1. **危険な胸痛として同時並行で見る**  
++   肺塞栓だけに寄せすぎず、ACS、大動脈解離、緊張性気胸、心タンポナーデ、重症肺炎も同時に拾う。バイタル、意識、SpO2、心電図、胸部X線、採血を並行して進める [5]。
++2. **肺塞栓らしさを上げる情報を集める**  
++   VTE既往、最近の手術・外傷・長期臥床、悪性腫瘍、妊娠・産褥、エストロゲン製剤、片側下肢腫脹、突然の呼吸困難、胸膜痛、血痰、頻脈を確認する [1,3]。
++3. **検査前確率で次の検査を選ぶ**  
++   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5,6]。
++4. **診断後は重症度をもう一度見る**  
++   低血圧、SpO2低下、右心負荷、心筋トロポニン上昇、腎機能低下、sPESI項目を確認し、入院先、抗凝固、血栓溶解、カテーテル治療、外科的塞栓摘除の要否を上級医と判断する [5,9]。
++
++## 初期対応
++
++- ABCDEで評価し、SpO2低下や呼吸困難があれば酸素投与、心電図モニター、血圧反復測定、静脈路確保を行う。ショックや意識障害がある場合は初期対応と専門相談を先行する [1,5]。
++- 心電図はACSや頻脈性不整脈の評価にも必要。肺塞栓では洞性頻脈、右心負荷所見などが出ることがあるが、正常でも否定できない。
++- 胸部X線は肺塞栓の除外検査ではないが、気胸、肺炎、心不全、胸水などの鑑別と、換気血流シンチグラフィを考える際の背景評価に役立つ [5]。
++- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
++- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群 | 胸痛の最重要鑑別で、再灌流や抗血栓療法の時間依存性が高い | 圧迫感、冷汗、心電図変化、トロポニン上昇 |
++| 高 | 大動脈解離 | 抗凝固が害になる可能性があり、肺塞栓と初期症状が重なる | 突然の裂ける痛み、左右差、神経症状、縦隔拡大 |
++| 高 | 緊張性気胸 | 画像を待たず処置が必要になることがある | 片側呼吸音低下、低血圧、頸静脈怒張、急な低酸素 |
++| 高 | 肺塞栓 | 胸痛、呼吸困難、失神、頻脈、SpO2低下が非特異的で見逃されやすい | VTEリスク、片側下肢腫脹、突然発症、右心負荷 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と低酸素で肺塞栓に似る | 発熱、咳嗽、炎症反応、浸潤影 |
++| 中 | 心不全・不整脈 | 呼吸困難、低酸素、頻脈を説明しうる | ラ音、浮腫、BNP上昇、心電図異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図 | ACS、不整脈、右心負荷の評価 | 正常でも肺塞栓は否定できない |
++| 胸部X線 | 気胸、肺炎、心不全などの鑑別 | 肺塞栓の感度は不十分 |
++| Dダイマー | 低〜中等度リスクでの除外 | 高確率例の除外には使わない。陽性だけで診断しない [1,5,7] |
++| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1,5] |
++| 下肢静脈エコー | DVTの確認、CT困難時の補助 | 陽性ならVTEとして治療判断に直結しうるが、陰性で肺塞栓は否定できない |
++| 心エコー | 不安定例の右心負荷評価 | 右心負荷は重症度判断に有用。安定例の除外検査ではない [5] |
++| トロポニン、BNP/NT-proBNP | 右心負荷・予後評価 | 診断そのものより重症度層別化に使う |
++
++### Dダイマーの使い方
++
++- 低〜中等度の検査前確率で、感度の高いDダイマーが陰性なら、肺塞栓を除外できる可能性が高い [5,6]。
++- 50歳超では年齢調整カットオフがCT削減に有用とされる。FEU表記の高感度Dダイマーでは「年齢×10 μg/L」が代表的だが、施設の測定単位、基準値、DDU/FEUの違いを必ず確認する [6,7]。
++- YEARSなど、Dダイマー閾値を臨床項目と組み合わせる戦略もあるが、院内で採用されたプロトコルがない場合は独自運用しない [8]。
++
++### 造影CTを強く考える場面
++
++- 検査前確率が高い。
++- Dダイマーが陽性で、肺塞栓を説明しうる症状・所見がある。
++- ショック、低血圧、失神、持続するSpO2低下、右心負荷など、見逃した場合の害が大きい。
++- 代替診断が不十分で、肺塞栓の診断が抗凝固や入院先の判断を変える。
++
++## 治療・マネジメント
++
++- 診断が確定または強く疑われ、出血リスクが許容される場合は、抗凝固の開始時期を上級医と相談する。画像検査が遅れる高リスク例では、施設プロトコルに沿って経験的抗凝固を検討することがある [5]。
++- 血行動態が不安定な肺塞栓では、未分画ヘパリン、血栓溶解、カテーテル治療、外科的塞栓摘除、ECMOなどの選択肢が絡むため、循環器、救急、集中治療、放射線、心臓血管外科に早期相談する [1,5]。
++- 低リスク肺塞栓では外来治療が可能な患者もあるが、PESI/sPESIやHestia基準、出血リスク、社会的背景、フォロー体制を満たすことが前提であり、研修医単独で帰宅判断しない [5,6,9]。
++- **日本での注意:** DOACは国内で静脈血栓塞栓症の治療・再発抑制に使われるが、薬剤ごとに初期用量、腎機能・体重による調整、禁忌・慎重投与が異なる。PMDAの電子添文では、ショックや低血圧が遷延する肺塞栓、血栓溶解や塞栓摘除が必要な肺塞栓では、ヘパリン代替として投与しない旨の注意が示されている薬剤がある [4]。
++- 妊娠、授乳、重度腎機能障害、活動性出血、最近の手術・外傷、頭蓋内病変、抗血小板薬併用では、抗凝固薬の選択とタイミングを必ず上級医と確認する。
++
++## 図解
++
++![胸痛で肺塞栓を疑う評価フロー](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)
++
++![見逃しを防ぐ肺塞栓評価アルゴリズム](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png)
++
++![肺塞栓の患者説明と日本での注意](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者の検査前確率は低、中、高のどれとして扱うか。PERCやDダイマーで止めてよいか。
++- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
++- 不安定例で、心エコー、下肢静脈エコー、抗凝固、血栓溶解、カテーテル治療をどの順に進めるか。
++- 抗凝固開始前に、大動脈解離、活動性出血、頭蓋内病変、最近の手術・外傷をどこまで除外できているか。
++- 入院先、モニター管理、酸素需要、PESI/sPESI、帰宅可否の判断を誰と共有するか。
++
++## 患者説明
++
++- 「肺塞栓は、脚などにできた血のかたまりが肺の血管に流れて詰まる病気です。胸の痛み、息切れ、脈が速い、酸素が低い、失神などで疑います。」
++- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
++- 「治療では血を固まりにくくする薬を使うことがありますが、出血しやすくなるため、腎機能、妊娠、最近の手術、他の薬を確認して選びます。」
++- 「症状が強い、血圧や酸素が不安定、右心臓に負担がある場合は、専門科と相談しながら入院で慎重にみます。」
++
++## ピットフォール
++
++- Dダイマー陽性を肺塞栓診断として扱う。Dダイマーは非特異的で、感染、がん、妊娠、術後、高齢、入院中で上がりやすい [7]。
++- 高確率例でDダイマー陰性を理由に終了する。検査前確率が高い場合は画像診断へ進める [1,5]。
++- SpO2が正常だから肺塞栓を否定する。小〜中等量の肺塞栓では酸素化が保たれることがある。
++- 胸痛を肺塞栓だけで説明し、ACSや大動脈解離を見落とす。抗凝固が害になる鑑別を先に意識する。
++- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
++- DOACを薬剤名だけで選び、国内添付文書の適応、初期用量、腎機能、出血リスク、不安定PEでの注意を確認しない [4]。
++
++## 関連ノート
++
++- 作成候補: 急性胸痛をどう初期評価するか
++- 作成候補: Dダイマーをいつ使うか
++- 作成候補: 造影CT前に確認すること
++- 作成候補: 抗凝固薬開始前の出血リスク評価
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本循環器学会/日本肺高血圧・肺循環学会. 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン. https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf
++
++[2] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[3] 厚生労働省/PMDA. 重篤副作用疾患別対応マニュアル 血栓症. 2021年4月改定. https://www.pmda.go.jp/files/000240127.pdf
++
++[4] PMDA. エリキュース錠2.5mg/5mg 医療用医薬品情報（電子添文）. 2026年3月6日改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[5] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. European Heart Journal. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[6] American College of Emergency Physicians. Clinical Policy: Acute Venous Thromboembolic Disease. https://www.acep.org/patient-care/clinical-policies/acute-venous-thromboembolic-disease/
++
++[7] Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. JAMA. 2014;311(11):1117-1124. https://doi.org/10.1001/jama.2014.2135
++
++[8] van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. The Lancet. 2017;390(10091):289-297. https://doi.org/10.1016/S0140-6736(17)30885-1
++
++[9] Jiménez D, Aujesky D, Moores L, et al. Simplification of the Pulmonary Embolism Severity Index for Prognostication in Patients With Acute Symptomatic Pulmonary Embolism. Archives of Internal Medicine. 2010;170(15):1383-1389. https://doi.org/10.1001/archinternmed.2010.199
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md'; Get-Content -LiteralPath "'$p -Encoding UTF8 | Select-String -Pattern '"'"'^## '"' | ForEach-Object { "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md'; "'$text=Get-Content -LiteralPath $p -Raw -Encoding UTF8; $body=[regex]::Matches($text,'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; $refs=[regex]::Matches($text,'"'(?m)"'^'"\\[(\\d+)\\] ') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; [pscustomobject]@{BodyCitations=($body -join '"','); References=("'$refs -join '"','); MissingRefs=(Compare-Object "'$body $refs -PassThru | Where-Object {$_ -in $body} | ForEach-Object {$_}) -join '"','}" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "git status --short -- 'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md' 'content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:26:02.679691Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 929ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1049ms:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+ succeeded in 1100ms:
+
+BodyCitations     References        MissingRefs
+-------------     ----------        -----------
+1,2,3,4,5,6,7,8,9 1,2,3,4,5,6,7,8,9            
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a8cb231a9af3d0b7a4206aca731b7065d9c390c3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+@@ -0,0 +1,166 @@
++---
++title: "胸痛で肺塞栓を疑ったらどう評価するか"
++description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
++aliases:
++  - "胸痛と肺塞栓"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "胸痛で肺塞栓を疑ったらどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review/mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 胸痛で肺塞栓を疑ったらどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
++
++## まず結論
++
++- 肺塞栓を疑ったら、最初に「血行動態が不安定か」を見る。ショック、失神、低血圧、SpO2低下、呼吸仕事量増大があれば、診断を待たずに酸素、モニター、静脈路、上級医・循環器/救急/集中治療への相談を始める [1,5]。
++- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1,5,6]。
++- Dダイマーは「低〜中等度の検査前確率で陰性なら除外に使う」検査であり、陽性だけで肺塞栓と診断しない。高齢、感染、がん、妊娠、術後、入院中では偽陽性が増える [1,5,7]。
++- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1,5]。
++- 日本で治療へ進む場合、抗凝固薬の選択と用量は国内添付文書、腎機能、体重、出血リスク、妊娠可能性、血栓溶解や塞栓摘除の必要性で変わる。DOACを「不安定な肺塞栓のヘパリン代替」として安易に使わない [4]。
++
++## 判断の型
++
++1. **危険な胸痛として同時並行で見る**  
++   肺塞栓だけに寄せすぎず、ACS、大動脈解離、緊張性気胸、心タンポナーデ、重症肺炎も同時に拾う。バイタル、意識、SpO2、心電図、胸部X線、採血を並行して進める [5]。
++2. **肺塞栓らしさを上げる情報を集める**  
++   VTE既往、最近の手術・外傷・長期臥床、悪性腫瘍、妊娠・産褥、エストロゲン製剤、片側下肢腫脹、突然の呼吸困難、胸膜痛、血痰、頻脈を確認する [1,3]。
++3. **検査前確率で次の検査を選ぶ**  
++   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5,6]。
++4. **診断後は重症度をもう一度見る**  
++   低血圧、SpO2低下、右心負荷、心筋トロポニン上昇、腎機能低下、sPESI項目を確認し、入院先、抗凝固、血栓溶解、カテーテル治療、外科的塞栓摘除の要否を上級医と判断する [5,9]。
++
++## 初期対応
++
++- ABCDEで評価し、SpO2低下や呼吸困難があれば酸素投与、心電図モニター、血圧反復測定、静脈路確保を行う。ショックや意識障害がある場合は初期対応と専門相談を先行する [1,5]。
++- 心電図はACSや頻脈性不整脈の評価にも必要。肺塞栓では洞性頻脈、右心負荷所見などが出ることがあるが、正常でも否定できない。
++- 胸部X線は肺塞栓の除外検査ではないが、気胸、肺炎、心不全、胸水などの鑑別と、換気血流シンチグラフィを考える際の背景評価に役立つ [5]。
++- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
++- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群 | 胸痛の最重要鑑別で、再灌流や抗血栓療法の時間依存性が高い | 圧迫感、冷汗、心電図変化、トロポニン上昇 |
++| 高 | 大動脈解離 | 抗凝固が害になる可能性があり、肺塞栓と初期症状が重なる | 突然の裂ける痛み、左右差、神経症状、縦隔拡大 |
++| 高 | 緊張性気胸 | 画像を待たず処置が必要になることがある | 片側呼吸音低下、低血圧、頸静脈怒張、急な低酸素 |
++| 高 | 肺塞栓 | 胸痛、呼吸困難、失神、頻脈、SpO2低下が非特異的で見逃されやすい | VTEリスク、片側下肢腫脹、突然発症、右心負荷 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と低酸素で肺塞栓に似る | 発熱、咳嗽、炎症反応、浸潤影 |
++| 中 | 心不全・不整脈 | 呼吸困難、低酸素、頻脈を説明しうる | ラ音、浮腫、BNP上昇、心電図異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図 | ACS、不整脈、右心負荷の評価 | 正常でも肺塞栓は否定できない |
++| 胸部X線 | 気胸、肺炎、心不全などの鑑別 | 肺塞栓の感度は不十分 |
++| Dダイマー | 低〜中等度リスクでの除外 | 高確率例の除外には使わない。陽性だけで診断しない [1,5,7] |
++| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1,5] |
++| 下肢静脈エコー | DVTの確認、CT困難時の補助 | 陽性ならVTEとして治療判断に直結しうるが、陰性で肺塞栓は否定できない |
++| 心エコー | 不安定例の右心負荷評価 | 右心負荷は重症度判断に有用。安定例の除外検査ではない [5] |
++| トロポニン、BNP/NT-proBNP | 右心負荷・予後評価 | 診断そのものより重症度層別化に使う |
++
++### Dダイマーの使い方
++
++- 低〜中等度の検査前確率で、感度の高いDダイマーが陰性なら、肺塞栓を除外できる可能性が高い [5,6]。
++- 50歳超では年齢調整カットオフがCT削減に有用とされる。FEU表記の高感度Dダイマーでは「年齢×10 μg/L」が代表的だが、施設の測定単位、基準値、DDU/FEUの違いを必ず確認する [6,7]。
++- YEARSなど、Dダイマー閾値を臨床項目と組み合わせる戦略もあるが、院内で採用されたプロトコルがない場合は独自運用しない [8]。
++
++### 造影CTを強く考える場面
++
++- 検査前確率が高い。
++- Dダイマーが陽性で、肺塞栓を説明しうる症状・所見がある。
++- ショック、低血圧、失神、持続するSpO2低下、右心負荷など、見逃した場合の害が大きい。
++- 代替診断が不十分で、肺塞栓の診断が抗凝固や入院先の判断を変える。
++
++## 治療・マネジメント
++
++- 診断が確定または強く疑われ、出血リスクが許容される場合は、抗凝固の開始時期を上級医と相談する。画像検査が遅れる高リスク例では、施設プロトコルに沿って経験的抗凝固を検討することがある [5]。
++- 血行動態が不安定な肺塞栓では、未分画ヘパリン、血栓溶解、カテーテル治療、外科的塞栓摘除、ECMOなどの選択肢が絡むため、循環器、救急、集中治療、放射線、心臓血管外科に早期相談する [1,5]。
++- 低リスク肺塞栓では外来治療が可能な患者もあるが、PESI/sPESIやHestia基準、出血リスク、社会的背景、フォロー体制を満たすことが前提であり、研修医単独で帰宅判断しない [5,6,9]。
++- **日本での注意:** DOACは国内で静脈血栓塞栓症の治療・再発抑制に使われるが、薬剤ごとに初期用量、腎機能・体重による調整、禁忌・慎重投与が異なる。PMDAの電子添文では、ショックや低血圧が遷延する肺塞栓、血栓溶解や塞栓摘除が必要な肺塞栓では、ヘパリン代替として投与しない旨の注意が示されている薬剤がある [4]。
++- 妊娠、授乳、重度腎機能障害、活動性出血、最近の手術・外傷、頭蓋内病変、抗血小板薬併用では、抗凝固薬の選択とタイミングを必ず上級医と確認する。
++
++## 図解
++
++![胸痛で肺塞栓を疑う評価フロー](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)
++
++![見逃しを防ぐ肺塞栓評価アルゴリズム](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png)
++
++![肺塞栓の患者説明と日本での注意](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者の検査前確率は低、中、高のどれとして扱うか。PERCやDダイマーで止めてよいか。
++- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
++- 不安定例で、心エコー、下肢静脈エコー、抗凝固、血栓溶解、カテーテル治療をどの順に進めるか。
++- 抗凝固開始前に、大動脈解離、活動性出血、頭蓋内病変、最近の手術・外傷をどこまで除外できているか。
++- 入院先、モニター管理、酸素需要、PESI/sPESI、帰宅可否の判断を誰と共有するか。
++
++## 患者説明
++
++- 「肺塞栓は、脚などにできた血のかたまりが肺の血管に流れて詰まる病気です。胸の痛み、息切れ、脈が速い、酸素が低い、失神などで疑います。」
++- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
++- 「治療では血を固まりにくくする薬を使うことがありますが、出血しやすくなるため、腎機能、妊娠、最近の手術、他の薬を確認して選びます。」
++- 「症状が強い、血圧や酸素が不安定、右心臓に負担がある場合は、専門科と相談しながら入院で慎重にみます。」
++
++## ピットフォール
++
++- Dダイマー陽性を肺塞栓診断として扱う。Dダイマーは非特異的で、感染、がん、妊娠、術後、高齢、入院中で上がりやすい [7]。
++- 高確率例でDダイマー陰性を理由に終了する。検査前確率が高い場合は画像診断へ進める [1,5]。
++- SpO2が正常だから肺塞栓を否定する。小〜中等量の肺塞栓では酸素化が保たれることがある。
++- 胸痛を肺塞栓だけで説明し、ACSや大動脈解離を見落とす。抗凝固が害になる鑑別を先に意識する。
++- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
++- DOACを薬剤名だけで選び、国内添付文書の適応、初期用量、腎機能、出血リスク、不安定PEでの注意を確認しない [4]。
++
++## 関連ノート
++
++- 作成候補: 急性胸痛をどう初期評価するか
++- 作成候補: Dダイマーをいつ使うか
++- 作成候補: 造影CT前に確認すること
++- 作成候補: 抗凝固薬開始前の出血リスク評価
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本循環器学会/日本肺高血圧・肺循環学会. 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン. https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf
++
++[2] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[3] 厚生労働省/PMDA. 重篤副作用疾患別対応マニュアル 血栓症. 2021年4月改定. https://www.pmda.go.jp/files/000240127.pdf
++
++[4] PMDA. エリキュース錠2.5mg/5mg 医療用医薬品情報（電子添文）. 2026年3月6日改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[5] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. European Heart Journal. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[6] American College of Emergency Physicians. Clinical Policy: Acute Venous Thromboembolic Disease. https://www.acep.org/patient-care/clinical-policies/acute-venous-thromboembolic-disease/
++
++[7] Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. JAMA. 2014;311(11):1117-1124. https://doi.org/10.1001/jama.2014.2135
++
++[8] van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. The Lancet. 2017;390(10091):289-297. https://doi.org/10.1016/S0140-6736(17)30885-1
++
++[9] Jiménez D, Aujesky D, Moores L, et al. Simplification of the Pulmonary Embolism Severity Index for Prognostication in Patients With Acute Symptomatic Pulmonary Embolism. Archives of Internal Medicine. 2010;170(15):1383-1389. https://doi.org/10.1001/archinternmed.2010.199
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md'; "'$text=Get-Content -LiteralPath $p -Raw -Encoding UTF8; $body=$text -split '"'## 参考文献' | Select-Object -First 1; [regex]::Matches("'$body,'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique | ForEach-Object {$_}' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 836ms:
+4
+5
+7
+8
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a8cb231a9af3d0b7a4206aca731b7065d9c390c3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+@@ -0,0 +1,166 @@
++---
++title: "胸痛で肺塞栓を疑ったらどう評価するか"
++description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
++aliases:
++  - "胸痛と肺塞栓"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "胸痛で肺塞栓を疑ったらどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review/mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 胸痛で肺塞栓を疑ったらどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
++
++## まず結論
++
++- 肺塞栓を疑ったら、最初に「血行動態が不安定か」を見る。ショック、失神、低血圧、SpO2低下、呼吸仕事量増大があれば、診断を待たずに酸素、モニター、静脈路、上級医・循環器/救急/集中治療への相談を始める [1,5]。
++- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1,5,6]。
++- Dダイマーは「低〜中等度の検査前確率で陰性なら除外に使う」検査であり、陽性だけで肺塞栓と診断しない。高齢、感染、がん、妊娠、術後、入院中では偽陽性が増える [1,5,7]。
++- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1,5]。
++- 日本で治療へ進む場合、抗凝固薬の選択と用量は国内添付文書、腎機能、体重、出血リスク、妊娠可能性、血栓溶解や塞栓摘除の必要性で変わる。DOACを「不安定な肺塞栓のヘパリン代替」として安易に使わない [4]。
++
++## 判断の型
++
++1. **危険な胸痛として同時並行で見る**  
++   肺塞栓だけに寄せすぎず、ACS、大動脈解離、緊張性気胸、心タンポナーデ、重症肺炎も同時に拾う。バイタル、意識、SpO2、心電図、胸部X線、採血を並行して進める [5]。
++2. **肺塞栓らしさを上げる情報を集める**  
++   VTE既往、最近の手術・外傷・長期臥床、悪性腫瘍、妊娠・産褥、エストロゲン製剤、片側下肢腫脹、突然の呼吸困難、胸膜痛、血痰、頻脈を確認する [1,3]。
++3. **検査前確率で次の検査を選ぶ**  
++   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5,6]。
++4. **診断後は重症度をもう一度見る**  
++   低血圧、SpO2低下、右心負荷、心筋トロポニン上昇、腎機能低下、sPESI項目を確認し、入院先、抗凝固、血栓溶解、カテーテル治療、外科的塞栓摘除の要否を上級医と判断する [5,9]。
++
++## 初期対応
++
++- ABCDEで評価し、SpO2低下や呼吸困難があれば酸素投与、心電図モニター、血圧反復測定、静脈路確保を行う。ショックや意識障害がある場合は初期対応と専門相談を先行する [1,5]。
++- 心電図はACSや頻脈性不整脈の評価にも必要。肺塞栓では洞性頻脈、右心負荷所見などが出ることがあるが、正常でも否定できない。
++- 胸部X線は肺塞栓の除外検査ではないが、気胸、肺炎、心不全、胸水などの鑑別と、換気血流シンチグラフィを考える際の背景評価に役立つ [5]。
++- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
++- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群 | 胸痛の最重要鑑別で、再灌流や抗血栓療法の時間依存性が高い | 圧迫感、冷汗、心電図変化、トロポニン上昇 |
++| 高 | 大動脈解離 | 抗凝固が害になる可能性があり、肺塞栓と初期症状が重なる | 突然の裂ける痛み、左右差、神経症状、縦隔拡大 |
++| 高 | 緊張性気胸 | 画像を待たず処置が必要になることがある | 片側呼吸音低下、低血圧、頸静脈怒張、急な低酸素 |
++| 高 | 肺塞栓 | 胸痛、呼吸困難、失神、頻脈、SpO2低下が非特異的で見逃されやすい | VTEリスク、片側下肢腫脹、突然発症、右心負荷 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と低酸素で肺塞栓に似る | 発熱、咳嗽、炎症反応、浸潤影 |
++| 中 | 心不全・不整脈 | 呼吸困難、低酸素、頻脈を説明しうる | ラ音、浮腫、BNP上昇、心電図異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図 | ACS、不整脈、右心負荷の評価 | 正常でも肺塞栓は否定できない |
++| 胸部X線 | 気胸、肺炎、心不全などの鑑別 | 肺塞栓の感度は不十分 |
++| Dダイマー | 低〜中等度リスクでの除外 | 高確率例の除外には使わない。陽性だけで診断しない [1,5,7] |
++| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1,5] |
++| 下肢静脈エコー | DVTの確認、CT困難時の補助 | 陽性ならVTEとして治療判断に直結しうるが、陰性で肺塞栓は否定できない |
++| 心エコー | 不安定例の右心負荷評価 | 右心負荷は重症度判断に有用。安定例の除外検査ではない [5] |
++| トロポニン、BNP/NT-proBNP | 右心負荷・予後評価 | 診断そのものより重症度層別化に使う |
++
++### Dダイマーの使い方
++
++- 低〜中等度の検査前確率で、感度の高いDダイマーが陰性なら、肺塞栓を除外できる可能性が高い [5,6]。
++- 50歳超では年齢調整カットオフがCT削減に有用とされる。FEU表記の高感度Dダイマーでは「年齢×10 μg/L」が代表的だが、施設の測定単位、基準値、DDU/FEUの違いを必ず確認する [6,7]。
++- YEARSなど、Dダイマー閾値を臨床項目と組み合わせる戦略もあるが、院内で採用されたプロトコルがない場合は独自運用しない [8]。
++
++### 造影CTを強く考える場面
++
++- 検査前確率が高い。
++- Dダイマーが陽性で、肺塞栓を説明しうる症状・所見がある。
++- ショック、低血圧、失神、持続するSpO2低下、右心負荷など、見逃した場合の害が大きい。
++- 代替診断が不十分で、肺塞栓の診断が抗凝固や入院先の判断を変える。
++
++## 治療・マネジメント
++
++- 診断が確定または強く疑われ、出血リスクが許容される場合は、抗凝固の開始時期を上級医と相談する。画像検査が遅れる高リスク例では、施設プロトコルに沿って経験的抗凝固を検討することがある [5]。
++- 血行動態が不安定な肺塞栓では、未分画ヘパリン、血栓溶解、カテーテル治療、外科的塞栓摘除、ECMOなどの選択肢が絡むため、循環器、救急、集中治療、放射線、心臓血管外科に早期相談する [1,5]。
++- 低リスク肺塞栓では外来治療が可能な患者もあるが、PESI/sPESIやHestia基準、出血リスク、社会的背景、フォロー体制を満たすことが前提であり、研修医単独で帰宅判断しない [5,6,9]。
++- **日本での注意:** DOACは国内で静脈血栓塞栓症の治療・再発抑制に使われるが、薬剤ごとに初期用量、腎機能・体重による調整、禁忌・慎重投与が異なる。PMDAの電子添文では、ショックや低血圧が遷延する肺塞栓、血栓溶解や塞栓摘除が必要な肺塞栓では、ヘパリン代替として投与しない旨の注意が示されている薬剤がある [4]。
++- 妊娠、授乳、重度腎機能障害、活動性出血、最近の手術・外傷、頭蓋内病変、抗血小板薬併用では、抗凝固薬の選択とタイミングを必ず上級医と確認する。
++
++## 図解
++
++![胸痛で肺塞栓を疑う評価フロー](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)
++
++![見逃しを防ぐ肺塞栓評価アルゴリズム](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png)
++
++![肺塞栓の患者説明と日本での注意](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者の検査前確率は低、中、高のどれとして扱うか。PERCやDダイマーで止めてよいか。
++- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
++- 不安定例で、心エコー、下肢静脈エコー、抗凝固、血栓溶解、カテーテル治療をどの順に進めるか。
++- 抗凝固開始前に、大動脈解離、活動性出血、頭蓋内病変、最近の手術・外傷をどこまで除外できているか。
++- 入院先、モニター管理、酸素需要、PESI/sPESI、帰宅可否の判断を誰と共有するか。
++
++## 患者説明
++
++- 「肺塞栓は、脚などにできた血のかたまりが肺の血管に流れて詰まる病気です。胸の痛み、息切れ、脈が速い、酸素が低い、失神などで疑います。」
++- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
++- 「治療では血を固まりにくくする薬を使うことがありますが、出血しやすくなるため、腎機能、妊娠、最近の手術、他の薬を確認して選びます。」
++- 「症状が強い、血圧や酸素が不安定、右心臓に負担がある場合は、専門科と相談しながら入院で慎重にみます。」
++
++## ピットフォール
++
++- Dダイマー陽性を肺塞栓診断として扱う。Dダイマーは非特異的で、感染、がん、妊娠、術後、高齢、入院中で上がりやすい [7]。
++- 高確率例でDダイマー陰性を理由に終了する。検査前確率が高い場合は画像診断へ進める [1,5]。
++- SpO2が正常だから肺塞栓を否定する。小〜中等量の肺塞栓では酸素化が保たれることがある。
++- 胸痛を肺塞栓だけで説明し、ACSや大動脈解離を見落とす。抗凝固が害になる鑑別を先に意識する。
++- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
++- DOACを薬剤名だけで選び、国内添付文書の適応、初期用量、腎機能、出血リスク、不安定PEでの注意を確認しない [4]。
++
++## 関連ノート
++
++- 作成候補: 急性胸痛をどう初期評価するか
++- 作成候補: Dダイマーをいつ使うか
++- 作成候補: 造影CT前に確認すること
++- 作成候補: 抗凝固薬開始前の出血リスク評価
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本循環器学会/日本肺高血圧・肺循環学会. 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン. https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf
++
++[2] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[3] 厚生労働省/PMDA. 重篤副作用疾患別対応マニュアル 血栓症. 2021年4月改定. https://www.pmda.go.jp/files/000240127.pdf
++
++[4] PMDA. エリキュース錠2.5mg/5mg 医療用医薬品情報（電子添文）. 2026年3月6日改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[5] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. European Heart Journal. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[6] American College of Emergency Physicians. Clinical Policy: Acute Venous Thromboembolic Disease. https://www.acep.org/patient-care/clinical-policies/acute-venous-thromboembolic-disease/
++
++[7] Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. JAMA. 2014;311(11):1117-1124. https://doi.org/10.1001/jama.2014.2135
++
++[8] van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. The Lancet. 2017;390(10091):289-297. https://doi.org/10.1016/S0140-6736(17)30885-1
++
++[9] Jiménez D, Aujesky D, Moores L, et al. Simplification of the Pulmonary Embolism Severity Index for Prognostication in Patients With Acute Symptomatic Pulmonary Embolism. Archives of Internal Medicine. 2010;170(15):1383-1389. https://doi.org/10.1001/archinternmed.2010.199
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+引用の機械確認で、`[1,5]` のような複合表記だと対応チェックが弱くなるため、本文引用を `[1][5]` の形式へ寄せます。未引用になりやすい国内解説・PMDA資料も本文中で明示的に参照させます。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..1cb95ec040f139231f014620d59c008929f8edc3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+@@ -0,0 +1,166 @@
++---
++title: "胸痛で肺塞栓を疑ったらどう評価するか"
++description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
++aliases:
++  - "胸痛と肺塞栓"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "胸痛で肺塞栓を疑ったらどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review/mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 胸痛で肺塞栓を疑ったらどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
++
++## まず結論
++
++- 肺塞栓を疑ったら、最初に「血行動態が不安定か」を見る。ショック、失神、低血圧、SpO2低下、呼吸仕事量増大があれば、診断を待たずに酸素、モニター、静脈路、上級医・循環器/救急/集中治療への相談を始める [1][5]。
++- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1][2][5][6]。
++- Dダイマーは「低〜中等度の検査前確率で陰性なら除外に使う」検査であり、陽性だけで肺塞栓と診断しない。高齢、感染、がん、妊娠、術後、入院中では偽陽性が増える [1][5][7]。
++- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1][5]。
++- 日本で治療へ進む場合、抗凝固薬の選択と用量は国内添付文書、腎機能、体重、出血リスク、妊娠可能性、血栓溶解や塞栓摘除の必要性で変わる。DOACを「不安定な肺塞栓のヘパリン代替」として安易に使わない [4]。
++
++## 判断の型
++
++1. **危険な胸痛として同時並行で見る**  
++   肺塞栓だけに寄せすぎず、ACS、大動脈解離、緊張性気胸、心タンポナーデ、重症肺炎も同時に拾う。バイタル、意識、SpO2、心電図、胸部X線、採血を並行して進める [5]。
++2. **肺塞栓らしさを上げる情報を集める**  
++   VTE既往、最近の手術・外傷・長期臥床、悪性腫瘍、妊娠・産褥、エストロゲン製剤、片側下肢腫脹、突然の呼吸困難、胸膜痛、血痰、頻脈を確認する [1][3]。
++3. **検査前確率で次の検査を選ぶ**  
++   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5][6]。
++4. **診断後は重症度をもう一度見る**  
++   低血圧、SpO2低下、右心負荷、心筋トロポニン上昇、腎機能低下、sPESI項目を確認し、入院先、抗凝固、血栓溶解、カテーテル治療、外科的塞栓摘除の要否を上級医と判断する [5][9]。
++
++## 初期対応
++
++- ABCDEで評価し、SpO2低下や呼吸困難があれば酸素投与、心電図モニター、血圧反復測定、静脈路確保を行う。ショックや意識障害がある場合は初期対応と専門相談を先行する [1][5]。
++- 心電図はACSや頻脈性不整脈の評価にも必要。肺塞栓では洞性頻脈、右心負荷所見などが出ることがあるが、正常でも否定できない。
++- 胸部X線は肺塞栓の除外検査ではないが、気胸、肺炎、心不全、胸水などの鑑別と、換気血流シンチグラフィを考える際の背景評価に役立つ [5]。
++- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
++- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群 | 胸痛の最重要鑑別で、再灌流や抗血栓療法の時間依存性が高い | 圧迫感、冷汗、心電図変化、トロポニン上昇 |
++| 高 | 大動脈解離 | 抗凝固が害になる可能性があり、肺塞栓と初期症状が重なる | 突然の裂ける痛み、左右差、神経症状、縦隔拡大 |
++| 高 | 緊張性気胸 | 画像を待たず処置が必要になることがある | 片側呼吸音低下、低血圧、頸静脈怒張、急な低酸素 |
++| 高 | 肺塞栓 | 胸痛、呼吸困難、失神、頻脈、SpO2低下が非特異的で見逃されやすい | VTEリスク、片側下肢腫脹、突然発症、右心負荷 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と低酸素で肺塞栓に似る | 発熱、咳嗽、炎症反応、浸潤影 |
++| 中 | 心不全・不整脈 | 呼吸困難、低酸素、頻脈を説明しうる | ラ音、浮腫、BNP上昇、心電図異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図 | ACS、不整脈、右心負荷の評価 | 正常でも肺塞栓は否定できない |
++| 胸部X線 | 気胸、肺炎、心不全などの鑑別 | 肺塞栓の感度は不十分 |
++| Dダイマー | 低〜中等度リスクでの除外 | 高確率例の除外には使わない。陽性だけで診断しない [1][5][7] |
++| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1][5] |
++| 下肢静脈エコー | DVTの確認、CT困難時の補助 | 陽性ならVTEとして治療判断に直結しうるが、陰性で肺塞栓は否定できない |
++| 心エコー | 不安定例の右心負荷評価 | 右心負荷は重症度判断に有用。安定例の除外検査ではない [5] |
++| トロポニン、BNP/NT-proBNP | 右心負荷・予後評価 | 診断そのものより重症度層別化に使う |
++
++### Dダイマーの使い方
++
++- 低〜中等度の検査前確率で、感度の高いDダイマーが陰性なら、肺塞栓を除外できる可能性が高い [5][6]。
++- 50歳超では年齢調整カットオフがCT削減に有用とされる。FEU表記の高感度Dダイマーでは「年齢×10 μg/L」が代表的だが、施設の測定単位、基準値、DDU/FEUの違いを必ず確認する [6][7]。
++- YEARSなど、Dダイマー閾値を臨床項目と組み合わせる戦略もあるが、院内で採用されたプロトコルがない場合は独自運用しない [8]。
++
++### 造影CTを強く考える場面
++
++- 検査前確率が高い。
++- Dダイマーが陽性で、肺塞栓を説明しうる症状・所見がある。
++- ショック、低血圧、失神、持続するSpO2低下、右心負荷など、見逃した場合の害が大きい。
++- 代替診断が不十分で、肺塞栓の診断が抗凝固や入院先の判断を変える。
++
++## 治療・マネジメント
++
++- 診断が確定または強く疑われ、出血リスクが許容される場合は、抗凝固の開始時期を上級医と相談する。画像検査が遅れる高リスク例では、施設プロトコルに沿って経験的抗凝固を検討することがある [5]。
++- 血行動態が不安定な肺塞栓では、未分画ヘパリン、血栓溶解、カテーテル治療、外科的塞栓摘除、ECMOなどの選択肢が絡むため、循環器、救急、集中治療、放射線、心臓血管外科に早期相談する [1][5]。
++- 低リスク肺塞栓では外来治療が可能な患者もあるが、PESI/sPESIやHestia基準、出血リスク、社会的背景、フォロー体制を満たすことが前提であり、研修医単独で帰宅判断しない [5][6][9]。
++- **日本での注意:** DOACは国内で静脈血栓塞栓症の治療・再発抑制に使われるが、薬剤ごとに初期用量、腎機能・体重による調整、禁忌・慎重投与が異なる。PMDAの電子添文では、ショックや低血圧が遷延する肺塞栓、血栓溶解や塞栓摘除が必要な肺塞栓では、ヘパリン代替として投与しない旨の注意が示されている薬剤がある [4]。
++- 妊娠、授乳、重度腎機能障害、活動性出血、最近の手術・外傷、頭蓋内病変、抗血小板薬併用では、抗凝固薬の選択とタイミングを必ず上級医と確認する。
++
++## 図解
++
++![胸痛で肺塞栓を疑う評価フロー](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)
++
++![見逃しを防ぐ肺塞栓評価アルゴリズム](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png)
++
++![肺塞栓の患者説明と日本での注意](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者の検査前確率は低、中、高のどれとして扱うか。PERCやDダイマーで止めてよいか。
++- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
++- 不安定例で、心エコー、下肢静脈エコー、抗凝固、血栓溶解、カテーテル治療をどの順に進めるか。
++- 抗凝固開始前に、大動脈解離、活動性出血、頭蓋内病変、最近の手術・外傷をどこまで除外できているか。
++- 入院先、モニター管理、酸素需要、PESI/sPESI、帰宅可否の判断を誰と共有するか。
++
++## 患者説明
++
++- 「肺塞栓は、脚などにできた血のかたまりが肺の血管に流れて詰まる病気です。胸の痛み、息切れ、脈が速い、酸素が低い、失神などで疑います。」
++- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
++- 「治療では血を固まりにくくする薬を使うことがありますが、出血しやすくなるため、腎機能、妊娠、最近の手術、他の薬を確認して選びます。」
++- 「症状が強い、血圧や酸素が不安定、右心臓に負担がある場合は、専門科と相談しながら入院で慎重にみます。」
++
++## ピットフォール
++
++- Dダイマー陽性を肺塞栓診断として扱う。Dダイマーは非特異的で、感染、がん、妊娠、術後、高齢、入院中で上がりやすい [7]。
++- 高確率例でDダイマー陰性を理由に終了する。検査前確率が高い場合は画像診断へ進める [1,5]。
++- SpO2が正常だから肺塞栓を否定する。小〜中等量の肺塞栓では酸素化が保たれることがある。
++- 胸痛を肺塞栓だけで説明し、ACSや大動脈解離を見落とす。抗凝固が害になる鑑別を先に意識する。
++- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
++- DOACを薬剤名だけで選び、国内添付文書の適応、初期用量、腎機能、出血リスク、不安定PEでの注意を確認しない [4]。
++
++## 関連ノート
++
++- 作成候補: 急性胸痛をどう初期評価するか
++- 作成候補: Dダイマーをいつ使うか
++- 作成候補: 造影CT前に確認すること
++- 作成候補: 抗凝固薬開始前の出血リスク評価
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本循環器学会/日本肺高血圧・肺循環学会. 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン. https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf
++
++[2] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[3] 厚生労働省/PMDA. 重篤副作用疾患別対応マニュアル 血栓症. 2021年4月改定. https://www.pmda.go.jp/files/000240127.pdf
++
++[4] PMDA. エリキュース錠2.5mg/5mg 医療用医薬品情報（電子添文）. 2026年3月6日改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[5] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. European Heart Journal. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[6] American College of Emergency Physicians. Clinical Policy: Acute Venous Thromboembolic Disease. https://www.acep.org/patient-care/clinical-policies/acute-venous-thromboembolic-disease/
++
++[7] Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. JAMA. 2014;311(11):1117-1124. https://doi.org/10.1001/jama.2014.2135
++
++[8] van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. The Lancet. 2017;390(10091):289-297. https://doi.org/10.1016/S0140-6736(17)30885-1
++
++[9] Jiménez D, Aujesky D, Moores L, et al. Simplification of the Pulmonary Embolism Severity Index for Prognostication in Patients With Acute Symptomatic Pulmonary Embolism. Archives of Internal Medicine. 2010;170(15):1383-1389. https://doi.org/10.1001/archinternmed.2010.199
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..1cb95ec040f139231f014620d59c008929f8edc3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+@@ -0,0 +1,166 @@
++---
++title: "胸痛で肺塞栓を疑ったらどう評価するか"
++description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
++aliases:
++  - "胸痛と肺塞栓"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "胸痛で肺塞栓を疑ったらどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review/mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 胸痛で肺塞栓を疑ったらどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
++
++## まず結論
++
++- 肺塞栓を疑ったら、最初に「血行動態が不安定か」を見る。ショック、失神、低血圧、SpO2低下、呼吸仕事量増大があれば、診断を待たずに酸素、モニター、静脈路、上級医・循環器/救急/集中治療への相談を始める [1][5]。
++- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1][2][5][6]。
++- Dダイマーは「低〜中等度の検査前確率で陰性なら除外に使う」検査であり、陽性だけで肺塞栓と診断しない。高齢、感染、がん、妊娠、術後、入院中では偽陽性が増える [1][5][7]。
++- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1][5]。
++- 日本で治療へ進む場合、抗凝固薬の選択と用量は国内添付文書、腎機能、体重、出血リスク、妊娠可能性、血栓溶解や塞栓摘除の必要性で変わる。DOACを「不安定な肺塞栓のヘパリン代替」として安易に使わない [4]。
++
++## 判断の型
++
++1. **危険な胸痛として同時並行で見る**  
++   肺塞栓だけに寄せすぎず、ACS、大動脈解離、緊張性気胸、心タンポナーデ、重症肺炎も同時に拾う。バイタル、意識、SpO2、心電図、胸部X線、採血を並行して進める [5]。
++2. **肺塞栓らしさを上げる情報を集める**  
++   VTE既往、最近の手術・外傷・長期臥床、悪性腫瘍、妊娠・産褥、エストロゲン製剤、片側下肢腫脹、突然の呼吸困難、胸膜痛、血痰、頻脈を確認する [1][3]。
++3. **検査前確率で次の検査を選ぶ**  
++   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5][6]。
++4. **診断後は重症度をもう一度見る**  
++   低血圧、SpO2低下、右心負荷、心筋トロポニン上昇、腎機能低下、sPESI項目を確認し、入院先、抗凝固、血栓溶解、カテーテル治療、外科的塞栓摘除の要否を上級医と判断する [5][9]。
++
++## 初期対応
++
++- ABCDEで評価し、SpO2低下や呼吸困難があれば酸素投与、心電図モニター、血圧反復測定、静脈路確保を行う。ショックや意識障害がある場合は初期対応と専門相談を先行する [1][5]。
++- 心電図はACSや頻脈性不整脈の評価にも必要。肺塞栓では洞性頻脈、右心負荷所見などが出ることがあるが、正常でも否定できない。
++- 胸部X線は肺塞栓の除外検査ではないが、気胸、肺炎、心不全、胸水などの鑑別と、換気血流シンチグラフィを考える際の背景評価に役立つ [5]。
++- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
++- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群 | 胸痛の最重要鑑別で、再灌流や抗血栓療法の時間依存性が高い | 圧迫感、冷汗、心電図変化、トロポニン上昇 |
++| 高 | 大動脈解離 | 抗凝固が害になる可能性があり、肺塞栓と初期症状が重なる | 突然の裂ける痛み、左右差、神経症状、縦隔拡大 |
++| 高 | 緊張性気胸 | 画像を待たず処置が必要になることがある | 片側呼吸音低下、低血圧、頸静脈怒張、急な低酸素 |
++| 高 | 肺塞栓 | 胸痛、呼吸困難、失神、頻脈、SpO2低下が非特異的で見逃されやすい | VTEリスク、片側下肢腫脹、突然発症、右心負荷 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と低酸素で肺塞栓に似る | 発熱、咳嗽、炎症反応、浸潤影 |
++| 中 | 心不全・不整脈 | 呼吸困難、低酸素、頻脈を説明しうる | ラ音、浮腫、BNP上昇、心電図異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図 | ACS、不整脈、右心負荷の評価 | 正常でも肺塞栓は否定できない |
++| 胸部X線 | 気胸、肺炎、心不全などの鑑別 | 肺塞栓の感度は不十分 |
++| Dダイマー | 低〜中等度リスクでの除外 | 高確率例の除外には使わない。陽性だけで診断しない [1][5][7] |
++| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1][5] |
++| 下肢静脈エコー | DVTの確認、CT困難時の補助 | 陽性ならVTEとして治療判断に直結しうるが、陰性で肺塞栓は否定できない |
++| 心エコー | 不安定例の右心負荷評価 | 右心負荷は重症度判断に有用。安定例の除外検査ではない [5] |
++| トロポニン、BNP/NT-proBNP | 右心負荷・予後評価 | 診断そのものより重症度層別化に使う |
++
++### Dダイマーの使い方
++
++- 低〜中等度の検査前確率で、感度の高いDダイマーが陰性なら、肺塞栓を除外できる可能性が高い [5][6]。
++- 50歳超では年齢調整カットオフがCT削減に有用とされる。FEU表記の高感度Dダイマーでは「年齢×10 μg/L」が代表的だが、施設の測定単位、基準値、DDU/FEUの違いを必ず確認する [6][7]。
++- YEARSなど、Dダイマー閾値を臨床項目と組み合わせる戦略もあるが、院内で採用されたプロトコルがない場合は独自運用しない [8]。
++
++### 造影CTを強く考える場面
++
++- 検査前確率が高い。
++- Dダイマーが陽性で、肺塞栓を説明しうる症状・所見がある。
++- ショック、低血圧、失神、持続するSpO2低下、右心負荷など、見逃した場合の害が大きい。
++- 代替診断が不十分で、肺塞栓の診断が抗凝固や入院先の判断を変える。
++
++## 治療・マネジメント
++
++- 診断が確定または強く疑われ、出血リスクが許容される場合は、抗凝固の開始時期を上級医と相談する。画像検査が遅れる高リスク例では、施設プロトコルに沿って経験的抗凝固を検討することがある [5]。
++- 血行動態が不安定な肺塞栓では、未分画ヘパリン、血栓溶解、カテーテル治療、外科的塞栓摘除、ECMOなどの選択肢が絡むため、循環器、救急、集中治療、放射線、心臓血管外科に早期相談する [1][5]。
++- 低リスク肺塞栓では外来治療が可能な患者もあるが、PESI/sPESIやHestia基準、出血リスク、社会的背景、フォロー体制を満たすことが前提であり、研修医単独で帰宅判断しない [5][6][9]。
++- **日本での注意:** DOACは国内で静脈血栓塞栓症の治療・再発抑制に使われるが、薬剤ごとに初期用量、腎機能・体重による調整、禁忌・慎重投与が異なる。PMDAの電子添文では、ショックや低血圧が遷延する肺塞栓、血栓溶解や塞栓摘除が必要な肺塞栓では、ヘパリン代替として投与しない旨の注意が示されている薬剤がある [4]。
++- 妊娠、授乳、重度腎機能障害、活動性出血、最近の手術・外傷、頭蓋内病変、抗血小板薬併用では、抗凝固薬の選択とタイミングを必ず上級医と確認する。
++
++## 図解
++
++![胸痛で肺塞栓を疑う評価フロー](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)
++
++![見逃しを防ぐ肺塞栓評価アルゴリズム](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png)
++
++![肺塞栓の患者説明と日本での注意](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者の検査前確率は低、中、高のどれとして扱うか。PERCやDダイマーで止めてよいか。
++- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
++- 不安定例で、心エコー、下肢静脈エコー、抗凝固、血栓溶解、カテーテル治療をどの順に進めるか。
++- 抗凝固開始前に、大動脈解離、活動性出血、頭蓋内病変、最近の手術・外傷をどこまで除外できているか。
++- 入院先、モニター管理、酸素需要、PESI/sPESI、帰宅可否の判断を誰と共有するか。
++
++## 患者説明
++
++- 「肺塞栓は、脚などにできた血のかたまりが肺の血管に流れて詰まる病気です。胸の痛み、息切れ、脈が速い、酸素が低い、失神などで疑います。」
++- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
++- 「治療では血を固まりにくくする薬を使うことがありますが、出血しやすくなるため、腎機能、妊娠、最近の手術、他の薬を確認して選びます。」
++- 「症状が強い、血圧や酸素が不安定、右心臓に負担がある場合は、専門科と相談しながら入院で慎重にみます。」
++
++## ピットフォール
++
++- Dダイマー陽性を肺塞栓診断として扱う。Dダイマーは非特異的で、感染、がん、妊娠、術後、高齢、入院中で上がりやすい [7]。
++- 高確率例でDダイマー陰性を理由に終了する。検査前確率が高い場合は画像診断へ進める [1,5]。
++- SpO2が正常だから肺塞栓を否定する。小〜中等量の肺塞栓では酸素化が保たれることがある。
++- 胸痛を肺塞栓だけで説明し、ACSや大動脈解離を見落とす。抗凝固が害になる鑑別を先に意識する。
++- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
++- DOACを薬剤名だけで選び、国内添付文書の適応、初期用量、腎機能、出血リスク、不安定PEでの注意を確認しない [4]。
++
++## 関連ノート
++
++- 作成候補: 急性胸痛をどう初期評価するか
++- 作成候補: Dダイマーをいつ使うか
++- 作成候補: 造影CT前に確認すること
++- 作成候補: 抗凝固薬開始前の出血リスク評価
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本循環器学会/日本肺高血圧・肺循環学会. 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン. https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf
++
++[2] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[3] 厚生労働省/PMDA. 重篤副作用疾患別対応マニュアル 血栓症. 2021年4月改定. https://www.pmda.go.jp/files/000240127.pdf
++
++[4] PMDA. エリキュース錠2.5mg/5mg 医療用医薬品情報（電子添文）. 2026年3月6日改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[5] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. European Heart Journal. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[6] American College of Emergency Physicians. Clinical Policy: Acute Venous Thromboembolic Disease. https://www.acep.org/patient-care/clinical-policies/acute-venous-thromboembolic-disease/
++
++[7] Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. JAMA. 2014;311(11):1117-1124. https://doi.org/10.1001/jama.2014.2135
++
++[8] van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. The Lancet. 2017;390(10091):289-297. https://doi.org/10.1016/S0140-6736(17)30885-1
++
++[9] Jiménez D, Aujesky D, Moores L, et al. Simplification of the Pulmonary Embolism Severity Index for Prognostication in Patients With Acute Symptomatic Pulmonary Embolism. Archives of Internal Medicine. 2010;170(15):1383-1389. https://doi.org/10.1001/archinternmed.2010.199
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md'; "'$text=Get-Content -LiteralPath $p -Raw -Encoding UTF8; $body=($text -split '"'## 参考文献')[0]; "'$bodyCites=[regex]::Matches($body,'"'\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; $refs=[regex]::Matches($text,'"'(?m)"'^'"\\[(\\d+)\\] ') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; [pscustomobject]@{BodyCitations=($bodyCites -join '"','); References=("'$refs -join '"','); MissingInRefs=(Compare-Object "'$bodyCites $refs -PassThru | Where-Object {$_ -in $bodyCites}) -join '"','; UncitedRefs=(Compare-Object "'$bodyCites $refs -PassThru | Where-Object {$_ -in $refs}) -join '"','}" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md'; Get-Content -LiteralPath "'$p -Encoding UTF8 | Select-String -Pattern '"'Ã|Â|�|縺|繧|譁|蜷|荳|豁|髯|"'```mermaid|<svg|'"\\.svg\\)|graphviz|plantuml|canvas'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md'; "'$base=Split-Path -Parent $p; $links=(Get-Content -LiteralPath $p -Encoding UTF8 | Select-String -Pattern '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)' -AllMatches).Matches | ForEach-Object {"'$_.Groups[1].Value}; foreach($l in $links){ $full=Join-Path $base $l; [pscustomobject]@{Link=$l; Exists=Test-Path -LiteralPath $full} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1750ms:
+
+BodyCitations     References        MissingInRefs UncitedRefs
+-------------     ----------        ------------- -----------
+1,2,3,4,5,6,7,8,9 1,2,3,4,5,6,7,8,9                          
+
+
+
+ succeeded in 2000ms:
+ succeeded in 2538ms:
+
+Link                                                               Exists
+----                                                               ------
+../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png   True
+../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png   True
+../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png   True
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..1cb95ec040f139231f014620d59c008929f8edc3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+@@ -0,0 +1,166 @@
++---
++title: "胸痛で肺塞栓を疑ったらどう評価するか"
++description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
++aliases:
++  - "胸痛と肺塞栓"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "胸痛で肺塞栓を疑ったらどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review/mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 胸痛で肺塞栓を疑ったらどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
++
++## まず結論
++
++- 肺塞栓を疑ったら、最初に「血行動態が不安定か」を見る。ショック、失神、低血圧、SpO2低下、呼吸仕事量増大があれば、診断を待たずに酸素、モニター、静脈路、上級医・循環器/救急/集中治療への相談を始める [1][5]。
++- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1][2][5][6]。
++- Dダイマーは「低〜中等度の検査前確率で陰性なら除外に使う」検査であり、陽性だけで肺塞栓と診断しない。高齢、感染、がん、妊娠、術後、入院中では偽陽性が増える [1][5][7]。
++- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1][5]。
++- 日本で治療へ進む場合、抗凝固薬の選択と用量は国内添付文書、腎機能、体重、出血リスク、妊娠可能性、血栓溶解や塞栓摘除の必要性で変わる。DOACを「不安定な肺塞栓のヘパリン代替」として安易に使わない [4]。
++
++## 判断の型
++
++1. **危険な胸痛として同時並行で見る**  
++   肺塞栓だけに寄せすぎず、ACS、大動脈解離、緊張性気胸、心タンポナーデ、重症肺炎も同時に拾う。バイタル、意識、SpO2、心電図、胸部X線、採血を並行して進める [5]。
++2. **肺塞栓らしさを上げる情報を集める**  
++   VTE既往、最近の手術・外傷・長期臥床、悪性腫瘍、妊娠・産褥、エストロゲン製剤、片側下肢腫脹、突然の呼吸困難、胸膜痛、血痰、頻脈を確認する [1][3]。
++3. **検査前確率で次の検査を選ぶ**  
++   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5][6]。
++4. **診断後は重症度をもう一度見る**  
++   低血圧、SpO2低下、右心負荷、心筋トロポニン上昇、腎機能低下、sPESI項目を確認し、入院先、抗凝固、血栓溶解、カテーテル治療、外科的塞栓摘除の要否を上級医と判断する [5][9]。
++
++## 初期対応
++
++- ABCDEで評価し、SpO2低下や呼吸困難があれば酸素投与、心電図モニター、血圧反復測定、静脈路確保を行う。ショックや意識障害がある場合は初期対応と専門相談を先行する [1][5]。
++- 心電図はACSや頻脈性不整脈の評価にも必要。肺塞栓では洞性頻脈、右心負荷所見などが出ることがあるが、正常でも否定できない。
++- 胸部X線は肺塞栓の除外検査ではないが、気胸、肺炎、心不全、胸水などの鑑別と、換気血流シンチグラフィを考える際の背景評価に役立つ [5]。
++- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
++- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群 | 胸痛の最重要鑑別で、再灌流や抗血栓療法の時間依存性が高い | 圧迫感、冷汗、心電図変化、トロポニン上昇 |
++| 高 | 大動脈解離 | 抗凝固が害になる可能性があり、肺塞栓と初期症状が重なる | 突然の裂ける痛み、左右差、神経症状、縦隔拡大 |
++| 高 | 緊張性気胸 | 画像を待たず処置が必要になることがある | 片側呼吸音低下、低血圧、頸静脈怒張、急な低酸素 |
++| 高 | 肺塞栓 | 胸痛、呼吸困難、失神、頻脈、SpO2低下が非特異的で見逃されやすい | VTEリスク、片側下肢腫脹、突然発症、右心負荷 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と低酸素で肺塞栓に似る | 発熱、咳嗽、炎症反応、浸潤影 |
++| 中 | 心不全・不整脈 | 呼吸困難、低酸素、頻脈を説明しうる | ラ音、浮腫、BNP上昇、心電図異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図 | ACS、不整脈、右心負荷の評価 | 正常でも肺塞栓は否定できない |
++| 胸部X線 | 気胸、肺炎、心不全などの鑑別 | 肺塞栓の感度は不十分 |
++| Dダイマー | 低〜中等度リスクでの除外 | 高確率例の除外には使わない。陽性だけで診断しない [1][5][7] |
++| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1][5] |
++| 下肢静脈エコー | DVTの確認、CT困難時の補助 | 陽性ならVTEとして治療判断に直結しうるが、陰性で肺塞栓は否定できない |
++| 心エコー | 不安定例の右心負荷評価 | 右心負荷は重症度判断に有用。安定例の除外検査ではない [5] |
++| トロポニン、BNP/NT-proBNP | 右心負荷・予後評価 | 診断そのものより重症度層別化に使う |
++
++### Dダイマーの使い方
++
++- 低〜中等度の検査前確率で、感度の高いDダイマーが陰性なら、肺塞栓を除外できる可能性が高い [5][6]。
++- 50歳超では年齢調整カットオフがCT削減に有用とされる。FEU表記の高感度Dダイマーでは「年齢×10 μg/L」が代表的だが、施設の測定単位、基準値、DDU/FEUの違いを必ず確認する [6][7]。
++- YEARSなど、Dダイマー閾値を臨床項目と組み合わせる戦略もあるが、院内で採用されたプロトコルがない場合は独自運用しない [8]。
++
++### 造影CTを強く考える場面
++
++- 検査前確率が高い。
++- Dダイマーが陽性で、肺塞栓を説明しうる症状・所見がある。
++- ショック、低血圧、失神、持続するSpO2低下、右心負荷など、見逃した場合の害が大きい。
++- 代替診断が不十分で、肺塞栓の診断が抗凝固や入院先の判断を変える。
++
++## 治療・マネジメント
++
++- 診断が確定または強く疑われ、出血リスクが許容される場合は、抗凝固の開始時期を上級医と相談する。画像検査が遅れる高リスク例では、施設プロトコルに沿って経験的抗凝固を検討することがある [5]。
++- 血行動態が不安定な肺塞栓では、未分画ヘパリン、血栓溶解、カテーテル治療、外科的塞栓摘除、ECMOなどの選択肢が絡むため、循環器、救急、集中治療、放射線、心臓血管外科に早期相談する [1][5]。
++- 低リスク肺塞栓では外来治療が可能な患者もあるが、PESI/sPESIやHestia基準、出血リスク、社会的背景、フォロー体制を満たすことが前提であり、研修医単独で帰宅判断しない [5][6][9]。
++- **日本での注意:** DOACは国内で静脈血栓塞栓症の治療・再発抑制に使われるが、薬剤ごとに初期用量、腎機能・体重による調整、禁忌・慎重投与が異なる。PMDAの電子添文では、ショックや低血圧が遷延する肺塞栓、血栓溶解や塞栓摘除が必要な肺塞栓では、ヘパリン代替として投与しない旨の注意が示されている薬剤がある [4]。
++- 妊娠、授乳、重度腎機能障害、活動性出血、最近の手術・外傷、頭蓋内病変、抗血小板薬併用では、抗凝固薬の選択とタイミングを必ず上級医と確認する。
++
++## 図解
++
++![胸痛で肺塞栓を疑う評価フロー](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)
++
++![見逃しを防ぐ肺塞栓評価アルゴリズム](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png)
++
++![肺塞栓の患者説明と日本での注意](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者の検査前確率は低、中、高のどれとして扱うか。PERCやDダイマーで止めてよいか。
++- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
++- 不安定例で、心エコー、下肢静脈エコー、抗凝固、血栓溶解、カテーテル治療をどの順に進めるか。
++- 抗凝固開始前に、大動脈解離、活動性出血、頭蓋内病変、最近の手術・外傷をどこまで除外できているか。
++- 入院先、モニター管理、酸素需要、PESI/sPESI、帰宅可否の判断を誰と共有するか。
++
++## 患者説明
++
++- 「肺塞栓は、脚などにできた血のかたまりが肺の血管に流れて詰まる病気です。胸の痛み、息切れ、脈が速い、酸素が低い、失神などで疑います。」
++- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
++- 「治療では血を固まりにくくする薬を使うことがありますが、出血しやすくなるため、腎機能、妊娠、最近の手術、他の薬を確認して選びます。」
++- 「症状が強い、血圧や酸素が不安定、右心臓に負担がある場合は、専門科と相談しながら入院で慎重にみます。」
++
++## ピットフォール
++
++- Dダイマー陽性を肺塞栓診断として扱う。Dダイマーは非特異的で、感染、がん、妊娠、術後、高齢、入院中で上がりやすい [7]。
++- 高確率例でDダイマー陰性を理由に終了する。検査前確率が高い場合は画像診断へ進める [1,5]。
++- SpO2が正常だから肺塞栓を否定する。小〜中等量の肺塞栓では酸素化が保たれることがある。
++- 胸痛を肺塞栓だけで説明し、ACSや大動脈解離を見落とす。抗凝固が害になる鑑別を先に意識する。
++- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
++- DOACを薬剤名だけで選び、国内添付文書の適応、初期用量、腎機能、出血リスク、不安定PEでの注意を確認しない [4]。
++
++## 関連ノート
++
++- 作成候補: 急性胸痛をどう初期評価するか
++- 作成候補: Dダイマーをいつ使うか
++- 作成候補: 造影CT前に確認すること
++- 作成候補: 抗凝固薬開始前の出血リスク評価
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本循環器学会/日本肺高血圧・肺循環学会. 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン. https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf
++
++[2] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[3] 厚生労働省/PMDA. 重篤副作用疾患別対応マニュアル 血栓症. 2021年4月改定. https://www.pmda.go.jp/files/000240127.pdf
++
++[4] PMDA. エリキュース錠2.5mg/5mg 医療用医薬品情報（電子添文）. 2026年3月6日改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[5] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. European Heart Journal. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[6] American College of Emergency Physicians. Clinical Policy: Acute Venous Thromboembolic Disease. https://www.acep.org/patient-care/clinical-policies/acute-venous-thromboembolic-disease/
++
++[7] Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. JAMA. 2014;311(11):1117-1124. https://doi.org/10.1001/jama.2014.2135
++
++[8] van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. The Lancet. 2017;390(10091):289-297. https://doi.org/10.1016/S0140-6736(17)30885-1
++
++[9] Jiménez D, Aujesky D, Moores L, et al. Simplification of the Pulmonary Embolism Severity Index for Prognostication in Patients With Acute Symptomatic Pulmonary Embolism. Archives of Internal Medicine. 2010;170(15):1383-1389. https://doi.org/10.1001/archinternmed.2010.199
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+公開前チェックは通っています。本文引用番号は参考文献1〜9と対応し、画像3件はすべて指定ディレクトリに実在、mojibake候補と禁止図解形式の検出もありませんでした。
+codex
+作成しました。
+
+記事ファイル:
+[胸痛で肺塞栓を疑ったらどう評価するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md)
+
+作成した図解ファイル:
+- `content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png`
+- `content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png`
+- `content/assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png`
+
+確認した日本の主要ソース:
+- 日本循環器学会/日本肺高血圧・肺循環学会 2025年改訂版ガイドライン
+- 日本血栓止血学会誌の2025年版VTE診断解説
+- 厚生労働省/PMDA 重篤副作用疾患別対応マニュアル「血栓症」
+- PMDA エリキュース電子添文
+
+確認した海外・国際主要ソース:
+- ESC/ERS 2019 acute pulmonary embolism guideline
+- ACEP acute venous thromboembolic disease clinical policy
+- ADJUST-PE study
+- YEARS study
+- simplified PESI 原著
+
+確認済み:
+- テンプレート準拠のfrontmatter・標準見出しあり
+- 本文引用 `[1]`〜`[9]` と参考文献が対応
+- 画像リンク3件すべて実在
+- mojibake候補なし
+- SVG/Mermaid/HTML/CSS/Canvas等の代替図解なし
+- Git 管理外の作業ディレクトリだったため `git status` は実行不可でした。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..1cb95ec040f139231f014620d59c008929f8edc3
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/胸痛で肺塞栓を疑ったらどう評価するか.md
+@@ -0,0 +1,166 @@
++---
++title: "胸痛で肺塞栓を疑ったらどう評価するか"
++description: "胸痛で肺塞栓を疑う場面で、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応を検査前確率に沿って整理する。"
++aliases:
++  - "胸痛と肺塞栓"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "胸痛で肺塞栓を疑ったらどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review/mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 胸痛で肺塞栓を疑ったらどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++胸痛で肺塞栓を疑ったとき、リスク因子、SpO2低下、頻脈、Dダイマー、造影CTの適応をどう整理して評価するか。
++
++## まず結論
++
++- 肺塞栓を疑ったら、最初に「血行動態が不安定か」を見る。ショック、失神、低血圧、SpO2低下、呼吸仕事量増大があれば、診断を待たずに酸素、モニター、静脈路、上級医・循環器/救急/集中治療への相談を始める [1][5]。
++- 安定している患者では、症状だけでDダイマーや造影CTへ直行せず、リスク因子と所見から検査前確率を見積もる。低リスクならPERC、低〜中等度リスクならDダイマー、高リスクならDダイマーで除外せず造影CT肺動脈相を検討する [1][2][5][6]。
++- Dダイマーは「低〜中等度の検査前確率で陰性なら除外に使う」検査であり、陽性だけで肺塞栓と診断しない。高齢、感染、がん、妊娠、術後、入院中では偽陽性が増える [1][5][7]。
++- 造影CTは肺塞栓診断の中心だが、腎機能、造影剤アレルギー、妊娠、循環不安定で搬送困難な状況では、下肢静脈エコー、心エコー、換気血流シンチグラフィなどを施設方針に沿って組み合わせる [1][5]。
++- 日本で治療へ進む場合、抗凝固薬の選択と用量は国内添付文書、腎機能、体重、出血リスク、妊娠可能性、血栓溶解や塞栓摘除の必要性で変わる。DOACを「不安定な肺塞栓のヘパリン代替」として安易に使わない [4]。
++
++## 判断の型
++
++1. **危険な胸痛として同時並行で見る**  
++   肺塞栓だけに寄せすぎず、ACS、大動脈解離、緊張性気胸、心タンポナーデ、重症肺炎も同時に拾う。バイタル、意識、SpO2、心電図、胸部X線、採血を並行して進める [5]。
++2. **肺塞栓らしさを上げる情報を集める**  
++   VTE既往、最近の手術・外傷・長期臥床、悪性腫瘍、妊娠・産褥、エストロゲン製剤、片側下肢腫脹、突然の呼吸困難、胸膜痛、血痰、頻脈を確認する [1][3]。
++3. **検査前確率で次の検査を選ぶ**  
++   低リスクかつPERC陰性なら追加検査を避けられる場合がある。低〜中等度リスクではDダイマー陰性で除外を考える。高リスクではDダイマー陰性に頼らず造影CTを検討する [5][6]。
++4. **診断後は重症度をもう一度見る**  
++   低血圧、SpO2低下、右心負荷、心筋トロポニン上昇、腎機能低下、sPESI項目を確認し、入院先、抗凝固、血栓溶解、カテーテル治療、外科的塞栓摘除の要否を上級医と判断する [5][9]。
++
++## 初期対応
++
++- ABCDEで評価し、SpO2低下や呼吸困難があれば酸素投与、心電図モニター、血圧反復測定、静脈路確保を行う。ショックや意識障害がある場合は初期対応と専門相談を先行する [1][5]。
++- 心電図はACSや頻脈性不整脈の評価にも必要。肺塞栓では洞性頻脈、右心負荷所見などが出ることがあるが、正常でも否定できない。
++- 胸部X線は肺塞栓の除外検査ではないが、気胸、肺炎、心不全、胸水などの鑑別と、換気血流シンチグラフィを考える際の背景評価に役立つ [5]。
++- 採血はDダイマーだけでなく、血算、腎機能、肝機能、凝固、心筋トロポニン、BNP/NT-proBNP、動脈血/静脈血ガスを状況に応じて確認する。造影CT前には腎機能と造影剤歴を確認する。
++- 妊娠可能性がある患者では、妊娠反応と被ばく・造影剤の相談が必要。施設の産婦人科、放射線科、救急科の運用に従う。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 急性冠症候群 | 胸痛の最重要鑑別で、再灌流や抗血栓療法の時間依存性が高い | 圧迫感、冷汗、心電図変化、トロポニン上昇 |
++| 高 | 大動脈解離 | 抗凝固が害になる可能性があり、肺塞栓と初期症状が重なる | 突然の裂ける痛み、左右差、神経症状、縦隔拡大 |
++| 高 | 緊張性気胸 | 画像を待たず処置が必要になることがある | 片側呼吸音低下、低血圧、頸静脈怒張、急な低酸素 |
++| 高 | 肺塞栓 | 胸痛、呼吸困難、失神、頻脈、SpO2低下が非特異的で見逃されやすい | VTEリスク、片側下肢腫脹、突然発症、右心負荷 |
++| 中 | 肺炎・胸膜炎 | 胸膜痛と低酸素で肺塞栓に似る | 発熱、咳嗽、炎症反応、浸潤影 |
++| 中 | 心不全・不整脈 | 呼吸困難、低酸素、頻脈を説明しうる | ラ音、浮腫、BNP上昇、心電図異常 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図 | ACS、不整脈、右心負荷の評価 | 正常でも肺塞栓は否定できない |
++| 胸部X線 | 気胸、肺炎、心不全などの鑑別 | 肺塞栓の感度は不十分 |
++| Dダイマー | 低〜中等度リスクでの除外 | 高確率例の除外には使わない。陽性だけで診断しない [1][5][7] |
++| 造影CT肺動脈相 | 肺動脈内血栓の確認 | 高確率、Dダイマー陽性、重症所見で検討。腎機能、造影剤歴、妊娠を確認 [1][5] |
++| 下肢静脈エコー | DVTの確認、CT困難時の補助 | 陽性ならVTEとして治療判断に直結しうるが、陰性で肺塞栓は否定できない |
++| 心エコー | 不安定例の右心負荷評価 | 右心負荷は重症度判断に有用。安定例の除外検査ではない [5] |
++| トロポニン、BNP/NT-proBNP | 右心負荷・予後評価 | 診断そのものより重症度層別化に使う |
++
++### Dダイマーの使い方
++
++- 低〜中等度の検査前確率で、感度の高いDダイマーが陰性なら、肺塞栓を除外できる可能性が高い [5][6]。
++- 50歳超では年齢調整カットオフがCT削減に有用とされる。FEU表記の高感度Dダイマーでは「年齢×10 μg/L」が代表的だが、施設の測定単位、基準値、DDU/FEUの違いを必ず確認する [6][7]。
++- YEARSなど、Dダイマー閾値を臨床項目と組み合わせる戦略もあるが、院内で採用されたプロトコルがない場合は独自運用しない [8]。
++
++### 造影CTを強く考える場面
++
++- 検査前確率が高い。
++- Dダイマーが陽性で、肺塞栓を説明しうる症状・所見がある。
++- ショック、低血圧、失神、持続するSpO2低下、右心負荷など、見逃した場合の害が大きい。
++- 代替診断が不十分で、肺塞栓の診断が抗凝固や入院先の判断を変える。
++
++## 治療・マネジメント
++
++- 診断が確定または強く疑われ、出血リスクが許容される場合は、抗凝固の開始時期を上級医と相談する。画像検査が遅れる高リスク例では、施設プロトコルに沿って経験的抗凝固を検討することがある [5]。
++- 血行動態が不安定な肺塞栓では、未分画ヘパリン、血栓溶解、カテーテル治療、外科的塞栓摘除、ECMOなどの選択肢が絡むため、循環器、救急、集中治療、放射線、心臓血管外科に早期相談する [1][5]。
++- 低リスク肺塞栓では外来治療が可能な患者もあるが、PESI/sPESIやHestia基準、出血リスク、社会的背景、フォロー体制を満たすことが前提であり、研修医単独で帰宅判断しない [5][6][9]。
++- **日本での注意:** DOACは国内で静脈血栓塞栓症の治療・再発抑制に使われるが、薬剤ごとに初期用量、腎機能・体重による調整、禁忌・慎重投与が異なる。PMDAの電子添文では、ショックや低血圧が遷延する肺塞栓、血栓溶解や塞栓摘除が必要な肺塞栓では、ヘパリン代替として投与しない旨の注意が示されている薬剤がある [4]。
++- 妊娠、授乳、重度腎機能障害、活動性出血、最近の手術・外傷、頭蓋内病変、抗血小板薬併用では、抗凝固薬の選択とタイミングを必ず上級医と確認する。
++
++## 図解
++
++![胸痛で肺塞栓を疑う評価フロー](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_01.png)
++
++![見逃しを防ぐ肺塞栓評価アルゴリズム](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_02.png)
++
++![肺塞栓の患者説明と日本での注意](../../assets/diagrams/胸痛で肺塞栓を疑ったらどう評価するか/胸痛で肺塞栓を疑ったらどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者の検査前確率は低、中、高のどれとして扱うか。PERCやDダイマーで止めてよいか。
++- 造影CTの適応、腎機能、造影剤アレルギー、妊娠可能性、検査搬送の安全性はどうか。
++- 不安定例で、心エコー、下肢静脈エコー、抗凝固、血栓溶解、カテーテル治療をどの順に進めるか。
++- 抗凝固開始前に、大動脈解離、活動性出血、頭蓋内病変、最近の手術・外傷をどこまで除外できているか。
++- 入院先、モニター管理、酸素需要、PESI/sPESI、帰宅可否の判断を誰と共有するか。
++
++## 患者説明
++
++- 「肺塞栓は、脚などにできた血のかたまりが肺の血管に流れて詰まる病気です。胸の痛み、息切れ、脈が速い、酸素が低い、失神などで疑います。」
++- 「血液検査だけで決まる病気ではなく、危険度を見積もったうえで、必要なら造影CTなどで確認します。」
++- 「治療では血を固まりにくくする薬を使うことがありますが、出血しやすくなるため、腎機能、妊娠、最近の手術、他の薬を確認して選びます。」
++- 「症状が強い、血圧や酸素が不安定、右心臓に負担がある場合は、専門科と相談しながら入院で慎重にみます。」
++
++## ピットフォール
++
++- Dダイマー陽性を肺塞栓診断として扱う。Dダイマーは非特異的で、感染、がん、妊娠、術後、高齢、入院中で上がりやすい [7]。
++- 高確率例でDダイマー陰性を理由に終了する。検査前確率が高い場合は画像診断へ進める [1,5]。
++- SpO2が正常だから肺塞栓を否定する。小〜中等量の肺塞栓では酸素化が保たれることがある。
++- 胸痛を肺塞栓だけで説明し、ACSや大動脈解離を見落とす。抗凝固が害になる鑑別を先に意識する。
++- 造影CT前に腎機能、造影剤歴、妊娠可能性、搬送中の急変リスクを確認しない。
++- DOACを薬剤名だけで選び、国内添付文書の適応、初期用量、腎機能、出血リスク、不安定PEでの注意を確認しない [4]。
++
++## 関連ノート
++
++- 作成候補: 急性胸痛をどう初期評価するか
++- 作成候補: Dダイマーをいつ使うか
++- 作成候補: 造影CT前に確認すること
++- 作成候補: 抗凝固薬開始前の出血リスク評価
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++- `content/00_MOC/MOC｜検査・画像・手技.md`
++- `content/00_MOC/MOC｜薬剤・処方・副作用.md`
++
++## 参考文献
++
++[1] 日本循環器学会/日本肺高血圧・肺循環学会. 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン. https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf
++
++[2] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[3] 厚生労働省/PMDA. 重篤副作用疾患別対応マニュアル 血栓症. 2021年4月改定. https://www.pmda.go.jp/files/000240127.pdf
++
++[4] PMDA. エリキュース錠2.5mg/5mg 医療用医薬品情報（電子添文）. 2026年3月6日改訂. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/3339004F2025?user=1
++
++[5] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. European Heart Journal. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[6] American College of Emergency Physicians. Clinical Policy: Acute Venous Thromboembolic Disease. https://www.acep.org/patient-care/clinical-policies/acute-venous-thromboembolic-disease/
++
++[7] Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. JAMA. 2014;311(11):1117-1124. https://doi.org/10.1001/jama.2014.2135
++
++[8] van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. The Lancet. 2017;390(10091):289-297. https://doi.org/10.1016/S0140-6736(17)30885-1
++
++[9] Jiménez D, Aujesky D, Moores L, et al. Simplification of the Pulmonary Embolism Severity Index for Prognostication in Patients With Acute Symptomatic Pulmonary Embolism. Archives of Internal Medicine. 2010;170(15):1383-1389. https://doi.org/10.1001/archinternmed.2010.199
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:27:52.763093Z ERROR codex_core::session: failed to record rollout items: thread 019dce71-3cc5-7751-8376-13e08791cca5 not found
+tokens used
+171,465
+

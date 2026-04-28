@@ -1,0 +1,3155 @@
+[START] 2026-04-27 19:29:20
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 発熱と皮疹がある患者で何を見逃してはいけないか
+- 実タイトル: 発熱と皮疹がある患者で何を見逃してはいけないか
+- 説明: 髄膜炎菌、薬疹、SJS/TEN、壊死性筋膜炎、ウイルス感染などを鑑別する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/発熱・敗血症
+- 記事ファイル: content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+- 図解保存先: content/assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか
+- 図解ファイル接頭辞: 発熱と皮疹がある患者で何を見逃してはいけないか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `発熱と皮疹がある患者で何を見逃してはいけないか_01.png`, `発熱と皮疹がある患者で何を見逃してはいけないか_02.png`, `発熱と皮疹がある患者で何を見逃してはいけないか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。公開前チェックとして、標準見出し、引用番号、画像リンク実在、未作成ノートの wikilink 不使用、禁止図解形式の混入なし、mojibake 検索を確認済みです。
+
+**作成・更新した記事**
+- [発熱と皮疹がある患者で何を見逃してはいけないか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md:1)
+
+**作成した図解ファイル**
+- [発熱と皮疹がある患者で何を見逃してはいけないか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
+- [発熱と皮疹がある患者で何を見逃してはいけないか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
+- [発熱と皮疹がある患者で何を見逃してはいけないか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
+
+**確認した日本の主要ソース**
+- 厚生労働省: 侵襲性髄膜炎菌感染症、STSS、麻しん、水痘
+- PMDA: 重篤副作用疾患別対応マニュアル、医療用医薬品情報検索
+- 日本版敗血症診療ガイドライン2024
+- 日本皮膚科学会: SJS/TEN診療ガイドライン補遺2025
+
+**確認した海外・国際主要ソース**
+- CDC: Meningococcal disease clinical guidance
+- IDSA: Skin and soft tissue infection guideline, necrotizing fasciitis/STSS関連ופּ
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce7c-8bf2-77d1-a666-bcae2a3ac190
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 発熱と皮疹がある患者で何を見逃してはいけないか
+- 実タイトル: 発熱と皮疹がある患者で何を見逃してはいけないか
+- 説明: 髄膜炎菌、薬疹、SJS/TEN、壊死性筋膜炎、ウイルス感染などを鑑別する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/発熱・敗血症
+- 記事ファイル: content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+- 図解保存先: content/assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか
+- 図解ファイル接頭辞: 発熱と皮疹がある患者で何を見逃してはいけないか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `発熱と皮疹がある患者で何を見逃してはいけないか_01.png`, `発熱と皮疹がある患者で何を見逃してはいけないか_02.png`, `発熱と皮疹がある患者で何を見逃してはいけないか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:29:22.738414Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+`resident-clinical-question-writer`、`clinical-evidence-curator`、`imagegen`を使います。まずテンプレートと既存ノートの形式を確認し、そのうえで日本・海外ソースを照合して本文と図解を作ります。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応' -Recurse -Filter '*.md' | Select-Object -First 8 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\80_テンプレート\\Template｜クリニカルクエスチョン.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1597ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 1606ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 1638ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 1721ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+
+codex
+テンプレート本体はこの環境では文字化けして見えますが、AGENTS.mdに標準見出しが明示されているため、記事側は読める日本語のfrontmatter・標準見出しで統一します。既存ノートも見て、frontmatterのキー構造だけ合わせます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\ABCDE・一次評価\\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | rg "MOC|発熱|敗血症|感染|皮疹|薬疹|SJS|TEN|髄膜"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応\\発熱・敗血症' -Force | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 866ms:
+---
+title: "謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°"
+description: "荳ｻ險ｴ蛻･縺ｫ蜻ｽ縺ｫ髢｢繧上ｋ逍ｾ謔｣繧貞・縺ｫ髯､螟悶＠縲∝・隧穂ｾ｡繧堤ｵ・∩霎ｼ繧薙〒螳牙・縺ｫ霆ｽ逞・愛譁ｭ縺吶ｋ縺溘ａ縺ｮ諤晁・ｳ輔・
+aliases:
+  - "謨第･繝ｬ繝・ラ繝輔Λ繝・げ"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°"
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°縲・
+荳ｻ險ｴ蛻･縺ｫ蜻ｽ縺ｫ髢｢繧上ｋ逍ｾ謔｣繧貞・縺ｫ髯､螟悶☆繧区晁・ｳ輔ｒ蟄ｦ縺ｳ縲∝ｮ牙ｿ・＠縺ｦ霆ｽ逞・愛譁ｭ縺ｧ縺阪ｋ繧医≧縺ｫ縺吶ｋ縲・
+## 縺ｾ縺夂ｵ占ｫ・
+- 謨第･螟匁擂縺ｧ縺ｯ縲∬ｨｺ譁ｭ蜷阪ｒ蠖薙※縺ｫ縺・￥蜑阪↓縲後％縺ｮ謔｣閠・・莉翫☆縺先ｭｻ縺ｬ繝ｻ荳榊庄騾・↑髫懷ｮｳ繧呈ｮ九☆蜿ｯ閭ｽ諤ｧ縺後≠繧九°縲阪ｒ蜈医↓蛻､螳壹☆繧九らｬｬ荳豁ｩ縺ｯ荳ｻ險ｴ縺ｧ縺ｯ縺ｪ縺上、BCDE縲√ヰ繧､繧ｿ繝ｫ縲∵э隴倥∫坩閹壽園隕九∫名逞帙・蠑ｷ縺輔→邨碁℃縺ｧ縺ゅｋ[1],[2]縲・- 繝ｬ繝・ラ繝輔Λ繝・げ縺ｯ縲碁區諤ｧ縺ｪ繧蛾㍾逞・阪□縺代〒縺ｪ縺上√碁匆諤ｧ縺ｧ繧る㍾逞・ｒ蜷ｦ螳壹〒縺阪↑縺・阪％縺ｨ縺後≠繧九よ､懈渊髯ｰ諤ｧ繧貞ｮ牙・螳｣險縺ｫ縺帙★縲∫裸迥ｶ縺ｮ邨碁℃縲∝・險ｺ蟇溘∵､懈渊蜑咲｢ｺ邇・ｒ邨・∩蜷医ｏ縺帙ｋ[2],[5]縲・- 荳ｻ險ｴ蛻･縺ｫ縺ｯ縲∬・逞帙↑繧画･諤ｧ蜀逞・咏ｾ､繝ｻ螟ｧ蜍戊ц隗｣髮｢繝ｻ閧ｺ蝪樊薙・ｭ逞帙↑繧峨￥繧り・荳句・陦繝ｻ鬮・・轤弱∬・逞帙↑繧芽劒陦繝ｻ遨ｿ蟄斐・蜃ｺ陦繝ｻ螯雁ｨ髢｢騾｣逍ｾ謔｣縲∝他蜷ｸ蝗ｰ髮｣縺ｪ繧画ｰ苓・繝ｻ閧ｺ蝪樊薙・蠢・ｸ榊・繝ｻ謨苓｡逞・∵э隴倬囿螳ｳ縺ｪ繧我ｽ手｡邉悶・閼ｳ蜊剃ｸｭ繝ｻ荳ｭ豈偵ｒ蜈医↓鄂ｮ縺充4]-[9]縲・- 逡ｰ蟶ｸ繝舌う繧ｿ繝ｫ縲∫ｪ∫┯逋ｺ逞・∵怙螟ｧ蠑ｷ蠎ｦ縺ｾ縺ｧ諤･騾溘↓驕斐☆繧狗李縺ｿ縲∫･樒ｵ瑚┳關ｽ縲√す繝ｧ繝・け縲∝・逍ｫ荳榊・縲∵蒲蜃晏崋阮ｬ蜀・恪縲∝ｦ雁ｨ繝ｻ逕｣隍･縲・ｫ倬ｽ｢縲∝・險ｺ繝ｻ謔ｪ蛹紋ｾ九・縲∽ｸｻ險ｴ繧貞撫繧上★荳顔ｴ壼現逶ｸ隲・・髢ｾ蛟､繧剃ｸ九￡繧擬1],[2],[4]縲・- 縲瑚ｻｽ逞・◎縺・阪・譛邨ょ愛譁ｭ縺ｧ縺ゅｊ縲∝・險ｺ譎ゅ・蜊ｰ雎｡縺ｧ縺ｯ縺ｪ縺・ょｸｰ螳・燕縺ｫ繝舌う繧ｿ繝ｫ蜀肴ｸｬ螳壹∫裸迥ｶ縺ｮ蜀崎ｩ穂ｾ｡縲∵､懈渊邨先棡縺ｨ邨碁℃縺ｮ辣ｧ蜷医∵が蛹匁凾縺ｮ蜀榊女險ｺ隱ｬ譏弱ｒ陦後≧[1],[2]縲・
+## 蛻､譁ｭ縺ｮ蝙・
+1. **譛蛻昴↓逕溽炊蟄ｦ逧・ｴ邯ｻ繧呈鏡縺・*  
+   隕九◆逶ｮ縲∽ｼ夊ｩｱ縲∝他蜷ｸ莉穂ｺ矩㍼縲∵忰譴｢蜀ｷ諢溘∝・豎励∫坩閹夊牡縲∵э隴倥ヾpO2縲∝他蜷ｸ謨ｰ縲∬ц諡阪∬｡蝨ｧ縲∽ｽ捺ｸｩ繧堤｢ｺ隱阪☆繧九・BCDE縺ｧ逡ｰ蟶ｸ縺後≠繧後・縲∽ｸｻ險ｴ蛻･髑大挨繧医ｊ蜈医↓陂・函繝ｻ繝｢繝九ち繝ｼ繝ｻ蠢懈抄隕∬ｫ九ｒ蟋九ａ繧擬1],[3]縲・
+2. **荳ｻ險ｴ縺九ｉ縲瑚ｦ矩・☆縺ｨ蝗ｰ繧狗明謔｣繝ｪ繧ｹ繝医阪ｒ蝗ｺ螳壹☆繧・*  
+   萓九→縺励※閭ｸ逞帙〒縺ｯ縲梧･諤ｧ蜀逞・咏ｾ､縲∝､ｧ蜍戊ц隗｣髮｢縲∬ぜ蝪樊薙∫ｷ雁ｼｵ諤ｧ豌苓・縲阪・ｭ逞帙〒縺ｯ縲後￥繧り・荳句・陦縲・ｫ・・轤弱∬┻蜃ｺ陦縲・撕閼域ｴ櫁｡譬鍋裸縲阪ｒ蜈医↓閠・∴繧擬5]-[8]縲・
+3. **繝ｬ繝・ラ繝輔Λ繝・げ縺ｮ譛臥┌繧偵∝撫險ｺ繝ｻ險ｺ蟇溘・讀懈渊縺ｧ蜀咲｢ｺ隱阪☆繧・*  
+   遯∫┯逋ｺ逞・∵怙謔ｪ縺ｮ逞帙∩縲∫･樒ｵ檎裸迥ｶ縲∝､ｱ逾槭√す繝ｧ繝・け縲∫匱辭ｱ縺ｨ鬆・Κ遑ｬ逶ｴ縲∬・閹懷絢豼縲∝・陦縲∝ｦ雁ｨ蜿ｯ閭ｽ諤ｧ縲∵蒲蜃晏崋阮ｬ縲∝・逍ｫ謚大宛縲∝､門す縲・ｫ倬ｽ｢縲∝・險ｺ縺ｯ縲∝腰迢ｬ縺ｧ繧ょ愛譁ｭ繧貞ｼ輔″荳翫￡繧九・
+4. **讀懈渊邨先棡繧医ｊ邨碁℃繧帝㍾縺剰ｦ九ｋ蝣ｴ髱｢繧呈э隴倥☆繧・*  
+   蛻晏屓蠢・崕蝗ｳ縲∝・蝗槭ヨ繝ｭ繝昴ル繝ｳ縲∝腰蝗曚T縲∝腰蝗櫁｡豸ｲ讀懈渊縺縺代〒譌ｩ譛溽明謔｣繧貞凄螳壹＠縺阪ｌ縺ｪ縺・ｴ髱｢縺後≠繧九ら裸迥ｶ縺梧戟邯壹・謔ｪ蛹悶☆繧九↑繧芽ｦｳ蟇溷ｻｶ髟ｷ縲∝・讀懊∫判蜒剰ｿｽ蜉縲∽ｸ顔ｴ壼現逶ｸ隲・ｒ讀懆ｨ弱☆繧擬5],[8]縲・
+5. **蟶ｰ螳・愛譁ｭ縺ｯ縲瑚ｪｬ譏弱〒縺阪ｋ螳牙・邯ｲ縲阪∪縺ｧ蜷ｫ繧√※螳御ｺ・☆繧・*  
+   菴輔ｒ蜷ｦ螳壹＠繧医≧縺ｨ縺励◆縺九∫樟譎らせ縺ｧ菴輔′蜷ｦ螳夂噪縺九√←縺ｮ逞・憾縺ｪ繧峨☆縺先綾繧九°縲√＞縺､繝ｻ縺ｩ縺薙↓蜀崎ｨｺ縺吶ｋ縺九ｒ隱ｬ譏弱☆繧九・
+## 蛻晄悄蟇ｾ蠢・
+- **蜈･蜿｣縺ｧ驥咲裸諢溘ｒ諡ｾ縺・*: 豁ｩ縺代ｋ縺九∽ｼ夊ｩｱ縺ｧ縺阪ｋ縺九・｡碑牡縲∝他蜷ｸ蜉ｪ蜉帙∝・豎励∬協謔ｶ縲∵э隴伜､牙ｮｹ繧定ｦ九※縲・㍾逞・─縺後≠繧後・險ｺ蟇溷ｮ､縺ｮ鬆・分繧貞ｾ・◆縺帙↑縺・・- **ABCDE繧堤洒縺丞屓縺・*: 豌鈴％縲∝他蜷ｸ縲∝ｾｪ迺ｰ縲∵э隴倥∝・霄ｫ髴ｲ蜃ｺ繧堤｢ｺ隱阪＠縲・・邏縲√Δ繝九ち繝ｼ縲・撕閼郁ｷｯ縲∬｡邉悶・2隱伜ｰ主ｿ・崕蝗ｳ縲∵治陦縲∫判蜒上∝ｿ懈抄隕∬ｫ九ｒ荳ｦ陦後☆繧擬3]縲・- **繝舌う繧ｿ繝ｫ縺ｯ蜀肴ｸｬ螳壹☆繧・*: 蛻晏屓蛟､縺梧ｭ｣蟶ｸ縺ｧ繧ゅ・式逞帛ｾ後∬ｼｸ豸ｲ蠕後∝ｾ・ｩ滉ｸｭ縲∝ｸｰ螳・燕縺ｫ螟牙喧繧定ｦ九ｋ縲ら音縺ｫ蜻ｼ蜷ｸ謨ｰ縲ヾpO2縲∵э隴倥∝ｰｿ驥上∵忰譴｢蜀ｷ諢溘・隕玖誠縺ｨ縺輔ｌ繧・☆縺・・- **謨苓｡逞・ｒ逍代≧縺ｪ繧画掠縺丞虚縺・*: 諢滓沒縺檎桝繧上ｌ縲∝ｾｪ迺ｰ荳榊・縲∵э隴倬囿螳ｳ縲∝他蜷ｸ荳榊・縲∽ｹｳ驟ｸ荳頑・縺ｪ縺ｩ縺後≠繧後・縲∝淹鬢翫∵蒲闖瑚脈縲∬ｼｸ豸ｲ縲∵・蝨ｧ阮ｬ縺ｮ蠢・ｦ∵ｧ繧剃ｸ顔ｴ壼現縺ｨ譌ｩ譛溘↓遒ｺ隱阪☆繧擬4]縲・- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*: 謨第･螟匁擂縺ｮ繝医Μ繧｢繝ｼ繧ｸ縲∵舞諤･謨大多螢ｫ縺九ｉ縺ｮ蠑輔″邯吶℃縲∝ｰる摩遘代さ繝ｼ繝ｫ縲！CU蜈･螳､縲∫ｷ頑･逕ｻ蜒上∫ｷ頑･蜀・ｦ夜升縲∫ｷ頑･謇玖｡薙・驕狗畑縺ｯ譁ｽ險ｭ蟾ｮ縺悟､ｧ縺阪＞縲り脈蜑､縺ｯ蝗ｽ蜀・ｷｻ莉俶枚譖ｸ縲・劼蜀・・繝ｭ繝医さ繝ｫ縲∽ｿ晞匱驕ｩ逕ｨ縲∵兜荳守ｵ瑚ｷｯ繧堤｢ｺ隱阪☆繧九ゅい繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縺ｧ菴ｿ逕ｨ縺吶ｋ繧｢繝峨Ξ繝翫Μ繝ｳ陬ｽ蜑､縺ｪ縺ｩ縲∝酔縺倅ｸ闊ｬ蜷阪〒繧り｣ｽ蜑､繝ｻ豼・ｺｦ繝ｻ驕ｩ蠢懊・遒ｺ隱阪′蠢・ｦ√〒縺ゅｋ[10]縲・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 豌鈴％髢牙｡槭・蜻ｼ蜷ｸ荳榊・ | 謨ｰ蛻・〒蠢・●豁｢縺ｫ騾ｲ繧 | 蝟倬ｳｴ縲∝巻蜉帛他蜷ｸ縲∽ｼ夊ｩｱ蝗ｰ髮｣縲ヾpO2菴惹ｸ九√メ繧｢繝弱・繧ｼ縲∵э隴倬囿螳ｳ |
+| 鬮・| 繧ｷ繝ｧ繝・け | 莉｣蜆滓悄縺ｯ陦蝨ｧ縺御ｿ昴◆繧後ｋ縺薙→縺後≠繧・| 蜀ｷ豎励∵忰譴｢蜀ｷ諢溘・ｻ閼医・ｻ蜻ｼ蜷ｸ縲∵э隴伜､牙ｮｹ縲∝ｰｿ驥丈ｽ惹ｸ九∽ｹｳ驟ｸ荳頑・ |
+| 鬮・| 諤･諤ｧ蜀逞・咏ｾ､ | 蛻晄悄蠢・崕蝗ｳ繧・裸迥ｶ縺悟・蝙狗噪縺ｧ縺ｪ縺・％縺ｨ縺後≠繧・| 閭ｸ驛ｨ蝨ｧ霑ｫ諢溘∵叛謨｣逞帙∝・豎励∵が蠢・∫ｳ門ｰｿ逞・・鬮倬ｽ｢縲∝ｿ・崕蝗ｳ螟牙喧縲√ヨ繝ｭ繝昴ル繝ｳ[5] |
+| 鬮・| 螟ｧ蜍戊ц隗｣髮｢ | 隱､縺｣縺ｦ謚怜・蝗ｺ繝ｻ陦譬捺ｺｶ隗｣縺ｫ騾ｲ繧縺ｨ蜊ｱ髯ｺ | 遯∫┯縺ｮ閭ｸ閭碁Κ逞帙∫ｧｻ蜍輔☆繧狗李縺ｿ縲∬｡蝨ｧ蟾ｦ蜿ｳ蟾ｮ縲∫･樒ｵ檎裸迥ｶ縲∝､ｱ逾杣6] |
+| 鬮・| 縺上ｂ閹應ｸ句・陦 | 蛻晄悄縺ｫ逾樒ｵ梧園隕九′荵上＠縺・％縺ｨ縺後≠繧・| 遯∫┯逋ｺ逞・∫椪譎ゅ↓譛蠑ｷ縲・ｸ驛ｨ逞帙∝､ｱ逾槭∝感菴應ｸｭ逋ｺ逞・∫･樒ｵ瑚┳關ｽ[7],[8] |
+| 鬮・| 鬮・・轤弱・閼ｳ轤・| 蛻晄悄逞・憾縺碁撼迚ｹ逡ｰ逧・| 逋ｺ辭ｱ縲・ｭ逞帙・・Κ遑ｬ逶ｴ縲∵э隴伜､牙ｮｹ縲∝・逍ｫ荳榊・縲∫ｴｫ譁・|
+| 鬮・| 謨苓｡逞・| 譌ｩ譛滉ｻ句・縺ｮ驕・ｌ縺瑚ｻ｢蟶ｰ縺ｫ蠖ｱ髻ｿ縺吶ｋ | 諢滓沒逍代＞縲∵э隴伜､牙ｮｹ縲∽ｽ手｡蝨ｧ縲・ｻ蜻ｼ蜷ｸ縲∽ｹｳ驟ｸ荳頑・縲∽ｹ丞ｰｿ[4] |
+| 鬮・| 諤･諤ｧ閻ｹ逞・| 遨ｿ蟄斐∬劒陦縲∝・陦縺ｯ騾ｲ陦後′騾溘＞ | 閻ｹ閹懷絢豼縲∵戟邯壼｢玲が縲√す繝ｧ繝・け縲∬｡萓ｿ縲∝瑞陦縲∝ｦ雁ｨ蜿ｯ閭ｽ諤ｧ縲・ｫ倬ｽ｢[9] |
+| 鬮・| 閼ｳ蜊剃ｸｭ | 譎る俣萓晏ｭ俶ｧ豐ｻ逋ゅ・驕ｩ蠢懃｢ｺ隱阪′蠢・ｦ・| FAST髯ｽ諤ｧ縲∫ｪ∫┯縺ｮ迚・ｺｻ逞ｺ縲∵ｧ矩浹髫懷ｮｳ縲∬ｦ夜㍽髫懷ｮｳ縲∝､ｱ隱ｿ縲∫匱逞・凾蛻ｻ荳肴・ |
+| 鬮・| 荳ｭ豈偵・菴手｡邉・| 蝠剰ｨｺ縺縺代〒縺ｯ髫繧後ｋ | 諢剰ｭ倬囿螳ｳ縲∫ｸｮ迸ｳ/謨｣迸ｳ縲∫匱豎励√￠縺・ｌ繧薙∬脈蜑､繝ｻ繧｢繝ｫ繧ｳ繝ｼ繝ｫ縲∬｡邉也焚蟶ｸ |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 繝舌う繧ｿ繝ｫ蜀肴ｸｬ螳・| 逕溽炊蟄ｦ逧・が蛹悶ｒ諡ｾ縺・| 豁｣蟶ｸ蛟､1蝗槭□縺代〒霆ｽ逞・愛譁ｭ縺励↑縺・|
+| 陦邉・| 諢剰ｭ倬囿螳ｳ繝ｻ縺代＞繧後ｓ繝ｻ閼ｱ蜉帙・蜿ｯ騾・噪蜴溷屏繧呈鏡縺・| 菴手｡邉悶・險ｺ譁ｭ縺ｨ豐ｻ逋ゅｒ荳ｦ陦後☆繧・|
+| 12隱伜ｰ主ｿ・崕蝗ｳ | ACS縲∽ｸ肴紛閼医・ｫ婁陦逞・↑縺ｩ繧呈鏡縺・| 閭ｸ逞帙・諱ｯ蛻・ｌ繝ｻ螟ｱ逾槭・鬮倬ｽ｢縺ｮ髱槫・蝙狗裸迥ｶ縺ｧ髢ｾ蛟､繧剃ｸ九￡繧擬5] |
+| 繝医Ο繝昴ル繝ｳ | 蠢・ｭ矩囿螳ｳ縺ｮ隧穂ｾ｡ | 逋ｺ逞・掠譛溘・蜀肴､懊′蠢・ｦ√↑縺薙→縺後≠繧九よ命險ｭ縺ｮ鬮俶─蠎ｦ繝医Ο繝昴ル繝ｳ驕狗畑縺ｫ蠕薙≧[5] |
+| 陦豸ｲ繧ｬ繧ｹ繝ｻ荵ｳ驟ｸ | 繧ｷ繝ｧ繝・け縲∽ｽ朱・邏縲・・蝪ｩ蝓ｺ逡ｰ蟶ｸ縲∵風陦逞・・隧穂ｾ｡ | 荵ｳ驟ｸ縺ｯ蜊倡峡縺ｧ險ｺ譁ｭ縺励↑縺・′縲・㍾逞・ｺｦ縺ｨ邨碁℃蛻､譁ｭ縺ｫ菴ｿ縺・4] |
+| 陦邂励・逕溷喧蟄ｦ繝ｻ蜃晏崋 | 諢滓沒縲∬ｲｧ陦縲∬・讖溯・縲・崕隗｣雉ｪ縲∝・陦繝ｪ繧ｹ繧ｯ縺ｮ謚頑升 | 讀懈渊豁｣蟶ｸ縺ｧ繧よ掠譛溽明謔｣繧・ｱ謇逞・､峨・蜷ｦ螳壹〒縺阪↑縺・|
+| 螯雁ｨ蜿榊ｿ・| 螯雁ｨ髢｢騾｣逍ｾ謔｣縲∫判蜒上・阮ｬ蜑､驕ｸ謚槭・蜑肴署遒ｺ隱・| 螯雁ｨ蜿ｯ閭ｽ蟷ｴ鮨｢縺ｮ閻ｹ逞帙・蜃ｺ陦繝ｻ螟ｱ逾槭〒縺ｯ蠢倥ｌ縺ｪ縺・|
+| CT繝ｻ雜・浹豕｢繝ｻX邱・| 蜃ｺ陦縲∫ｩｿ蟄斐∬ぜ轤弱∵ｰ苓・縲∬ｧ｣髮｢縲∝ｰｿ霍ｯ髢牙｡槭↑縺ｩ縺ｮ隧穂ｾ｡ | 逕ｻ蜒上・遞ｮ鬘槭→騾蠖ｱ蜿ｯ蜷ｦ縺ｯ閻取ｩ溯・縲∝ｦ雁ｨ縲∫ｷ頑･蠎ｦ縲∵命險ｭ驕狗畑縺ｧ螟峨ｏ繧・|
+| 鬮・ｶｲ讀懈渊 | 鬮・・轤弱・縺上ｂ閹應ｸ句・陦縺ｮ隧穂ｾ｡ | 鬆ｭ闢句・蝨ｧ莠｢騾ｲ繧・・蝗ｺ逡ｰ蟶ｸ縺ｪ縺ｩ遖∝ｿ後ｒ遒ｺ隱阪＠縲∽ｸ顔ｴ壼現縺ｨ逶ｸ隲・☆繧・|
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **陂・函縺ｨ險ｺ譁ｭ繧貞酔譎ゅ↓騾ｲ繧√ｋ**: ABCDE逡ｰ蟶ｸ縲√す繝ｧ繝・け縲∽ｽ朱・邏縲∵э隴倬囿螳ｳ縺ｧ縺ｯ縲・荘蛻･縺檎｢ｺ螳壹☆繧句燕縺ｫ驟ｸ邏謚穂ｸ弱√Δ繝九ち繝ｼ縲・撕閼郁ｷｯ縲∬｡邉冶｣懈ｭ｣縲∬ｼｸ豸ｲ縲∵・蝨ｧ阮ｬ貅門ｙ縲∝ｰる摩遘醍嶌隲・ｒ荳ｦ陦後☆繧擬3],[4]縲・- **骼ｮ逞帙・險ｺ譁ｭ繧帝≦繧峨○繧九◆繧√↓謌第・縺輔○縺ｪ縺・*: 逞帙∩縺ｮ蜀崎ｩ穂ｾ｡縺後〒縺阪ｋ蠖｢縺ｧ骼ｮ逞帙＠縲・式逞帛ｾ後・閻ｹ閹懷絢豼縲∫･樒ｵ梧園隕九√ヰ繧､繧ｿ繝ｫ繧貞・遒ｺ隱阪☆繧九・- **謚苓曙阮ｬ繝ｻ謚怜・蝗ｺ繝ｻ陦譬捺ｺｶ隗｣繝ｻ騾蠖ｱ讀懈渊縺ｯ縲悟叙繧願ｿ斐＠縺ｮ縺､縺九↑縺・・蟯舌阪ｒ諢剰ｭ倥☆繧・*: 謨苓｡逞・〒縺ｯ驕・ｌ縺悟撫鬘後↓縺ｪ繧倶ｸ譁ｹ縲∝､ｧ蜍戊ц隗｣髮｢縺ｪ縺ｩ縺ｧ縺ｯ謚苓｡譬鍋凾豕輔′螳ｳ縺ｫ縺ｪ繧翫≧繧九りｿｷ縺・ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓譌ｩ縺冗嶌隲・☆繧擬4],[6]縲・- **蟶ｰ螳・・蜃ｦ鄂ｮ縺ｧ縺ｯ縺ｪ縺剰ｨ育判**: 騾螳､蜑阪↓蜀崎ｩ穂ｾ｡繧定ｨ倬鹸縺励∵が蛹悶し繧､繝ｳ縲∝・蜿苓ｨｺ蜈医∝・蜿苓ｨｺ譛滄剞縲∝ｮｶ譌上・蜷御ｼｴ閠・・譛臥┌繧堤｢ｺ隱阪☆繧九・- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*: 謨苓｡逞・・譛溷ｯｾ蠢懊√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ蟇ｾ蠢懊∬┻蜊剃ｸｭ繝帙ャ繝医Λ繧､繝ｳ縲∝ｾｪ迺ｰ蝎ｨ繧ｫ繝・・繝・Ν縲∫ｷ頑･蜀・ｦ夜升縲∫ｷ頑･謇玖｡薙∫ｲｾ逾樒ｧ題ｺｫ菴灘粋菴ｵ逞・ｯｾ蠢懊・髯｢蜀・ｰ守ｷ壹′霆｢蟶ｰ繧貞ｷｦ蜿ｳ縺吶ｋ縲り脈蜑､縺ｮ蜈ｷ菴鍋噪謚穂ｸ朱㍼縺ｯ豺ｻ莉俶枚譖ｸ縺ｨ髯｢蜀・焔鬆・ｒ遒ｺ隱阪＠縲∫比ｿｮ蛹ｻ蜊倡峡縺ｧ蛻､譁ｭ縺励↑縺Ъ4],[10]縲・
+## 蝗ｳ隗｣
+
+![謨第･螟匁擂縺ｮ繝ｬ繝・ラ繝輔Λ繝・げ蜀崎ｩ穂ｾ｡繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°/謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°_01.png)
+
+![霆ｽ逞・愛譁ｭ縺ｨ蟶ｰ螳・ｪｬ譏弱・螳牙・遒ｺ隱江(../../assets/diagrams/謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°/謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°_02.png)
+
+![諢剰ｭ倬囿螳ｳ縺ｧABCDE縺九ｉ諡ｾ縺・些髯ｺ逍ｾ謔｣](../../assets/diagrams/謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°/謨第･螟匁擂縺ｧ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・Ξ繝・ラ繝輔Λ繝・げ繧偵←縺・鏡縺・°_03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 縺薙・荳ｻ險ｴ縺ｧ譛蛻昴↓髯､螟悶☆縺ｹ縺阪梧ｭｻ縺ｬ逍ｾ謔｣繝ｻ髫懷ｮｳ繧呈ｮ九☆逍ｾ謔｣縲阪・菴輔°縲・- 莉翫・繝舌う繧ｿ繝ｫ縺ｨ隕九◆逶ｮ縺ｯ縲∝ｸｰ螳・愛譁ｭ縺ｫ閠舌∴繧九°縲・- 蛻晏屓讀懈渊縺碁匆諤ｧ縺ｧ繧ょ・讀懊・隕ｳ蟇溘′蠢・ｦ√↑譎る俣蟶ｯ縺九・- 騾蠖ｱCT縲・ｫ・ｶｲ讀懈渊縲∫ｷ頑･蜀・ｦ夜升縲∫ｷ頑･繧ｫ繝・・繝・Ν縲∫ｷ頑･謇玖｡薙！CU逶ｸ隲・・髢ｾ蛟､縺ｯ縺ｩ縺薙°縲・- 蟶ｰ螳・＆縺帙ｋ蝣ｴ蜷医∝・蜿苓ｨｺ縺ｮ譚｡莉ｶ縺ｨ譛滄剞繧呈ぅ閠・・螳ｶ譌上↓隱ｬ譏弱〒縺阪※縺・ｋ縺九・
+## 謔｣閠・ｪｬ譏・
+- 縲檎樟譎らせ縺ｧ縺ｯ縲√☆縺舌↓蜻ｽ縺ｫ髢｢繧上ｋ逞・ｰ励ｒ蠑ｷ縺冗桝縺・園隕九・荵上＠縺・〒縺吶ゅ◆縺縺励∫羅豌励・蛻晄悄縺ｫ縺ｯ讀懈渊縺ｧ蜃ｺ縺ｫ縺上＞縺薙→縺後≠繧翫∪縺吶ゅ・- 縲檎李縺ｿ縺悟ｼｷ縺上↑繧九∵・闍ｦ縺励＞縲∵э隴倥′縺ｼ繧薙ｄ繧翫☆繧九∵焔雜ｳ縺悟虚縺九＠縺ｫ縺上＞縲∝・陦縺吶ｋ縲∽ｽ募ｺｦ繧ょ瑞縺上∵ｰｴ蛻・′蜿悶ｌ縺ｪ縺・∫匱辭ｱ繧・が蟇偵′邯壹￥蝣ｴ蜷医・縲∵掠繧√↓蜀榊女險ｺ縺励※縺上□縺輔＞縲ゅ・- 縲御ｸ榊ｮ峨′蠑ｷ縺・∝ｮｶ縺ｧ讒伜ｭ舌ｒ隕九ｋ閾ｪ菫｡縺後↑縺・∝ｮｶ譌上′逡ｰ蟶ｸ繧呈─縺倥ｋ蝣ｴ蜷医ｂ縲∵・諷｢縺帙★蜿苓ｨｺ縺励※縺上□縺輔＞縲ゅ・
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 闍･蟷ｴ縲∵ｭｩ縺・※譚･髯｢縲∽ｼ夊ｩｱ蜿ｯ閭ｽ縲∵､懈渊蛟､縺瑚ｻｽ縺・∝ｾ・粋縺ｧ關ｽ縺｡逹縺・※縺・ｋ縲√→縺・≧蜊ｰ雎｡縺縺代〒霆ｽ逞・→豎ｺ繧√ｋ縲・- 陦蝨ｧ縺縺代ｒ隕九※繧ｷ繝ｧ繝・け繧貞凄螳壹☆繧九るｻ閼医・ｻ蜻ｼ蜷ｸ縲∝・豎励∵忰譴｢蜀ｷ諢溘∵э隴伜､牙ｮｹ繧定ｦ玖誠縺ｨ縺吶・- 縲瑚・逞帙〒縺ｯ縺ｪ縺・喉CS縲√碁ｭ逞帙□縺代阪・SAH縲√瑚・逞帙′霆ｽ縺・崎・邂｡陌夊｡縲√檎匱辭ｱ縺後↑縺・肴風陦逞・ｒ隕玖誠縺ｨ縺吶・- 蛻晏屓讀懈渊髯ｰ諤ｧ繧貞ｮ牙・螳｣險縺ｫ縺吶ｋ縲ら匱逞・掠譛溘・蠢・ｭ区｢怜｡槭ヾAH縲∬勠蝙らｎ縲∬・邂｡陌夊｡縲∬ぜ蝪樊薙〒縺ｯ邨碁℃縺碁㍾隕√↓縺ｪ繧九・- 骼ｮ逞帙・隗｣辭ｱ繝ｻ蛻ｶ蜷仙ｾ後↓蜀崎ｨｺ蟇溘＠縺ｪ縺・・- 蟶ｰ螳・凾縺ｮ謔ｪ蛹悶し繧､繝ｳ縺ｨ蜀榊女險ｺ蜈医ｒ隱ｬ譏弱＠縺ｪ縺・・
+## 髢｢騾｣繝弱・繝・
+- 譌｢蟄倥ヮ繝ｼ繝域悴遒ｺ隱阪ゆｽ懈・蛟呵｣・ `[[繧ｷ繝ｧ繝・け繧堤桝縺｣縺溘→縺肴怙蛻昴↓菴輔ｒ縺吶ｋ縺犠]`
+- 譌｢蟄倥ヮ繝ｼ繝域悴遒ｺ隱阪ゆｽ懈・蛟呵｣・ `[[諢剰ｭ倬囿螳ｳ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ髯､螟悶☆繧九°]]`
+- 譌｢蟄倥ヮ繝ｼ繝域悴遒ｺ隱阪ゆｽ懈・蛟呵｣・ `[[閭ｸ逞帙〒諤･諤ｧ蜀逞・咏ｾ､繧偵←縺・勁螟悶☆繧九°]]`
+- 譌｢蟄倥ヮ繝ｼ繝域悴遒ｺ隱阪ゆｽ懈・蛟呵｣・ `[[遯∫┯縺ｮ鬆ｭ逞帙〒縺上ｂ閹應ｸ句・陦繧偵←縺・鏡縺・°]]`
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md`
+
+## 蜿り・枚迪ｮ
+
+[1] 邱丞漁逵∵ｶ磯亟蠎・ 邱頑･蠎ｦ蛻､螳壹・繝ｭ繝医さ繝ｫver.3. https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate002.html
+
+[2] 譌･譛ｬ謨第･蛹ｻ蟄ｦ莨壹⊇縺狗屮菫ｮ. 邱頑･蠎ｦ蛻､螳壽髪謠ｴ繧ｷ繧ｹ繝・ΒJTAS2023繧ｬ繧､繝峨ヶ繝・け. CiNii Books. https://ci.nii.ac.jp/ncid/BD01567297
+
+[3] 譌･譛ｬ陂・函蜊碑ｭｰ莨・ JRC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[4] 譌･譛ｬ謨第･蛹ｻ蟄ｦ莨・ 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨・ 譌･譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2024. https://www.jaam.jp/info/2024/info-20240228.html
+
+[5] Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021. https://doi.org/10.1161/CIR.0000000000001029
+
+[6] 譌･譛ｬ蠕ｪ迺ｰ蝎ｨ蟄ｦ莨・ 螟ｧ蜍戊ц逖､繝ｻ螟ｧ蜍戊ц隗｣髮｢險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2020蟷ｴ謾ｹ險ら沿. https://www.j-circ.or.jp/cms/wp-content/uploads/2020/07/JCS2020_Ogino.pdf
+
+[7] 譌･譛ｬ逾樒ｵ悟ｭｦ莨壹・譌･譛ｬ鬆ｭ逞帛ｭｦ莨壹・譌･譛ｬ逾樒ｵ梧ｲｻ逋ょｭｦ莨・ 鬆ｭ逞幄ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2021. https://www.neurology-jp.org/guidelinem/headache_medical_2021.html
+
+[8] Perry JJ, Stiell IG, Sivilotti MLA, et al. Clinical decision rules to rule out subarachnoid hemorrhage for acute headache. JAMA. 2013. https://doi.org/10.1001/jama.2013.278018
+
+[9] 蟆剰ｱ・舞荳亥､ｫ, 蜑咲伐驥堺ｿ｡, 蜷臥伐髮・忽, 逵溷ｼ謎ｿ雁ｽｦ. 諤･諤ｧ閻ｹ逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2015: 蛻晄悄險ｺ逋ゅい繝ｫ繧ｴ繝ｪ繧ｺ繝縺檎岼謖・☆繧ゅ・. 譌･譛ｬ閻ｹ驛ｨ謨第･蛹ｻ蟄ｦ莨夐尅隱・ 2017. https://doi.org/10.11231/jaem.37.551
+
+[10] 蛹ｻ阮ｬ蜩∝現逋よｩ溷勣邱丞粋讖滓ｧ・ 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ讀懃ｴ｢・医い繝峨Ξ繝翫Μ繝ｳ陬ｽ蜑､縺ｪ縺ｩ縺ｮ豺ｻ莉俶枚譖ｸ遒ｺ隱搾ｼ・ https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲・
+
+ succeeded in 909ms:
+content\80_??????\Template?MOC.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC?????????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC?????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC???.md
+content\00_MOC\MOC????????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC???????.md
+
+ succeeded in 930ms:
+web search: 
+web search: 日本 髄膜炎菌 感染症 ガイドライン 発熱 皮疹 紫斑 厚生労働省
+web search: 
+web search: IDSA 2014 skin soft tissue infection guideline necrotizing fasciitis fever rash purpura
+web search: 
+web search: NICE guideline fever rash meningococcal disease non-blanching rash sepsis children adults
+web search: 
+web search: 日本版敗血症診療ガイドライン 2024 J-SSCG 初期抗菌薬 1時間
+web search: 
+web search: 厚生労働省 麻しん 発熱 発疹 届出 感染症法
+codex
+根拠は、髄膜炎菌・STSS・SJS/TEN・敗血症・麻しん/水痘を中心に絞ります。本文は「まず死ぬ/隔離する/薬を止める」を先に判断する構成にします。
+web search: 
+web search: https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+web search: 
+web search: Stevens-Johnson syndrome toxic epidermal necrolysis guideline 2024 review fever mucosal lesions drug withdrawal DOI
+web search: 
+web search: 'スティーヴンス' in https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+codex
+図解3枚は生成でき、表示上は日本語の大きな文字に明らかな文字化けは見当たりません。次に生成ファイルをプロジェクト配下へコピーし、Markdown本文を作成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath $env:USERPROFILE'"\\.codex -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:35:08.674125Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.1 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1106ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+2026-04-27T10:35:10.312872Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2.7 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3b2f8d948191948...
+C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3b94ec208191a8e...
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-34-58-019dce81-ac63-7a30-b00f-460001ab3de5.jsonl       
+C:\Users\mtmoi\.codex\cache\codex_apps_tools\3d3f66e430ed3f66ffd87568795327ea441a17ac.json                             
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\logs_2.sqlite                                                                                    
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\tmp\arg0\codex-arg0SzfWXb\applypatch.bat                                                         
+C:\Users\mtmoi\.codex\tmp\arg0\codex-arg0SzfWXb\apply_patch.bat                                                        
+C:\Users\mtmoi\.codex\tmp\arg0\codex-arg0SzfWXb\.lock                                                                  
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recurse -File -In ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 2749ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3b2f8d948191948...
+C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3b94ec208191a8e...
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T19-34-58-019dce81-ac63-7a30-b00f-460001ab3de5.jsonl       
+C:\Users\mtmoi\.codex\cache\codex_apps_tools\3d3f66e430ed3f66ffd87568795327ea441a17ac.json                             
+C:\Users\mtmoi\.codex\logs_2.sqlite-wal                                                                                
+C:\Users\mtmoi\.codex\logs_2.sqlite                                                                                    
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\tmp\arg0\codex-arg0SzfWXb\applypatch.bat                                                         
+C:\Users\mtmoi\.codex\tmp\arg0\codex-arg0SzfWXb\apply_patch.bat                                                        
+C:\Users\mtmoi\.codex\tmp\arg0\codex-arg0SzfWXb\.lock                                                                  
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE\.codex -Recurse -File -In ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce7c-8bf2-77d1-a666-bcae2a3ac190' -File | Select-Object Name,FullName,Length,LastWriteTime | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce7c-4d52-74f0-8a05-ebec9e71fd62' -File | Select-Object Name,FullName,Length,LastWriteTime | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath '.git'; Get-Location" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 730ms:
+False
+
+Path                                                                                              
+----                                                                                              
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+
+
+
+ succeeded in 833ms:
+
+
+Name          : ig_0abcc944abeab1f30169ef3ad634c481919d340b4012954501.png
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3a
+                d634c481919d340b4012954501.png
+Length        : 1511581
+LastWriteTime : 2026/04/27 19:31:45
+
+Name          : ig_0abcc944abeab1f30169ef3b12e2d88191802e553643c20662.png
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3b
+                12e2d88191802e553643c20662.png
+Length        : 1186774
+LastWriteTime : 2026/04/27 19:33:56
+
+Name          : ig_0abcc944abeab1f30169ef3b94ec208191a8e48606a1706ff8.png
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3b
+                94ec208191a8e48606a1706ff8.png
+Length        : 1600479
+LastWriteTime : 2026/04/27 19:35:03
+
+
+
+
+ succeeded in 868ms:
+
+
+Name          : ig_04eb2e6234f300380169ef3aa996948191b489aa1cbbad015f.png
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3a
+                a996948191b489aa1cbbad015f.png
+Length        : 1215758
+LastWriteTime : 2026/04/27 19:32:14
+
+Name          : ig_04eb2e6234f300380169ef3b2f8d948191948c744669dcfea0.png
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3b
+                2f8d948191948c744669dcfea0.png
+Length        : 1352899
+LastWriteTime : 2026/04/27 19:35:03
+
+
+
+
+web search: 
+web search: 髄膜炎菌 感染症 厚生労働省 侵襲性髄膜炎菌感染症
+web search: 
+web search: PMDA 医療従事者 重篤副作用疾患別対応マニュアル スティーブンス・ジョンソン症候群 中毒性表皮壊死症
+web search: 
+web search: 日本版敗血症診療ガイドライン 2024 J-SSCG 2024 抗菌薬 1時間 公式
+web search: 
+web search: Surviving Sepsis Campaign 2021 antimicrobial within 1 hour guideline DOI
+web search: 
+web search: 厚生労働省 麻しん 発熱 発疹 空気感染 医療機関
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content\\assets\\diagrams\\発熱と皮疹がある患者で何を見逃してはいけないか'; New-Item -ItemType Directory -Force -Path "'$dest | Out-Null; Copy-Item -LiteralPath '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce7c-8bf2-77d1-a666-bcae2a3ac190\\ig_0abcc944abeab1f30169ef3ad634c481919d340b4012954501.png' -Destination (Join-Path "'$dest '"'発熱と皮疹がある患者で何を見逃してはいけないか_01.png') -Force; Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce7c-8bf2-77d1-a666-bcae2a3ac190\\ig_0abcc944abeab1f30169ef3b12e2d88191802e553643c20662.png' -Destination (Join-Path "'$dest '"'発熱と皮疹がある患者で何を見逃してはいけないか_02.png') -Force; Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce7c-8bf2-77d1-a666-bcae2a3ac190\\ig_0abcc944abeab1f30169ef3b94ec208191a8e48606a1706ff8.png' -Destination (Join-Path "'$dest '"'発熱と皮疹がある患者で何を見逃してはいけないか_03.png') -Force; Get-ChildItem -LiteralPath "'$dest | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 734ms:
+
+Name                            Length
+----                            ------
+発熱と皮疹がある患者で何を見逃してはいけないか_01.png 1511581
+発熱と皮疹がある患者で何を見逃してはいけないか_02.png 1186774
+発熱と皮疹がある患者で何を見逃してはいけないか_03.png 1600479
+
+
+
+codex
+画像ファイルは指定先に実在確認できました。これから記事ファイルを新規作成し、引用番号と参考文献の対応、図解リンク、MOC更新候補を本文内に入れます。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\発熱・敗血症\発熱と皮疹がある患者で何を見逃してはいけないか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4ad7e1a768144640d93a58cc8a1db23948dbbeca
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[敗血症を疑ったとき初期対応をどう進めるか]]`
++- 既存ノート未確認。作成候補: `[[紫斑を見たとき血小板減少とDICをどう見分けるか]]`
++- 既存ノート未確認。作成候補: `[[薬疹を見たときSJS/TENをどう見逃さないか]]`
++- 既存ノート未確認。作成候補: `[[麻しんと水痘を疑ったとき外来導線をどうするか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4ad7e1a768144640d93a58cc8a1db23948dbbeca
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[敗血症を疑ったとき初期対応をどう進めるか]]`
++- 既存ノート未確認。作成候補: `[[紫斑を見たとき血小板減少とDICをどう見分けるか]]`
++- 既存ノート未確認。作成候補: `[[薬疹を見たときSJS/TENをどう見逃さないか]]`
++- 既存ノート未確認。作成候補: `[[麻しんと水痘を疑ったとき外来導線をどうするか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+codex
+本文を書き終えました。最後に公開前チェックの観点で、標準見出し、引用対応、画像リンク実在、禁止図解形式、文字化けを機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\発熱・敗血症\\発熱と皮疹がある患者で何を見逃してはいけないか.md'; Get-Content -LiteralPath "'$p -Raw' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$d='"'content\\assets\\diagrams\\発熱と皮疹がある患者で何を見逃してはいけないか'; Test-Path -LiteralPath (Join-Path "'$d '"'発熱と皮疹がある患者で何を見逃してはいけないか_01.png'); Test-Path -LiteralPath (Join-Path "'$d '"'発熱と皮疹がある患者で何を見逃してはいけないか_02.png'); Test-Path -LiteralPath (Join-Path "'$d '"'発熱と皮疹がある患者で何を見逃してはいけないか_03.png')" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"繧|縺|譁|蝣|�|Mermaid|mermaid|svg|SVG|Graphviz|PlantUML|canvas|Canvas|ASCII\" \"content\\01_救急・初期対応\\発熱・敗血症\\発熱と皮疹がある患者で何を見逃してはいけないか.md\"" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 872ms:
+True
+True
+True
+
+2026-04-27T10:38:02.045782Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+
+ exited 1 in 876ms:
+ succeeded in 909ms:
+---
+title: "逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒菴輔ｒ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°"
+description: "逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ繧定ｦ九◆縺ｨ縺阪↓縲・ｫ・・轤手曙諢滓沒逞・ヾJS/TEN縲∝｣頑ｭｻ諤ｧ遲玖・轤弱・STSS縲・ｺｻ縺励ｓ繝ｻ豌ｴ逞倥↑縺ｩ繧貞・譛溷ｯｾ蠢懊〒隕玖誠縺ｨ縺輔↑縺・◆繧√・謨ｴ逅・・
+aliases:
+  - "逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒菴輔ｒ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°"
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒菴輔ｒ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲る㍾逞・─縲∫ｴｫ譁代∫ｲ倩・髫懷ｮｳ縲∵･騾溘↑謔ｪ蛹悶∵─譟灘ｯｾ遲悶′髢｢繧上ｋ蝣ｴ蜷医・縲∽ｸ顔ｴ壼現繝ｻ謨第･遘代・諢滓沒逞・ｧ代・逧ｮ閹夂ｧ代・螟也ｧ代∈譌ｩ繧√↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒縲・ｫ・・轤手曙諢滓沒逞・∬脈逍ｹ縲ヾJS/TEN縲∝｣頑ｭｻ諤ｧ遲玖・轤弱・STSS縲・ｺｻ縺励ｓ繝ｻ豌ｴ逞倥↑縺ｩ繧偵←縺ｮ鬆・↓逍代＞縲∽ｽ輔ｒ蛻晄悄蟇ｾ蠢懊〒隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°縲・
+## 縺ｾ縺夂ｵ占ｫ・
+- 逋ｺ辭ｱ・狗坩逍ｹ縺ｯ縲∵怙蛻昴↓縲檎坩逍ｹ蜷阪ｒ蠖薙※繧九阪ｈ繧翫ｂ縲・*邏ｫ譁代・繧ｷ繝ｧ繝・け縲∫ｲ倩・髫懷ｮｳ縲∝ｼｷ縺・名逞帙∫ｩｺ豌玲─譟薙∬脈蜑､豁ｴ**繧呈鏡縺・ゅ％繧後ｉ縺ｯ險ｺ譁ｭ遒ｺ螳壼燕縺ｫ蟇ｾ蠢懊′蠢・ｦ√↓縺ｪ繧九・- 謚ｼ縺励※豸医∴縺ｪ縺・せ迥ｶ蜃ｺ陦繝ｻ邏ｫ譁代√す繝ｧ繝・け縲∵э隴倬囿螳ｳ縲・ｫ・・蛻ｺ豼逞・憾縺後≠繧後・縲∽ｾｵ隘ｲ諤ｧ鬮・・轤手曙諢滓沒逞・ｄ謨苓｡逞・ｒ諠ｳ螳壹＠縲∬｡豸ｲ蝓ｹ鬢翫↑縺ｩ繧貞叙繧翫▽縺､謚苓曙阮ｬ繧帝≦繧峨○縺ｪ縺Ъ1],[2],[3]縲・- 逧ｮ閹壹・逞帙∩縲∫岼繝ｻ蜿｣蜚・・髯ｰ驛ｨ縺ｮ縺ｳ繧峨ｓ縲∝ｺ・ｯ・↑邏・桝縲∵ｰｴ逍ｱ縲∵怙霑鷹幕蟋九＠縺溯脈蜑､縺後≠繧後・縲ヾJS/TEN繧・㍾逞・脈逍ｹ縺ｨ縺励※蜴溷屏阮ｬ荳ｭ豁｢縺ｨ逧ｮ閹夂ｧ代・逵ｼ遘醍嶌隲・ｒ諤･縺深6],[7]縲・- 逧ｮ逍ｹ縺悟慍蜻ｳ縺ｧ繧ゅ檎李縺ｿ縺悟ｼｷ縺吶℃繧九阪瑚・閼ｹ縺梧･縺ｫ蠎・′繧九阪御ｽ手｡蝨ｧ繝ｻ閻朱囿螳ｳ繝ｻDIC縲阪′縺ゅｌ縺ｰ縲∝｣頑ｭｻ諤ｧ遲玖・轤弱・STSS繧堤桝縺・∝､也ｧ醍噪隧穂ｾ｡縺ｨ蠎・沺謚苓曙阮ｬ繧貞酔譎ゅ↓騾ｲ繧√ｋ[4],[5]縲・- 蜥ｳ繝ｻ鮠ｻ豎√・邨占・轤弱ｒ莨ｴ縺・匱辭ｱ蠕後・蜈ｨ霄ｫ逋ｺ逍ｹ縲√∪縺溘・豌ｴ逍ｱ縺梧眠譌ｧ豺ｷ蝨ｨ縺吶ｋ逋ｺ逍ｹ縺ｧ縺ｯ縲・ｺｻ縺励ｓ繝ｻ豌ｴ逞倥ｒ逍代＞縲∝ｾ・粋螳､縺ｫ鄂ｮ縺九★遨ｺ豌玲─譟灘ｯｾ遲悶ｒ蜈医↓陦後≧[8],[9]縲・
+## 蛻､譁ｭ縺ｮ蝙・
+1. **縺ｾ縺夐囈髮｢縺ｨABCDE**  
+   驥咲裸諢溘∵э隴倬囿螳ｳ縲∝他蜷ｸ荳榊・縲∽ｽ手｡蝨ｧ縲ヾpO2菴惹ｸ九∵･騾溘↑逧ｮ逍ｹ諡｡螟ｧ縺後≠繧後・縲∫坩閹夂ｧ題ｨｺ譁ｭ繧医ｊ蜈医↓謨第･蟇ｾ蠢懊ｒ蟋九ａ繧九るｺｻ縺励ｓ繝ｻ豌ｴ逞倥′縺ゅｊ蠕励ｋ縺ｨ縺阪・縲∝女莉俶凾轤ｹ縺九ｉ蛻･螳､繝ｻ髯ｰ蝨ｧ螳､逶ｸ蠖薙・驕狗畑繧定・∴繧擬8],[9]縲・2. **邏ｫ譁代°縲∵ｶ医∴繧狗ｴ・桝縺九ｒ蛻・￠繧・*  
+   繧ｬ繝ｩ繧ｹ蝨ｧ霑ｫ繧・欠蝨ｧ縺ｧ豸医∴縺ｪ縺・せ迥ｶ蜃ｺ陦繝ｻ邏ｫ譁代・縲・ｫ・・轤手曙闖瑚｡逞・．IC縲∬｡邂｡轤弱∬｡蟆乗攸貂帛ｰ代ｒ閠・∴繧九ら匱辭ｱ繝ｻ謔ｪ蟇偵・陌夊┳繝ｻ繧ｷ繝ｧ繝・け繧剃ｼｴ縺医・謨苓｡逞・→縺励※謇ｱ縺・1],[2]縲・3. **邊倩・縺ｨ逧ｮ閹夂李繧堤｢ｺ隱阪☆繧・*  
+   逵ｼ逞帙・蜈・｡縲∝哨蜚・・繧峨ｓ縲∝朕鬆ｭ逞帙・匆驛ｨ縺ｳ繧峨ｓ縲∵賜蟆ｿ逞帙∫坩閹壹′縲後°繧・＞縲阪ｈ繧翫檎李縺・阪・縲ヾJS/TEN繧堤桝縺・焔縺後°繧翫〒縺ゅｋ[6],[7]縲・4. **逞帙∩縺ｮ蠑ｷ縺輔→騾ｲ陦碁溷ｺｦ繧定ｦ九ｋ**  
+   隕九◆逶ｮ縺ｫ豈斐∋縺ｦ逞帙∩縺悟ｼｷ縺・∝悸逞帙′豺ｱ縺・∬・閼ｹ繝ｻ豌ｴ逍ｱ繝ｻ邏ｫ譁代・螢頑ｭｻ縺梧･騾溘↓蠎・′繧句ｴ蜷医・縲∝｣頑ｭｻ諤ｧ遲玖・轤弱ｄSTSS繧帝勁螟悶＠縺阪ｋ縺ｾ縺ｧ蟶ｰ縺輔↑縺Ъ4],[5]縲・5. **阮ｬ蜑､繝ｻ譖晞愆繝ｻ繝ｯ繧ｯ繝√Φ豁ｴ繧堤洒縺剰◇縺・*  
+   逶ｴ霑・-8騾ｱ縺ｮ譁ｰ隕剰脈縲∵蒲闖瑚脈縲∵蒲縺ｦ繧薙°繧楢脈縲¨SAIDs縲√い繝ｭ繝励Μ繝弱・繝ｫ縲∝・逍ｫ繝√ぉ繝・け繝昴う繝ｳ繝磯仆螳ｳ阮ｬ縲√Ρ繧ｯ繝√Φ豁ｴ縲∝ｯｮ繝ｻ蟄ｦ譬｡繝ｻ貂｡闊ｪ繝ｻ螳ｶ譌丞・諢滓沒繧堤｢ｺ隱阪☆繧九・
+## 蛻晄悄蟇ｾ蠢・
+- **驥咲裸縺ｪ繧牙酔譎るｲ陦・*: 繝｢繝九ち繝ｼ縲・撕閼郁ｷｯ縲・・邏縲∵治陦縲∬｡豸ｲ蝓ｹ鬢・繧ｻ繝・ヨ縲∽ｹｳ驟ｸ縲∬｡邂励∝・蝗ｺ縲∬・閧晄ｩ溯・縲・崕隗｣雉ｪ縲∬｡邉悶∝ｰｿ讀懈渊繧剃ｸｦ陦後☆繧九よ風陦逞・ｒ逍代∴縺ｰ霑・溯ｩ穂ｾ｡縺ｨ蛻晄悄豐ｻ逋ゅヰ繝ｳ繝峨Ν繧帝幕蟋九☆繧擬3]縲・- **鬮・・轤手曙繧堤桝縺・→縺・*: 鬟帶ｲｫ繝ｻ謗･隗ｦ莠磯亟遲悶ｒ蜿悶ｊ縲∬｡豸ｲ蝓ｹ鬢翫ｒ遒ｺ菫昴＠縺溘ｉ謚苓曙阮ｬ繧帝≦繧峨○縺ｪ縺・よｵｷ螟悶ぎ繧､繝繝ｳ繧ｹ縺ｧ縺ｯ逍代＞萓九・邨碁ｨ鍋噪豐ｻ逋ゅ↓繧ｻ繝輔ヨ繝ｪ繧｢繧ｭ繧ｽ繝ｳ縺ｾ縺溘・繧ｻ繝輔か繧ｿ繧ｭ繧ｷ繝縺ｪ縺ｩ縺ｮ諡｡蠑ｵ繧ｹ繝壹け繝医Λ繝繧ｻ繝輔ぃ繝ｭ繧ｹ繝昴Μ繝ｳ縺檎､ｺ縺輔ｌ縺ｦ縺・ｋ[2]縲・- **SJS/TEN繧堤桝縺・→縺・*: 蜴溷屏蛟呵｣懆脈繧剃ｸ譌ｦ謨ｴ逅・＠縲∫峡譁ｭ縺ｧ蜀肴兜荳弱＠縺ｪ縺・ら愍繝ｻ蜿｣閻斐・螟夜匆驛ｨ繝ｻ豌鈴％逞・憾繧堤｢ｺ隱阪＠縲∫坩閹夂ｧ代∫愍遘代・寔荳ｭ豐ｻ逋ゅ・辭ｱ蛯ｷ邂｡逅・′蜿ｯ閭ｽ縺ｪ險ｺ逋ゆｽ灘宛縺ｸ譌ｩ繧√↓逶ｸ隲・☆繧擬6],[7]縲・- **螢頑ｭｻ諤ｧ遲玖・轤弱・STSS繧堤桝縺・→縺・*: 逕ｻ蜒乗､懈渊縺ｧ謇玖｡鍋嶌隲・ｒ驕・ｉ縺帙↑縺・ょ､也ｧ醍ｳｻ險ｺ逋らｧ代∈逶ｴ縺｡縺ｫ逶ｸ隲・＠縲∝ｺ・沺謚苓曙阮ｬ縺ｨ蠕ｪ迺ｰ邂｡逅・ｒ髢句ｧ九☆繧九・鄒､繝ｬ繝ｳ繧ｵ逅・曙縺檎｢ｺ隱阪＆繧後◆螢頑ｭｻ諤ｧ遲玖・轤弱〒縺ｯ縲！DSA縺ｯ繝壹ル繧ｷ繝ｪ繝ｳ・九け繝ｪ繝ｳ繝繝槭う繧ｷ繝ｳ繧呈耳螂ｨ縺励※縺・ｋ[5]縲・- **鮗ｻ縺励ｓ繝ｻ豌ｴ逞倥ｒ逍代≧縺ｨ縺・*: 蠕・粋繝ｻ蜃ｦ鄂ｮ螳､縺ｧ縺ｮ譖晞愆繧呈怙蟆丞喧縺吶ｋ縲よ擂髯｢蜑埼崕隧ｱ縲∝挨蟆守ｷ壹∫ｩｺ豌玲─譟灘ｯｾ遲悶∽ｿ晏▼謇騾｣邨｡繝ｻ螻雁・隕∝凄縺ｮ遒ｺ隱阪ｒ陦後≧[8],[9]縲・- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*: 謚苓曙阮ｬ蜷阪・逕ｨ驥上・驕ｩ蠢懊・ｫ・・轤手曙繝ｯ繧ｯ繝√Φ縲∝・逍ｫ繧ｰ繝ｭ繝悶Μ繝ｳ縲∵蒲繧ｦ繧､繝ｫ繧ｹ阮ｬ縲√せ繝・Ο繧､繝峨ｄ蜈咲稔隱ｿ謨ｴ逋よｳ輔・謇ｱ縺・・縲∵律譛ｬ縺ｮ豺ｻ莉俶枚譖ｸ縲・劼蜀・治逕ｨ阮ｬ縲∽ｿ晞匱驕ｩ逕ｨ縲∵─譟鍋裸豕穂ｸ翫・螻雁・驕狗畑繧堤｢ｺ隱阪＠縺ｦ荳顔ｴ壼現縺ｨ豎ｺ繧√ｋ[10]縲・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ逞・・ | 隕矩・＠繧・☆縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 萓ｵ隘ｲ諤ｧ鬮・・轤手曙諢滓沒逞・| 蛻晄悄縺ｯ逋ｺ辭ｱ繝ｻ鬆ｭ逞帙・蝌疲ｰ励□縺代〒髱樒音逡ｰ逧・| 諤･縺ｪ逋ｺ逞・∵が蟇偵∬劒閼ｱ縲・ｭ逞帙・・Κ遑ｬ逶ｴ縲∫せ迥ｶ蜃ｺ陦縲∫ｴｫ譁代√す繝ｧ繝・け縲∝ｯｮ繝ｻ蜈ｱ蜷檎函豢ｻ[1],[2] |
+| 鬮・| 謨苓｡逞・・DIC | 逧ｮ逍ｹ縺御ｸｻ險ｴ縺縺ｨ蠕ｪ迺ｰ隧穂ｾ｡縺碁≦繧後ｋ | 菴手｡蝨ｧ縲・ｻ蜻ｼ蜷ｸ縲∵э隴伜､牙ｮｹ縲∽ｹｳ驟ｸ荳頑・縲∬｡蟆乗攸菴惹ｸ九∝・蝗ｺ逡ｰ蟶ｸ[3] |
+| 鬮・| SJS/TEN | 逧ｮ逍ｹ縺悟・縺昴ｍ縺・燕縺ｯ阮ｬ逍ｹ繝ｻ繧ｦ繧､繝ｫ繧ｹ諢滓沒縺ｫ隕九∴繧・| 逧ｮ閹夂李縲・ｫ倡・縲∫愍蜈・｡縲∝哨蜚・・髯ｰ驛ｨ縺ｳ繧峨ｓ縲∵ｰｴ逍ｱ縲∬｡ｨ逧ｮ蜑･髮｢縲∵眠隕剰脈蜑､[6],[7] |
+| 鬮・| 螢頑ｭｻ諤ｧ遲玖・轤弱・STSS | 逧ｮ閹壽園隕九′霆ｽ縺上∫李縺ｿ縺縺大・陦後☆繧・| 隕九◆逶ｮ莉･荳翫・逍ｼ逞帙∵･騾溘↑閻ｫ閼ｹ縲∵ｰｴ逍ｱ縲∫ｴｫ譁代∝｣頑ｭｻ縲∽ｽ手｡蝨ｧ縲∝､夊∮蝎ｨ髫懷ｮｳ[4],[5] |
+| 鬮・| 鮗ｻ縺励ｓ | 逋ｺ逍ｹ蜑阪・鬚ｨ驍ｪ縺ｫ隕九∴縲∝ｾ・粋縺ｧ譖晞愆繧貞ｺ・￡繧・| 逋ｺ辭ｱ縲∝諜縲・ｼｻ豎√∫ｵ占・轤弱√さ繝励Μ繝・け譁代∬ｧ｣辭ｱ縺励°縺代◆蠕後・鬮倡・縺ｨ逋ｺ逍ｹ縲∵悴謗･遞ｮ[8] |
+| 荳ｭ | 豌ｴ逞・| 謌蝉ｺｺ繝ｻ螯雁ｩｦ繝ｻ蜈咲稔荳榊・縺ｧ縺ｯ驥咲裸蛹悶＠繧・☆縺・| 邏・桝繝ｻ荳倡婿繝ｻ豌ｴ逍ｱ繝ｻ逞ら坩縺梧眠譌ｧ豺ｷ蝨ｨ縲∽ｽ灘ｹｹ蜆ｪ菴阪∫匱逍ｹ蜑阪°繧臥匱辭ｱ[9] |
+| 荳ｭ | 阮ｬ蜑､諤ｧ驕取撫逞・裸蛟咏ｾ､縲、GEP | 騾壼ｸｸ阮ｬ逍ｹ縺ｨ縺励※蟶ｰ縺励ｄ縺吶＞ | 鬮倡・縲・｡秘擇豬ｮ閻ｫ縲√Μ繝ｳ繝醍ｯ閻ｫ閼ｹ縲∬・髫懷ｮｳ縲∝･ｽ驟ｸ逅・｢怜､壹∝ｰ剰・逍ｱ縲∬脈蜑､髢句ｧ句ｾ後・譎る俣蟾ｮ[6] |
+| 荳ｭ | 陦蟆乗攸貂帛ｰ代・陦邂｡轤・| 諢滓沒諤ｧ逋ｺ逍ｹ縺ｨ豺ｷ蜷後＠繧・☆縺・| 邏ｫ譁代∫ｲ倩・蜃ｺ陦縲・未遽逞帙∬・髫懷ｮｳ縲∬｡蟆ｿ縲∬｡蟆乗攸菴惹ｸ・|
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 繝舌う繧ｿ繝ｫ蜀肴ｸｬ螳壹∵э隴倥∝ｰｿ驥・| 謨苓｡逞・・繧ｷ繝ｧ繝・け縺ｮ譌ｩ譛溯ｪ崎ｭ・| 1蝗樊ｭ｣蟶ｸ縺ｧ繧ょｮ牙・縺ｨ縺ｯ縺・∴縺ｪ縺・らｵ梧凾螟牙喧繧定ｦ九ｋ縲・|
+| 陦豸ｲ蝓ｹ鬢・繧ｻ繝・ヨ | 鬮・・轤手曙縲ヾTSS縲∬曙陦逞・・遒ｺ隱・| 謚苓曙阮ｬ蜑阪′譛帙∪縺励＞縺後∵治蜿悶〒謚穂ｸ弱ｒ螟ｧ縺阪￥驕・ｉ縺帙↑縺Ъ2],[3]縲・|
+| 陦邂励∝・蝗ｺ縲．繝繧､繝槭・縲√ヵ繧｣繝悶Μ繝弱ご繝ｳ | DIC縲∬｡蟆乗攸貂帛ｰ代・㍾逞・─譟薙・隧穂ｾ｡ | 邏ｫ譁代〒縺ｯ陦蟆乗攸縺ｨ蜃晏崋繧貞ｿ・★隕九ｋ縲・|
+| 荵ｳ驟ｸ縲∬｡豸ｲ繧ｬ繧ｹ縲∬・閧晄ｩ溯・縲，K | 菴守′豬√∝､夊∮蝎ｨ髫懷ｮｳ縲∫ｭ玖・轤弱・陬懷勧隧穂ｾ｡ | 豁｣蟶ｸ蛟､縺縺代〒螢頑ｭｻ諤ｧ遲玖・轤弱・蜷ｦ螳壹＠縺ｪ縺・・|
+| 逧ｮ閹壹・蜥ｽ鬆ｭ繝ｻ陦豸ｲ繝ｻ鬮・ｶｲ縺ｮ蝓ｹ鬢・PCR | 蜴溷屏逞・次菴薙・蜷悟ｮ・| 鬮・ｶｲ讀懈渊縺ｯ蠕ｪ迺ｰ繝ｻ豌鈴％繝ｻ鬆ｭ闢句・蝨ｧ繝ｪ繧ｹ繧ｯ繧定ｩ穂ｾ｡縺励※縺九ｉ縲・|
+| 逧ｮ閹夂函讀・| SJS/TEN縲∬｡邂｡轤弱∵─譟捺ｧ逧ｮ閹夂羅螟峨・髑大挨 | 蛻晄悄蟇ｾ蠢懊ｄ蜴溷屏阮ｬ荳ｭ豁｢繧堤函讀懷ｾ・■縺ｫ縺励↑縺・・|
+| 逕ｻ蜒乗､懈渊 | 豺ｱ驛ｨ諢滓沒縲√ぎ繧ｹ縲∬・逖阪∵─譟灘ｷ｣讀懃ｴ｢ | 螢頑ｭｻ諤ｧ遲玖・轤弱′蠑ｷ縺冗桝繧上＠縺・→縺阪・謇玖｡鍋嶌隲・ｒ逕ｻ蜒丞ｾ・■縺ｫ縺励↑縺Ъ5]縲・|
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **謨苓｡逞・梛**: 繧ｷ繝ｧ繝・け縺ｾ縺溘・謨苓｡逞・・蜿ｯ閭ｽ諤ｧ縺碁ｫ倥＞蝣ｴ蜷医・縲∽ｹｳ驟ｸ貂ｬ螳壹∬｡豸ｲ蝓ｹ鬢翫・←蛻・↑邨碁ｨ鍋噪謚苓曙阮ｬ縲∬ｼｸ豸ｲ縲∵─譟灘ｷ｣讀懃ｴ｢繝ｻ繧ｳ繝ｳ繝医Ο繝ｼ繝ｫ繧呈掠譛溘↓騾ｲ繧√ｋ[3]縲・- **鬮・・轤手曙蝙・*: 邏ｫ譁代√す繝ｧ繝・け縲・ｫ・・蛻ｺ豼逞・憾縲∵･騾滓が蛹悶′縺ゅｌ縺ｰ縲・ｫ・・轤手曙繧貞性繧驥咲裸邏ｰ闖梧─譟薙→縺励※謇ｱ縺・ら｢ｺ螳壻ｾ九〒縺ｯ諢滓沒逞・ｳ穂ｸ翫・螻雁・縺ｨ謗･隗ｦ閠・ｯｾ蠢懊′蠢・ｦ√↓縺ｪ繧擬1]縲・- **阮ｬ逍ｹ/SJS蝙・*: 蜴溷屏阮ｬ縺ｮ荳ｭ豁｢縲∫坩閹壹・邊倩・繝ｻ逵ｼ縺ｮ隧穂ｾ｡縲∫名逞帙・菴捺ｶｲ邂｡逅・∽ｺ梧ｬ｡諢滓沒蟇ｾ遲悶∝ｰる摩遘醍嶌隲・ｒ陦後≧縲４JS/TEN縺ｯ逕溷多莠亥ｾ後→逵ｼ蠕碁⊆逞・↓髢｢繧上ｋ縺溘ａ縲∵掠譛溘・蟆る摩邂｡逅・′驥崎ｦ√〒縺ゅｋ[6],[7]縲・- **螢頑ｭｻ諤ｧ遲玖・轤・STSS蝙・*: 螟也ｧ醍噪繝・ヶ繝ｪ繝ｼ繝峨・繝ｳ縺ｮ驕・ｌ縺瑚ｻ｢蟶ｰ縺ｫ蠖ｱ髻ｿ縺吶ｋ縲よ蒲闖瑚脈縲∝ｾｪ迺ｰ邂｡逅・∵─譟灘ｷ｣繧ｳ繝ｳ繝医Ο繝ｼ繝ｫ縲！CU邂｡逅・ｒ蜷梧凾縺ｫ閠・∴繧擬4],[5]縲・- **繧ｦ繧､繝ｫ繧ｹ諢滓沒蝙・*: 鮗ｻ縺励ｓ繝ｻ豌ｴ逞倥・縲瑚ｨｺ譁ｭ縺後▽縺・※縺九ｉ髫秘屬縲阪〒縺ｯ驕・＞縲ら桝縺｣縺滓凾轤ｹ縺ｧ遨ｺ豌玲─譟灘ｯｾ遲悶ｒ蜿悶ｊ縲∝ｱ雁・繝ｻ謗･隗ｦ閠・ｯｾ蠢懊ｒ譁ｽ險ｭ繝ｫ繝ｼ繝ｫ縺ｧ遒ｺ隱阪☆繧擬8],[9]縲・
+## 蝗ｳ隗｣
+
+![逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺ｮ蛻晄悄蛻､譁ｭ繝輔Ο繝ｼ](../../assets/diagrams/逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒菴輔ｒ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°/逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒菴輔ｒ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°_01.png)
+
+![逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺ｮ謨第･繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒菴輔ｒ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°/逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒菴輔ｒ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°_02.png)
+
+![逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺ｮ謔｣閠・ｪｬ譏弱・繧､繝ｳ繝・(../../assets/diagrams/逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒菴輔ｒ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°/逋ｺ辭ｱ縺ｨ逧ｮ逍ｹ縺後≠繧区ぅ閠・〒菴輔ｒ隕矩・＠縺ｦ縺ｯ縺・￠縺ｪ縺・°_03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 謚ｼ縺励※豸医∴縺ｪ縺・ｴｫ譁代√す繝ｧ繝・け縲∵э隴倬囿螳ｳ縲・・Κ遑ｬ逶ｴ縺後≠繧句ｴ蜷医・ｫ・・轤手曙繧貞性繧謚苓曙阮ｬ驕ｸ謚槭→謚穂ｸ弱ち繧､繝溘Φ繧ｰ縺ｯ驕ｩ蛻・°縲・- SJS/TEN繧堤桝縺・脈蜑､豁ｴ縲∫ｲ倩・髫懷ｮｳ縲∫坩閹夂李縲∫愍逞・憾縺後≠繧翫∝次蝗阮ｬ荳ｭ豁｢縺ｨ逧ｮ閹夂ｧ代・逵ｼ遘醍嶌隲・ｒ陦後▲縺溘°縲・- 螢頑ｭｻ諤ｧ遲玖・轤弱ｒ逍代≧逍ｼ逞帙・閻ｫ閼ｹ繝ｻ豌ｴ逍ｱ繝ｻ螢頑ｭｻ縺後≠繧翫∫判蜒乗､懈渊繧医ｊ蜈医↓螟也ｧ醍嶌隲・☆縺ｹ縺咲憾豕√〒縺ｯ縺ｪ縺・°縲・- 鮗ｻ縺励ｓ繝ｻ豌ｴ逞倥ｒ逍代≧逞・憾繝ｻ譖晞愆豁ｴ繝ｻ繝ｯ繧ｯ繝√Φ豁ｴ縺後≠繧翫・囈髮｢縲∽ｿ晏▼謇騾｣邨｡縲∬・蜩｡譖晞愆蟇ｾ遲悶・蟆守ｷ壹′蜿悶ｌ縺ｦ縺・ｋ縺九・- 蟶ｰ螳・庄閭ｽ縺ｨ蛻､譁ｭ縺吶ｋ蝣ｴ蜷医∝・險ｺ譚｡莉ｶ縲∝酔螻・・・螯雁ｩｦ繝ｻ蜈咲稔荳榊・閠・∈縺ｮ豕ｨ諢上∝女險ｺ蜑埼崕隧ｱ縺ｮ隱ｬ譏弱′縺ｧ縺阪※縺・ｋ縺九・
+## 謔｣閠・ｪｬ譏・
+- 縲檎匱辭ｱ縺ｨ逋ｺ逍ｹ縺ｮ荳ｭ縺ｫ縺ｯ縲∝・繧√・霆ｽ縺剰ｦ九∴縺ｦ繧よ･縺ｫ謔ｪ縺上↑繧狗羅豌励′縺ゅｊ縺ｾ縺吶り｡蝨ｧ縲∝他蜷ｸ縲∵э隴倥∫匱逍ｹ縺ｮ蠎・′繧翫ｒ郢ｰ繧願ｿ斐＠遒ｺ隱阪＠縺ｾ縺吶ゅ・- 縲梧款縺励※繧よｶ医∴縺ｪ縺・ｴｫ濶ｲ縺ｮ逋ｺ逍ｹ縲√＄縺｣縺溘ｊ縺吶ｋ縲∵・闍ｦ縺励＞縲∵э隴倥′縺ｼ繧薙ｄ繧翫☆繧九∝ｼｷ縺・ｭ逞帙′縺ゅｋ蝣ｴ蜷医・縲√☆縺舌↓謨第･蜿苓ｨｺ縺悟ｿ・ｦ√〒縺吶ゅ・- 縲檎岼繝ｻ蜿｣繝ｻ髯ｰ驛ｨ縺ｮ縺溘□繧後∫坩閹壹・逞帙∩縲∵ｰｴ縺ｶ縺上ｌ縲∫坩閹壹′繧縺代ｋ逞・憾縺悟・縺溷ｴ蜷医・縲∬脈縺ｮ蜑ｯ菴懃畑繧貞性繧√※諤･縺・〒隧穂ｾ｡縺励∪縺吶よ怙霑鷹｣ｲ縺ｿ蟋九ａ縺溯脈繧・ｸりｲｩ阮ｬ繧よ戟蜿ゅ＠縺ｦ縺上□縺輔＞縲ゅ・- 縲悟諜繧・岼縺ｮ蜈・｡繧剃ｼｴ縺・匱辭ｱ蠕後・逋ｺ逍ｹ縲∵ｰｴ縺ｶ縺上ｌ縺悟｢励∴繧狗匱逍ｹ縺ｧ縺ｯ縲∽ｺｺ縺ｫ縺・▽繧狗羅豌励・蜿ｯ閭ｽ諤ｧ縺後≠繧翫∪縺吶ょ女險ｺ蜑阪↓髮ｻ隧ｱ縺励∝・蜈ｱ莠､騾壽ｩ滄未縺ｮ蛻ｩ逕ｨ縺ｯ縺ｧ縺阪ｋ縺縺鷹∩縺代※縺上□縺輔＞縲ゅ・
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 逧ｮ逍ｹ蜷阪ｒ蠖薙※繧医≧縺ｨ縺励※縲、BCDE縲・囈髮｢縲√す繝ｧ繝・け蟇ｾ蠢懊′驕・ｌ繧九・- 縲悟悸霑ｫ縺ｧ豸医∴繧九°縲阪ｒ遒ｺ隱阪○縺壹∫ｴｫ譁代ｒ繧ｦ繧､繝ｫ繧ｹ逍ｹ縺ｨ縺励※蟶ｰ縺吶・- SJS/TEN縺ｮ蛻晄悄繧偵後°縺懶ｼ玖脈逍ｹ縲阪→縺ｿ縺ｪ縺励∫愍繝ｻ蜿｣閻斐・髯ｰ驛ｨ繧堤｢ｺ隱阪＠縺ｪ縺・・- 螢頑ｭｻ諤ｧ遲玖・轤弱〒縲∫判蜒上ｄ謗｡陦邨先棡繧貞ｾ・▲縺ｦ螟也ｧ醍嶌隲・′驕・ｌ繧九・- 鮗ｻ縺励ｓ繝ｻ豌ｴ逞倥ｒ逍代＞縺ｪ縺後ｉ縲∝ｾ・粋螳､縺ｧ髟ｷ譎る俣蠕・◆縺帙ｋ縲・- 譁ｰ隕丞・譁ｹ阮ｬ縺縺代ｒ閨槭″縲∝ｸりｲｩ阮ｬ縲・捺恪縲∵ｼ｢譁ｹ縲√し繝励Μ縲∝燕蛹ｻ蜃ｦ譁ｹ縲∵蒲縺ｦ繧薙°繧楢脈繝ｻ繧｢繝ｭ繝励Μ繝弱・繝ｫ繝ｻNSAIDs繧定◇縺肴ｼ上ｉ縺吶・- 譌･譛ｬ蝗ｽ蜀・・豺ｻ莉俶枚譖ｸ縲・劼蜀・治逕ｨ阮ｬ縲∽ｿ晞匱驕ｩ逕ｨ縲∵─譟鍋裸豕穂ｸ翫・螻雁・繧堤｢ｺ隱阪○縺壹∵ｵｷ螟冶ｳ・侭縺ｮ阮ｬ蜑､驕狗畑繧偵◎縺ｮ縺ｾ縺ｾ蠖薙※縺ｯ繧√ｋ縲・
+## 髢｢騾｣繝弱・繝・
+- 譌｢蟄倥ヮ繝ｼ繝域悴遒ｺ隱阪ゆｽ懈・蛟呵｣・ `[[謨苓｡逞・ｒ逍代▲縺溘→縺榊・譛溷ｯｾ蠢懊ｒ縺ｩ縺・ｲ繧√ｋ縺犠]`
+- 譌｢蟄倥ヮ繝ｼ繝域悴遒ｺ隱阪ゆｽ懈・蛟呵｣・ `[[邏ｫ譁代ｒ隕九◆縺ｨ縺崎｡蟆乗攸貂帛ｰ代→DIC繧偵←縺・ｦ句・縺代ｋ縺犠]`
+- 譌｢蟄倥ヮ繝ｼ繝域悴遒ｺ隱阪ゆｽ懈・蛟呵｣・ `[[阮ｬ逍ｹ繧定ｦ九◆縺ｨ縺拘JS/TEN繧偵←縺・ｦ矩・＆縺ｪ縺・°]]`
+- 譌｢蟄倥ヮ繝ｼ繝域悴遒ｺ隱阪ゆｽ懈・蛟呵｣・ `[[鮗ｻ縺励ｓ縺ｨ豌ｴ逞倥ｒ逍代▲縺溘→縺榊､匁擂蟆守ｷ壹ｒ縺ｩ縺・☆繧九°]]`
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/謨第･繝ｻ蛻晄悄蟇ｾ蠢・md` 縺ｾ縺溘・譌｢蟄倥・謨第･邉ｻMOC縺ｫ縲∵悽險倅ｺ九ｒ縲檎匱辭ｱ繝ｻ謨苓｡逞・阪梧─譟灘ｯｾ遲悶阪檎坩逍ｹ縺ｮ繝ｬ繝・ラ繝輔Λ繝・げ縲阪→縺励※霑ｽ蜉蛟呵｣懊・- `content/00_MOC/諢滓沒逞・md` 縺後≠繧句ｴ蜷医・ｫ・・轤手曙縲ヾTSS縲・ｺｻ縺励ｓ繝ｻ豌ｴ逞倥・髢｢騾｣鬆・岼縺ｨ縺励※霑ｽ蜉蛟呵｣懊・- `content/00_MOC/逧ｮ閹夂ｧ・md` 縺後≠繧句ｴ蜷医ヾJS/TEN繝ｻ驥咲裸阮ｬ逍ｹ縺ｮ髢｢騾｣鬆・岼縺ｨ縺励※霑ｽ蜉蛟呵｣懊・
+## 蜿り・枚迪ｮ
+
+[1] 蜴夂函蜉ｴ蜒咲怐. 萓ｵ隘ｲ諤ｧ鬮・・轤手曙諢滓沒逞・ https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
+
+[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
+
+[3] 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨・ 譌･譛ｬ謨第･蛹ｻ蟄ｦ莨・ 譌･譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2024・・-SSCG2024・峨ヰ繝ｳ繝峨Ν. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
+
+[4] 蜴夂函蜉ｴ蜒咲怐. 蜉・裸蝙区ｺｶ陦諤ｧ繝ｬ繝ｳ繧ｵ逅・曙諢滓沒逞・ｼ・TSS・・ https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
+
+[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
+
+[6] 蛹ｻ阮ｬ蜩∝現逋よｩ溷勣邱丞粋讖滓ｧ具ｼ・MDA・・ 驥咲ｯ､蜑ｯ菴懃畑逍ｾ謔｣蛻･蟇ｾ蠢懊・繝九Η繧｢繝ｫ・亥現逋る未菫り・髄縺托ｼ・ https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
+
+[7] 驥咲裸螟壼ｽ｢貊ｲ蜃ｺ諤ｧ邏・桝險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ遲門ｮ壼ｧ泌藤莨・ 驥咲裸螟壼ｽ｢貊ｲ蜃ｺ諤ｧ邏・桝 繧ｹ繝・ぅ繝ｼ繝ｴ繝ｳ繧ｹ繝ｻ繧ｸ繝ｧ繝ｳ繧ｽ繝ｳ逞・咏ｾ､・育坩閹夂ｲ倩・逵ｼ逞・咏ｾ､・峨・荳ｭ豈呈ｧ陦ｨ逧ｮ螢頑ｭｻ逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ陬憺⊆2025. 譌･譛ｬ逧ｮ閹夂ｧ大ｭｦ莨夐尅隱・ 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
+
+[8] 蜴夂函蜉ｴ蜒咲怐. 鮗ｻ縺励ｓ・医・縺励°・・ https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
+
+[9] 蜴夂函蜉ｴ蜒咲怐. 豌ｴ逞・ https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
+
+[10] 蛹ｻ阮ｬ蜩∝現逋よｩ溷勣邱丞粋讖滓ｧ具ｼ・MDA・・ 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ讀懃ｴ｢. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉ｨｿ菴懈・縲よ律譛ｬ雉・侭・亥字逕溷感蜒咲怐縲￣MDA縲∵律譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∵律譛ｬ逧ｮ閹夂ｧ大ｭｦ莨夲ｼ峨→豬ｷ螟冶ｳ・侭・・DC縲！DSA・峨ｒ遒ｺ隱阪＠縲∝峙隗｣3譫壹ｒ霑ｽ蜉縲・
+
+ succeeded in 917ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ縲＾bsidian / Quartz 縺ｧ蜈ｬ髢九〒縺阪ｋ迥ｶ諷九°遒ｺ隱阪☆繧九・
+## 繝√ぉ繝・け鬆・岼
+
+- frontmatter 縺梧ｨ呎ｺ門ｽ｢蠑上°縲・- 蠢・郁ｦ句・縺励′謠・▲縺ｦ縺・ｋ縺九・- 蛹ｻ逋ょｮ牙・縺ｮ蜈崎ｲｬ繝ｻ逶ｸ隲・｡ｨ迴ｾ縺後≠繧九°縲・- 縲後∪縺夂ｵ占ｫ悶阪′縺ゅｋ縺九・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪梧欠蟆主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝医阪後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪′遨ｺ縺ｧ縺ｪ縺・°縲・- 譛ｬ譁・ｸｭ蠑慕畑縺ｨ蜿り・枚迪ｮ逡ｪ蜿ｷ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・- 蜿り・枚迪ｮ縺ｫURL縺ｾ縺溘・DOI縺後≠繧九°縲・- 譛ｪ菴懈・繝弱・繝医∈縺ｮ wikilink 縺後↑縺・°縲・- Obsidian/Quartz縺ｧ謇ｱ縺・↓縺上＞繝代せ繧・ｷｻ莉伜盾辣ｧ縺後↑縺・°縲・- 譁・ｭ怜喧縺代［ojibake縲∬ｪｭ繧√↑縺・律譛ｬ隱槭′豺ｷ蜈･縺励※縺・↑縺・°縲・- `$imagegen` 縺ｧ逕滓・縺励◆髢｢騾｣蝗ｳ隗｣縺・-3蛟九≠繧翫～content/assets/diagrams/` 驟堺ｸ九・螳溷惠繝輔ぃ繧､繝ｫ繧貞盾辣ｧ縺励※縺・ｋ縺九・- 蝗ｳ隗｣縺悟ｿ・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺ｪ縺｣縺ｦ縺・ｋ縺九・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蝗ｳ隗｣縺梧ｷｷ蜈･縺励※縺・↑縺・°縲・- 譌･譛ｬ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ蝓ｺ貅悶・蜈ｬ逧・ｳ・侭縺ｨ縲∬恭隱槫恟縺ｾ縺溘・蝗ｽ髫幄ｳ・侭縺ｮ荳｡譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺・ｋ縺九・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4ad7e1a768144640d93a58cc8a1db23948dbbeca
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: `[[敗血症を疑ったとき初期対応をどう進めるか]]`
++- 既存ノート未確認。作成候補: `[[紫斑を見たとき血小板減少とDICをどう見分けるか]]`
++- 既存ノート未確認。作成候補: `[[薬疹を見たときSJS/TENをどう見逃さないか]]`
++- 既存ノート未確認。作成候補: `[[麻しんと水痘を疑ったとき外来導線をどうするか]]`
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+codex
+公開前チェックで、画像実在と禁止図解形式は問題ありません。一方、未作成ノートを `[[...]]` にしていたため、AGENTS.mdのルールに合わせて関連ノート候補をプレーンテキストへ修正します。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\発熱・敗血症\発熱と皮疹がある患者で何を見逃してはいけないか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\発熱・敗血症\\発熱と皮疹がある患者で何を見逃してはいけないか.md'; rg -n \"\\[\\[|繧|縺|譁|蝣|�|Mermaid|mermaid|svg|SVG|Graphviz|PlantUML|canvas|Canvas|ASCII\" "'$p' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\発熱・敗血症\\発熱と皮疹がある患者で何を見逃してはいけないか.md'; rg -n \""'^## " $p' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$d='"'content\\assets\\diagrams\\発熱と皮疹がある患者で何を見逃してはいけないか'; Get-ChildItem -LiteralPath "'$d -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content\\01_救急・初期対応\\発熱・敗血症\\発熱と皮疹がある患者で何を見逃してはいけないか.md'; rg -o \"\\[[0-9]+\\]\" "'$p | Sort-Object -Unique' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:38:30.173360Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+
+ exited 1 in 904ms:
+ succeeded in 934ms:
+23:## クリニカルクエスチョン
+27:## まず結論
+35:## 判断の型
+48:## 初期対応
+57:## 鑑別・見逃し
+70:## 検査
+82:## 治療・マネジメント
+90:## 図解
+98:## 指導医に確認するポイント
+106:## 患者説明
+113:## ピットフォール
+123:## 関連ノート
+130:## MOC更新候補
+136:## 参考文献
+158:## 更新ログ
+
+ succeeded in 999ms:
+[1]
+[10]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+
+ succeeded in 1064ms:
+
+Name                            Length
+----                            ------
+発熱と皮疹がある患者で何を見逃してはいけないか_01.png 1511581
+発熱と皮疹がある患者で何を見逃してはいけないか_02.png 1186774
+発熱と皮疹がある患者で何を見逃してはいけないか_03.png 1600479
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+codex
+2枚目の図解に、分岐の向きが誤解を招く箇所がありました。本文の安全性に関わるため、同じファイル名で差し替える前提で2枚目だけ再生成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images' -Recurse -File -Filter '*.png' -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 5 FullName,LastWriteTime,Length | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 774ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3c
+                c7e5ac8191a3e15e05a32dd456.png
+LastWriteTime : 2026/04/27 19:40:38
+Length        : 1750147
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7e-3c3d-74b1-a376-9790f6de38ed\ig_0686e8769a5185870169ef3c
+                d11354819181112e6a77ebf5ed.png
+LastWriteTime : 2026/04/27 19:40:37
+Length        : 1521424
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3c
+                e65c708191a93218a7f0645585.png
+LastWriteTime : 2026/04/27 19:40:31
+Length        : 1228212
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3c
+                d59a04819195676b88fb60f7b5.png
+LastWriteTime : 2026/04/27 19:40:28
+Length        : 1318576
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce83-838c-74a0-9752-0b221b94ac9e\ig_02b8392ff036320f0169ef3c
+                de244c8191a31d2006fc5556f1.png
+LastWriteTime : 2026/04/27 19:40:27
+Length        : 1281243
+
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce7c-8bf2-77d1-a666-bcae2a3ac190\\ig_0abcc944abeab1f30169ef3cc7e5ac8191a3e15e05a32dd456.png' -Destination 'content\\assets\\diagrams\\発熱と皮疹がある患者で何を見逃してはいけないか\\発熱と皮疹がある患者で何を見逃してはいけないか_02.png' -Force; Get-Item -LiteralPath 'content\\assets\\diagrams\\発熱と皮疹がある患者で何を見逃してはいけないか\\発熱と皮疹がある患者で何を見逃してはいけないか_02.png' | Select-Object Name,Length,LastWriteTime" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 702ms:
+
+Name                            Length LastWriteTime      
+----                            ------ -------------      
+発熱と皮疹がある患者で何を見逃してはいけないか_02.png 1750147 2026/04/27 19:40:38
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+codex
+作成しました。公開前チェックとして、標準見出し、引用番号、画像リンク実在、未作成ノートの wikilink 不使用、禁止図解形式の混入なし、mojibake 検索を確認済みです。
+
+**作成・更新した記事**
+- [発熱と皮疹がある患者で何を見逃してはいけないか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md:1)
+
+**作成した図解ファイル**
+- [発熱と皮疹がある患者で何を見逃してはいけないか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
+- [発熱と皮疹がある患者で何を見逃してはいけないか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
+- [発熱と皮疹がある患者で何を見逃してはいけないか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
+
+**確認した日本の主要ソース**
+- 厚生労働省: 侵襲性髄膜炎菌感染症、STSS、麻しん、水痘
+- PMDA: 重篤副作用疾患別対応マニュアル、医療用医薬品情報検索
+- 日本版敗血症診療ガイドライン2024
+- 日本皮膚科学会: SJS/TEN診療ガイドライン補遺2025
+
+**確認した海外・国際主要ソース**
+- CDC: Meningococcal disease clinical guidance
+- IDSA: Skin and soft tissue infection guideline, necrotizing fasciitis/STSS関連ופּ
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3babd11b31603217c8293be1b330259bfdfdee0
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/発熱・敗血症/発熱と皮疹がある患者で何を見逃してはいけないか.md
+@@ -0,0 +1,160 @@
++---
++title: "発熱と皮疹がある患者で何を見逃してはいけないか"
++description: "発熱と皮疹を見たときに、髄膜炎菌感染症、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などを初期対応で見落とさないための整理。"
++aliases:
++  - "発熱と皮疹"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "発熱と皮疹がある患者で何を見逃してはいけないか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 発熱と皮疹がある患者で何を見逃してはいけないか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。重症感、紫斑、粘膜障害、急速な悪化、感染対策が関わる場合は、上級医・救急科・感染症科・皮膚科・外科へ早めに相談してください。
++
++## クリニカルクエスチョン
++
++発熱と皮疹がある患者で、髄膜炎菌感染症、薬疹、SJS/TEN、壊死性筋膜炎・STSS、麻しん・水痘などをどの順に疑い、何を初期対応で見逃してはいけないか。
++
++## まず結論
++
++- 発熱＋皮疹は、最初に「皮疹名を当てる」よりも、**紫斑・ショック、粘膜障害、強い疼痛、空気感染、薬剤歴**を拾う。これらは診断確定前に対応が必要になる。
++- 押して消えない点状出血・紫斑、ショック、意識障害、髄膜刺激症状があれば、侵襲性髄膜炎菌感染症や敗血症を想定し、血液培養などを取りつつ抗菌薬を遅らせない[1],[2],[3]。
++- 皮膚の痛み、目・口唇・陰部のびらん、広範な紅斑、水疱、最近開始した薬剤があれば、SJS/TENや重症薬疹として原因薬中止と皮膚科・眼科相談を急ぐ[6],[7]。
++- 皮疹が地味でも「痛みが強すぎる」「腫脹が急に広がる」「低血圧・腎障害・DIC」があれば、壊死性筋膜炎・STSSを疑い、外科的評価と広域抗菌薬を同時に進める[4],[5]。
++- 咳・鼻汁・結膜炎を伴う発熱後の全身発疹、または水疱が新旧混在する発疹では、麻しん・水痘を疑い、待合室に置かず空気感染対策を先に行う[8],[9]。
++
++## 判断の型
++
++1. **まず隔離とABCDE**  
++   重症感、意識障害、呼吸不全、低血圧、SpO2低下、急速な皮疹拡大があれば、皮膚科診断より先に救急対応を始める。麻しん・水痘があり得るときは、受付時点から別室・陰圧室相当の運用を考える[8],[9]。
++2. **紫斑か、消える紅斑かを分ける**  
++   ガラス圧迫や指圧で消えない点状出血・紫斑は、髄膜炎菌菌血症、DIC、血管炎、血小板減少を考える。発熱・悪寒・虚脱・ショックを伴えば敗血症として扱う[1],[2]。
++3. **粘膜と皮膚痛を確認する**  
++   眼痛・充血、口唇びらん、咽頭痛、陰部びらん、排尿痛、皮膚が「かゆい」より「痛い」は、SJS/TENを疑う手がかりである[6],[7]。
++4. **痛みの強さと進行速度を見る**  
++   見た目に比べて痛みが強い、圧痛が深い、腫脹・水疱・紫斑・壊死が急速に広がる場合は、壊死性筋膜炎やSTSSを除外しきるまで帰さない[4],[5]。
++5. **薬剤・曝露・ワクチン歴を短く聞く**  
++   直近1-8週の新規薬、抗菌薬、抗てんかん薬、NSAIDs、アロプリノール、免疫チェックポイント阻害薬、ワクチン歴、寮・学校・渡航・家族内感染を確認する。
++
++## 初期対応
++
++- **重症なら同時進行**: モニター、静脈路、酸素、採血、血液培養2セット、乳酸、血算、凝固、腎肝機能、電解質、血糖、尿検査を並行する。敗血症を疑えば迅速評価と初期治療バンドルを開始する[3]。
++- **髄膜炎菌を疑うとき**: 飛沫・接触予防策を取り、血液培養を確保したら抗菌薬を遅らせない。海外ガイダンスでは疑い例の経験的治療にセフトリアキソンまたはセフォタキシムなどの拡張スペクトラムセファロスポリンが示されている[2]。
++- **SJS/TENを疑うとき**: 原因候補薬を一旦整理し、独断で再投与しない。眼・口腔・外陰部・気道症状を確認し、皮膚科、眼科、集中治療・熱傷管理が可能な診療体制へ早めに相談する[6],[7]。
++- **壊死性筋膜炎・STSSを疑うとき**: 画像検査で手術相談を遅らせない。外科系診療科へ直ちに相談し、広域抗菌薬と循環管理を開始する。A群レンサ球菌が確認された壊死性筋膜炎では、IDSAはペニシリン＋クリンダマイシンを推奨している[5]。
++- **麻しん・水痘を疑うとき**: 待合・処置室での曝露を最小化する。来院前電話、別導線、空気感染対策、保健所連絡・届出要否の確認を行う[8],[9]。
++- **日本での注意**: 抗菌薬名・用量・適応、髄膜炎菌ワクチン、免疫グロブリン、抗ウイルス薬、ステロイドや免疫調整療法の扱いは、日本の添付文書、院内採用薬、保険適用、感染症法上の届出運用を確認して上級医と決める[10]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 侵襲性髄膜炎菌感染症 | 初期は発熱・頭痛・嘔気だけで非特異的 | 急な発症、悪寒、虚脱、頭痛、項部硬直、点状出血、紫斑、ショック、寮・共同生活[1],[2] |
++| 高 | 敗血症・DIC | 皮疹が主訴だと循環評価が遅れる | 低血圧、頻呼吸、意識変容、乳酸上昇、血小板低下、凝固異常[3] |
++| 高 | SJS/TEN | 皮疹が出そろう前は薬疹・ウイルス感染に見える | 皮膚痛、高熱、眼充血、口唇・陰部びらん、水疱、表皮剥離、新規薬剤[6],[7] |
++| 高 | 壊死性筋膜炎・STSS | 皮膚所見が軽く、痛みだけ先行する | 見た目以上の疼痛、急速な腫脹、水疱、紫斑、壊死、低血圧、多臓器障害[4],[5] |
++| 高 | 麻しん | 発疹前は風邪に見え、待合で曝露を広げる | 発熱、咳、鼻汁、結膜炎、コプリック斑、解熱しかけた後の高熱と発疹、未接種[8] |
++| 中 | 水痘 | 成人・妊婦・免疫不全では重症化しやすい | 紅斑・丘疹・水疱・痂皮が新旧混在、体幹優位、発疹前から発熱[9] |
++| 中 | 薬剤性過敏症症候群、AGEP | 通常薬疹として帰しやすい | 高熱、顔面浮腫、リンパ節腫脹、肝障害、好酸球増多、小膿疱、薬剤開始後の時間差[6] |
++| 中 | 血小板減少・血管炎 | 感染性発疹と混同しやすい | 紫斑、粘膜出血、関節痛、腎障害、血尿、血小板低下 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル再測定、意識、尿量 | 敗血症・ショックの早期認識 | 1回正常でも安全とはいえない。経時変化を見る。 |
++| 血液培養2セット | 髄膜炎菌、STSS、菌血症の確認 | 抗菌薬前が望ましいが、採取で投与を大きく遅らせない[2],[3]。 |
++| 血算、凝固、Dダイマー、フィブリノゲン | DIC、血小板減少、重症感染の評価 | 紫斑では血小板と凝固を必ず見る。 |
++| 乳酸、血液ガス、腎肝機能、CK | 低灌流、多臓器障害、筋膜炎の補助評価 | 正常値だけで壊死性筋膜炎は否定しない。 |
++| 皮膚・咽頭・血液・髄液の培養/PCR | 原因病原体の同定 | 髄液検査は循環・気道・頭蓋内圧リスクを評価してから。 |
++| 皮膚生検 | SJS/TEN、血管炎、感染性皮膚病変の鑑別 | 初期対応や原因薬中止を生検待ちにしない。 |
++| 画像検査 | 深部感染、ガス、膿瘍、感染巣検索 | 壊死性筋膜炎が強く疑わしいときは手術相談を画像待ちにしない[5]。 |
++
++## 治療・マネジメント
++
++- **敗血症型**: ショックまたは敗血症の可能性が高い場合は、乳酸測定、血液培養、適切な経験的抗菌薬、輸液、感染巣検索・コントロールを早期に進める[3]。
++- **髄膜炎菌型**: 紫斑、ショック、髄膜刺激症状、急速悪化があれば、髄膜炎菌を含む重症細菌感染として扱う。確定例では感染症法上の届出と接触者対応が必要になる[1]。
++- **薬疹/SJS型**: 原因薬の中止、皮膚・粘膜・眼の評価、疼痛・体液管理、二次感染対策、専門科相談を行う。SJS/TENは生命予後と眼後遺症に関わるため、早期の専門管理が重要である[6],[7]。
++- **壊死性筋膜炎/STSS型**: 外科的デブリードマンの遅れが転帰に影響する。抗菌薬、循環管理、感染巣コントロール、ICU管理を同時に考える[4],[5]。
++- **ウイルス感染型**: 麻しん・水痘は「診断がついてから隔離」では遅い。疑った時点で空気感染対策を取り、届出・接触者対応を施設ルールで確認する[8],[9]。
++
++## 図解
++
++![発熱と皮疹の初期判断フロー](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_01.png)
++
++![発熱と皮疹の救急アルゴリズム](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_02.png)
++
++![発熱と皮疹の患者説明ポイント](../../assets/diagrams/発熱と皮疹がある患者で何を見逃してはいけないか/発熱と皮疹がある患者で何を見逃してはいけないか_03.png)
++
++## 指導医に確認するポイント
++
++- 押して消えない紫斑、ショック、意識障害、項部硬直がある場合、髄膜炎菌を含む抗菌薬選択と投与タイミングは適切か。
++- SJS/TENを疑う薬剤歴、粘膜障害、皮膚痛、眼症状があり、原因薬中止と皮膚科・眼科相談を行ったか。
++- 壊死性筋膜炎を疑う疼痛・腫脹・水疱・壊死があり、画像検査より先に外科相談すべき状況ではないか。
++- 麻しん・水痘を疑う症状・曝露歴・ワクチン歴があり、隔離、保健所連絡、職員曝露対策の導線が取れているか。
++- 帰宅可能と判断する場合、再診条件、同居者・妊婦・免疫不全者への注意、受診前電話の説明ができているか。
++
++## 患者説明
++
++- 「発熱と発疹の中には、初めは軽く見えても急に悪くなる病気があります。血圧、呼吸、意識、発疹の広がりを繰り返し確認します。」
++- 「押しても消えない紫色の発疹、ぐったりする、息苦しい、意識がぼんやりする、強い頭痛がある場合は、すぐに救急受診が必要です。」
++- 「目・口・陰部のただれ、皮膚の痛み、水ぶくれ、皮膚がむける症状が出た場合は、薬の副作用を含めて急いで評価します。最近飲み始めた薬や市販薬も持参してください。」
++- 「咳や目の充血を伴う発熱後の発疹、水ぶくれが増える発疹では、人にうつる病気の可能性があります。受診前に電話し、公共交通機関の利用はできるだけ避けてください。」
++
++## ピットフォール
++
++- 皮疹名を当てようとして、ABCDE、隔離、ショック対応が遅れる。
++- 「圧迫で消えるか」を確認せず、紫斑をウイルス疹として帰す。
++- SJS/TENの初期を「かぜ＋薬疹」とみなし、眼・口腔・陰部を確認しない。
++- 壊死性筋膜炎で、画像や採血結果を待って外科相談が遅れる。
++- 麻しん・水痘を疑いながら、待合室で長時間待たせる。
++- 新規処方薬だけを聞き、市販薬、頓服、漢方、サプリ、前医処方、抗てんかん薬・アロプリノール・NSAIDsを聞き漏らす。
++- 日本国内の添付文書、院内採用薬、保険適用、感染症法上の届出を確認せず、海外資料の薬剤運用をそのまま当てはめる。
++
++## 関連ノート
++
++- 既存ノート未確認。作成候補: 敗血症を疑ったとき初期対応をどう進めるか
++- 既存ノート未確認。作成候補: 紫斑を見たとき血小板減少とDICをどう見分けるか
++- 既存ノート未確認。作成候補: 薬疹を見たときSJS/TENをどう見逃さないか
++- 既存ノート未確認。作成候補: 麻しんと水痘を疑ったとき外来導線をどうするか
++
++## MOC更新候補
++
++- `content/00_MOC/救急・初期対応.md` または既存の救急系MOCに、本記事を「発熱・敗血症」「感染対策」「皮疹のレッドフラッグ」として追加候補。
++- `content/00_MOC/感染症.md` がある場合、髄膜炎菌、STSS、麻しん・水痘の関連項目として追加候補。
++- `content/00_MOC/皮膚科.md` がある場合、SJS/TEN・重症薬疹の関連項目として追加候補。
++
++## 参考文献
++
++[1] 厚生労働省. 侵襲性髄膜炎菌感染症. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00002.html
++
++[2] Centers for Disease Control and Prevention. Clinical Guidance for Meningococcal Disease. Updated 2026-03-16. https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html
++
++[3] 日本集中治療医学会, 日本救急医学会. 日本版敗血症診療ガイドライン2024（J-SSCG2024）バンドル. https://www.jsicm.org/pdf/cq/J-SSCG2024/bundle.pdf
++
++[4] 厚生労働省. 劇症型溶血性レンサ球菌感染症（STSS）. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137555_00003.html
++
++[5] Stevens DL, Bisno AL, Chambers HF, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA. Clinical Infectious Diseases. 2014. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
++
++[6] 医薬品医療機器総合機構（PMDA）. 重篤副作用疾患別対応マニュアル（医療関係者向け）. https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html
++
++[7] 重症多形滲出性紅斑診療ガイドライン策定委員会. 重症多形滲出性紅斑 スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）・中毒性表皮壊死症診療ガイドライン補遺2025. 日本皮膚科学会雑誌. 2025;135(4):701-714. https://doi.org/10.14924/dermatol.135.701
++
++[8] 厚生労働省. 麻しん（はしか）. https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html
++
++[9] 厚生労働省. 水痘. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chickenpox.html
++
++[10] 医薬品医療機器総合機構（PMDA）. 医療用医薬品情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++## 更新ログ
++
++- 2026-04-27: 初稿作成。日本資料（厚生労働省、PMDA、日本版敗血症診療ガイドライン、日本皮膚科学会）と海外資料（CDC、IDSA）を確認し、図解3枚を追加。
+
+2026-04-27T10:41:40.015265Z ERROR codex_core::session: failed to record rollout items: thread 019dce7c-8bf2-77d1-a666-bcae2a3ac190 not found
+tokens used
+295,189
+

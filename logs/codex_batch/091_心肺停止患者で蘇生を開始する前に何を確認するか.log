@@ -1,0 +1,1820 @@
+[START] 2026-04-27 19:49:00
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 心肺停止患者で蘇生を開始する前に何を確認するか
+- 実タイトル: 心肺停止患者で蘇生を開始する前に何を確認するか
+- 説明: 反応・呼吸・脈拍、応援要請、AED、DNAR情報、可逆的原因を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/DNAR・急変時コミュニケーション
+- 記事ファイル: content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+- 図解保存先: content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか
+- 図解ファイル接頭辞: 心肺停止患者で蘇生を開始する前に何を確認するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `心肺停止患者で蘇生を開始する前に何を確認するか_01.png`, `心肺停止患者で蘇生を開始する前に何を確認するか_02.png`, `心肺停止患者で蘇生を開始する前に何を確認するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+**記事ファイル**
+- [心肺停止患者で蘇生を開始する前に何を確認するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md)
+
+**作成した図解ファイル**
+- [心肺停止患者で蘇生を開始する前に何を確認するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
+- [心肺停止患者で蘇生を開始する前に何を確認するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
+- [心肺停止患者で蘇生を開始する前に何を確認するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
+
+**確認した日本の主要ソース**
+- JRC蘇生ガイドライン2020
+- 日本集中治療医学会 DNAR指示のあり方についての勧告
+- 厚生労働省 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン
+- PMDA アドレナリン注0.1%シリンジ「テルモ」添付文書情報
+- 厚生労働省 AED適切管理情報
+
+**確認した海外・国際主要ソース**
+- AHA 2025 Adult Basic Life Support
+- AHA 2025 Adult Advanced Life Support
+- ERC Guidelines 2025 Adult Advanced Life Support
+
+公開前チェックとして、標準見出し、引用番号対応、画像ファイル実在、wikilink先存在、mojibakeらしい文字列、SVG/Mermaid等の混入なしを確認済みです。Git管理外ディレクトリだったため `git status` は使えませんでした。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce8e-8a23-7ad0-b525-d22e79bd593e
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 心肺停止患者で蘇生を開始する前に何を確認するか
+- 実タイトル: 心肺停止患者で蘇生を開始する前に何を確認するか
+- 説明: 反応・呼吸・脈拍、応援要請、AED、DNAR情報、可逆的原因を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/DNAR・急変時コミュニケーション
+- 記事ファイル: content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+- 図解保存先: content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか
+- 図解ファイル接頭辞: 心肺停止患者で蘇生を開始する前に何を確認するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `心肺停止患者で蘇生を開始する前に何を確認するか_01.png`, `心肺停止患者で蘇生を開始する前に何を確認するか_02.png`, `心肺停止患者で蘇生を開始する前に何を確認するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:49:01.444391Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用する Skills は、臨床エビデンス評価、研修医クリニカルクエスチョン作成、Quartz公開前チェック、imagegen です。まずテンプレートと既存記事の形式を確認し、同時に国内外ソースを確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "content/80_テンプレート/Template｜クリニカルクエスチョン.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 \"C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md\"" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 \"C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md\"" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 \"C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md\"" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 939ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+
+ succeeded in 972ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+├── 06_消化器/
+├── 07_腎臓・泌尿器/
+├── 08_内分泌・代謝/
+├── 09_神経/
+├── 10_精神・せん妄・睡眠/
+├── 11_血液・腫瘍・輸血/
+├── 12_膠原病・免疫・アレルギー/
+├── 13_小児・産婦人科/
+├── 14_外科・整形・皮膚/
+├── 15_検査・画像・手技/
+├── 16_薬剤・処方・副作用/
+├── 17_病棟管理・退院支援/
+├── 18_医療安全・法律・倫理/
+├── 19_研修医の働き方・学習法/
+├── 80_テンプレート/
+└── 90_未分類・インボックス/
+```
+
+## 標準frontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 標準見出し
+
+```markdown
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+```
+
+## 書き方
+
+- 「まず結論」は5-8行程度で、最初に読む価値を作る。
+- 「判断の型」は、研修医がベッドサイドで使える順序にする。
+- 「初期対応」は ABCDE、バイタル、重症度、隔離、安全確保などを必要に応じて含める。
+- 「鑑別・見逃し」は重症疾患を先に置く。
+- 「検査」は目的別に書き、ルーチン検査の羅列にしない。
+- 「治療・マネジメント」は一般原則、禁忌、相談基準を中心にする。
+- 「図解」には `$imagegen` で生成した2-3個のラスター画像を添付する。画像ファイルは `content/assets/diagrams/{{note_slug}}/` に置き、存在確認後にリンクする。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUMLなどで図解を作らない。
+- 「患者説明」は短い日本語で、過度な安心や断定を避ける。
+- 「ピットフォール」は研修医が実際に間違えやすい点に絞る。
+
+
+ succeeded in 993ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 目的
+
+研修医向けクリニカルクエスチョンの前工程として、使うべき根拠を選び、本文に入れる主張と引用番号を整理する。
+
+文字化けを避ける。検索語、引用、文献名、ログ、Markdownには UTF-8 で読める日本語・英語だけを残し、mojibake が見えた場合は一次情報に戻って修正する。
+
+## ソース優先順位
+
+1. 日本の診療ガイドライン、国内学会声明、厚生労働省、PMDA、医薬品添付文書
+2. 英語圏・国際ガイドライン、WHO、CDC、NICE、IDSA、AHA/ACC、ESCなどの公的資料
+3. システマティックレビュー、メタ解析
+4. 大規模RCT、重要な観察研究
+5. 主要レビュー、教科書的総説
+6. FDA/EMAなどの海外規制当局情報
+7. 主要原著論文
+
+## 評価軸
+
+- その根拠が何の臨床判断を支えるか。
+- 対象患者が研修医の現場と近いか。
+- 効果だけでなく害、禁忌、限界が分かるか。
+- 推奨の強さとエビデンスの質が明示されているか。
+- DOI URL または公式URLを確認できるか。
+- 日本の研修医が使う際に、国内適応、用量、製剤、制度、保険、施設運用の差が問題にならないか。
+
+## 出力形式
+
+```markdown
+## Evidence brief
+
+- 中心CQ:
+- 対象読者:
+- 重要な安全論点:
+- 確立している点:
+- 議論中の点:
+- 避けるべき断定:
+- 日本の資料:
+- 海外の資料:
+- 日本と海外の違い:
+
+## Claim-evidence table
+
+| citation_no | section | 主張 | 根拠 | ソース種別 | 確信度 | 注意点 |
+|---|---|---|---|---|---|---|
+| [1] | まず結論 |  |  | guideline/review/original | 高/中/低 |  |
+
+## 参考文献
+
+[1] 著者または組織. (年). タイトル. URL
+```
+
+## 医療安全
+
+根拠が不十分な介入、施設差の大きい運用、専門科判断が必要な内容は、本文では「上級医・専門科に相談」と明示する。
+
+
+ succeeded in 1007ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 目的
+
+研修医向けクリニカルクエスチョンノートを、Obsidian / Quartz で公開できる状態か確認する。
+
+## チェック項目
+
+- frontmatter が標準形式か。
+- 必須見出しが揃っているか。
+- 医療安全の免責・相談表現があるか。
+- 「まず結論」があるか。
+- 「鑑別・見逃し」「指導医に確認するポイント」「ピットフォール」が空でないか。
+- 本文中引用と参考文献番号が対応しているか。
+- 参考文献にURLまたはDOIがあるか。
+- 未作成ノートへの wikilink がないか。
+- Obsidian/Quartzで扱いにくいパスや添付参照がないか。
+- 文字化け、mojibake、読めない日本語が混入していないか。
+- `$imagegen` で生成した関連図解が2-3個あり、`content/assets/diagrams/` 配下の実在ファイルを参照しているか。
+- 図解が必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像になっているか。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、その他コードネイティブ/ベクター図解が混入していないか。
+- 日本のガイドライン・基準・公的資料と、英語圏または国際資料の両方を確認しているか。
+
+## 出力形式
+
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+web search: 
+web search: 日本蘇生協議会 JRC 蘇生ガイドライン 2025 BLS 心停止 反応 呼吸 脈拍 AED DNAR
+web search: 
+web search: JRC 蘇生ガイドライン 2020 BLS 医療従事者 反応 呼吸 脈拍 10秒 AED PDF
+web search: 
+web search: DNAR 指示 日本集中治療医学会 勧告 2016 終末期 蘇生 医療 倫理 ガイドライン
+web search: 
+web search: 2025 AHA Guidelines Adult Advanced Life Support cardiac arrest reversible causes Hs Ts epinephrine 1 mg every 3 to 5 minutes
+web search: 
+web search: 2025 AHA Guidelines Ethics DNAR resuscitation do not attempt resuscitation orders Part 3 Ethics
+web search: 
+web search: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+web search: 
+web search: 'DNAR指示は心停止時のみに有効' in https://www.jsicm.org/news/news170316.html
+web search: 
+web search: https://www.mhlw.go.jp/stf/newpage_02783.html
+web search: 
+web search: 'reversible causes' in https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
+codex
+国内では JRC 2025 は最終版待ちの状態なので、確定資料として JRC 2020 と厚労省・PMDA・国内学会の資料を軸にし、海外は AHA/ERC/ILCOR 2025 を確認して差分を記事に反映します。これから本文と図解用ディレクトリを作成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "content/01_救急・初期対応" -Recurse -Filter "*.md" | Select-Object -First 5 -ExpandProperty FullName' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Test-Path "content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md"; Test-Path "content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files "content" | rg "MOC|DNAR|心肺|蘇生|急変"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1033ms:
+False
+True
+
+ succeeded in 1041ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+
+ succeeded in 1088ms:
+content\80_??????\Template?MOC.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC?????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC???.md
+content\00_MOC\MOC????????????.md
+content\00_MOC\MOC?????????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC???????????.md
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "content/01_救急・初期対応/ABCDE・一次評価/救急外来で患者を診るときABCDE評価はどの順番で進めるか.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "content/00_MOC" | Select-Object -ExpandProperty Name' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1967ms:
+---
+title: "救急外来で患者を診るときABCDE評価はどの順番で進めるか"
+description: "第一印象から気道・呼吸・循環・意識・全身観察までを漏れなく評価し、重症患者を見逃さない基本手順を整理する。"
+aliases:
+  - "ABCDE評価の順番"
+tags:
+  - 領域/救急・初期対応
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "救急外来で患者を診るときABCDE評価はどの順番で進めるか"
+clinical_area: "救急・初期対応"
+audience: "研修医"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 救急外来で患者を診るときABCDE評価はどの順番で進めるか
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+救急外来で患者を診るとき、第一印象から気道・呼吸・循環・意識・全身観察まで、ABCDE評価をどの順番で進めるか。
+
+## まず結論
+
+- 最初に「安全確認、第一印象、応援要請、モニター・酸素・静脈路の準備」を始める。心停止または無反応・正常呼吸なしなら、ABCDE評価を続けずBLS/ALSへ移る [1,2]。
+- 評価は原則として **A: Airway、B: Breathing、C: Circulation、D: Disability、E: Exposure/Environment** の順に進める [3,4]。
+- 各段階で生命を脅かす異常を見つけたら、次へ進む前にその場で介入する。ABCDEは「全部見てから治療」ではなく「評価しながら安定化」する方法である [3,4]。
+- 介入後は必ずAから再評価する。気道確保、酸素投与、輸液、止血、鎮静、体位変換などの処置で状態は変化する [3,4]。
+- 外傷ではJATEC/ATLSの一次評価としてABCDEを用い、頸椎保護、外出血制御、低体温予防を早期に組み込む [5,6]。
+- 日本では酸素は医療用医薬品として扱われる。高CO2血症リスクがある患者では、酸素投与の必要性と目標SpO2を上級医・施設プロトコルで確認する [7,8]。
+
+## 判断の型
+
+1. **入口で決める**: 患者を見た瞬間に、会話できるか、呼吸努力が強いか、顔色・冷汗・体動・意識がどうかを見る。危険なら応援を呼ぶ。
+2. **Aから順に確認する**: Aで気道、Bで呼吸、Cで循環、Dで意識・神経、Eで全身・体温・環境を確認する。
+3. **異常はその場で介入する**: 気道閉塞、低酸素、ショック、意識低下、低体温などは、原因診断を待たずに支持療法と応援要請を始める。
+4. **介入後に戻る**: 酸素投与後、止血後、輸液後、気道操作後は、Aから再評価する。
+5. **安定後に二次評価へ進む**: SAMPLE、主訴、既往、内服、アレルギー、身体診察、検査を広げるのは、一次評価で切迫した異常を拾った後に行う [3,4]。
+
+![ABCDE評価の全体フロー](../../assets/diagrams/救急外来で患者を診るときABCDE評価はどの順番で進めるか/救急外来で患者を診るときABCDE評価はどの順番で進めるか_01.png)
+
+## 初期対応
+
+- **安全確認**: 感染防護、暴力・薬物曝露・放射線/化学物質曝露、外傷機転、周囲の安全を確認する。
+- **第一印象**: 話せるか、座位保持できるか、呼吸音が聞こえるか、チアノーゼ・冷汗・蒼白・ぐったり感があるかを見る。
+- **応援要請**: 「不安定」「気道が怪しい」「ショック」「意識低下」「重症外傷」は、研修医だけで抱えず早期に上級医、看護師、救急チーム、必要時専門科を呼ぶ [3,4]。
+- **同時進行で準備**: モニター、SpO2、血圧、心電図、体温、血糖、酸素、吸引、バッグバルブマスク、静脈路/骨髄路、採血、除細動器を準備する。
+- **心停止の除外**: 反応なし、正常な呼吸なし、脈拍確認に自信がない場合は、JRCに沿って胸骨圧迫とAED/除細動を優先する [1,2]。
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 | 気道閉塞・誤嚥・アナフィラキシー | Aの異常は数分で低酸素、心停止につながる | 話せない、喘鳴、嗄声、流涎、顔面/咽頭浮腫、吐物 |
+| 高 | 緊張性気胸・重症喘息/COPD増悪・肺塞栓 | Bの異常は酸素投与だけでは改善しないことがある | 努力呼吸、片側呼吸音低下、頸静脈怒張、SpO2低下、呼吸数増加 |
+| 高 | ショック、敗血症、出血、ACS、大動脈疾患 | Cの異常は血圧だけでは遅れて現れる | 冷汗、末梢冷感、頻脈、意識変容、尿量低下、胸背部痛 |
+| 高 | 低血糖、けいれん、脳卒中、薬物中毒 | Dの異常は低酸素・低血圧の結果でも起こる | JCS/GCS低下、瞳孔異常、片麻痺、血糖低値、薬剤歴 |
+| 中 | 低体温、高体温、重症外傷、皮疹 | Eで初めて手がかりが見つかることがある | 体温異常、紫斑、外傷痕、刺創、熱傷、脱水 |
+
+![ABCDEごとの危険所見と初動](../../assets/diagrams/救急外来で患者を診るときABCDE評価はどの順番で進めるか/救急外来で患者を診るときABCDE評価はどの順番で進めるか_02.png)
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+| SpO2、呼吸数、聴診 | Bの異常を早く拾う | SpO2が正常でも呼吸仕事量増大、換気不全、CO中毒は見逃し得る |
+| 血圧、心電図、末梢冷感、CRT | Cの異常を拾う | 血圧低下を待たず、頻脈、冷汗、意識変化を重視する |
+| 血糖 | Dの可逆的原因を拾う | 意識障害では早期に測定する |
+| 血液ガス、乳酸 | 呼吸不全、循環不全、代謝異常を評価する | 採血待ちで酸素、換気補助、止血、輸液などを遅らせない |
+| CBC、生化学、凝固、交差適合、培養 | 出血、感染、臓器障害、輸血準備 | 状態不安定なら検査室搬送よりベッドサイド安定化を優先する |
+| X線、超音波、CT | 気胸、肺炎、心嚢液、腹腔内出血、脳卒中などを評価する | CTは「ABCDEが許す患者」に行う。搬送中悪化のリスクを考える |
+
+## 治療・マネジメント
+
+- **A 気道**: 話せるなら気道は一定程度保たれているが、嗄声、喘鳴、吐物、顔面外傷、意識低下があれば吸引、下顎挙上、エアウェイ、バッグバルブマスク、気管挿管の準備を考える。気道確保が必要そうなら早く人を呼ぶ。
+- **B 呼吸**: 呼吸数、努力呼吸、左右差、SpO2を見て、低酸素や呼吸仕事量増大があれば酸素投与、換気補助、緊張性気胸などの即時対応が必要な病態を考える [3,6]。
+- **C 循環**: 外出血は圧迫止血を優先する。ショックが疑わしければモニター、太い静脈路、採血、輸液/輸血準備、感染・出血・心原性・閉塞性ショックの原因検索を並行する。
+- **D 意識**: AVPU/JCS/GCS、瞳孔、麻痺、けいれん、血糖を確認する。意識障害は脳だけでなく、低酸素、低血圧、低血糖、薬物、中毒、感染の結果として扱う。
+- **E 全身観察・環境**: 必要な範囲で脱衣し、背部、皮疹、外傷、刺創、熱傷、浮腫、体温を確認する。観察後は保温し、低体温を防ぐ [5,6]。
+- **日本での注意**: 医療用酸素はPMDA添付文書上も医療用医薬品であり、酸素欠乏による症状改善に用いられる。長時間高濃度酸素や高CO2血症リスクでは、施設の酸素療法マニュアル、血液ガス、上級医判断に基づき目標SpO2を調整する [7,8]。
+
+## 図解
+
+![ABCDE評価の全体フロー](../../assets/diagrams/救急外来で患者を診るときABCDE評価はどの順番で進めるか/救急外来で患者を診るときABCDE評価はどの順番で進めるか_01.png)
+
+![ABCDEごとの危険所見と初動](../../assets/diagrams/救急外来で患者を診るときABCDE評価はどの順番で進めるか/救急外来で患者を診るときABCDE評価はどの順番で進めるか_02.png)
+
+![患者説明と日本での注意](../../assets/diagrams/救急外来で患者を診るときABCDE評価はどの順番で進めるか/救急外来で患者を診るときABCDE評価はどの順番で進めるか_03.png)
+
+## 指導医に確認するポイント
+
+- 気道確保、挿管、NPPV/HFNC、バッグバルブマスク換気を誰が担当するか。
+- ショックの型、輸液量、輸血開始、昇圧薬、抗菌薬、感染源コントロールをどう進めるか。
+- CTや検査室へ移動できる安定度か、ベッドサイド評価を続けるべきか。
+- 外傷では頸椎保護、チーム招集、輸血プロトコル、手術/IVR/転院の判断をどうするか。
+- 高CO2血症リスク、妊娠、小児、高齢者、終末期方針など、通常のABCDEに加えて配慮すべき点があるか。
+
+## 患者説明
+
+- 「まず呼吸、血圧、意識を順番に確認します。」
+- 「危ない異常があれば、原因が完全に分かる前でも先に支える処置をします。」
+- 「必要な範囲で服を開いて全身を確認します。確認後は保温します。」
+- 「状態が変わりやすいので、処置の後も同じ順番で繰り返し確認します。」
+
+![患者説明と日本での注意](../../assets/diagrams/救急外来で患者を診るときABCDE評価はどの順番で進めるか/救急外来で患者を診るときABCDE評価はどの順番で進めるか_03.png)
+
+## ピットフォール
+
+- 診断名を考え始めて、A/B/Cの不安定さを見落とす。
+- 血圧が保たれているだけで循環は安定と判断する。
+- SpO2だけを見て、呼吸数、努力呼吸、換気不全を見ない。
+- 意識障害を脳疾患だけで説明し、低酸素、低血圧、低血糖を確認しない。
+- 脱衣観察をした後に保温しない。
+- 一度ABCDEを終えると安心し、介入後の再評価を忘れる。
+- 研修医だけで不安定患者を抱え、応援要請が遅れる。
+
+## 関連ノート
+
+- [[救急外来で末梢冷感や網状皮斑をどう評価するか]]
+- 関連ノート候補: ショックの初期対応、酸素投与の使い分け、意識障害の初期評価、気道確保の準備、外傷一次評価
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜救急・初期対応.md` に「ABCDE・一次評価」配下の記事として追加候補。
+
+## 参考文献
+
+[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[2] 厚生労働省. 救急医療: 救急蘇生法の指針2020（市民用）の周知. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
+
+[3] Resuscitation Council UK. The ABCDE Approach. Updated July 2024. https://www.resus.org.uk/library/abcde-approach
+
+[4] World Health Organization and International Committee of the Red Cross. Basic emergency care: approach to the acutely ill and injured. 2018. https://www.who.int/publications-detail-redirect/9789241513081
+
+[5] American College of Surgeons. Advanced Trauma Life Support. https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/
+
+[6] Kool DR, Blickman JG. Advanced Trauma Life Support. ABCDE from a radiological point of view. Emerg Radiol. 2007;14(3):135-141. https://doi.org/10.1007/s10140-007-0633-x
+
+[7] 日本呼吸ケア・リハビリテーション学会酸素療法マニュアル作成委員会, 日本呼吸器学会肺生理専門委員会. 酸素療法マニュアル. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
+
+[8] PMDA. 日本薬局方 酸素 添付文書等情報. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/799070EX1054_1?user=1
+
+[9] NICE. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. https://www.nice.org.uk/Guidance/CG50
+
+## 更新ログ
+
+- 2026-04-27: 初版作成。
+
+
+ succeeded in 2191ms:
+MOC｜内分泌・代謝.md
+MOC｜医療安全・法律・倫理.md
+MOC｜呼吸器.md
+MOC｜外科・整形・皮膚.md
+MOC｜小児・産婦人科.md
+MOC｜心電図・循環器.md
+MOC｜感染症・抗菌薬.md
+MOC｜救急・初期対応.md
+MOC｜未分類・インボックス.md
+MOC｜検査・画像・手技.md
+MOC｜消化器.md
+MOC｜病棟管理・退院支援.md
+MOC｜研修医の働き方・学習法.md
+MOC｜神経.md
+MOC｜精神・せん妄・睡眠.md
+MOC｜総合入口.md
+MOC｜腎臓・泌尿器.md
+MOC｜膠原病・免疫・アレルギー.md
+MOC｜薬剤・処方・副作用.md
+MOC｜血液・腫瘍・輸血.md
+MOC｜輸液・電解質・酸塩基.md
+
+codex
+既存記事は、本文中にも図解リンクを入れつつ「図解」セクションに再掲する形式でした。今回も同じ構成にし、未作成ノートは wikilink 化せず候補として残します。先に `$imagegen` で3枚生成して、実ファイルをプロジェクト内へ保存してから本文リンクを張ります。
+codex
+3枚目の図解で「曖昧化」の文字が不正確だったため、その画像は使わず作り直します。画像内テキストは本文と同じく品質条件なので、見える範囲で読めない文字があるものは採用しません。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\" -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか" -Force' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 763ms:
+2026-04-27T10:55:50.933627Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 3.1 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef407ca934819186f...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef401e73448191992...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef405ef6448191a3f...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef406281c481919cc...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef40524ce08191ae5...
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949\ig_0f44dece435770b60169ef4034cb188191b5c...
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef404312308191864...
+C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce\ig_01165712441fd4170169ef403169348191901...
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef4030abbc8191804...
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef4020c0908191a2b...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef401654608191a99...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef400b113c8191b12...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 3088ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef407ca934819186f...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef401e73448191992...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef405ef6448191a3f...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef406281c481919cc...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef40524ce08191ae5...
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949\ig_0f44dece435770b60169ef4034cb188191b5c...
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef404312308191864...
+C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce\ig_01165712441fd4170169ef403169348191901...
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef4030abbc8191804...
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e\ig_01e9fc7020acdb220169ef4020c0908191a2b...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef401654608191a99...
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef400b113c8191b12...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Filter *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 8 | ForEach-Object { "'$_.FullName + "`t" + $_.LastWriteTime.ToString("o") + "`t" + $_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 883ms:
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef407ca934819186f208fdaf00482a.png	2026-04-27T19:55:49.2935452+09:00	1379215
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef401e734481919923daf2b3961df9.png	2026-04-27T19:55:46.8350248+09:00	1671597
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef405ef6448191a3f35674ea99657f.png	2026-04-27T19:55:42.9694934+09:00	1615289
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605\ig_085fd2e9ef1eb5580169ef406281c481919cc96d1e7ab3cd11.png	2026-04-27T19:55:28.3255342+09:00	1361507
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef40524ce08191ae5f75f7bf119b22.png	2026-04-27T19:55:12.7496709+09:00	1275530
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949\ig_0f44dece435770b60169ef4034cb188191b5c986e48d6bcb50.png	2026-04-27T19:55:05.9532782+09:00	1389262
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e\ig_01ca8a2e1996ed010169ef404312308191864c55bb3eb94979.png	2026-04-27T19:54:51.8738862+09:00	1454419
+C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce\ig_01165712441fd4170169ef403169348191901863a725cf05b2.png	2026-04-27T19:54:50.2817497+09:00	1803072
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 20 | ForEach-Object { "'$_.FullName + "`t" + $_.LastWriteTime.ToString("o") }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1133ms:
+C:\Users\mtmoi\.codex\generated_images\019dce90-497f-72d1-83b2-8f1970587605	2026-04-27T19:56:33.9016564+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba	2026-04-27T19:56:26.3172557+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce92-db34-7071-b622-7d62434d85b6	2026-04-27T19:56:23.3282575+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce91-8f59-7200-bd18-d483fe6dc7ce	2026-04-27T19:56:22.8612911+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce90-d2ff-7611-91bf-a8b3ce75101e	2026-04-27T19:55:49.2935452+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be	2026-04-27T19:55:46.8340274+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e	2026-04-27T19:55:42.9684717+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27	2026-04-27T19:55:12.7496709+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce91-c6fc-7c12-ba1d-d143cb6fe949	2026-04-27T19:55:05.9522683+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42	2026-04-27T19:54:50.2138737+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce91-b1af-71f0-a8a2-f8b06541609e	2026-04-27T19:54:39.3598742+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918	2026-04-27T19:54:37.1847180+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce89-415a-74c3-81e6-68d8840c4f57	2026-04-27T19:54:16.9768459+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce8e-1644-78f0-8ce2-0df69733acbb	2026-04-27T19:53:51.9974010+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae	2026-04-27T19:53:44.4635287+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51	2026-04-27T19:51:37.5915115+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9	2026-04-27T19:49:48.4329627+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128	2026-04-27T19:48:45.2109338+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204	2026-04-27T19:48:34.4646987+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1	2026-04-27T19:48:32.4312166+09:00
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce86-db4e-7961-a128-2d2b4c1c15ba\" -File | ForEach-Object { "'$_.FullName + "`t" + $_.Length + "`t" + $_.LastWriteTime.ToString("o") }; Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce92-db34-7071-b622-7d62434d85b6\" -File | ForEach-Object { "'$_.FullName + "`t" + $_.Length + "`t" + $_.LastWriteTime.ToString("o") }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 669ms:
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3d7959008191822c2c7fa2409a26.png	1439393	2026-04-27T19:43:09.8642111+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3dbe8ee481918f630ada36dc8e87.png	1441171	2026-04-27T19:45:28.1247814+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3e48f0a481918fdc5ef2a80257c7.png	1712224	2026-04-27T19:48:04.0916121+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3f1b29bc8191be22a5508e3e77fe.png	1634522	2026-04-27T19:50:51.5805789+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3f8d0618819194b09653b1f02453.png	1463345	2026-04-27T19:52:16.0665673+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3fe0ebd88191ab1f8f9c1ac63abe.png	1800654	2026-04-27T19:54:03.6037329+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef408ca81081919a5bd19660ae8def.png	1620568	2026-04-27T19:56:26.3172557+09:00
+C:\Users\mtmoi\.codex\generated_images\019dce92-db34-7071-b622-7d62434d85b6\ig_0db11051cf7ce7c40169ef40739a048191ac0cc097227a981a.png	1828327	2026-04-27T19:56:23.3293370+09:00
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8e-8a23-7ad0-b525-d22e79bd593e\" -File | Sort-Object LastWriteTime | ForEach-Object { "'$_.FullName + "`t" + $_.LastWriteTime.ToString("o") + "`t" + $_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 758ms:
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3f6ccaac81919d1b70cdcb8cea81.png	2026-04-27T19:51:53.1320733+09:00	1116742
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3fc9cc44819187ac55097773b55a.png	2026-04-27T19:53:22.7574397+09:00	1425879
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef402383cc8191b5fdf60cd9ec31fe.png	2026-04-27T19:54:19.4255666+09:00	1387692
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef405ef6448191a3f35674ea99657f.png	2026-04-27T19:55:42.9694934+09:00	1615289
+
+web search: 
+web search: 
+web search: 
+web search: JRC蘇生ガイドライン2020 医療従事者用 BLS AED 反応 呼吸 脈拍 10秒
+web search: 
+web search: 日本集中治療医学会 DNAR指示のあり方 勧告 心停止時のみ有効 partial DNAR
+web search: 
+web search: site:pmda.go.jp アドレナリン注1mgシリンジ 心停止 蘇生 添付文書
+web search: 
+web search: 厚生労働省 AED 自動体外式除細動器 適正配置 心肺蘇生 AED 救命
+codex
+採用する図解は3枚ともPNGで、表示確認した範囲では日本語が読めるものに絞りました。これから画像を指定フォルダへコピーし、記事本文を標準テンプレートに沿って追加します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'New-Item -ItemType Directory -Force -LiteralPath "content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか" | Out-Null
+Copy-Item -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8e-8a23-7ad0-b525-d22e79bd593e\\ig_07b26dfb090e82000169ef3f6ccaac81919d1b70cdcb8cea81.png\" -Destination \"content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png\"
+Copy-Item -LiteralPath \""'$env:USERPROFILE'"\\.codex\\generated_images\\019dce8e-8a23-7ad0-b525-d22e79bd593e\\ig_07b26dfb090e82000169ef3fc9cc44819187ac55097773b55a.png\" -Destination \"content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png\"
+Copy-Item -LiteralPath \""'$env:USERPROFILE'"\\.codex\\generated_images\\019dce8e-8a23-7ad0-b525-d22e79bd593e\\ig_07b26dfb090e82000169ef402383cc8191b5fdf60cd9ec31fe.png\" -Destination \"content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png\"
+Get-ChildItem -LiteralPath \"content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか\" | ForEach-Object { "'$_.Name + "`t" + $_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 674ms:
+心肺停止患者で蘇生を開始する前に何を確認するか_01.png	1116742
+心肺停止患者で蘇生を開始する前に何を確認するか_02.png	1425879
+心肺停止患者で蘇生を開始する前に何を確認するか_03.png	1387692
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath "content/assets/diag ...
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\DNAR・急変時コミュニケーション\心肺停止患者で蘇生を開始する前に何を確認するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..89a92fe4086a733dcdf1bb3dfc043313c065c1c4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+@@ -0,0 +1,162 @@
++---
++title: "心肺停止患者で蘇生を開始する前に何を確認するか"
++description: "反応・呼吸・脈拍、応援要請、AED、DNAR情報、可逆的原因を、蘇生を遅らせずに確認する順序として整理する。"
++aliases:
++  - "心肺停止前確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心肺停止患者で蘇生を開始する前に何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心肺停止患者で蘇生を開始する前に何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心肺停止が疑われる患者を見つけたとき、胸骨圧迫を遅らせずに、反応・呼吸・脈拍、応援要請、AED/除細動器、DNAR情報、可逆的原因をどの順番で確認するか。
++
++## まず結論
++
++- 「蘇生開始前の確認」は、長い問診やカルテ確認ではなく、**安全確認、反応、正常な呼吸、脈拍を10秒以内、応援要請、AED/除細動器**までを数十秒で行う作業である [1,2]。
++- 無反応で正常な呼吸がなく、医療者が10秒以内に確実な脈拍を触れなければ、心停止として胸骨圧迫を開始する。脈拍確認に迷う時間がもっとも危険である [2]。
++- 応援要請、院内急変コール、AED/除細動器、バッグバルブマスク、モニター、静脈路/骨髄路、記録係は、胸骨圧迫と並行して準備する [1,2]。
++- DNAR情報は重要だが、**有効で明確な医師指示・診療録・本人意思の根拠が即時に確認できない場合、確認のためにCPRを遅らせない**。開始後に上級医と同時確認する [5,6]。
++- DNARは心停止時の心肺蘇生を行わない指示であり、酸素、鎮痛、鎮静、抗菌薬、輸液、ICU入室などを自動的に中止する意味ではない。Partial DNARも避けるべきとされる [5]。
++- CPR中は4H/4Tを意識し、低酸素、低容量、高/低K・代謝異常、低体温、緊張性気胸、心タンポナーデ、血栓症、中毒を、圧迫中断を最小にして探す [3,4]。
++
++## 判断の型
++
++1. **止まっているかを10秒以内に決める**: 安全確認、肩をたたいて反応確認、呼吸を見る。医療者は頸動脈などで脈拍を10秒以内に確認し、確実でなければ心停止として扱う [2]。
++2. **人と機械を呼ぶ**: 「応援を呼んでください」「急変コール」「AED/除細動器」「救急カート」「記録係」と声に出して依頼する [1,2]。
++3. **迷えばCPRを始める**: 脈拍・呼吸・DNAR情報の確認で迷う場合、上級医を呼びながら胸骨圧迫を開始する。開始後に情報を修正できるが、遅れた圧迫時間は戻らない。
++4. **DNARは同時確認する**: 診療録、医師指示、事前指示書、本人意思、家族等からの情報を確認する。ただし口頭情報だけで研修医単独で中止判断しない [5,6]。
++5. **原因検索はCPRを止めずに行う**: 心電図波形、血糖、血液ガス/電解質、POCUS、病歴、内服、透析歴、外傷・出血、窒息・中毒をチームで分担する [3,4]。
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++## 初期対応
++
++- **安全確認**: 感染防護、感電、暴力、薬物・化学物質曝露、狭い場所、床面、医療機器のコードを確認する。安全でなければ人を増やして環境を整える。
++- **反応確認**: 肩をたたき、大きな声で呼びかける。反応がなければ直ちに応援要請に移る。
++- **呼吸確認**: 胸腹部の動き、努力呼吸、死戦期呼吸を確認する。死戦期呼吸は「呼吸あり」と扱わず、心停止を疑う [2]。
++- **脈拍確認**: 医療者は頸動脈などを10秒以内に確認する。確実に触れなければ胸骨圧迫を開始する [2]。
++- **応援要請**: 「心停止疑いです。急変コール、AED/除細動器、救急カート、上級医をお願いします」と具体的に依頼する。
++- **AED/除細動器**: 到着次第パッドを貼り、音声指示またはモニター波形に従う。除細動前後の胸骨圧迫中断を最小にする [1,2,8]。
++- **記録開始**: 発見時刻、CPR開始時刻、初期波形、除細動、薬剤、ROSC、DNAR確認過程、説明相手を記録する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 心室細動/無脈性心室頻拍 | 早期除細動が転帰に直結する | 突然倒れた、初期波形VF/pVT、AEDがショック適応 |
++| 高 | 低酸素・窒息・気道閉塞 | 換気なしではCPR効果が落ちる | 誤嚥、窒息、喘鳴、チアノーゼ、挿管/気管切開トラブル |
++| 高 | 低容量・出血 | 圧迫だけでは循環が戻りにくい | 外傷、消化管出血、術後、透析後、脱水、腹部膨満 |
++| 高 | 高K血症・低K血症・代謝異常 | 除細動抵抗性やPEAの原因になる | 透析、腎不全、薬剤、広いQRS、血液ガス/電解質異常 |
++| 高 | 緊張性気胸 | 解除しなければ循環が戻らない | 片側呼吸音低下、胸部外傷、人工呼吸中、頸静脈怒張 |
++| 高 | 心タンポナーデ | PEAの可逆的原因 | 外傷、心嚢液、悪性腫瘍、透析、POCUS所見 |
++| 高 | 血栓症 | ACS/肺塞栓は院内心停止の重要原因 | 胸痛、息切れ、DVT、心電図変化、右心負荷 |
++| 中 | 中毒・薬剤 | 特異的治療が転帰を変えることがある | オピオイド、β遮断薬、Ca拮抗薬、三環系抗うつ薬、鎮静薬 |
++| 中 | 低体温 | 通常の判断と薬剤間隔が変わる可能性 | 低体温環境、溺水、体温低下、J波 |
++| 高 | DNAR情報の誤解 | 救命努力の不適切な放棄または本人意思の無視につながる | 「急変時は何もしない」など曖昧な申し送り、指示未確認 |
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図モニター/AED解析 | VF/pVT、PEA、心静止を判定する | 波形確認のために胸骨圧迫を長く止めない |
++| 血糖 | 可逆的な意識障害・代謝異常を拾う | 低血糖補正はCPRや除細動より優先しない |
++| 血液ガス、乳酸、K、Ca、pH | 高/低K、重度アシドーシス、低酸素、循環不全を評価する | 採血待ちで圧迫・換気・除細動を遅らせない |
++| POCUS | 心タンポナーデ、緊張性気胸、右心負荷、循環血液量を推定する | 圧迫中断を増やさない。リズムチェックの短時間で行う |
++| 胸部所見・人工呼吸器確認 | 気道閉塞、チューブ逸脱、片肺換気、気胸を探す | 挿管後も胸郭挙上、EtCO2、聴診で確認する |
++| 診療録・指示簿・ACP文書 | DNAR、治療制限、本人意思を確認する | 研修医単独で口頭情報だけを根拠に中止しない [5,6] |
++| 内服・点滴・透析歴 | 中毒、電解質異常、薬剤性徐脈/ショックを探す | 家族、看護師、薬剤部、持参薬から同時に情報収集する |
++
++## 治療・マネジメント
++
++- **胸骨圧迫**: 心停止と判断したら圧迫から開始する。質の高いCPR、圧迫中断の最小化、早期除細動が基本である [1,2]。
++- **換気**: バッグバルブマスク、酸素、吸引、気道確保を準備する。換気は胸郭挙上を目安に過換気を避ける [2]。
++- **除細動**: VF/pVTなら施設プロトコルに従って除細動し、直後に胸骨圧迫を再開する [1,2]。
++- **薬剤**: ALSではアドレナリン投与が扱われる。日本のPMDA添付文書ではアドレナリン注0.1%シリンジは「心停止の補助治療」に効能があり、蘇生などの緊急時の静注用量・反復間隔が記載されている [7]。実際の投与量、投与経路、タイミングはJRC/AHA/ERCと施設プロトコルに従い、上級医と確認する [1,3,4]。
++- **可逆的原因への介入**: 低酸素なら換気と気道、低容量なら輸液/輸血、緊張性気胸なら減圧、心タンポナーデなら専門対応、高Kなら施設手順に沿った補正、中毒なら解毒・支持療法を検討する [3,4]。
++- **DNAR確認後の対応**: 明確で有効なDNAR指示が確認され、上級医・チームで妥当性を確認した場合、心肺蘇生の不開始または中止を検討する。苦痛緩和、家族対応、看取りのケア、死亡確認の手順は継続する [5,6]。
++- **日本での注意**: 国内ではJRC蘇生ガイドライン2020および日本救急医療財団の救急蘇生法の指針2020が実務標準として使われている。AHA/ERC 2025は最新の国際的整理として参考になるが、薬剤製剤、添付文書、院内急変コール、DNAR運用、死亡確認手順は日本の法制度・施設規程に合わせる。
++
++## 図解
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 胸骨圧迫開始、除細動、気道確保、薬剤投与、原因治療の役割分担を誰が担うか。
++- 初期波形、ショック適応、アドレナリン投与、気道確保のタイミングを施設プロトコル上どう進めるか。
++- DNAR情報がある場合、その根拠は診療録・医師指示・本人意思・家族等の説明内容のどれか。
++- DNARが有効と判断した場合、心肺蘇生以外の治療、苦痛緩和、家族対応、死亡確認をどう進めるか。
++- 心停止の可逆的原因として何を最優先で疑うか。POCUS、採血、輸血、専門科、カテ室、手術室、ECMOチームの要否をどう判断するか。
++
++## 患者説明
++
++- 家族等には、可能な限り上級医と一緒に「心臓と呼吸が止まっている状態として蘇生処置を始めています」と簡潔に説明する。
++- DNAR情報が確認された場合は、「心停止時に心肺蘇生を行うかどうかの方針を確認しています。苦痛を和らげるケアは続けます」と説明する。
++- 情報が曖昧な場合は、「本人の希望や記録を確認しながら、今必要な対応をチームで進めています」と伝え、研修医単独で断定しない。
++- 蘇生中止や看取りの説明は、施設方針に沿って主治医・上級医・チームで行う。
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## ピットフォール
++
++- 脈拍確認を10秒以上続けて、胸骨圧迫開始が遅れる。
++- 死戦期呼吸を「呼吸あり」と誤認する。
++- AED/除細動器を呼ぶ依頼が曖昧で、到着が遅れる。
++- DNARの有無をカルテで探すためにCPR開始を遅らせる。
++- 「DNARあり」を、酸素、鎮痛、輸液、抗菌薬、ICU相談など全治療の中止と誤解する。
++- 口頭の「急変時は何もしないで」だけで、研修医単独で蘇生を差し控える。
++- 可逆的原因を考えるあまり、圧迫・除細動・換気という基本を乱す。
++- 記録係を置かず、時刻、初期波形、薬剤、DNAR確認過程、説明内容が後から追えなくなる。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急外来でバイタルサイン異常を見たとき何を優先して確認するか]]
++- 関連ノート候補: 院内急変コールの使い方、DNARをどう確認し記録するか、心停止の4H/4T、死亡確認と家族説明、アドレナリン投与の実務
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「DNAR・急変時コミュニケーション」配下の記事として追加候補。
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md` にDNAR運用・ACP関連の記事として追加候補。
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] American Heart Association. Part 7: Adult Basic Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-and-advanced-life-support
++
++[3] American Heart Association. Part 9: Adult Advanced Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[4] European Resuscitation Council. European Resuscitation Council Guidelines 2025 Adult Advanced Life Support. Resuscitation. 2025;215(Suppl 1):110769. https://doi.org/10.1016/j.resuscitation.2025.110769
++
++[5] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2016. https://www.jsicm.org/news/news170316.html
++
++[6] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン. 改訂 2018年3月. https://www.mhlw.go.jp/stf/newpage_02783.html
++
++[7] PMDA. アドレナリン注0.1%シリンジ「テルモ」 医療用医薬品情報. 添付文書 2026年3月17日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[8] 厚生労働省. AEDを点検しましょう！ 自動体外式除細動器（AED）の適切な管理等の実施について. 令和6年6月12日時点. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/aed/index.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..89a92fe4086a733dcdf1bb3dfc043313c065c1c4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+@@ -0,0 +1,162 @@
++---
++title: "心肺停止患者で蘇生を開始する前に何を確認するか"
++description: "反応・呼吸・脈拍、応援要請、AED、DNAR情報、可逆的原因を、蘇生を遅らせずに確認する順序として整理する。"
++aliases:
++  - "心肺停止前確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心肺停止患者で蘇生を開始する前に何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心肺停止患者で蘇生を開始する前に何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心肺停止が疑われる患者を見つけたとき、胸骨圧迫を遅らせずに、反応・呼吸・脈拍、応援要請、AED/除細動器、DNAR情報、可逆的原因をどの順番で確認するか。
++
++## まず結論
++
++- 「蘇生開始前の確認」は、長い問診やカルテ確認ではなく、**安全確認、反応、正常な呼吸、脈拍を10秒以内、応援要請、AED/除細動器**までを数十秒で行う作業である [1,2]。
++- 無反応で正常な呼吸がなく、医療者が10秒以内に確実な脈拍を触れなければ、心停止として胸骨圧迫を開始する。脈拍確認に迷う時間がもっとも危険である [2]。
++- 応援要請、院内急変コール、AED/除細動器、バッグバルブマスク、モニター、静脈路/骨髄路、記録係は、胸骨圧迫と並行して準備する [1,2]。
++- DNAR情報は重要だが、**有効で明確な医師指示・診療録・本人意思の根拠が即時に確認できない場合、確認のためにCPRを遅らせない**。開始後に上級医と同時確認する [5,6]。
++- DNARは心停止時の心肺蘇生を行わない指示であり、酸素、鎮痛、鎮静、抗菌薬、輸液、ICU入室などを自動的に中止する意味ではない。Partial DNARも避けるべきとされる [5]。
++- CPR中は4H/4Tを意識し、低酸素、低容量、高/低K・代謝異常、低体温、緊張性気胸、心タンポナーデ、血栓症、中毒を、圧迫中断を最小にして探す [3,4]。
++
++## 判断の型
++
++1. **止まっているかを10秒以内に決める**: 安全確認、肩をたたいて反応確認、呼吸を見る。医療者は頸動脈などで脈拍を10秒以内に確認し、確実でなければ心停止として扱う [2]。
++2. **人と機械を呼ぶ**: 「応援を呼んでください」「急変コール」「AED/除細動器」「救急カート」「記録係」と声に出して依頼する [1,2]。
++3. **迷えばCPRを始める**: 脈拍・呼吸・DNAR情報の確認で迷う場合、上級医を呼びながら胸骨圧迫を開始する。開始後に情報を修正できるが、遅れた圧迫時間は戻らない。
++4. **DNARは同時確認する**: 診療録、医師指示、事前指示書、本人意思、家族等からの情報を確認する。ただし口頭情報だけで研修医単独で中止判断しない [5,6]。
++5. **原因検索はCPRを止めずに行う**: 心電図波形、血糖、血液ガス/電解質、POCUS、病歴、内服、透析歴、外傷・出血、窒息・中毒をチームで分担する [3,4]。
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++## 初期対応
++
++- **安全確認**: 感染防護、感電、暴力、薬物・化学物質曝露、狭い場所、床面、医療機器のコードを確認する。安全でなければ人を増やして環境を整える。
++- **反応確認**: 肩をたたき、大きな声で呼びかける。反応がなければ直ちに応援要請に移る。
++- **呼吸確認**: 胸腹部の動き、努力呼吸、死戦期呼吸を確認する。死戦期呼吸は「呼吸あり」と扱わず、心停止を疑う [2]。
++- **脈拍確認**: 医療者は頸動脈などを10秒以内に確認する。確実に触れなければ胸骨圧迫を開始する [2]。
++- **応援要請**: 「心停止疑いです。急変コール、AED/除細動器、救急カート、上級医をお願いします」と具体的に依頼する。
++- **AED/除細動器**: 到着次第パッドを貼り、音声指示またはモニター波形に従う。除細動前後の胸骨圧迫中断を最小にする [1,2,8]。
++- **記録開始**: 発見時刻、CPR開始時刻、初期波形、除細動、薬剤、ROSC、DNAR確認過程、説明相手を記録する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 心室細動/無脈性心室頻拍 | 早期除細動が転帰に直結する | 突然倒れた、初期波形VF/pVT、AEDがショック適応 |
++| 高 | 低酸素・窒息・気道閉塞 | 換気なしではCPR効果が落ちる | 誤嚥、窒息、喘鳴、チアノーゼ、挿管/気管切開トラブル |
++| 高 | 低容量・出血 | 圧迫だけでは循環が戻りにくい | 外傷、消化管出血、術後、透析後、脱水、腹部膨満 |
++| 高 | 高K血症・低K血症・代謝異常 | 除細動抵抗性やPEAの原因になる | 透析、腎不全、薬剤、広いQRS、血液ガス/電解質異常 |
++| 高 | 緊張性気胸 | 解除しなければ循環が戻らない | 片側呼吸音低下、胸部外傷、人工呼吸中、頸静脈怒張 |
++| 高 | 心タンポナーデ | PEAの可逆的原因 | 外傷、心嚢液、悪性腫瘍、透析、POCUS所見 |
++| 高 | 血栓症 | ACS/肺塞栓は院内心停止の重要原因 | 胸痛、息切れ、DVT、心電図変化、右心負荷 |
++| 中 | 中毒・薬剤 | 特異的治療が転帰を変えることがある | オピオイド、β遮断薬、Ca拮抗薬、三環系抗うつ薬、鎮静薬 |
++| 中 | 低体温 | 通常の判断と薬剤間隔が変わる可能性 | 低体温環境、溺水、体温低下、J波 |
++| 高 | DNAR情報の誤解 | 救命努力の不適切な放棄または本人意思の無視につながる | 「急変時は何もしない」など曖昧な申し送り、指示未確認 |
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図モニター/AED解析 | VF/pVT、PEA、心静止を判定する | 波形確認のために胸骨圧迫を長く止めない |
++| 血糖 | 可逆的な意識障害・代謝異常を拾う | 低血糖補正はCPRや除細動より優先しない |
++| 血液ガス、乳酸、K、Ca、pH | 高/低K、重度アシドーシス、低酸素、循環不全を評価する | 採血待ちで圧迫・換気・除細動を遅らせない |
++| POCUS | 心タンポナーデ、緊張性気胸、右心負荷、循環血液量を推定する | 圧迫中断を増やさない。リズムチェックの短時間で行う |
++| 胸部所見・人工呼吸器確認 | 気道閉塞、チューブ逸脱、片肺換気、気胸を探す | 挿管後も胸郭挙上、EtCO2、聴診で確認する |
++| 診療録・指示簿・ACP文書 | DNAR、治療制限、本人意思を確認する | 研修医単独で口頭情報だけを根拠に中止しない [5,6] |
++| 内服・点滴・透析歴 | 中毒、電解質異常、薬剤性徐脈/ショックを探す | 家族、看護師、薬剤部、持参薬から同時に情報収集する |
++
++## 治療・マネジメント
++
++- **胸骨圧迫**: 心停止と判断したら圧迫から開始する。質の高いCPR、圧迫中断の最小化、早期除細動が基本である [1,2]。
++- **換気**: バッグバルブマスク、酸素、吸引、気道確保を準備する。換気は胸郭挙上を目安に過換気を避ける [2]。
++- **除細動**: VF/pVTなら施設プロトコルに従って除細動し、直後に胸骨圧迫を再開する [1,2]。
++- **薬剤**: ALSではアドレナリン投与が扱われる。日本のPMDA添付文書ではアドレナリン注0.1%シリンジは「心停止の補助治療」に効能があり、蘇生などの緊急時の静注用量・反復間隔が記載されている [7]。実際の投与量、投与経路、タイミングはJRC/AHA/ERCと施設プロトコルに従い、上級医と確認する [1,3,4]。
++- **可逆的原因への介入**: 低酸素なら換気と気道、低容量なら輸液/輸血、緊張性気胸なら減圧、心タンポナーデなら専門対応、高Kなら施設手順に沿った補正、中毒なら解毒・支持療法を検討する [3,4]。
++- **DNAR確認後の対応**: 明確で有効なDNAR指示が確認され、上級医・チームで妥当性を確認した場合、心肺蘇生の不開始または中止を検討する。苦痛緩和、家族対応、看取りのケア、死亡確認の手順は継続する [5,6]。
++- **日本での注意**: 国内ではJRC蘇生ガイドライン2020および日本救急医療財団の救急蘇生法の指針2020が実務標準として使われている。AHA/ERC 2025は最新の国際的整理として参考になるが、薬剤製剤、添付文書、院内急変コール、DNAR運用、死亡確認手順は日本の法制度・施設規程に合わせる。
++
++## 図解
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 胸骨圧迫開始、除細動、気道確保、薬剤投与、原因治療の役割分担を誰が担うか。
++- 初期波形、ショック適応、アドレナリン投与、気道確保のタイミングを施設プロトコル上どう進めるか。
++- DNAR情報がある場合、その根拠は診療録・医師指示・本人意思・家族等の説明内容のどれか。
++- DNARが有効と判断した場合、心肺蘇生以外の治療、苦痛緩和、家族対応、死亡確認をどう進めるか。
++- 心停止の可逆的原因として何を最優先で疑うか。POCUS、採血、輸血、専門科、カテ室、手術室、ECMOチームの要否をどう判断するか。
++
++## 患者説明
++
++- 家族等には、可能な限り上級医と一緒に「心臓と呼吸が止まっている状態として蘇生処置を始めています」と簡潔に説明する。
++- DNAR情報が確認された場合は、「心停止時に心肺蘇生を行うかどうかの方針を確認しています。苦痛を和らげるケアは続けます」と説明する。
++- 情報が曖昧な場合は、「本人の希望や記録を確認しながら、今必要な対応をチームで進めています」と伝え、研修医単独で断定しない。
++- 蘇生中止や看取りの説明は、施設方針に沿って主治医・上級医・チームで行う。
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## ピットフォール
++
++- 脈拍確認を10秒以上続けて、胸骨圧迫開始が遅れる。
++- 死戦期呼吸を「呼吸あり」と誤認する。
++- AED/除細動器を呼ぶ依頼が曖昧で、到着が遅れる。
++- DNARの有無をカルテで探すためにCPR開始を遅らせる。
++- 「DNARあり」を、酸素、鎮痛、輸液、抗菌薬、ICU相談など全治療の中止と誤解する。
++- 口頭の「急変時は何もしないで」だけで、研修医単独で蘇生を差し控える。
++- 可逆的原因を考えるあまり、圧迫・除細動・換気という基本を乱す。
++- 記録係を置かず、時刻、初期波形、薬剤、DNAR確認過程、説明内容が後から追えなくなる。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急外来でバイタルサイン異常を見たとき何を優先して確認するか]]
++- 関連ノート候補: 院内急変コールの使い方、DNARをどう確認し記録するか、心停止の4H/4T、死亡確認と家族説明、アドレナリン投与の実務
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「DNAR・急変時コミュニケーション」配下の記事として追加候補。
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md` にDNAR運用・ACP関連の記事として追加候補。
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] American Heart Association. Part 7: Adult Basic Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-and-advanced-life-support
++
++[3] American Heart Association. Part 9: Adult Advanced Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[4] European Resuscitation Council. European Resuscitation Council Guidelines 2025 Adult Advanced Life Support. Resuscitation. 2025;215(Suppl 1):110769. https://doi.org/10.1016/j.resuscitation.2025.110769
++
++[5] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2016. https://www.jsicm.org/news/news170316.html
++
++[6] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン. 改訂 2018年3月. https://www.mhlw.go.jp/stf/newpage_02783.html
++
++[7] PMDA. アドレナリン注0.1%シリンジ「テルモ」 医療用医薬品情報. 添付文書 2026年3月17日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[8] 厚生労働省. AEDを点検しましょう！ 自動体外式除細動器（AED）の適切な管理等の実施について. 令和6年6月12日時点. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/aed/index.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+本文を追加しました。次に公開前チェックとして、見出し、frontmatter、引用番号、画像パス実在、wikilink先、文字化けらしい文字列の有無を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p="content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md"; Get-Content -Raw -Encoding UTF8 $p | Select-String -Pattern "## クリニカルクエスチョン|## まず結論|## 判断の型|## 初期対応|## 鑑別・見逃し|## 検査|## 治療・マネジメント|## 図解|## 指導医に確認するポイント|## 患者説明|## ピットフォール|## 関連ノート|## MOC更新候補|## 参考文献|## 更新ログ" -AllMatches | ForEach-Object { $_.Matches.Value }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p="content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md"; $text=Get-Content -Raw -Encoding UTF8 $p; "refs:"; ([regex]::Matches($text,'"'\\[(\\d+)\\]') | ForEach-Object { "'$_.Groups[1].Value } | Sort-Object -Unique) -join '"','; \"badchars:\"; [regex]::Matches("'$text,'"'�|ã|Ã|Â|縺|繧|蜿|譁') | ForEach-Object { "'$_.Value } | Sort-Object -Unique' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Test-Path "content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png"; Test-Path "content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png"; Test-Path "content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Test-Path "content/01_救急・初期対応/ABCDE・一次評価/救急外来で患者を診るときABCDE評価はどの順番で進めるか.md"; Test-Path "content/01_救急・初期対応/ABCDE・一次評価/救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 831ms:
+True
+True
+
+ succeeded in 932ms:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+ succeeded in 908ms:
+True
+True
+True
+
+ succeeded in 969ms:
+refs:
+1,2,3,4,5,6,7,8
+badchars:
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..89a92fe4086a733dcdf1bb3dfc043313c065c1c4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+@@ -0,0 +1,162 @@
++---
++title: "心肺停止患者で蘇生を開始する前に何を確認するか"
++description: "反応・呼吸・脈拍、応援要請、AED、DNAR情報、可逆的原因を、蘇生を遅らせずに確認する順序として整理する。"
++aliases:
++  - "心肺停止前確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心肺停止患者で蘇生を開始する前に何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心肺停止患者で蘇生を開始する前に何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心肺停止が疑われる患者を見つけたとき、胸骨圧迫を遅らせずに、反応・呼吸・脈拍、応援要請、AED/除細動器、DNAR情報、可逆的原因をどの順番で確認するか。
++
++## まず結論
++
++- 「蘇生開始前の確認」は、長い問診やカルテ確認ではなく、**安全確認、反応、正常な呼吸、脈拍を10秒以内、応援要請、AED/除細動器**までを数十秒で行う作業である [1,2]。
++- 無反応で正常な呼吸がなく、医療者が10秒以内に確実な脈拍を触れなければ、心停止として胸骨圧迫を開始する。脈拍確認に迷う時間がもっとも危険である [2]。
++- 応援要請、院内急変コール、AED/除細動器、バッグバルブマスク、モニター、静脈路/骨髄路、記録係は、胸骨圧迫と並行して準備する [1,2]。
++- DNAR情報は重要だが、**有効で明確な医師指示・診療録・本人意思の根拠が即時に確認できない場合、確認のためにCPRを遅らせない**。開始後に上級医と同時確認する [5,6]。
++- DNARは心停止時の心肺蘇生を行わない指示であり、酸素、鎮痛、鎮静、抗菌薬、輸液、ICU入室などを自動的に中止する意味ではない。Partial DNARも避けるべきとされる [5]。
++- CPR中は4H/4Tを意識し、低酸素、低容量、高/低K・代謝異常、低体温、緊張性気胸、心タンポナーデ、血栓症、中毒を、圧迫中断を最小にして探す [3,4]。
++
++## 判断の型
++
++1. **止まっているかを10秒以内に決める**: 安全確認、肩をたたいて反応確認、呼吸を見る。医療者は頸動脈などで脈拍を10秒以内に確認し、確実でなければ心停止として扱う [2]。
++2. **人と機械を呼ぶ**: 「応援を呼んでください」「急変コール」「AED/除細動器」「救急カート」「記録係」と声に出して依頼する [1,2]。
++3. **迷えばCPRを始める**: 脈拍・呼吸・DNAR情報の確認で迷う場合、上級医を呼びながら胸骨圧迫を開始する。開始後に情報を修正できるが、遅れた圧迫時間は戻らない。
++4. **DNARは同時確認する**: 診療録、医師指示、事前指示書、本人意思、家族等からの情報を確認する。ただし口頭情報だけで研修医単独で中止判断しない [5,6]。
++5. **原因検索はCPRを止めずに行う**: 心電図波形、血糖、血液ガス/電解質、POCUS、病歴、内服、透析歴、外傷・出血、窒息・中毒をチームで分担する [3,4]。
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++## 初期対応
++
++- **安全確認**: 感染防護、感電、暴力、薬物・化学物質曝露、狭い場所、床面、医療機器のコードを確認する。安全でなければ人を増やして環境を整える。
++- **反応確認**: 肩をたたき、大きな声で呼びかける。反応がなければ直ちに応援要請に移る。
++- **呼吸確認**: 胸腹部の動き、努力呼吸、死戦期呼吸を確認する。死戦期呼吸は「呼吸あり」と扱わず、心停止を疑う [2]。
++- **脈拍確認**: 医療者は頸動脈などを10秒以内に確認する。確実に触れなければ胸骨圧迫を開始する [2]。
++- **応援要請**: 「心停止疑いです。急変コール、AED/除細動器、救急カート、上級医をお願いします」と具体的に依頼する。
++- **AED/除細動器**: 到着次第パッドを貼り、音声指示またはモニター波形に従う。除細動前後の胸骨圧迫中断を最小にする [1,2,8]。
++- **記録開始**: 発見時刻、CPR開始時刻、初期波形、除細動、薬剤、ROSC、DNAR確認過程、説明相手を記録する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 心室細動/無脈性心室頻拍 | 早期除細動が転帰に直結する | 突然倒れた、初期波形VF/pVT、AEDがショック適応 |
++| 高 | 低酸素・窒息・気道閉塞 | 換気なしではCPR効果が落ちる | 誤嚥、窒息、喘鳴、チアノーゼ、挿管/気管切開トラブル |
++| 高 | 低容量・出血 | 圧迫だけでは循環が戻りにくい | 外傷、消化管出血、術後、透析後、脱水、腹部膨満 |
++| 高 | 高K血症・低K血症・代謝異常 | 除細動抵抗性やPEAの原因になる | 透析、腎不全、薬剤、広いQRS、血液ガス/電解質異常 |
++| 高 | 緊張性気胸 | 解除しなければ循環が戻らない | 片側呼吸音低下、胸部外傷、人工呼吸中、頸静脈怒張 |
++| 高 | 心タンポナーデ | PEAの可逆的原因 | 外傷、心嚢液、悪性腫瘍、透析、POCUS所見 |
++| 高 | 血栓症 | ACS/肺塞栓は院内心停止の重要原因 | 胸痛、息切れ、DVT、心電図変化、右心負荷 |
++| 中 | 中毒・薬剤 | 特異的治療が転帰を変えることがある | オピオイド、β遮断薬、Ca拮抗薬、三環系抗うつ薬、鎮静薬 |
++| 中 | 低体温 | 通常の判断と薬剤間隔が変わる可能性 | 低体温環境、溺水、体温低下、J波 |
++| 高 | DNAR情報の誤解 | 救命努力の不適切な放棄または本人意思の無視につながる | 「急変時は何もしない」など曖昧な申し送り、指示未確認 |
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図モニター/AED解析 | VF/pVT、PEA、心静止を判定する | 波形確認のために胸骨圧迫を長く止めない |
++| 血糖 | 可逆的な意識障害・代謝異常を拾う | 低血糖補正はCPRや除細動より優先しない |
++| 血液ガス、乳酸、K、Ca、pH | 高/低K、重度アシドーシス、低酸素、循環不全を評価する | 採血待ちで圧迫・換気・除細動を遅らせない |
++| POCUS | 心タンポナーデ、緊張性気胸、右心負荷、循環血液量を推定する | 圧迫中断を増やさない。リズムチェックの短時間で行う |
++| 胸部所見・人工呼吸器確認 | 気道閉塞、チューブ逸脱、片肺換気、気胸を探す | 挿管後も胸郭挙上、EtCO2、聴診で確認する |
++| 診療録・指示簿・ACP文書 | DNAR、治療制限、本人意思を確認する | 研修医単独で口頭情報だけを根拠に中止しない [5,6] |
++| 内服・点滴・透析歴 | 中毒、電解質異常、薬剤性徐脈/ショックを探す | 家族、看護師、薬剤部、持参薬から同時に情報収集する |
++
++## 治療・マネジメント
++
++- **胸骨圧迫**: 心停止と判断したら圧迫から開始する。質の高いCPR、圧迫中断の最小化、早期除細動が基本である [1,2]。
++- **換気**: バッグバルブマスク、酸素、吸引、気道確保を準備する。換気は胸郭挙上を目安に過換気を避ける [2]。
++- **除細動**: VF/pVTなら施設プロトコルに従って除細動し、直後に胸骨圧迫を再開する [1,2]。
++- **薬剤**: ALSではアドレナリン投与が扱われる。日本のPMDA添付文書ではアドレナリン注0.1%シリンジは「心停止の補助治療」に効能があり、蘇生などの緊急時の静注用量・反復間隔が記載されている [7]。実際の投与量、投与経路、タイミングはJRC/AHA/ERCと施設プロトコルに従い、上級医と確認する [1,3,4]。
++- **可逆的原因への介入**: 低酸素なら換気と気道、低容量なら輸液/輸血、緊張性気胸なら減圧、心タンポナーデなら専門対応、高Kなら施設手順に沿った補正、中毒なら解毒・支持療法を検討する [3,4]。
++- **DNAR確認後の対応**: 明確で有効なDNAR指示が確認され、上級医・チームで妥当性を確認した場合、心肺蘇生の不開始または中止を検討する。苦痛緩和、家族対応、看取りのケア、死亡確認の手順は継続する [5,6]。
++- **日本での注意**: 国内ではJRC蘇生ガイドライン2020および日本救急医療財団の救急蘇生法の指針2020が実務標準として使われている。AHA/ERC 2025は最新の国際的整理として参考になるが、薬剤製剤、添付文書、院内急変コール、DNAR運用、死亡確認手順は日本の法制度・施設規程に合わせる。
++
++## 図解
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 胸骨圧迫開始、除細動、気道確保、薬剤投与、原因治療の役割分担を誰が担うか。
++- 初期波形、ショック適応、アドレナリン投与、気道確保のタイミングを施設プロトコル上どう進めるか。
++- DNAR情報がある場合、その根拠は診療録・医師指示・本人意思・家族等の説明内容のどれか。
++- DNARが有効と判断した場合、心肺蘇生以外の治療、苦痛緩和、家族対応、死亡確認をどう進めるか。
++- 心停止の可逆的原因として何を最優先で疑うか。POCUS、採血、輸血、専門科、カテ室、手術室、ECMOチームの要否をどう判断するか。
++
++## 患者説明
++
++- 家族等には、可能な限り上級医と一緒に「心臓と呼吸が止まっている状態として蘇生処置を始めています」と簡潔に説明する。
++- DNAR情報が確認された場合は、「心停止時に心肺蘇生を行うかどうかの方針を確認しています。苦痛を和らげるケアは続けます」と説明する。
++- 情報が曖昧な場合は、「本人の希望や記録を確認しながら、今必要な対応をチームで進めています」と伝え、研修医単独で断定しない。
++- 蘇生中止や看取りの説明は、施設方針に沿って主治医・上級医・チームで行う。
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## ピットフォール
++
++- 脈拍確認を10秒以上続けて、胸骨圧迫開始が遅れる。
++- 死戦期呼吸を「呼吸あり」と誤認する。
++- AED/除細動器を呼ぶ依頼が曖昧で、到着が遅れる。
++- DNARの有無をカルテで探すためにCPR開始を遅らせる。
++- 「DNARあり」を、酸素、鎮痛、輸液、抗菌薬、ICU相談など全治療の中止と誤解する。
++- 口頭の「急変時は何もしないで」だけで、研修医単独で蘇生を差し控える。
++- 可逆的原因を考えるあまり、圧迫・除細動・換気という基本を乱す。
++- 記録係を置かず、時刻、初期波形、薬剤、DNAR確認過程、説明内容が後から追えなくなる。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急外来でバイタルサイン異常を見たとき何を優先して確認するか]]
++- 関連ノート候補: 院内急変コールの使い方、DNARをどう確認し記録するか、心停止の4H/4T、死亡確認と家族説明、アドレナリン投与の実務
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「DNAR・急変時コミュニケーション」配下の記事として追加候補。
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md` にDNAR運用・ACP関連の記事として追加候補。
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] American Heart Association. Part 7: Adult Basic Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-and-advanced-life-support
++
++[3] American Heart Association. Part 9: Adult Advanced Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[4] European Resuscitation Council. European Resuscitation Council Guidelines 2025 Adult Advanced Life Support. Resuscitation. 2025;215(Suppl 1):110769. https://doi.org/10.1016/j.resuscitation.2025.110769
++
++[5] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2016. https://www.jsicm.org/news/news170316.html
++
++[6] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン. 改訂 2018年3月. https://www.mhlw.go.jp/stf/newpage_02783.html
++
++[7] PMDA. アドレナリン注0.1%シリンジ「テルモ」 医療用医薬品情報. 添付文書 2026年3月17日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[8] 厚生労働省. AEDを点検しましょう！ 自動体外式除細動器（AED）の適切な管理等の実施について. 令和6年6月12日時点. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/aed/index.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "Mermaid|mermaid|<svg|```mermaid|graph TD|canvas|Graphviz|PlantUML|ASCII" "content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short -- "content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md" "content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p="content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md"; $text=Get-Content -Raw -Encoding UTF8 $p; [regex]::Matches($text,'"'"'!'"\\[["'^'"\\]]+\\]\\((["'^'"\\)]+)\\)') | ForEach-Object { "'$_.Groups[1].Value }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T11:01:45.782333Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+
+ exited 1 in 877ms:
+2026-04-27T11:01:45.854064Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 941ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 984ms:
+../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png
+../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png
+../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png
+../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png
+../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png
+../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..89a92fe4086a733dcdf1bb3dfc043313c065c1c4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+@@ -0,0 +1,162 @@
++---
++title: "心肺停止患者で蘇生を開始する前に何を確認するか"
++description: "反応・呼吸・脈拍、応援要請、AED、DNAR情報、可逆的原因を、蘇生を遅らせずに確認する順序として整理する。"
++aliases:
++  - "心肺停止前確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心肺停止患者で蘇生を開始する前に何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心肺停止患者で蘇生を開始する前に何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心肺停止が疑われる患者を見つけたとき、胸骨圧迫を遅らせずに、反応・呼吸・脈拍、応援要請、AED/除細動器、DNAR情報、可逆的原因をどの順番で確認するか。
++
++## まず結論
++
++- 「蘇生開始前の確認」は、長い問診やカルテ確認ではなく、**安全確認、反応、正常な呼吸、脈拍を10秒以内、応援要請、AED/除細動器**までを数十秒で行う作業である [1,2]。
++- 無反応で正常な呼吸がなく、医療者が10秒以内に確実な脈拍を触れなければ、心停止として胸骨圧迫を開始する。脈拍確認に迷う時間がもっとも危険である [2]。
++- 応援要請、院内急変コール、AED/除細動器、バッグバルブマスク、モニター、静脈路/骨髄路、記録係は、胸骨圧迫と並行して準備する [1,2]。
++- DNAR情報は重要だが、**有効で明確な医師指示・診療録・本人意思の根拠が即時に確認できない場合、確認のためにCPRを遅らせない**。開始後に上級医と同時確認する [5,6]。
++- DNARは心停止時の心肺蘇生を行わない指示であり、酸素、鎮痛、鎮静、抗菌薬、輸液、ICU入室などを自動的に中止する意味ではない。Partial DNARも避けるべきとされる [5]。
++- CPR中は4H/4Tを意識し、低酸素、低容量、高/低K・代謝異常、低体温、緊張性気胸、心タンポナーデ、血栓症、中毒を、圧迫中断を最小にして探す [3,4]。
++
++## 判断の型
++
++1. **止まっているかを10秒以内に決める**: 安全確認、肩をたたいて反応確認、呼吸を見る。医療者は頸動脈などで脈拍を10秒以内に確認し、確実でなければ心停止として扱う [2]。
++2. **人と機械を呼ぶ**: 「応援を呼んでください」「急変コール」「AED/除細動器」「救急カート」「記録係」と声に出して依頼する [1,2]。
++3. **迷えばCPRを始める**: 脈拍・呼吸・DNAR情報の確認で迷う場合、上級医を呼びながら胸骨圧迫を開始する。開始後に情報を修正できるが、遅れた圧迫時間は戻らない。
++4. **DNARは同時確認する**: 診療録、医師指示、事前指示書、本人意思、家族等からの情報を確認する。ただし口頭情報だけで研修医単独で中止判断しない [5,6]。
++5. **原因検索はCPRを止めずに行う**: 心電図波形、血糖、血液ガス/電解質、POCUS、病歴、内服、透析歴、外傷・出血、窒息・中毒をチームで分担する [3,4]。
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++## 初期対応
++
++- **安全確認**: 感染防護、感電、暴力、薬物・化学物質曝露、狭い場所、床面、医療機器のコードを確認する。安全でなければ人を増やして環境を整える。
++- **反応確認**: 肩をたたき、大きな声で呼びかける。反応がなければ直ちに応援要請に移る。
++- **呼吸確認**: 胸腹部の動き、努力呼吸、死戦期呼吸を確認する。死戦期呼吸は「呼吸あり」と扱わず、心停止を疑う [2]。
++- **脈拍確認**: 医療者は頸動脈などを10秒以内に確認する。確実に触れなければ胸骨圧迫を開始する [2]。
++- **応援要請**: 「心停止疑いです。急変コール、AED/除細動器、救急カート、上級医をお願いします」と具体的に依頼する。
++- **AED/除細動器**: 到着次第パッドを貼り、音声指示またはモニター波形に従う。除細動前後の胸骨圧迫中断を最小にする [1,2,8]。
++- **記録開始**: 発見時刻、CPR開始時刻、初期波形、除細動、薬剤、ROSC、DNAR確認過程、説明相手を記録する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 心室細動/無脈性心室頻拍 | 早期除細動が転帰に直結する | 突然倒れた、初期波形VF/pVT、AEDがショック適応 |
++| 高 | 低酸素・窒息・気道閉塞 | 換気なしではCPR効果が落ちる | 誤嚥、窒息、喘鳴、チアノーゼ、挿管/気管切開トラブル |
++| 高 | 低容量・出血 | 圧迫だけでは循環が戻りにくい | 外傷、消化管出血、術後、透析後、脱水、腹部膨満 |
++| 高 | 高K血症・低K血症・代謝異常 | 除細動抵抗性やPEAの原因になる | 透析、腎不全、薬剤、広いQRS、血液ガス/電解質異常 |
++| 高 | 緊張性気胸 | 解除しなければ循環が戻らない | 片側呼吸音低下、胸部外傷、人工呼吸中、頸静脈怒張 |
++| 高 | 心タンポナーデ | PEAの可逆的原因 | 外傷、心嚢液、悪性腫瘍、透析、POCUS所見 |
++| 高 | 血栓症 | ACS/肺塞栓は院内心停止の重要原因 | 胸痛、息切れ、DVT、心電図変化、右心負荷 |
++| 中 | 中毒・薬剤 | 特異的治療が転帰を変えることがある | オピオイド、β遮断薬、Ca拮抗薬、三環系抗うつ薬、鎮静薬 |
++| 中 | 低体温 | 通常の判断と薬剤間隔が変わる可能性 | 低体温環境、溺水、体温低下、J波 |
++| 高 | DNAR情報の誤解 | 救命努力の不適切な放棄または本人意思の無視につながる | 「急変時は何もしない」など曖昧な申し送り、指示未確認 |
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図モニター/AED解析 | VF/pVT、PEA、心静止を判定する | 波形確認のために胸骨圧迫を長く止めない |
++| 血糖 | 可逆的な意識障害・代謝異常を拾う | 低血糖補正はCPRや除細動より優先しない |
++| 血液ガス、乳酸、K、Ca、pH | 高/低K、重度アシドーシス、低酸素、循環不全を評価する | 採血待ちで圧迫・換気・除細動を遅らせない |
++| POCUS | 心タンポナーデ、緊張性気胸、右心負荷、循環血液量を推定する | 圧迫中断を増やさない。リズムチェックの短時間で行う |
++| 胸部所見・人工呼吸器確認 | 気道閉塞、チューブ逸脱、片肺換気、気胸を探す | 挿管後も胸郭挙上、EtCO2、聴診で確認する |
++| 診療録・指示簿・ACP文書 | DNAR、治療制限、本人意思を確認する | 研修医単独で口頭情報だけを根拠に中止しない [5,6] |
++| 内服・点滴・透析歴 | 中毒、電解質異常、薬剤性徐脈/ショックを探す | 家族、看護師、薬剤部、持参薬から同時に情報収集する |
++
++## 治療・マネジメント
++
++- **胸骨圧迫**: 心停止と判断したら圧迫から開始する。質の高いCPR、圧迫中断の最小化、早期除細動が基本である [1,2]。
++- **換気**: バッグバルブマスク、酸素、吸引、気道確保を準備する。換気は胸郭挙上を目安に過換気を避ける [2]。
++- **除細動**: VF/pVTなら施設プロトコルに従って除細動し、直後に胸骨圧迫を再開する [1,2]。
++- **薬剤**: ALSではアドレナリン投与が扱われる。日本のPMDA添付文書ではアドレナリン注0.1%シリンジは「心停止の補助治療」に効能があり、蘇生などの緊急時の静注用量・反復間隔が記載されている [7]。実際の投与量、投与経路、タイミングはJRC/AHA/ERCと施設プロトコルに従い、上級医と確認する [1,3,4]。
++- **可逆的原因への介入**: 低酸素なら換気と気道、低容量なら輸液/輸血、緊張性気胸なら減圧、心タンポナーデなら専門対応、高Kなら施設手順に沿った補正、中毒なら解毒・支持療法を検討する [3,4]。
++- **DNAR確認後の対応**: 明確で有効なDNAR指示が確認され、上級医・チームで妥当性を確認した場合、心肺蘇生の不開始または中止を検討する。苦痛緩和、家族対応、看取りのケア、死亡確認の手順は継続する [5,6]。
++- **日本での注意**: 国内ではJRC蘇生ガイドライン2020および日本救急医療財団の救急蘇生法の指針2020が実務標準として使われている。AHA/ERC 2025は最新の国際的整理として参考になるが、薬剤製剤、添付文書、院内急変コール、DNAR運用、死亡確認手順は日本の法制度・施設規程に合わせる。
++
++## 図解
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 胸骨圧迫開始、除細動、気道確保、薬剤投与、原因治療の役割分担を誰が担うか。
++- 初期波形、ショック適応、アドレナリン投与、気道確保のタイミングを施設プロトコル上どう進めるか。
++- DNAR情報がある場合、その根拠は診療録・医師指示・本人意思・家族等の説明内容のどれか。
++- DNARが有効と判断した場合、心肺蘇生以外の治療、苦痛緩和、家族対応、死亡確認をどう進めるか。
++- 心停止の可逆的原因として何を最優先で疑うか。POCUS、採血、輸血、専門科、カテ室、手術室、ECMOチームの要否をどう判断するか。
++
++## 患者説明
++
++- 家族等には、可能な限り上級医と一緒に「心臓と呼吸が止まっている状態として蘇生処置を始めています」と簡潔に説明する。
++- DNAR情報が確認された場合は、「心停止時に心肺蘇生を行うかどうかの方針を確認しています。苦痛を和らげるケアは続けます」と説明する。
++- 情報が曖昧な場合は、「本人の希望や記録を確認しながら、今必要な対応をチームで進めています」と伝え、研修医単独で断定しない。
++- 蘇生中止や看取りの説明は、施設方針に沿って主治医・上級医・チームで行う。
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## ピットフォール
++
++- 脈拍確認を10秒以上続けて、胸骨圧迫開始が遅れる。
++- 死戦期呼吸を「呼吸あり」と誤認する。
++- AED/除細動器を呼ぶ依頼が曖昧で、到着が遅れる。
++- DNARの有無をカルテで探すためにCPR開始を遅らせる。
++- 「DNARあり」を、酸素、鎮痛、輸液、抗菌薬、ICU相談など全治療の中止と誤解する。
++- 口頭の「急変時は何もしないで」だけで、研修医単独で蘇生を差し控える。
++- 可逆的原因を考えるあまり、圧迫・除細動・換気という基本を乱す。
++- 記録係を置かず、時刻、初期波形、薬剤、DNAR確認過程、説明内容が後から追えなくなる。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急外来でバイタルサイン異常を見たとき何を優先して確認するか]]
++- 関連ノート候補: 院内急変コールの使い方、DNARをどう確認し記録するか、心停止の4H/4T、死亡確認と家族説明、アドレナリン投与の実務
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「DNAR・急変時コミュニケーション」配下の記事として追加候補。
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md` にDNAR運用・ACP関連の記事として追加候補。
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] American Heart Association. Part 7: Adult Basic Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-and-advanced-life-support
++
++[3] American Heart Association. Part 9: Adult Advanced Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[4] European Resuscitation Council. European Resuscitation Council Guidelines 2025 Adult Advanced Life Support. Resuscitation. 2025;215(Suppl 1):110769. https://doi.org/10.1016/j.resuscitation.2025.110769
++
++[5] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2016. https://www.jsicm.org/news/news170316.html
++
++[6] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン. 改訂 2018年3月. https://www.mhlw.go.jp/stf/newpage_02783.html
++
++[7] PMDA. アドレナリン注0.1%シリンジ「テルモ」 医療用医薬品情報. 添付文書 2026年3月17日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[8] 厚生労働省. AEDを点検しましょう！ 自動体外式除細動器（AED）の適切な管理等の実施について. 令和6年6月12日時点. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/aed/index.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成しました。
+
+**記事ファイル**
+- [心肺停止患者で蘇生を開始する前に何を確認するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md)
+
+**作成した図解ファイル**
+- [心肺停止患者で蘇生を開始する前に何を確認するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
+- [心肺停止患者で蘇生を開始する前に何を確認するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
+- [心肺停止患者で蘇生を開始する前に何を確認するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
+
+**確認した日本の主要ソース**
+- JRC蘇生ガイドライン2020
+- 日本集中治療医学会 DNAR指示のあり方についての勧告
+- 厚生労働省 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン
+- PMDA アドレナリン注0.1%シリンジ「テルモ」添付文書情報
+- 厚生労働省 AED適切管理情報
+
+**確認した海外・国際主要ソース**
+- AHA 2025 Adult Basic Life Support
+- AHA 2025 Adult Advanced Life Support
+- ERC Guidelines 2025 Adult Advanced Life Support
+
+公開前チェックとして、標準見出し、引用番号対応、画像ファイル実在、wikilink先存在、mojibakeらしい文字列、SVG/Mermaid等の混入なしを確認済みです。Git管理外ディレクトリだったため `git status` は使えませんでした。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..89a92fe4086a733dcdf1bb3dfc043313c065c1c4
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md
+@@ -0,0 +1,162 @@
++---
++title: "心肺停止患者で蘇生を開始する前に何を確認するか"
++description: "反応・呼吸・脈拍、応援要請、AED、DNAR情報、可逆的原因を、蘇生を遅らせずに確認する順序として整理する。"
++aliases:
++  - "心肺停止前確認"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "心肺停止患者で蘇生を開始する前に何を確認するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 心肺停止患者で蘇生を開始する前に何を確認するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++心肺停止が疑われる患者を見つけたとき、胸骨圧迫を遅らせずに、反応・呼吸・脈拍、応援要請、AED/除細動器、DNAR情報、可逆的原因をどの順番で確認するか。
++
++## まず結論
++
++- 「蘇生開始前の確認」は、長い問診やカルテ確認ではなく、**安全確認、反応、正常な呼吸、脈拍を10秒以内、応援要請、AED/除細動器**までを数十秒で行う作業である [1,2]。
++- 無反応で正常な呼吸がなく、医療者が10秒以内に確実な脈拍を触れなければ、心停止として胸骨圧迫を開始する。脈拍確認に迷う時間がもっとも危険である [2]。
++- 応援要請、院内急変コール、AED/除細動器、バッグバルブマスク、モニター、静脈路/骨髄路、記録係は、胸骨圧迫と並行して準備する [1,2]。
++- DNAR情報は重要だが、**有効で明確な医師指示・診療録・本人意思の根拠が即時に確認できない場合、確認のためにCPRを遅らせない**。開始後に上級医と同時確認する [5,6]。
++- DNARは心停止時の心肺蘇生を行わない指示であり、酸素、鎮痛、鎮静、抗菌薬、輸液、ICU入室などを自動的に中止する意味ではない。Partial DNARも避けるべきとされる [5]。
++- CPR中は4H/4Tを意識し、低酸素、低容量、高/低K・代謝異常、低体温、緊張性気胸、心タンポナーデ、血栓症、中毒を、圧迫中断を最小にして探す [3,4]。
++
++## 判断の型
++
++1. **止まっているかを10秒以内に決める**: 安全確認、肩をたたいて反応確認、呼吸を見る。医療者は頸動脈などで脈拍を10秒以内に確認し、確実でなければ心停止として扱う [2]。
++2. **人と機械を呼ぶ**: 「応援を呼んでください」「急変コール」「AED/除細動器」「救急カート」「記録係」と声に出して依頼する [1,2]。
++3. **迷えばCPRを始める**: 脈拍・呼吸・DNAR情報の確認で迷う場合、上級医を呼びながら胸骨圧迫を開始する。開始後に情報を修正できるが、遅れた圧迫時間は戻らない。
++4. **DNARは同時確認する**: 診療録、医師指示、事前指示書、本人意思、家族等からの情報を確認する。ただし口頭情報だけで研修医単独で中止判断しない [5,6]。
++5. **原因検索はCPRを止めずに行う**: 心電図波形、血糖、血液ガス/電解質、POCUS、病歴、内服、透析歴、外傷・出血、窒息・中毒をチームで分担する [3,4]。
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++## 初期対応
++
++- **安全確認**: 感染防護、感電、暴力、薬物・化学物質曝露、狭い場所、床面、医療機器のコードを確認する。安全でなければ人を増やして環境を整える。
++- **反応確認**: 肩をたたき、大きな声で呼びかける。反応がなければ直ちに応援要請に移る。
++- **呼吸確認**: 胸腹部の動き、努力呼吸、死戦期呼吸を確認する。死戦期呼吸は「呼吸あり」と扱わず、心停止を疑う [2]。
++- **脈拍確認**: 医療者は頸動脈などを10秒以内に確認する。確実に触れなければ胸骨圧迫を開始する [2]。
++- **応援要請**: 「心停止疑いです。急変コール、AED/除細動器、救急カート、上級医をお願いします」と具体的に依頼する。
++- **AED/除細動器**: 到着次第パッドを貼り、音声指示またはモニター波形に従う。除細動前後の胸骨圧迫中断を最小にする [1,2,8]。
++- **記録開始**: 発見時刻、CPR開始時刻、初期波形、除細動、薬剤、ROSC、DNAR確認過程、説明相手を記録する。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 心室細動/無脈性心室頻拍 | 早期除細動が転帰に直結する | 突然倒れた、初期波形VF/pVT、AEDがショック適応 |
++| 高 | 低酸素・窒息・気道閉塞 | 換気なしではCPR効果が落ちる | 誤嚥、窒息、喘鳴、チアノーゼ、挿管/気管切開トラブル |
++| 高 | 低容量・出血 | 圧迫だけでは循環が戻りにくい | 外傷、消化管出血、術後、透析後、脱水、腹部膨満 |
++| 高 | 高K血症・低K血症・代謝異常 | 除細動抵抗性やPEAの原因になる | 透析、腎不全、薬剤、広いQRS、血液ガス/電解質異常 |
++| 高 | 緊張性気胸 | 解除しなければ循環が戻らない | 片側呼吸音低下、胸部外傷、人工呼吸中、頸静脈怒張 |
++| 高 | 心タンポナーデ | PEAの可逆的原因 | 外傷、心嚢液、悪性腫瘍、透析、POCUS所見 |
++| 高 | 血栓症 | ACS/肺塞栓は院内心停止の重要原因 | 胸痛、息切れ、DVT、心電図変化、右心負荷 |
++| 中 | 中毒・薬剤 | 特異的治療が転帰を変えることがある | オピオイド、β遮断薬、Ca拮抗薬、三環系抗うつ薬、鎮静薬 |
++| 中 | 低体温 | 通常の判断と薬剤間隔が変わる可能性 | 低体温環境、溺水、体温低下、J波 |
++| 高 | DNAR情報の誤解 | 救命努力の不適切な放棄または本人意思の無視につながる | 「急変時は何もしない」など曖昧な申し送り、指示未確認 |
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 心電図モニター/AED解析 | VF/pVT、PEA、心静止を判定する | 波形確認のために胸骨圧迫を長く止めない |
++| 血糖 | 可逆的な意識障害・代謝異常を拾う | 低血糖補正はCPRや除細動より優先しない |
++| 血液ガス、乳酸、K、Ca、pH | 高/低K、重度アシドーシス、低酸素、循環不全を評価する | 採血待ちで圧迫・換気・除細動を遅らせない |
++| POCUS | 心タンポナーデ、緊張性気胸、右心負荷、循環血液量を推定する | 圧迫中断を増やさない。リズムチェックの短時間で行う |
++| 胸部所見・人工呼吸器確認 | 気道閉塞、チューブ逸脱、片肺換気、気胸を探す | 挿管後も胸郭挙上、EtCO2、聴診で確認する |
++| 診療録・指示簿・ACP文書 | DNAR、治療制限、本人意思を確認する | 研修医単独で口頭情報だけを根拠に中止しない [5,6] |
++| 内服・点滴・透析歴 | 中毒、電解質異常、薬剤性徐脈/ショックを探す | 家族、看護師、薬剤部、持参薬から同時に情報収集する |
++
++## 治療・マネジメント
++
++- **胸骨圧迫**: 心停止と判断したら圧迫から開始する。質の高いCPR、圧迫中断の最小化、早期除細動が基本である [1,2]。
++- **換気**: バッグバルブマスク、酸素、吸引、気道確保を準備する。換気は胸郭挙上を目安に過換気を避ける [2]。
++- **除細動**: VF/pVTなら施設プロトコルに従って除細動し、直後に胸骨圧迫を再開する [1,2]。
++- **薬剤**: ALSではアドレナリン投与が扱われる。日本のPMDA添付文書ではアドレナリン注0.1%シリンジは「心停止の補助治療」に効能があり、蘇生などの緊急時の静注用量・反復間隔が記載されている [7]。実際の投与量、投与経路、タイミングはJRC/AHA/ERCと施設プロトコルに従い、上級医と確認する [1,3,4]。
++- **可逆的原因への介入**: 低酸素なら換気と気道、低容量なら輸液/輸血、緊張性気胸なら減圧、心タンポナーデなら専門対応、高Kなら施設手順に沿った補正、中毒なら解毒・支持療法を検討する [3,4]。
++- **DNAR確認後の対応**: 明確で有効なDNAR指示が確認され、上級医・チームで妥当性を確認した場合、心肺蘇生の不開始または中止を検討する。苦痛緩和、家族対応、看取りのケア、死亡確認の手順は継続する [5,6]。
++- **日本での注意**: 国内ではJRC蘇生ガイドライン2020および日本救急医療財団の救急蘇生法の指針2020が実務標準として使われている。AHA/ERC 2025は最新の国際的整理として参考になるが、薬剤製剤、添付文書、院内急変コール、DNAR運用、死亡確認手順は日本の法制度・施設規程に合わせる。
++
++## 図解
++
++![心肺停止初期確認の全体フロー](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_01.png)
++
++![CPR中に探す可逆的原因](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_02.png)
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## 指導医に確認するポイント
++
++- 胸骨圧迫開始、除細動、気道確保、薬剤投与、原因治療の役割分担を誰が担うか。
++- 初期波形、ショック適応、アドレナリン投与、気道確保のタイミングを施設プロトコル上どう進めるか。
++- DNAR情報がある場合、その根拠は診療録・医師指示・本人意思・家族等の説明内容のどれか。
++- DNARが有効と判断した場合、心肺蘇生以外の治療、苦痛緩和、家族対応、死亡確認をどう進めるか。
++- 心停止の可逆的原因として何を最優先で疑うか。POCUS、採血、輸血、専門科、カテ室、手術室、ECMOチームの要否をどう判断するか。
++
++## 患者説明
++
++- 家族等には、可能な限り上級医と一緒に「心臓と呼吸が止まっている状態として蘇生処置を始めています」と簡潔に説明する。
++- DNAR情報が確認された場合は、「心停止時に心肺蘇生を行うかどうかの方針を確認しています。苦痛を和らげるケアは続けます」と説明する。
++- 情報が曖昧な場合は、「本人の希望や記録を確認しながら、今必要な対応をチームで進めています」と伝え、研修医単独で断定しない。
++- 蘇生中止や看取りの説明は、施設方針に沿って主治医・上級医・チームで行う。
++
++![DNAR情報の扱い](../../assets/diagrams/心肺停止患者で蘇生を開始する前に何を確認するか/心肺停止患者で蘇生を開始する前に何を確認するか_03.png)
++
++## ピットフォール
++
++- 脈拍確認を10秒以上続けて、胸骨圧迫開始が遅れる。
++- 死戦期呼吸を「呼吸あり」と誤認する。
++- AED/除細動器を呼ぶ依頼が曖昧で、到着が遅れる。
++- DNARの有無をカルテで探すためにCPR開始を遅らせる。
++- 「DNARあり」を、酸素、鎮痛、輸液、抗菌薬、ICU相談など全治療の中止と誤解する。
++- 口頭の「急変時は何もしないで」だけで、研修医単独で蘇生を差し控える。
++- 可逆的原因を考えるあまり、圧迫・除細動・換気という基本を乱す。
++- 記録係を置かず、時刻、初期波形、薬剤、DNAR確認過程、説明内容が後から追えなくなる。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急外来でバイタルサイン異常を見たとき何を優先して確認するか]]
++- 関連ノート候補: 院内急変コールの使い方、DNARをどう確認し記録するか、心停止の4H/4T、死亡確認と家族説明、アドレナリン投与の実務
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「DNAR・急変時コミュニケーション」配下の記事として追加候補。
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md` にDNAR運用・ACP関連の記事として追加候補。
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] American Heart Association. Part 7: Adult Basic Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-and-advanced-life-support
++
++[3] American Heart Association. Part 9: Adult Advanced Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
++
++[4] European Resuscitation Council. European Resuscitation Council Guidelines 2025 Adult Advanced Life Support. Resuscitation. 2025;215(Suppl 1):110769. https://doi.org/10.1016/j.resuscitation.2025.110769
++
++[5] 日本集中治療医学会. Do Not Attempt Resuscitation(DNAR)指示のあり方についての勧告. 2016. https://www.jsicm.org/news/news170316.html
++
++[6] 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン. 改訂 2018年3月. https://www.mhlw.go.jp/stf/newpage_02783.html
++
++[7] PMDA. アドレナリン注0.1%シリンジ「テルモ」 医療用医薬品情報. 添付文書 2026年3月17日. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
++
++[8] 厚生労働省. AEDを点検しましょう！ 自動体外式除細動器（AED）の適切な管理等の実施について. 令和6年6月12日時点. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/aed/index.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T11:02:09.625769Z ERROR codex_core::session: failed to record rollout items: thread 019dce8e-8a23-7ad0-b525-d22e79bd593e not found
+tokens used
+277,462
+

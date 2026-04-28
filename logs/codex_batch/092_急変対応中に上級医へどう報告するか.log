@@ -1,0 +1,2551 @@
+[START] 2026-04-27 19:49:36
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 急変対応中に上級医へどう報告するか
+- 実タイトル: 急変対応中に上級医へどう報告するか
+- 説明: SBARを使い、状況・背景・評価・依頼を短く正確に伝える訓練をする。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/DNAR・急変時コミュニケーション
+- 記事ファイル: content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+- 図解保存先: content/assets/diagrams/急変対応中に上級医へどう報告するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/急変対応中に上級医へどう報告するか
+- 図解ファイル接頭辞: 急変対応中に上級医へどう報告するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `急変対応中に上級医へどう報告するか_01.png`, `急変対応中に上級医へどう報告するか_02.png`, `急変対応中に上級医へどう報告するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。UTF-8で読めること、標準見出し、引用番号 `[1]`〜`[10]`、画像リンク先の実在、主要な mojibake パターンなしを確認済みです。
+
+**作成・更新した記事ファイル**
+- [急変対応中に上級医へどう報告するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md)
+
+**作成した図解ファイル**
+- [急変対応中に上級医へどう報告するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
+- [急変対応中に上級医へどう報告するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
+- [急変対応中に上級医へどう報告するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
+
+**確認した日本の主要ソース**
+- JRC蘇生ガイドライン2020: https://www.jrc-cpr.org/jrc-guideline-2020/
+- 日本集中治療医学会 Rapid Response System運用指針: https://doi.org/10.3918/jsicm.2400002
+- 厚生労働省 医療事故情報収集等事業: https://www.mhlw.go.jp/stf/newpage_22786.html
+- 日本医療機能評価機構 医療事故情報収集等事業: https://www.med-safe.jp/
+- PMDA 医療用医薬品 添付文書等情報検索: https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+
+**確認した海外・国際主要ソース**
+- NICE CG50: https://www.nice.org.uk/guidance/cg50
+- Royal College of Physicians NEWS2: https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
+- AHRQ TeamSTEPPS Tools: https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
+- SBAR systematic review: https://doi.org/10.1136/bmjopen-2018-022202
+- SBAR pre/post study: https://doi.org/10.1016/j.resuscitation.2013.03.016
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce8f-1692-7822-920f-8fd406a92eae
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 急変対応中に上級医へどう報告するか
+- 実タイトル: 急変対応中に上級医へどう報告するか
+- 説明: SBARを使い、状況・背景・評価・依頼を短く正確に伝える訓練をする。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/DNAR・急変時コミュニケーション
+- 記事ファイル: content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+- 図解保存先: content/assets/diagrams/急変対応中に上級医へどう報告するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/急変対応中に上級医へどう報告するか
+- 図解ファイル接頭辞: 急変対応中に上級医へどう報告するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `急変対応中に上級医へどう報告するか_01.png`, `急変対応中に上級医へどう報告するか_02.png`, `急変対応中に上級医へどう報告するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:49:37.386872Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用する Skill は、臨床根拠整理に `clinical-evidence-curator`、記事作成に `resident-clinical-question-writer`、図解生成に `imagegen` です。まずテンプレートと既存ノートの形式を確認し、同じ構造で作ります。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | Select-Object -First 40' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'content/80_テンプレート/Template｜クリニカルクエスチョン.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1220ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 1257ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 1267ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+2026-04-27T10:49:50.710518Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.4 seconds
+Output:
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_03.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_02.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_01.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_03.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_02.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_01.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_03.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_02.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_01.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_03.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_02.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_01.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_03.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_02.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_01.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_03.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_02.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_01.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_03.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_02.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_01.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_03.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_02.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_01.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_02.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_01.png
+content\assets\diagrams\けいれん重積状態をどう判断し治療するか\けいれん重積状態をどう判断し治療するか_03.png
+content\assets\diagrams\けいれん重積状態をどう判断し治療するか\けいれん重積状態をどう判断し治療するか_02.png
+content\assets\diagrams\けいれん重積状態をどう判断し治療するか\けいれん重積状態をどう判断し治療するか_01.png
+content\assets\diagrams\けいれん発作を見たら最初に何をするか\けいれん発作を見たら最初に何をするか_03.png
+content\assets\diagrams\けいれん発作を見たら最初に何をするか\けいれん発作を見たら最初に何をするか_02.png
+content\assets\diagrams\けいれん発作を見たら最初に何をするか\けいれん発作を見たら最初に何をするか_01.png
+
+ exited 1 in 1351ms:
+content\80_テンプレート\Template｜薬剤まとめ.md
+content\80_テンプレート\Template｜疾患まとめ.md
+content\80_テンプレート\Template｜検査まとめ.md
+content\80_テンプレート\Template｜手技まとめ.md
+content\80_テンプレート\Template｜当直対応.md
+content\80_テンプレート\Template｜クリニカルクエスチョン.md
+content\80_テンプレート\Template｜MOC.md
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_03.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_02.png
+content\assets\diagrams\喘息発作を救急外来でどう重症度評価するか\喘息発作を救急外来でどう重症度評価するか_01.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_03.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_02.png
+content\assets\diagrams\呼吸困難患者を見たら最初に何をするか\呼吸困難患者を見たら最初に何をするか_01.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_03.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_02.png
+content\assets\diagrams\右下腹部痛で虫垂炎をどう疑うか\右下腹部痛で虫垂炎をどう疑うか_01.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_03.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_02.png
+content\assets\diagrams\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか_01.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_03.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_02.png
+content\assets\diagrams\出血性ショックを疑ったとき輸液と輸血をどう考えるか\出血性ショックを疑ったとき輸液と輸血をどう考えるか_01.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_03.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_02.png
+content\assets\diagrams\免疫不全患者の発熱では何を急ぐべきか\免疫不全患者の発熱では何を急ぐべきか_01.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_03.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_02.png
+content\assets\diagrams\低血糖による意識障害を疑ったらどう対応するか\低血糖による意識障害を疑ったらどう対応するか_01.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_03.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_02.png
+content\assets\diagrams\低血圧患者で輸液を入れてよいかどう判断するか\低血圧患者で輸液を入れてよいかどう判断するか_01.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_03.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_02.png
+content\assets\diagrams\高齢者の発熱で典型症状が乏しいとき何を考えるか\高齢者の発熱で典型症状が乏しいとき何を考えるか_01.png
+content\assets\diagrams\けいれん重積状態をどう判断し治療するか\けいれん重積状態をどう判断し治療するか_03.png
+content\assets\diagrams\けいれん重積状態をどう判断し治療するか\けいれん重積状態をどう判断し治療するか_02.png
+content\assets\diagrams\けいれん重積状態をどう判断し治療するか\けいれん重積状態をどう判断し治療するか_01.png
+content\assets\diagrams\けいれん発作を見たら最初に何をするか\けいれん発作を見たら最初に何をするか_03.png
+content\assets\diagrams\けいれん発作を見たら最初に何をするか\けいれん発作を見たら最初に何をするか_02.png
+content\assets\diagrams\けいれん発作を見たら最初に何をするか\けいれん発作を見たら最初に何をするか_01.png
+
+codex
+テンプレート本文自体に mojibake が残っているため、構造はテンプレートに合わせつつ、見出し名は AGENTS.md の標準ヘッダーにある正常な日本語へ復元して使います。次に既存記事の frontmatter と文体を見ます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw 'content/01_救急・初期対応/呼吸困難患者を見たら最初に何をするか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/01_救急・初期対応' -Recurse -File | Select-Object -First 30 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/00_MOC' -File -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1154ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\熱傷患者で初期輸液はどう考えるか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\熱傷患者の重症度はどう評価するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\腹部外傷で出血を疑ったら何をするか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\薬物中毒を疑ったら最初に何を確認するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\転倒高齢者を救急外来でどう評価するか.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\頭部外傷患者でCTを撮るべき条件は何か.md
+
+2026-04-27T10:50:00.503712Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.2 seconds
+Output:
+Get-Content : パス 'C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\7a138b9893d55185\content\01_救急・初期対応\呼吸困難患者を見たら最初に何をす
+るか.md' が存在しないため検出できません。
+発生場所 行:2 文字:1
++ Get-Content -Raw 'content/01_救急・初期対応/呼吸困難患者を見たら最初に何をするか.md'
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\CodexS...を見たら最初に何をするか.md:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+ exited 1 in 1215ms:
+Get-Content : パス 'C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\7a138b9893d55185\content\01_救急・初期対応\呼吸困難患者を見たら最初に何をす
+るか.md' が存在しないため検出できません。
+発生場所 行:2 文字:1
++ Get-Content -Raw 'content/01_救急・初期対応/呼吸困難患者を見たら最初に何をするか.md'
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\CodexS...を見たら最初に何をするか.md:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+ succeeded in 1180ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜内分泌・代謝.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜医療安全・法律・倫理.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜呼吸器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜外科・整形・皮膚.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜小児・産婦人科.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜心電図・循環器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜感染症・抗菌薬.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜救急・初期対応.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜未分類・インボックス.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜検査・画像・手技.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜消化器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜病棟管理・退院支援.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜研修医の働き方・学習法.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜神経.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜精神・せん妄・睡眠.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜総合入口.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜腎臓・泌尿器.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜膠原病・免疫・アレルギー.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜薬剤・処方・副作用.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜血液・腫瘍・輸血.md
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MOC｜輸液・電解質・酸塩基.md
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\content\\01_救急・初期対応\\ABCDE・一次評価\\救急患者で上級医を呼ぶタイミングはどう判断するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/01_救急・初期対応/DNAR・急変時コミュニケーション' -File -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -LiteralPath 'content/00_MOC/MOC｜救急・初期対応.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 763ms:
+---
+title: "謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・
+description: "遐比ｿｮ蛹ｻ縺御ｸ莠ｺ縺ｧ謚ｱ縺郁ｾｼ縺ｾ縺壹∝些髯ｺ縺ｪ繝舌う繧ｿ繝ｫ縲、BCDE逡ｰ蟶ｸ縲∬ｨｺ譁ｭ譛ｪ遒ｺ螳壹・諤･螟我ｾ九〒譌ｩ繧√↓荳顔ｴ壼現縺ｸ繧ｨ繧ｹ繧ｫ繝ｬ繝ｼ繧ｷ繝ｧ繝ｳ縺吶ｋ縺溘ａ縺ｮ蛻､譁ｭ蝓ｺ貅悶・
+aliases:
+  - "荳顔ｴ壼現繧ｳ繝ｼ繝ｫ"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂繝ｻ逞・｣滓･螟峨〒縲∫比ｿｮ蛹ｻ縺後瑚・蛻・〒縺ｩ縺薙∪縺ｧ隕九ｋ縺九阪→縲後＞縺､荳顔ｴ壼現繧貞他縺ｶ縺九阪ｒ縺ｩ縺・愛譁ｭ縺吶ｋ縺九・
+## 縺ｾ縺夂ｵ占ｫ・
+- **ABCDE縺ｮ縺ｩ繧後°縺檎ｴ邯ｻ縺励◎縺・↑繧峨∬ｨｺ譁ｭ蜷阪′縺､縺丞燕縺ｫ荳顔ｴ壼現繧貞他縺ｶ縲・* 豌鈴％縲∝他蜷ｸ縲∝ｾｪ迺ｰ縲∵э隴倥・逡ｰ蟶ｸ縺ｯ縲∝次蝗讀懃ｴ｢繧医ｊ蜈医↓莠ｺ繧帝寔繧√ｋ蜷亥峙縺ｧ縺ゅｋ縲・1],[2]
+- **NEWS2 5轤ｹ莉･荳翫√∪縺溘・蜊倅ｸ鬆・岼3轤ｹ逶ｸ蠖薙・逡ｰ蟶ｸ縺ｯ縲∝ｰ代↑縺上→繧らｷ頑･繝ｬ繝薙Η繝ｼ縺ｮ豌ｴ貅・*縺ｨ縺励※謇ｱ縺・・EWS2 7轤ｹ莉･荳顔嶌蠖薙∝ｿ・●豁｢繝ｻ蜻ｼ蜷ｸ蛛懈ｭ｢繝ｻ繧ｷ繝ｧ繝・け縺ｧ縺ｯ謨第･繝√・繝縲！CU縲∝ｰる摩遘代ｒ蜷ｫ繧√※蜷梧凾縺ｫ蜍輔￥縲・3],[4]
+- **縲瑚ｨｺ譁ｭ譛ｪ遒ｺ螳壹〒謔ｪ蛹悶＠縺ｦ縺・ｋ縲阪梧､懈渊髯ｰ諤ｧ縺縺梧ｧ伜ｭ舌′縺翫°縺励＞縲阪悟・鄂ｮ蠕後ｂ謾ｹ蝟・＠縺ｪ縺・阪ｂ蜻ｼ縺ｶ逅・罰縺ｫ縺ｪ繧九・* 繧ｹ繧ｳ繧｢繧医ｊ繧り・蠎顔噪諛ｸ蠢ｵ繧貞━蜈医☆繧九・3],[4]
+- **蜻ｼ縺ｶ蜑阪↓螳檎挑縺ｪ髑大挨繧剃ｽ懊ｉ縺ｪ縺・・* 縺ｾ縺壼ｿ懈抄隕∬ｫ九√Δ繝九ち繝ｼ縲・・邏縲・撕閼郁ｷｯ縲∬｡邉悶∝ｿ・崕蝗ｳ縲∝ｿ・ｦ√↑陂・函貅門ｙ繧剃ｸｦ陦後☆繧九・1],[2]
+- **SBAR縺ｧ遏ｭ縺丈ｼ昴∴繧九・* 縲檎憾豕√∬レ譎ｯ縲∬ｩ穂ｾ｡縲∽ｾ晞ｼ縲阪ｒ30-60遘偵〒險縺医ｋ縺ｨ縲∽ｸ顔ｴ壼現縺ｯ譚･繧九∋縺咲ｷ頑･蠎ｦ縺ｨ謖∝盾縺吶∋縺肴ｺ門ｙ繧貞愛譁ｭ縺励ｄ縺吶＞縲・5]
+- 譌･譛ｬ縺ｧ縺ｯRRS縲∵舞諤･繧ｳ繝ｼ繝ｫ縲！CU繧ｳ繝ｼ繝ｫ縲∝ｽ鍋峩荳顔ｴ壼現縺ｸ縺ｮ騾｣邨｡邨瑚ｷｯ縺梧命險ｭ縺ｧ逡ｰ縺ｪ繧九・*繝ｭ繝ｼ繧ｫ繝ｫ縺ｪ襍ｷ蜍募渕貅悶→髮ｻ隧ｱ逡ｪ蜿ｷ繧貞共蜍吝燕縺ｫ遒ｺ隱阪☆繧・*縺薙→縺悟ｮ牙・陦悟虚縺ｧ縺ゅｋ縲・6]
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. **襍､菫｡蜿ｷ縺ｪ繧牙叉繧ｳ繝ｼ繝ｫ**  
+   蠢・●豁｢繝ｻ蜻ｼ蜷ｸ蛛懈ｭ｢縲∵ｰ鈴％髢牙｡槭ヾpO2菴惹ｸ九∝庶邵ｮ譛溯｡蝨ｧ菴惹ｸ九√す繝ｧ繝・け蠕ｴ蛟吶∵э隴倬囿螳ｳ縲√￠縺・ｌ繧薙∵･騾溘↑蜃ｺ陦縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ逍代＞縲・㍾逞・､門す縺ｯ縲∬ｨｺ譁ｭ遒ｺ螳壼燕縺ｫ荳顔ｴ壼現繝ｻ謨第･繝√・繝縺ｸ騾｣邨｡縺吶ｋ縲・1],[2]
+2. **繧ｹ繧ｳ繧｢蛹悶〒縺阪ｋ繧ゅ・縺ｯ繧ｹ繧ｳ繧｢蛹悶☆繧・*  
+   蜻ｼ蜷ｸ謨ｰ縲ヾpO2縲・・邏謚穂ｸ弱∝庶邵ｮ譛溯｡蝨ｧ縲∬ц諡阪∵э隴倥∽ｽ捺ｸｩ繧偵◎繧阪∴縲¨EWS2繧・命險ｭ縺ｮ譌ｩ譛溯ｭｦ蜻翫せ繧ｳ繧｢縺ｧ蜈ｱ騾夊ｨ隱槭↓縺吶ｋ縲・3],[4]
+3. **繧ｹ繧ｳ繧｢縺御ｽ弱￥縺ｦ繧ゅ碁＆蜥梧─縲阪′縺ゅｌ縺ｰ逶ｸ隲・☆繧・*  
+   NICE縺ｯ縲∵が蛹悶Μ繧ｹ繧ｯ縺ｸ縺ｮ蜿榊ｿ懊・繧ｹ繧ｳ繧｢縺縺代〒縺ｪ縺剰・蠎顔噪諛ｸ蠢ｵ縺ｧ繧りｵｷ蜍輔☆縺ｹ縺阪→縺励※縺・ｋ縲・3]
+4. **蜻ｼ縺ｶ蜀・ｮｹ繧担BAR縺ｫ蝨ｧ邵ｮ縺吶ｋ**  
+   S: 菴輔′襍ｷ縺阪※縺・ｋ縺九。: 縺ｩ繧薙↑謔｣閠・°縲、: 菴輔′蜊ｱ縺ｪ縺・→閠・∴繧九°縲ヽ: 菴輔ｒ萓晞ｼ縺吶ｋ縺九√・鬆・〒莨昴∴繧九・5]
+5. **荳顔ｴ壼現繧貞ｾ・▽髢薙↓蜀崎ｩ穂ｾ｡縺吶ｋ**  
+   ABCDE縲√ヰ繧､繧ｿ繝ｫ縲√Δ繝九ち繝ｼ豕｢蠖｢縲∝ｰｿ驥上∫名逞帙∵э隴倥∵､懈渊邨先棡繧呈凾邉ｻ蛻励〒霑ｽ縺・∵が蛹悶☆繧後・蜀阪さ繝ｼ繝ｫ縺吶ｋ縲・
+![荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｮ蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇01.png)
+
+## 蛻晄悄蟇ｾ蠢・
+- **莠ｺ繧貞他縺ｶ**: 荳顔ｴ壼現縲∫恚隴ｷ蟶ｫ繝ｪ繝ｼ繝繝ｼ縲∵舞諤･繝√・繝縲ヽRS縲！CU縲∝ｰる摩遘代∵叛蟆・ｷ壹∵､懈渊驛ｨ縺ｪ縺ｩ縲∵命險ｭ縺ｮ邨瑚ｷｯ縺ｧ蜷梧凾縺ｫ蜍輔°縺吶・- **蝣ｴ謇繧呈紛縺医ｋ**: 蜃ｦ鄂ｮ螳､縲∬・逕溷ｮ､縲√Δ繝九ち繝ｼ蜿ｯ閭ｽ縺ｪ繝吶ャ繝峨・・邏繝ｻ蜷ｸ蠑輔・繝舌ャ繧ｰ繝舌Ν繝悶・繧ｹ繧ｯ繝ｻ髯､邏ｰ蜍募勣繧呈ｺ門ｙ縺吶ｋ縲・- **ABCDE繧貞酔譎ゆｸｦ陦後〒隕九ｋ**: 豌鈴％縺ｮ髢矩壹∝他蜷ｸ謨ｰ縺ｨSpO2縲∝ｾｪ迺ｰ縺ｨ譛ｫ譴｢蜀ｷ諢溘∵э隴倥∽ｽ捺ｸｩ繝ｻ逋ｺ逍ｹ繝ｻ螟門す繧堤｢ｺ隱阪☆繧九・- **譛蟆城剞縺ｮ蜊ｳ譎よ､懈渊**: 陦邉悶・2隱伜ｰ主ｿ・崕蝗ｳ縲∬｡豸ｲ繧ｬ繧ｹ繝ｻ荵ｳ驟ｸ縲∵治陦縲∬｡豸ｲ蝓ｹ鬢翫∝ｰｿ讀懈渊縲∝ｦ雁ｨ蜿榊ｿ懊∝ｿ・ｦ√↑逕ｻ蜒上ｒ逶ｮ逧・挨縺ｫ霑ｽ蜉縺吶ｋ縲・- **險倬鹸縺吶ｋ**: 蜻ｼ繧薙□譎ょ綾縲∝他繧薙□逶ｸ謇九∽ｼ昴∴縺溷・螳ｹ縲∬ｿ皮ｭ斐√ヰ繧､繧ｿ繝ｫ謗ｨ遘ｻ縲∝・鄂ｮ縺ｸ縺ｮ蜿榊ｿ懊ｒ谿九☆縲３RS驕狗畑縺ｧ縺ｯ襍ｷ蜍穂ｺ倶ｾ九・繝・・繧ｿ蜿朱寔縺ｨ謖ｯ繧願ｿ斐ｊ繧る㍾隕√〒縺ゅｋ縲・6]
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 蠢・●豁｢繝ｻ蜻ｼ蜷ｸ蛛懈ｭ｢蜑咲憾諷・| 謨ｰ蛻・腰菴阪〒霆｢蟶ｰ縺悟､峨ｏ繧・| 蜿榊ｿ懊↑縺励∫焚蟶ｸ蜻ｼ蜷ｸ縲∬ц諡堺ｸ肴・縲∝ｾ占ц繝ｻ鬆ｻ閼医√メ繧｢繝弱・繧ｼ |
+| 鬮・| 謨苓｡逞・・謨苓｡逞・ｧ繧ｷ繝ｧ繝・け | 霑・溯ｩ穂ｾ｡縲∝淹鬢翫∵蒲闖瑚脈縲∝・譛溯・逕溘！CU蛻､譁ｭ縺悟ｿ・ｦ・| 諢滓沒逍代＞縲；CS菴惹ｸ九∝他蜷ｸ謨ｰ蠅怜刈縲∝庶邵ｮ譛溯｡蝨ｧ菴惹ｸ九∽ｹｳ驟ｸ荳頑・縲∝ｰｿ驥丈ｽ惹ｸ・[7] |
+| 鬮・| 諤･諤ｧ蜀逞・咏ｾ､繝ｻ閾ｴ豁ｻ逧・ｸ肴紛閼・| ECG縺ｨ蜀咲′豬√・髯､邏ｰ蜍輔・驕・ｌ縺悟些髯ｺ | 閭ｸ逞帙∝・豎励∝､ｱ逾槭ヾT螟牙喧縲∝ｺ・ｯ・↑荳肴紛閼・|
+| 鬮・| 閼ｳ蜊剃ｸｭ繝ｻ鬆ｭ闢句・蜃ｺ陦 | 譎る俣萓晏ｭ倥・豐ｻ逋ゅ→豌鈴％邂｡逅・′髢｢繧上ｋ | 迚・ｺｻ逞ｺ縲∝､ｱ隱槭∫ｪ∫┯縺ｮ鬆ｭ逞帙∵э隴倬囿螳ｳ縲∵蒲蜃晏崋阮ｬ |
+| 鬮・| 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ | 豌鈴％豬ｮ閻ｫ繝ｻ繧ｷ繝ｧ繝・け縺ｸ諤･騾溘↓騾ｲ繧 | 阨・ｺｻ逍ｹ縲∝迄魑ｴ縲∬｡蝨ｧ菴惹ｸ九∵ｶ亥喧蝎ｨ逞・憾縲∵屎髴ｲ豁ｴ |
+| 鬮・| 螟ｧ蜃ｺ陦繝ｻ螟ｧ蜍戊ц隗｣髮｢繝ｻ閧ｺ蝪樊薙・邱雁ｼｵ諤ｧ豌苓・ | 蛻晄悄逕ｻ蜒上′縺昴ｍ縺・燕縺ｫ繧ｷ繝ｧ繝・け蛹悶☆繧・| 閭ｸ閭碁Κ逞帙∝他蜷ｸ蝗ｰ髮｣縲∫援蛛ｴ蜻ｼ蜷ｸ髻ｳ菴惹ｸ九・ｸ髱呵ц諤貞ｼｵ縲∝､門す縲．VT繝ｪ繧ｹ繧ｯ |
+| 荳ｭ | 菴手｡邉悶・髮ｻ隗｣雉ｪ逡ｰ蟶ｸ繝ｻ阮ｬ迚ｩ荳ｭ豈・| 豐ｻ逋ょ庄閭ｽ縺縺瑚ｦ矩・☆縺ｨ諢剰ｭ倬囿螳ｳ繝ｻ荳肴紛閼・| 陦邉也焚蟶ｸ縲＿T蟒ｶ髟ｷ縲∝ｾ占ц縲∫ｸｮ迸ｳ縲∵恪阮ｬ豁ｴ |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 繝舌う繧ｿ繝ｫ蜀肴ｸｬ螳壹¨EWS2/譁ｽ險ｭ繧ｹ繧ｳ繧｢ | 謔ｪ蛹悶・螳｢隕ｳ蛹悶∽ｸ顔ｴ壼現縺ｸ縺ｮ蜈ｱ騾夊ｨ隱・| 繧ｹ繧ｳ繧｢縺ｯ閾ｨ蠎雁愛譁ｭ繧堤ｽｮ縺肴鋤縺医↑縺・る＆蜥梧─縺後≠繧後・菴弱せ繧ｳ繧｢縺ｧ繧ら嶌隲・☆繧九・3],[4] |
+| 陦邉・| 諢剰ｭ倬囿螳ｳ繝ｻ縺代＞繧後ｓ繝ｻ逋ｺ豎励・蜿ｯ騾・屏蟄・| 謖・・陦邉悶□縺代〒邨ゅｏ繧峨★縲∝次蝗縺ｨ蜀堺ｽ惹ｸ九ｒ遒ｺ隱阪☆繧九・|
+| 12隱伜ｰ主ｿ・崕蝗ｳ繝ｻ繝｢繝九ち繝ｼ | ACS縲∽ｸ肴紛閼医・ｫ婁陦逞・＿T蟒ｶ髟ｷ | 閭ｸ逞帙↑縺励・ACS繧・崕隗｣雉ｪ逡ｰ蟶ｸ繧ゅ≠繧九・|
+| 陦豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ | 菴朱・邏縲∵鋤豌嶺ｸ榊・縲∽ｻ｣隰晄ｧ繧｢繧ｷ繝峨・繧ｷ繧ｹ縲∝ｾｪ迺ｰ荳榊・ | 謨苓｡逞・桝縺・〒縺ｯ荵ｳ驟ｸ貂ｬ螳壹→蜀崎ｩ穂ｾ｡縺悟・譛溷ｯｾ蠢懊・荳驛ｨ縺ｫ縺ｪ繧九・7] |
+| 謗｡陦縲∬｡豸ｲ蝓ｹ鬢翫∝ｰｿ繝ｻ蝟逞ｰ縺ｪ縺ｩ | 諢滓沒縲∬ｲｧ陦縲・崕隗｣雉ｪ縲∬・閧晄ｩ溯・縲∝・蝗ｺ | 謚苓曙阮ｬ髢句ｧ九ｒ荳榊ｿ・ｦ√↓驕・ｉ縺帙↑縺・ょ淹鬢頑治蜿悶→蛻晄悄豐ｻ逋ゅｒ荳ｦ陦後☆繧九・7],[8] |
+| 逕ｻ蜒乗､懈渊 | 豌苓・縲∬ぜ轤弱∝・陦縲∬ｧ｣髮｢縲∬┻蜊剃ｸｭ縲∬・驛ｨ逍ｾ謔｣ | 荳榊ｮ牙ｮ壽ぅ閠・ｒ讀懈渊螳､縺ｸ蜍輔°縺吝燕縺ｫ縲∵成騾∝庄蜷ｦ繧剃ｸ顔ｴ壼現縺ｨ豎ｺ繧√ｋ縲・|
+
+![隕矩・＠繧呈ｸ帙ｉ縺吝・隧穂ｾ｡繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇02.png)
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **譛蛻昴・豐ｻ逋ゅ・縲瑚ｨｺ譁ｭ遒ｺ螳壹阪〒縺ｯ縺ｪ縺上檎ｴ邯ｻ縺ｮ莠磯亟縲阪°繧牙ｧ九ａ繧九・* 驟ｸ邏縲∵ｰ鈴％遒ｺ菫晄ｺ門ｙ縲∽ｽ謎ｽ阪∝精蠑輔・撕閼郁ｷｯ縲∬ｼｸ豸ｲ縲∝悸霑ｫ豁｢陦縲∽ｽ手｡邉冶｣懈ｭ｣縲・勁邏ｰ蜍募勣貅門ｙ縺ｪ縺ｩ繧偵∽ｸ顔ｴ壼現繧貞他縺ｳ縺ｪ縺後ｉ騾ｲ繧√ｋ縲・1],[2]
+- **謨苓｡逞・桝縺・〒縺ｯ縲∬ｿ・溯ｩ穂ｾ｡縲∽ｹｳ驟ｸ縲∝淹鬢翫∫ｵ碁ｨ鍋噪謚苓曙阮ｬ縲∵─譟灘ｷ｣謗｢邏｢縲∝・譛溯・逕溘ｒ繧ｻ繝・ヨ縺ｧ閠・∴繧九・* J-SSCG2024縺ｯ縲∵─譟薙→閾灘勣髫懷ｮｳ繧堤桝縺｣縺溘ｉ霑・溯ｩ穂ｾ｡縺ｨ蛻晄悄豐ｻ逋ゅヰ繝ｳ繝峨Ν繧定｡後≧讒区・繧堤､ｺ縺励※縺・ｋ縲・7]
+- **譏・悸阮ｬ縲∬ｼｸ陦縲・式髱吶∵ｰ礼ｮ｡謖ｿ邂｡縲∵蒲陦譬鍋凾豕輔∽ｾｵ隘ｲ逧・・鄂ｮ縺ｯ荳莠ｺ縺ｧ髢句ｧ九＠縺ｪ縺・・* 蠢・ｦ∵ｧ縺瑚ｿｫ繧九⊇縺ｩ縲∽ｸ顔ｴ壼現繝ｻ蟆る摩遘代・ICU縺ｸ譌ｩ縺上▽縺ｪ縺舌・- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*: NEWS2縺ｯ譛臥畑縺ｪ蜈ｱ騾夊ｨ隱槭□縺後∝嵜蜀・・譁ｽ險ｭ縺ｧ讓呎ｺ門喧縺輔ｌ縺滓ｳ慕噪繝ｻ蛻ｶ蠎ｦ逧・ｵｷ蜍募渕貅悶〒縺ｯ縺ｪ縺・３RS縺ｮ譛臥┌縲∵舞諤･螟匁擂縺ｮ謖・尚邉ｻ邨ｱ縲！CU蜿励￠蜈･繧後∝ｽ鍋峩蟆る摩遘代∬ｼｸ陦繝ｻ騾蠖ｱ繝ｻ骼ｮ髱吶・謇ｿ隱肴焔鬆・・譁ｽ險ｭ縺斐→縺ｫ逡ｰ縺ｪ繧九・3],[6]
+- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*: 繝弱Ν繧｢繝峨Ξ繝翫Μ繝ｳ繧・い繝峨Ξ繝翫Μ繝ｳ縺ｯPMDA豺ｻ莉俶枚譖ｸ荳翫ｂ繧ｷ繝ｧ繝・け繝ｻ蠢・●豁｢縺ｪ縺ｩ縺ｧ謇ｱ繧上ｌ繧玖脈蜑､縺縺後・←蠢懊∵兜荳守ｵ瑚ｷｯ縲∝ｸ碁㊧縲√Δ繝九ち繝ｪ繝ｳ繧ｰ縲∝憶菴懃畑縲∵命險ｭ繝励Ο繝医さ繝ｫ縺ｮ遒ｺ隱阪′蠢・医〒縺ゅｋ縲ら比ｿｮ蛹ｻ蜊倡峡縺ｮ蛻､譁ｭ縺ｧ謚穂ｸ手ｨｭ險医＠縺ｪ縺・・9],[10]
+- **繧ｨ繧ｹ繧ｫ繝ｬ繝ｼ繧ｷ繝ｧ繝ｳ蠕後ｂ閾ｪ蛻・・蠖ｹ蜑ｲ繧呈戟縺､縲・* 繝舌う繧ｿ繝ｫ謗ｨ遘ｻ繧定ｪｭ繧縲∝ｮｶ譌乗ュ蝣ｱ繧帝寔繧√ｋ縲∵､懈渊繧定ｿｽ縺・∵兜阮ｬ豁ｴ縺ｨ繧｢繝ｬ繝ｫ繧ｮ繝ｼ繧堤｢ｺ隱阪☆繧九∬ｨ倬鹸菫ゅ↓縺ｪ繧九∵成騾∵ｺ門ｙ繧偵☆繧九・
+## 蝗ｳ隗｣
+
+![荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｮ蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇01.png)
+
+![隕矩・＠繧呈ｸ帙ｉ縺吝・隧穂ｾ｡繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇02.png)
+
+![荳顔ｴ壼現繧ｳ繝ｼ繝ｫ縺ｮSBAR縺ｨ謔｣閠・ｪｬ譏讃(../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 縺薙・譁ｽ險ｭ縺ｧ縲悟叉繧ｳ繝ｼ繝ｫ縲阪軍RS襍ｷ蜍輔阪栗CU逶ｸ隲・阪↓縺ｪ繧句・菴鍋噪縺ｪ繝舌う繧ｿ繝ｫ繝ｻ逞・憾繝ｻ繧ｹ繧ｳ繧｢縺ｯ菴輔°縲・- NEWS2繧・劼蜀・掠譛溯ｭｦ蜻翫せ繧ｳ繧｢繧偵←縺ｮ蝣ｴ髱｢縺ｧ菴ｿ縺・√←縺ｮ轤ｹ謨ｰ縺ｧ隱ｰ縺ｫ騾｣邨｡縺吶ｋ縺九・- 謨第･螟匁擂縺ｧ險ｺ譁ｭ譛ｪ遒ｺ螳壹・縺ｾ縺ｾ蟶ｰ螳・ｒ讀懆ｨ弱＠縺ｦ繧医＞譚｡莉ｶ縲∬ｦｳ蟇溷・髯｢縺ｫ縺吶ｋ譚｡莉ｶ縺ｯ菴輔°縲・- 謨苓｡逞・桝縺・∬・逞帙∬┻蜊剃ｸｭ逍代＞縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ縲∝､門す縲∝､ｧ蜃ｺ陦縺ｧ蟆る摩遘代∈蜷梧凾騾｣邨｡縺吶ｋ蝓ｺ貅悶・菴輔°縲・- 霈ｸ豸ｲ縲∵・蝨ｧ阮ｬ縲∵蒲闖瑚脈縲・式髱吶∬ｼｸ陦縲・蠖ｱCT縲∵ｰ礼ｮ｡謖ｿ邂｡縺ｮ譁ｽ險ｭ繝励Ο繝医さ繝ｫ縺ｨ縲∫比ｿｮ蛹ｻ縺悟腰迢ｬ縺ｧ陦後▲縺ｦ繧医＞遽・峇縺ｯ縺ｩ縺薙∪縺ｧ縺九・
+## 謔｣閠・ｪｬ譏・
+- 縲檎憾諷九′荳榊ｮ牙ｮ壹↑縺溘ａ縲∝次蝗繧定ｪｿ縺ｹ縺ｪ縺後ｉ隍・焚縺ｮ蛹ｻ蟶ｫ繝ｻ逵玖ｭｷ蟶ｫ縺ｧ蟇ｾ蠢懊＠縺ｾ縺吶ゅ・- 縲檎樟譎らせ縺ｧ縺ｯ險ｺ譁ｭ縺檎｢ｺ螳壹＠縺ｦ縺・↑縺・Κ蛻・′縺ゅｊ縺ｾ縺吶′縲∝些髯ｺ縺ｪ逞・ｰ励ｒ隕矩・＆縺ｪ縺・ｈ縺・↓讀懈渊縺ｨ蜀崎ｩ穂ｾ｡繧帝ｲ繧√∪縺吶ゅ・- 縲悟ｿ・ｦ√↓蠢懊§縺ｦ縲・寔荳ｭ豐ｻ逋ょｮ､縲∝ｰる摩遘代∝挨縺ｮ讀懈渊螳､縺ｸ遘ｻ蜍輔＠縺ｦ隧ｳ縺励￥蟇ｾ蠢懊＠縺ｾ縺吶ゅ・- 縲後＃螳ｶ譌上↓遒ｺ隱阪＠縺溘＞逞・ｭｴ繧・脈縺後≠繧翫∪縺吶ょ・縺九ｋ遽・峇縺ｧ謨吶∴縺ｦ縺上□縺輔＞縲ゅ・
+![荳顔ｴ壼現繧ｳ繝ｼ繝ｫ縺ｮSBAR縺ｨ謔｣閠・ｪｬ譏讃(../../assets/diagrams/謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺・謨第･謔｣閠・〒荳顔ｴ壼現繧貞他縺ｶ繧ｿ繧､繝溘Φ繧ｰ縺ｯ縺ｩ縺・愛譁ｭ縺吶ｋ縺祇03.png)
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- **縲後∪縺險ｺ譁ｭ縺後▽縺・※縺・↑縺・°繧牙他縺ｹ縺ｪ縺・阪→閠・∴繧九・* 蜻ｼ縺ｶ逅・罰縺ｯ險ｺ譁ｭ蜷阪〒縺ｯ縺ｪ縺上・㍾逞・ｺｦ縲∽ｸ咲｢ｺ螳滓ｧ縲∵が蛹夜溷ｺｦ縺ｧ縺ゅｋ縲・- **蜻ｼ縺ｶ蜑阪↓讀懈渊繧偵◎繧阪∴繧医≧縺ｨ縺励※譎る俣繧貞､ｱ縺・・* 荳榊ｮ牙ｮ壽ぅ閠・〒縺ｯ縲∵､懈渊繧ｪ繝ｼ繝繝ｼ繧医ｊ蠢懈抄隕∬ｫ九′蜈医↓縺ｪ繧九％縺ｨ縺後≠繧九・- **SpO2繧・｡蝨ｧ縺縺代ｒ隕九ｋ縲・* 蜻ｼ蜷ｸ謨ｰ縲∵э隴倥∝ｰｿ驥上∵忰譴｢蜀ｷ諢溘∫坩閹壹∫名逞帙・螟牙喧縺悟・縺ｫ謔ｪ蛹悶ｒ遉ｺ縺吶％縺ｨ縺後≠繧九・- **縲梧､懈渊髯ｰ諤ｧ縲阪ｒ螳牙・縺ｨ隱､隗｣縺吶ｋ縲・* 蛻晏屓蠢・崕蝗ｳ縲∝・蝗曚T縲∝・蝗櫁｡豸ｲ讀懈渊縺碁匆諤ｧ縺ｧ繧ゅ∫裸迥ｶ縺ｮ騾ｲ陦後ｄ蜀崎ｩ穂ｾ｡縺ｧ譁ｹ驥昴・螟峨ｏ繧九・- **髮ｻ隧ｱ縺ｧ萓晞ｼ蜀・ｮｹ縺梧尠譏ｧ縺ｫ縺ｪ繧九・* 縲瑚ｦ九↓譚･縺ｦ縺ｻ縺励＞縲阪御ｻ翫☆縺先擂縺ｦ縺ｻ縺励＞縲阪栗CU驕ｩ蠢懊ｒ逶ｸ隲・＠縺溘＞縲阪梧諺邂｡貅門ｙ繧剃ｸ邱偵↓蛻､譁ｭ縺励◆縺・阪∪縺ｧ險縺・・- **謔｣閠・・螳ｶ譌剰ｪｬ譏弱ｒ蠕悟屓縺励↓縺励☆縺弱ｋ縲・* 荳咲｢ｺ螳滓ｧ縺ｨ邱頑･諤ｧ繧堤洒縺丞・譛峨＠縲∵､懈渊繝ｻ蜃ｦ鄂ｮ繝ｻ遘ｻ蜍輔・蜷梧э縺ｨ諠・ｱ蜿朱寔繧剃ｸｦ陦後☆繧九・
+## 髢｢騾｣繝弱・繝・
+- 迴ｾ譎らせ縺ｧ遒ｺ隱肴ｸ医∩縺ｮ髢｢騾｣繝弱・繝医↑縺励・- 髢｢騾｣繝弱・繝亥呵｣・ 縲窟BCDE隧穂ｾ｡縺ｮ騾ｲ繧∵婿縲阪後す繝ｧ繝・け謔｣閠・・蛻晄悄蟇ｾ蠢懊阪梧風陦逞・ｒ逍代≧謨第･謔｣閠・・蛻晄悄蟇ｾ蠢懊阪梧舞諤･螟匁擂縺ｧ蟶ｰ螳・＆縺帙※繧医＞縺玖ｿｷ縺・→縺阪・蛻､譁ｭ縲阪・
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md`
+- `content/00_MOC/MOC・懷現逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・md`
+- `content/00_MOC/MOC・懃羅譽溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 譌･譛ｬ陂・函蜊碑ｭｰ莨・ JRC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[2] American Heart Association. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult Basic Life Support. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-and-advanced-life-support
+
+[3] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. NICE guideline CG50. https://www.nice.org.uk/guidance/cg50
+
+[4] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
+
+[5] Agency for Healthcare Research and Quality. TeamSTEPPS: Tool: SBAR. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html
+
+[6] 荳ｭ譚台ｺｬ螟ｪ, 鬟ｯ蟆ｾ邏比ｸ驛・ 鮖ｿ轢ｬ髯ｽ荳, 縺ｻ縺・ Rapid Response System驕狗畑謖・・. 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨夐尅隱・ 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
+
+[7] 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨・ 譌･譛ｬ謨第･蛹ｻ蟄ｦ莨・ 譌･譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2024・・-SSCG2024・・ 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨夐尅隱・ 2024;31(Suppl):S1165-S1313. https://doi.org/10.3918/jsicm.2400001
+
+[8] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. https://doi.org/10.1007/s00134-021-06506-y
+
+[9] PMDA. 繝弱Ν繧｢繝峨Μ繝翫Μ繝ｳ豕ｨ1mg 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451401A1034?user=1
+
+[10] PMDA. 繧｢繝峨Ξ繝翫Μ繝ｳ豕ｨ0.1%繧ｷ繝ｪ繝ｳ繧ｸ縲後ユ繝ｫ繝｢縲・蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G1040?user=1
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲・
+
+ succeeded in 776ms:
+---
+title: "MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・
+description: "遐比ｿｮ蛹ｻ蜷代￠謨第･繝ｻ蛻晄悄蟇ｾ蠢懊け繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜈･蜿｣縲・
+aliases: []
+tags:
+  - 遞ｮ鬘・MOC
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・
+## 蜈･蜿｣
+
+- 縺薙％縺ｫ謨第･繝ｻ蛻晄悄蟇ｾ蠢懊・CQ繧定ｿｽ蜉縺吶ｋ縲・
+## 譛ｪ謨ｴ逅・・逋ｺ螻募呵｣・
+- 繧ｷ繝ｧ繝・け繧堤桝縺｣縺溘→縺肴怙蛻昴↓菴輔ｒ縺吶ｋ縺・- 諢剰ｭ倬囿螳ｳ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ髯､螟悶☆繧九°
+
+
+ succeeded in 886ms:
+web search: 
+web search: 日本 急変時 報告 SBAR 医療安全 ガイドライン RRS 上級医 報告
+web search: 
+web search: WHO patient safety curriculum guide communication SBAR handover
+web search: 
+web search: 医療事故情報収集等事業 急変 報告 連携 上級医
+web search: 
+web search: SBAR systematic review patient safety communication hospital doi
+codex
+根拠は「急変認識・エスカレーション」と「構造化コミュニケーション」に分けて集めました。日本側は JRC、RRS運用指針、厚労省/医療事故情報収集等事業を軸にし、海外側は AHRQ TeamSTEPPS、NICE CG50、NEWS2、SBAR研究を使います。
+codex
+3枚ともラスター画像として生成でき、表示上の主要テキストは判読可能です。次に生成物をプロジェクト内の指定ディレクトリへ移し、記事本文を書き込みます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path $env:USERPROFILE'"\\.codex -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/assets/diagrams' -Directory | Where-Object {"'$_.Name -eq '"'急変対応中に上級医へどう報告するか'} | Select-Object FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath 'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 867ms:
+False
+
+ succeeded in 990ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+
+
+
+2026-04-27T10:53:55.102915Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 3.6 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce8e-1644-78f0-8ce2-0df69733acbb\ig_0d97688c358ffb750169ef3fef84088191955...
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3ffa40208191a17...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3fc9cc44819187a...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3f824bec81918a5...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef3fbd746c8191a9c...
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3fbff5d081919c6...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-1644-78f0-8ce2-0df69733acbb\ig_0d97688c358ffb750169ef3fa4a1f481918ca...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3f8d0618819194b...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3f8cd6a881918c9...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3f6ccaac81919d1...
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f8ab7488191866...
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3f8177988191a15...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path $env:USERPROFILE\.codex -Recurse -File -Include * ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 3575ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce8e-1644-78f0-8ce2-0df69733acbb\ig_0d97688c358ffb750169ef3fef84088191955...
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3ffa40208191a17...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3fc9cc44819187a...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-d446-71d0-a060-e1f5fbb1b5be\ig_0b3ebc9d196b22aa0169ef3f824bec81918a5...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef3fbd746c8191a9c...
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3fbff5d081919c6...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-1644-78f0-8ce2-0df69733acbb\ig_0d97688c358ffb750169ef3fa4a1f481918ca...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3f8d0618819194b...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3f8cd6a881918c9...
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3f6ccaac81919d1...
+C:\Users\mtmoi\.codex\generated_images\019dce8d-48f3-75f0-9744-38b1109c5d42\ig_0abd288f8f90e5300169ef3f8ab7488191866...
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3f8177988191a15...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path $env:USERPROFILE\.codex -Recurse -File -Include * ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8f-1692-7822-920f-8fd406a92eae' -File | Sort-Object LastWriteTime | ForEach-Object { "'$_.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8e-1644-78f0-8ce2-0df69733acbb' -File | Sort-Object LastWriteTime | ForEach-Object { "'$_.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8e-8a23-7ad0-b525-d22e79bd593e' -File | Sort-Object LastWriteTime | ForEach-Object { "'$_.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 903ms:
+C:\Users\mtmoi\.codex\generated_images\019dce8e-1644-78f0-8ce2-0df69733acbb\ig_0d97688c358ffb750169ef3f4906088191a9e65e36e9ff0e92.png
+C:\Users\mtmoi\.codex\generated_images\019dce8e-1644-78f0-8ce2-0df69733acbb\ig_0d97688c358ffb750169ef3fa4a1f481918ca5f4fd2d1f0196.png
+C:\Users\mtmoi\.codex\generated_images\019dce8e-1644-78f0-8ce2-0df69733acbb\ig_0d97688c358ffb750169ef3fef8408819195598f31c79ced83.png
+
+ succeeded in 934ms:
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3f8177988191a15bbe11359fe296.png
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3fbff5d081919c6d6f8d8e24df67.png
+C:\Users\mtmoi\.codex\generated_images\019dce8f-1692-7822-920f-8fd406a92eae\ig_0644ee5af6bd18660169ef3ffa40208191a17276b9170c6a73.png
+
+ succeeded in 937ms:
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3f6ccaac81919d1b70cdcb8cea81.png
+C:\Users\mtmoi\.codex\generated_images\019dce8e-8a23-7ad0-b525-d22e79bd593e\ig_07b26dfb090e82000169ef3fc9cc44819187ac55097773b55a.png
+
+web search: 
+web search: 
+web search: 
+web search: AHRQ TeamSTEPPS SBAR tool
+web search: 
+web search: JRC 蘇生ガイドライン2020 チームワーク コミュニケーション BLS ALS
+web search: 
+web search: De Meester SBAR improves nurse-physician communication reduces unexpected death DOI Resuscitation 2013
+codex
+記事本文は、薬剤や処置の指示ではなく「急変時の情報整理と依頼の型」に絞ります。日本での注意は、RRS/院内急変コールの起動基準、当直体制、薬剤名・用量確認は施設プロトコルとPMDA添付文書に従う点として明示します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content/assets/diagrams/急変対応中に上級医へどう報告するか'; New-Item -ItemType Directory -Force -LiteralPath "'$dest | Out-Null; Copy-Item -LiteralPath '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8f-1692-7822-920f-8fd406a92eae\\ig_0644ee5af6bd18660169ef3f8177988191a15bbe11359fe296.png' -Destination (Join-Path "'$dest '"'急変対応中に上級医へどう報告するか_01.png') -Force; Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8f-1692-7822-920f-8fd406a92eae\\ig_0644ee5af6bd18660169ef3fbff5d081919c6d6f8d8e24df67.png' -Destination (Join-Path "'$dest '"'急変対応中に上級医へどう報告するか_02.png') -Force; Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce8f-1692-7822-920f-8fd406a92eae\\ig_0644ee5af6bd18660169ef3ffa40208191a17276b9170c6a73.png' -Destination (Join-Path "'$dest '"'急変対応中に上級医へどう報告するか_03.png') -Force; Get-ChildItem -LiteralPath "'$dest -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 954ms:
+
+Name                      Length
+----                      ------
+急変対応中に上級医へどう報告するか_01.png 1587077
+急変対応中に上級医へどう報告するか_02.png 1139626
+急変対応中に上級医へどう報告するか_03.png 1391513
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:90
++ ... 級医へどう報告するか'; New-Item -ItemType Directory -Force -LiteralPath $dest | ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+codex
+指定パスの画像実在を確認しました。これから Markdown を新規作成し、本文中の画像リンクはすべて指定された相対パスで張ります。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\DNAR・急変時コミュニケーション\急変対応中に上級医へどう報告するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..88dec65d05544b24bf6b1738d58b5a5a900b7834
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+@@ -0,0 +1,161 @@
++---
++title: "急変対応中に上級医へどう報告するか"
++description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
++aliases:
++  - "急変時SBAR報告"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急変対応中に上級医へどう報告するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急変対応中に上級医へどう報告するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
++
++## クリニカルクエスチョン
++
++急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
++
++## まず結論
++
++- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
++- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
++- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
++- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
++- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
++- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++## 判断の型
++
++1. **先に人を呼ぶか判断する**  
++   心停止、呼吸停止、ショック、意識障害、けいれん、急速な出血、気道閉塞疑いでは、報告文を整える前に応援要請・急変コール・RRS起動を考える。JRC蘇生ガイドラインは蘇生場面での早期認識とチーム対応を重視している[1]。
++2. **SBARの前に「場所」と「来てほしい」を言う**  
++   電話の冒頭は「○病棟○号室、今すぐ来てください」。相手が移動を始めてからSBARを続ける。
++3. **数値は現在値と変化をセットにする**  
++   「血圧80/50、普段は120台」「SpO2 88%、酸素5 Lで92%」「GCS E3V4M6からE2V2M5」など、悪化速度が伝わる形にする。
++4. **Rは3択で考える**  
++   「来てください」「指示ください」「相談先を一緒に決めてください」。この3つのどれかを明示する。
++5. **指示は復唱して記録する**  
++   電話指示はCheck-backで復唱し、時刻、相手、指示内容、自分の実施内容、再評価結果を残す[8]。
++
++## 初期対応
++
++- **安全確保と役割分担:** 患者のもとを離れず、看護師・同僚・救急カート・モニター・酸素・吸引・静脈路を同時に依頼する。
++- **ABCDEで崩れている場所を1つ言えるようにする:** A 気道、B 呼吸、C 循環、D 意識、E 外表・体温。NICE CG50は急性悪化を見逃さないため、観察値を記録し、track and trigger systemに結びつけることを推奨している[6]。
++- **報告前に最低限そろえる:** 場所、患者名/年齢、主病名、急変時刻、バイタル、酸素投与、意識、直近の処置、アレルギー、DNAR/治療方針の有無。
++- **迷ったら「不完全なSBAR」でよい:** すべて調べてから呼ぶのではなく、「背景は確認中ですが、低血圧が進んでいます。すぐ来てください」と言う。
++- **患者・家族への短い説明:** 「状態が急に悪くなったため、複数人で確認し、上級医にも来てもらっています」と不確実性と対応中であることを共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状態 | 報告で必ず入れること | 依頼の例 |
++|---|---|---|---|
++| 高 | 心停止・呼吸停止寸前 | 反応、呼吸、脈、CPR/AEDの状況 | 「コードを起動しました。蘇生チームとして来てください」 |
++| 高 | 気道閉塞・重症呼吸不全 | SpO2、呼吸数、酸素量、喘鳴/陥没呼吸 | 「気道確保と挿管適応を一緒に判断してください」 |
++| 高 | ショック | 血圧、脈拍、冷汗、尿量、乳酸、輸液反応 | 「ショックです。昇圧薬/ICU相談を含めて来てください」 |
++| 高 | 脳卒中・けいれん・意識障害 | 最終健常時刻、GCS、瞳孔、血糖、けいれん持続 | 「脳卒中/けいれん重積を疑い、専門科連絡を相談したいです」 |
++| 中 | 薬剤・輸液・処置関連 | 薬剤名、用量、投与時刻、ルート、アレルギー | 「薬剤関連の可能性があります。添付文書と院内手順を確認中です」 |
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++## 検査
++
++| 確認項目 | 目的 | 報告での言い方 |
++|---|---|---|
++| バイタル再測定 | 悪化速度と治療反応を見る | 「血圧は5分で95から78へ低下しています」 |
++| モニター/心電図 | 致死的不整脈・虚血の示唆 | 「モニター上VT疑い、12誘導は準備中です」 |
++| 血糖 | 意識障害の可逆因子 | 「血糖は58 mg/dLで補正中です」 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝異常 | 「乳酸上昇があり、ショックを疑っています」 |
++| 画像・培養・採血 | 原因検索 | 「撮影へ動かす安全性を相談したいです」 |
++
++検査は報告を遅らせる理由にしない。NICE CG50の考え方では、観察値の異常を認識したら、重症度に応じて反応する体制へつなげることが重要である[6]。
++
++## 治療・マネジメント
++
++- **報告しながら初期介入を進める:** 酸素、モニター、静脈路、体位、吸引、低血糖補正、出血圧迫など、施設で研修医が実施してよい範囲を確認しておく。
++- **薬剤は「一般名・量・単位・時刻・反応」で報告する:** 「アドレナリンを使いました」だけでなく、製剤、濃度、投与量、投与経路、時刻を言う。日本では医薬品の効能・用法・禁忌・注意はPMDAの添付文書情報で確認できる[5]。
++- **日本での注意:** このCQは薬剤選択や用量を決める記事ではない。アドレナリン、昇圧薬、鎮静薬、抗菌薬、輸血などの適応・用量・保険適用・承認内容は、院内プロトコル、各診療ガイドライン、PMDA添付文書、上級医判断に従う。
++- **RRSの使い方を施設内で確認する:** 日本集中治療医学会のRRS運用指針は、病状増悪を早期に察知し迅速対応する医療安全管理システムとしてRRSを位置づけ、起動基準の周知、教育、データ収集、フィードバックを重視している[2]。
++- **事故・ヒヤリハットの視点を持つ:** 急変時の連絡遅れ、情報不足、復唱不足は再発防止の対象になる。厚生労働省の医療事故情報収集等事業は、報告事例を分析し医療安全対策へ共有する仕組みである[3]。
++
++## 図解
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## 指導医に確認するポイント
++
++- この施設で、研修医が迷わず起動してよい急変コール/RRS基準は何か。
++- 当直帯に「まず電話する相手」と「同時に呼ぶ相手」は誰か。
++- 電話指示で実施してよい処置・薬剤の範囲はどこまでか。
++- DNAR、治療制限、ICU適応、転院搬送の判断は誰が最終確認するか。
++- 急変後の記録、インシデント報告、デブリーフィングはどの形式で残すか。
++
++## 患者説明
++
++- 「今、呼吸・血圧・意識などを確認しながら、状態が急に悪くなった原因を調べています。」
++- 「上級医と複数のスタッフに来てもらい、必要な処置を同時に進めています。」
++- 「現時点で確定していないこともありますが、危険な状態を見逃さないように対応しています。」
++- 「ご家族に確認したい病歴、普段の状態、薬、アレルギー、治療についての希望があれば教えてください。」
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## ピットフォール
++
++- **「診断がついてから報告する」と考える:** 急変報告の目的は診断発表ではなく、危険な状態を共有して人と資源を動かすこと。
++- **Rがない:** 「どうしましょう」だけでは遅い。「来てください」「指示ください」「ICU相談を一緒に判断してください」まで言う。
++- **数値がない:** 「苦しそう」だけでなく、呼吸数、SpO2、酸素量、血圧、脈拍、意識レベルを入れる。
++- **電話で指示を聞き流す:** 薬剤、量、単位、経路、時刻は復唱する。特に急変時は聞き間違いが患者安全上のリスクになる。
++- **家族説明を後回しにしすぎる:** 初期対応中でも、短く「急変し対応中」と伝える役割をチーム内で決める。
++
++## 関連ノート
++
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- 関連ノート候補: [[DNAR確認中に急変したらどう動くか]]
++- 関連ノート候補: [[急変後のデブリーフィングをどう行うか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] 中村京太, 飯尾純一郎, 鹿瀬陽一, ほか. Rapid Response System運用指針. 日本集中治療医学会雑誌. 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
++
++[3] 厚生労働省. 医療事故情報収集等事業について. https://www.mhlw.go.jp/stf/newpage_22786.html
++
++[4] 公益財団法人日本医療機能評価機構. 医療事故情報収集等事業. https://www.med-safe.jp/
++
++[5] 独立行政法人医薬品医療機器総合機構. 医療用医薬品 添付文書等情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++[6] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. Published 25 July 2007; surveillance decision January 2020. https://www.nice.org.uk/guidance/cg50
++
++[7] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
++
++[8] Agency for Healthcare Research and Quality. TeamSTEPPS Tools. Content last reviewed February 2024. https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
++
++[9] Muller M, Jurgens J, Redaelli M, et al. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. 2018;8:e022202. https://doi.org/10.1136/bmjopen-2018-022202
++
++[10] De Meester K, Verspuy M, Monsieurs KG, Van Bogaert P. SBAR improves nurse-physician communication and reduces unexpected death: a pre and post intervention study. Resuscitation. 2013;84(9):1192-1196. https://doi.org/10.1016/j.resuscitation.2013.03.016
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..88dec65d05544b24bf6b1738d58b5a5a900b7834
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+@@ -0,0 +1,161 @@
++---
++title: "急変対応中に上級医へどう報告するか"
++description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
++aliases:
++  - "急変時SBAR報告"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急変対応中に上級医へどう報告するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急変対応中に上級医へどう報告するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
++
++## クリニカルクエスチョン
++
++急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
++
++## まず結論
++
++- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
++- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
++- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
++- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
++- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
++- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++## 判断の型
++
++1. **先に人を呼ぶか判断する**  
++   心停止、呼吸停止、ショック、意識障害、けいれん、急速な出血、気道閉塞疑いでは、報告文を整える前に応援要請・急変コール・RRS起動を考える。JRC蘇生ガイドラインは蘇生場面での早期認識とチーム対応を重視している[1]。
++2. **SBARの前に「場所」と「来てほしい」を言う**  
++   電話の冒頭は「○病棟○号室、今すぐ来てください」。相手が移動を始めてからSBARを続ける。
++3. **数値は現在値と変化をセットにする**  
++   「血圧80/50、普段は120台」「SpO2 88%、酸素5 Lで92%」「GCS E3V4M6からE2V2M5」など、悪化速度が伝わる形にする。
++4. **Rは3択で考える**  
++   「来てください」「指示ください」「相談先を一緒に決めてください」。この3つのどれかを明示する。
++5. **指示は復唱して記録する**  
++   電話指示はCheck-backで復唱し、時刻、相手、指示内容、自分の実施内容、再評価結果を残す[8]。
++
++## 初期対応
++
++- **安全確保と役割分担:** 患者のもとを離れず、看護師・同僚・救急カート・モニター・酸素・吸引・静脈路を同時に依頼する。
++- **ABCDEで崩れている場所を1つ言えるようにする:** A 気道、B 呼吸、C 循環、D 意識、E 外表・体温。NICE CG50は急性悪化を見逃さないため、観察値を記録し、track and trigger systemに結びつけることを推奨している[6]。
++- **報告前に最低限そろえる:** 場所、患者名/年齢、主病名、急変時刻、バイタル、酸素投与、意識、直近の処置、アレルギー、DNAR/治療方針の有無。
++- **迷ったら「不完全なSBAR」でよい:** すべて調べてから呼ぶのではなく、「背景は確認中ですが、低血圧が進んでいます。すぐ来てください」と言う。
++- **患者・家族への短い説明:** 「状態が急に悪くなったため、複数人で確認し、上級医にも来てもらっています」と不確実性と対応中であることを共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状態 | 報告で必ず入れること | 依頼の例 |
++|---|---|---|---|
++| 高 | 心停止・呼吸停止寸前 | 反応、呼吸、脈、CPR/AEDの状況 | 「コードを起動しました。蘇生チームとして来てください」 |
++| 高 | 気道閉塞・重症呼吸不全 | SpO2、呼吸数、酸素量、喘鳴/陥没呼吸 | 「気道確保と挿管適応を一緒に判断してください」 |
++| 高 | ショック | 血圧、脈拍、冷汗、尿量、乳酸、輸液反応 | 「ショックです。昇圧薬/ICU相談を含めて来てください」 |
++| 高 | 脳卒中・けいれん・意識障害 | 最終健常時刻、GCS、瞳孔、血糖、けいれん持続 | 「脳卒中/けいれん重積を疑い、専門科連絡を相談したいです」 |
++| 中 | 薬剤・輸液・処置関連 | 薬剤名、用量、投与時刻、ルート、アレルギー | 「薬剤関連の可能性があります。添付文書と院内手順を確認中です」 |
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++## 検査
++
++| 確認項目 | 目的 | 報告での言い方 |
++|---|---|---|
++| バイタル再測定 | 悪化速度と治療反応を見る | 「血圧は5分で95から78へ低下しています」 |
++| モニター/心電図 | 致死的不整脈・虚血の示唆 | 「モニター上VT疑い、12誘導は準備中です」 |
++| 血糖 | 意識障害の可逆因子 | 「血糖は58 mg/dLで補正中です」 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝異常 | 「乳酸上昇があり、ショックを疑っています」 |
++| 画像・培養・採血 | 原因検索 | 「撮影へ動かす安全性を相談したいです」 |
++
++検査は報告を遅らせる理由にしない。NICE CG50の考え方では、観察値の異常を認識したら、重症度に応じて反応する体制へつなげることが重要である[6]。
++
++## 治療・マネジメント
++
++- **報告しながら初期介入を進める:** 酸素、モニター、静脈路、体位、吸引、低血糖補正、出血圧迫など、施設で研修医が実施してよい範囲を確認しておく。
++- **薬剤は「一般名・量・単位・時刻・反応」で報告する:** 「アドレナリンを使いました」だけでなく、製剤、濃度、投与量、投与経路、時刻を言う。日本では医薬品の効能・用法・禁忌・注意はPMDAの添付文書情報で確認できる[5]。
++- **日本での注意:** このCQは薬剤選択や用量を決める記事ではない。アドレナリン、昇圧薬、鎮静薬、抗菌薬、輸血などの適応・用量・保険適用・承認内容は、院内プロトコル、各診療ガイドライン、PMDA添付文書、上級医判断に従う。
++- **RRSの使い方を施設内で確認する:** 日本集中治療医学会のRRS運用指針は、病状増悪を早期に察知し迅速対応する医療安全管理システムとしてRRSを位置づけ、起動基準の周知、教育、データ収集、フィードバックを重視している[2]。
++- **事故・ヒヤリハットの視点を持つ:** 急変時の連絡遅れ、情報不足、復唱不足は再発防止の対象になる。厚生労働省の医療事故情報収集等事業は、報告事例を分析し医療安全対策へ共有する仕組みである[3]。
++
++## 図解
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## 指導医に確認するポイント
++
++- この施設で、研修医が迷わず起動してよい急変コール/RRS基準は何か。
++- 当直帯に「まず電話する相手」と「同時に呼ぶ相手」は誰か。
++- 電話指示で実施してよい処置・薬剤の範囲はどこまでか。
++- DNAR、治療制限、ICU適応、転院搬送の判断は誰が最終確認するか。
++- 急変後の記録、インシデント報告、デブリーフィングはどの形式で残すか。
++
++## 患者説明
++
++- 「今、呼吸・血圧・意識などを確認しながら、状態が急に悪くなった原因を調べています。」
++- 「上級医と複数のスタッフに来てもらい、必要な処置を同時に進めています。」
++- 「現時点で確定していないこともありますが、危険な状態を見逃さないように対応しています。」
++- 「ご家族に確認したい病歴、普段の状態、薬、アレルギー、治療についての希望があれば教えてください。」
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## ピットフォール
++
++- **「診断がついてから報告する」と考える:** 急変報告の目的は診断発表ではなく、危険な状態を共有して人と資源を動かすこと。
++- **Rがない:** 「どうしましょう」だけでは遅い。「来てください」「指示ください」「ICU相談を一緒に判断してください」まで言う。
++- **数値がない:** 「苦しそう」だけでなく、呼吸数、SpO2、酸素量、血圧、脈拍、意識レベルを入れる。
++- **電話で指示を聞き流す:** 薬剤、量、単位、経路、時刻は復唱する。特に急変時は聞き間違いが患者安全上のリスクになる。
++- **家族説明を後回しにしすぎる:** 初期対応中でも、短く「急変し対応中」と伝える役割をチーム内で決める。
++
++## 関連ノート
++
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- 関連ノート候補: [[DNAR確認中に急変したらどう動くか]]
++- 関連ノート候補: [[急変後のデブリーフィングをどう行うか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] 中村京太, 飯尾純一郎, 鹿瀬陽一, ほか. Rapid Response System運用指針. 日本集中治療医学会雑誌. 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
++
++[3] 厚生労働省. 医療事故情報収集等事業について. https://www.mhlw.go.jp/stf/newpage_22786.html
++
++[4] 公益財団法人日本医療機能評価機構. 医療事故情報収集等事業. https://www.med-safe.jp/
++
++[5] 独立行政法人医薬品医療機器総合機構. 医療用医薬品 添付文書等情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++[6] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. Published 25 July 2007; surveillance decision January 2020. https://www.nice.org.uk/guidance/cg50
++
++[7] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
++
++[8] Agency for Healthcare Research and Quality. TeamSTEPPS Tools. Content last reviewed February 2024. https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
++
++[9] Muller M, Jurgens J, Redaelli M, et al. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. 2018;8:e022202. https://doi.org/10.1136/bmjopen-2018-022202
++
++[10] De Meester K, Verspuy M, Monsieurs KG, Van Bogaert P. SBAR improves nurse-physician communication and reduces unexpected death: a pre and post intervention study. Resuscitation. 2013;84(9):1192-1196. https://doi.org/10.1016/j.resuscitation.2013.03.016
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+本文を作成しました。内部リンクは未作成ノートを勝手にリンク化しない条件があるため、いま存在確認をして、未作成ならプレーンテキストの候補へ直します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath 'content/01_救急・初期対応/ABCDE・一次評価/救急患者で上級医を呼ぶタイミングはどう判断するか.md'; Test-Path -LiteralPath 'content/01_救急・初期対応/ABCDE・一次評価/救急外来で患者を診るときABCDE評価はどの順番で進めるか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Recurse -File content | Where-Object { $_.Name -in @('"'DNAR確認中に急変したらどう動くか.md','急変後のデブリーフィングをどう行うか.md') } | Select-Object -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$files = @('"'content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png','content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png','content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png'); foreach("'$f in $files){ if(Test-Path -LiteralPath $f){"OK $f"} else {"MISSING $f"} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"縺|繧|荳|逶|譁|謨|蜿|鬆|蛹|�|\\[\\[\" 'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 837ms:
+True
+True
+
+ succeeded in 866ms:
+126:- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
+127:- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
+128:- 関連ノート候補: [[DNAR確認中に急変したらどう動くか]]
+129:- 関連ノート候補: [[急変後のデブリーフィングをどう行うか]]
+
+ succeeded in 899ms:
+OK content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png
+OK content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png
+OK content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png
+
+ succeeded in 1084ms:
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..88dec65d05544b24bf6b1738d58b5a5a900b7834
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+@@ -0,0 +1,161 @@
++---
++title: "急変対応中に上級医へどう報告するか"
++description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
++aliases:
++  - "急変時SBAR報告"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急変対応中に上級医へどう報告するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急変対応中に上級医へどう報告するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
++
++## クリニカルクエスチョン
++
++急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
++
++## まず結論
++
++- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
++- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
++- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
++- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
++- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
++- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++## 判断の型
++
++1. **先に人を呼ぶか判断する**  
++   心停止、呼吸停止、ショック、意識障害、けいれん、急速な出血、気道閉塞疑いでは、報告文を整える前に応援要請・急変コール・RRS起動を考える。JRC蘇生ガイドラインは蘇生場面での早期認識とチーム対応を重視している[1]。
++2. **SBARの前に「場所」と「来てほしい」を言う**  
++   電話の冒頭は「○病棟○号室、今すぐ来てください」。相手が移動を始めてからSBARを続ける。
++3. **数値は現在値と変化をセットにする**  
++   「血圧80/50、普段は120台」「SpO2 88%、酸素5 Lで92%」「GCS E3V4M6からE2V2M5」など、悪化速度が伝わる形にする。
++4. **Rは3択で考える**  
++   「来てください」「指示ください」「相談先を一緒に決めてください」。この3つのどれかを明示する。
++5. **指示は復唱して記録する**  
++   電話指示はCheck-backで復唱し、時刻、相手、指示内容、自分の実施内容、再評価結果を残す[8]。
++
++## 初期対応
++
++- **安全確保と役割分担:** 患者のもとを離れず、看護師・同僚・救急カート・モニター・酸素・吸引・静脈路を同時に依頼する。
++- **ABCDEで崩れている場所を1つ言えるようにする:** A 気道、B 呼吸、C 循環、D 意識、E 外表・体温。NICE CG50は急性悪化を見逃さないため、観察値を記録し、track and trigger systemに結びつけることを推奨している[6]。
++- **報告前に最低限そろえる:** 場所、患者名/年齢、主病名、急変時刻、バイタル、酸素投与、意識、直近の処置、アレルギー、DNAR/治療方針の有無。
++- **迷ったら「不完全なSBAR」でよい:** すべて調べてから呼ぶのではなく、「背景は確認中ですが、低血圧が進んでいます。すぐ来てください」と言う。
++- **患者・家族への短い説明:** 「状態が急に悪くなったため、複数人で確認し、上級医にも来てもらっています」と不確実性と対応中であることを共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状態 | 報告で必ず入れること | 依頼の例 |
++|---|---|---|---|
++| 高 | 心停止・呼吸停止寸前 | 反応、呼吸、脈、CPR/AEDの状況 | 「コードを起動しました。蘇生チームとして来てください」 |
++| 高 | 気道閉塞・重症呼吸不全 | SpO2、呼吸数、酸素量、喘鳴/陥没呼吸 | 「気道確保と挿管適応を一緒に判断してください」 |
++| 高 | ショック | 血圧、脈拍、冷汗、尿量、乳酸、輸液反応 | 「ショックです。昇圧薬/ICU相談を含めて来てください」 |
++| 高 | 脳卒中・けいれん・意識障害 | 最終健常時刻、GCS、瞳孔、血糖、けいれん持続 | 「脳卒中/けいれん重積を疑い、専門科連絡を相談したいです」 |
++| 中 | 薬剤・輸液・処置関連 | 薬剤名、用量、投与時刻、ルート、アレルギー | 「薬剤関連の可能性があります。添付文書と院内手順を確認中です」 |
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++## 検査
++
++| 確認項目 | 目的 | 報告での言い方 |
++|---|---|---|
++| バイタル再測定 | 悪化速度と治療反応を見る | 「血圧は5分で95から78へ低下しています」 |
++| モニター/心電図 | 致死的不整脈・虚血の示唆 | 「モニター上VT疑い、12誘導は準備中です」 |
++| 血糖 | 意識障害の可逆因子 | 「血糖は58 mg/dLで補正中です」 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝異常 | 「乳酸上昇があり、ショックを疑っています」 |
++| 画像・培養・採血 | 原因検索 | 「撮影へ動かす安全性を相談したいです」 |
++
++検査は報告を遅らせる理由にしない。NICE CG50の考え方では、観察値の異常を認識したら、重症度に応じて反応する体制へつなげることが重要である[6]。
++
++## 治療・マネジメント
++
++- **報告しながら初期介入を進める:** 酸素、モニター、静脈路、体位、吸引、低血糖補正、出血圧迫など、施設で研修医が実施してよい範囲を確認しておく。
++- **薬剤は「一般名・量・単位・時刻・反応」で報告する:** 「アドレナリンを使いました」だけでなく、製剤、濃度、投与量、投与経路、時刻を言う。日本では医薬品の効能・用法・禁忌・注意はPMDAの添付文書情報で確認できる[5]。
++- **日本での注意:** このCQは薬剤選択や用量を決める記事ではない。アドレナリン、昇圧薬、鎮静薬、抗菌薬、輸血などの適応・用量・保険適用・承認内容は、院内プロトコル、各診療ガイドライン、PMDA添付文書、上級医判断に従う。
++- **RRSの使い方を施設内で確認する:** 日本集中治療医学会のRRS運用指針は、病状増悪を早期に察知し迅速対応する医療安全管理システムとしてRRSを位置づけ、起動基準の周知、教育、データ収集、フィードバックを重視している[2]。
++- **事故・ヒヤリハットの視点を持つ:** 急変時の連絡遅れ、情報不足、復唱不足は再発防止の対象になる。厚生労働省の医療事故情報収集等事業は、報告事例を分析し医療安全対策へ共有する仕組みである[3]。
++
++## 図解
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## 指導医に確認するポイント
++
++- この施設で、研修医が迷わず起動してよい急変コール/RRS基準は何か。
++- 当直帯に「まず電話する相手」と「同時に呼ぶ相手」は誰か。
++- 電話指示で実施してよい処置・薬剤の範囲はどこまでか。
++- DNAR、治療制限、ICU適応、転院搬送の判断は誰が最終確認するか。
++- 急変後の記録、インシデント報告、デブリーフィングはどの形式で残すか。
++
++## 患者説明
++
++- 「今、呼吸・血圧・意識などを確認しながら、状態が急に悪くなった原因を調べています。」
++- 「上級医と複数のスタッフに来てもらい、必要な処置を同時に進めています。」
++- 「現時点で確定していないこともありますが、危険な状態を見逃さないように対応しています。」
++- 「ご家族に確認したい病歴、普段の状態、薬、アレルギー、治療についての希望があれば教えてください。」
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## ピットフォール
++
++- **「診断がついてから報告する」と考える:** 急変報告の目的は診断発表ではなく、危険な状態を共有して人と資源を動かすこと。
++- **Rがない:** 「どうしましょう」だけでは遅い。「来てください」「指示ください」「ICU相談を一緒に判断してください」まで言う。
++- **数値がない:** 「苦しそう」だけでなく、呼吸数、SpO2、酸素量、血圧、脈拍、意識レベルを入れる。
++- **電話で指示を聞き流す:** 薬剤、量、単位、経路、時刻は復唱する。特に急変時は聞き間違いが患者安全上のリスクになる。
++- **家族説明を後回しにしすぎる:** 初期対応中でも、短く「急変し対応中」と伝える役割をチーム内で決める。
++
++## 関連ノート
++
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- 関連ノート候補: [[DNAR確認中に急変したらどう動くか]]
++- 関連ノート候補: [[急変後のデブリーフィングをどう行うか]]
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] 中村京太, 飯尾純一郎, 鹿瀬陽一, ほか. Rapid Response System運用指針. 日本集中治療医学会雑誌. 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
++
++[3] 厚生労働省. 医療事故情報収集等事業について. https://www.mhlw.go.jp/stf/newpage_22786.html
++
++[4] 公益財団法人日本医療機能評価機構. 医療事故情報収集等事業. https://www.med-safe.jp/
++
++[5] 独立行政法人医薬品医療機器総合機構. 医療用医薬品 添付文書等情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++[6] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. Published 25 July 2007; surveillance decision January 2020. https://www.nice.org.uk/guidance/cg50
++
++[7] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
++
++[8] Agency for Healthcare Research and Quality. TeamSTEPPS Tools. Content last reviewed February 2024. https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
++
++[9] Muller M, Jurgens J, Redaelli M, et al. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. 2018;8:e022202. https://doi.org/10.1136/bmjopen-2018-022202
++
++[10] De Meester K, Verspuy M, Monsieurs KG, Van Bogaert P. SBAR improves nurse-physician communication and reduces unexpected death: a pre and post intervention study. Resuscitation. 2013;84(9):1192-1196. https://doi.org/10.1016/j.resuscitation.2013.03.016
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\DNAR・急変時コミュニケーション\急変対応中に上級医へどう報告するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..096bfd6219fc39e197092ef96926de624688bd28
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+@@ -0,0 +1,163 @@
++---
++title: "急変対応中に上級医へどう報告するか"
++description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
++aliases:
++  - "急変時SBAR報告"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急変対応中に上級医へどう報告するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急変対応中に上級医へどう報告するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
++
++## クリニカルクエスチョン
++
++急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
++
++## まず結論
++
++- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
++- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
++- **SBARは万能ではないが、電話での急変報告を標準化する道具として使いやすい。** 系統的レビューでは患者安全アウトカムの改善を示す研究はある一方、研究の質と異質性には限界があるとされる[9]。病棟急変時のSBAR導入前後研究では、看護師-医師間コミュニケーション改善と予期せぬ死亡の減少が報告された[10]。
++- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
++- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
++- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
++- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++## 判断の型
++
++1. **先に人を呼ぶか判断する**  
++   心停止、呼吸停止、ショック、意識障害、けいれん、急速な出血、気道閉塞疑いでは、報告文を整える前に応援要請・急変コール・RRS起動を考える。JRC蘇生ガイドラインは蘇生場面での早期認識とチーム対応を重視している[1]。
++2. **SBARの前に「場所」と「来てほしい」を言う**  
++   電話の冒頭は「○病棟○号室、今すぐ来てください」。相手が移動を始めてからSBARを続ける。
++3. **数値は現在値と変化をセットにする**  
++   「血圧80/50、普段は120台」「SpO2 88%、酸素5 Lで92%」「GCS E3V4M6からE2V2M5」など、悪化速度が伝わる形にする。
++4. **Rは3択で考える**  
++   「来てください」「指示ください」「相談先を一緒に決めてください」。この3つのどれかを明示する。
++5. **指示は復唱して記録する**  
++   電話指示はCheck-backで復唱し、時刻、相手、指示内容、自分の実施内容、再評価結果を残す[8]。
++
++## 初期対応
++
++- **安全確保と役割分担:** 患者のもとを離れず、看護師・同僚・救急カート・モニター・酸素・吸引・静脈路を同時に依頼する。
++- **ABCDEで崩れている場所を1つ言えるようにする:** A 気道、B 呼吸、C 循環、D 意識、E 外表・体温。NICE CG50は急性悪化を見逃さないため、観察値を記録し、track and trigger systemに結びつけることを推奨している[6]。
++- **早期警告スコアは共通言語として使う:** NEWS2のようなスコアは急性期重症度を標準化して伝える助けになるが、日本では法的・制度的に一律の起動基準ではなく、施設のRRS基準に合わせて使う[7]。
++- **報告前に最低限そろえる:** 場所、患者名/年齢、主病名、急変時刻、バイタル、酸素投与、意識、直近の処置、アレルギー、DNAR/治療方針の有無。
++- **迷ったら「不完全なSBAR」でよい:** すべて調べてから呼ぶのではなく、「背景は確認中ですが、低血圧が進んでいます。すぐ来てください」と言う。
++- **患者・家族への短い説明:** 「状態が急に悪くなったため、複数人で確認し、上級医にも来てもらっています」と不確実性と対応中であることを共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状態 | 報告で必ず入れること | 依頼の例 |
++|---|---|---|---|
++| 高 | 心停止・呼吸停止寸前 | 反応、呼吸、脈、CPR/AEDの状況 | 「コードを起動しました。蘇生チームとして来てください」 |
++| 高 | 気道閉塞・重症呼吸不全 | SpO2、呼吸数、酸素量、喘鳴/陥没呼吸 | 「気道確保と挿管適応を一緒に判断してください」 |
++| 高 | ショック | 血圧、脈拍、冷汗、尿量、乳酸、輸液反応 | 「ショックです。昇圧薬/ICU相談を含めて来てください」 |
++| 高 | 脳卒中・けいれん・意識障害 | 最終健常時刻、GCS、瞳孔、血糖、けいれん持続 | 「脳卒中/けいれん重積を疑い、専門科連絡を相談したいです」 |
++| 中 | 薬剤・輸液・処置関連 | 薬剤名、用量、投与時刻、ルート、アレルギー | 「薬剤関連の可能性があります。添付文書と院内手順を確認中です」 |
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++## 検査
++
++| 確認項目 | 目的 | 報告での言い方 |
++|---|---|---|
++| バイタル再測定 | 悪化速度と治療反応を見る | 「血圧は5分で95から78へ低下しています」 |
++| モニター/心電図 | 致死的不整脈・虚血の示唆 | 「モニター上VT疑い、12誘導は準備中です」 |
++| 血糖 | 意識障害の可逆因子 | 「血糖は58 mg/dLで補正中です」 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝異常 | 「乳酸上昇があり、ショックを疑っています」 |
++| 画像・培養・採血 | 原因検索 | 「撮影へ動かす安全性を相談したいです」 |
++
++検査は報告を遅らせる理由にしない。NICE CG50の考え方では、観察値の異常を認識したら、重症度に応じて反応する体制へつなげることが重要である[6]。
++
++## 治療・マネジメント
++
++- **報告しながら初期介入を進める:** 酸素、モニター、静脈路、体位、吸引、低血糖補正、出血圧迫など、施設で研修医が実施してよい範囲を確認しておく。
++- **薬剤は「一般名・量・単位・時刻・反応」で報告する:** 「アドレナリンを使いました」だけでなく、製剤、濃度、投与量、投与経路、時刻を言う。日本では医薬品の効能・用法・禁忌・注意はPMDAの添付文書情報で確認できる[5]。
++- **日本での注意:** このCQは薬剤選択や用量を決める記事ではない。アドレナリン、昇圧薬、鎮静薬、抗菌薬、輸血などの適応・用量・保険適用・承認内容は、院内プロトコル、各診療ガイドライン、PMDA添付文書、上級医判断に従う。
++- **RRSの使い方を施設内で確認する:** 日本集中治療医学会のRRS運用指針は、病状増悪を早期に察知し迅速対応する医療安全管理システムとしてRRSを位置づけ、起動基準の周知、教育、データ収集、フィードバックを重視している[2]。
++- **事故・ヒヤリハットの視点を持つ:** 急変時の連絡遅れ、情報不足、復唱不足は再発防止の対象になる。厚生労働省の医療事故情報収集等事業は、報告事例を分析し医療安全対策へ共有する仕組みであり[3]、日本医療機能評価機構が医療安全情報や報告書を公開している[4]。
++
++## 図解
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## 指導医に確認するポイント
++
++- この施設で、研修医が迷わず起動してよい急変コール/RRS基準は何か。
++- 当直帯に「まず電話する相手」と「同時に呼ぶ相手」は誰か。
++- 電話指示で実施してよい処置・薬剤の範囲はどこまでか。
++- DNAR、治療制限、ICU適応、転院搬送の判断は誰が最終確認するか。
++- 急変後の記録、インシデント報告、デブリーフィングはどの形式で残すか。
++
++## 患者説明
++
++- 「今、呼吸・血圧・意識などを確認しながら、状態が急に悪くなった原因を調べています。」
++- 「上級医と複数のスタッフに来てもらい、必要な処置を同時に進めています。」
++- 「現時点で確定していないこともありますが、危険な状態を見逃さないように対応しています。」
++- 「ご家族に確認したい病歴、普段の状態、薬、アレルギー、治療についての希望があれば教えてください。」
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## ピットフォール
++
++- **「診断がついてから報告する」と考える:** 急変報告の目的は診断発表ではなく、危険な状態を共有して人と資源を動かすこと。
++- **Rがない:** 「どうしましょう」だけでは遅い。「来てください」「指示ください」「ICU相談を一緒に判断してください」まで言う。
++- **数値がない:** 「苦しそう」だけでなく、呼吸数、SpO2、酸素量、血圧、脈拍、意識レベルを入れる。
++- **電話で指示を聞き流す:** 薬剤、量、単位、経路、時刻は復唱する。特に急変時は聞き間違いが患者安全上のリスクになる。
++- **家族説明を後回しにしすぎる:** 初期対応中でも、短く「急変し対応中」と伝える役割をチーム内で決める。
++
++## 関連ノート
++
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- 関連ノート候補: DNAR確認中に急変したらどう動くか
++- 関連ノート候補: 急変後のデブリーフィングをどう行うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] 中村京太, 飯尾純一郎, 鹿瀬陽一, ほか. Rapid Response System運用指針. 日本集中治療医学会雑誌. 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
++
++[3] 厚生労働省. 医療事故情報収集等事業について. https://www.mhlw.go.jp/stf/newpage_22786.html
++
++[4] 公益財団法人日本医療機能評価機構. 医療事故情報収集等事業. https://www.med-safe.jp/
++
++[5] 独立行政法人医薬品医療機器総合機構. 医療用医薬品 添付文書等情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++[6] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. Published 25 July 2007; surveillance decision January 2020. https://www.nice.org.uk/guidance/cg50
++
++[7] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
++
++[8] Agency for Healthcare Research and Quality. TeamSTEPPS Tools. Content last reviewed February 2024. https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
++
++[9] Muller M, Jurgens J, Redaelli M, et al. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. 2018;8:e022202. https://doi.org/10.1136/bmjopen-2018-022202
++
++[10] De Meester K, Verspuy M, Monsieurs KG, Van Bogaert P. SBAR improves nurse-physician communication and reduces unexpected death: a pre and post intervention study. Resuscitation. 2013;84(9):1192-1196. https://doi.org/10.1016/j.resuscitation.2013.03.016
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..096bfd6219fc39e197092ef96926de624688bd28
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+@@ -0,0 +1,163 @@
++---
++title: "急変対応中に上級医へどう報告するか"
++description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
++aliases:
++  - "急変時SBAR報告"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急変対応中に上級医へどう報告するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急変対応中に上級医へどう報告するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
++
++## クリニカルクエスチョン
++
++急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
++
++## まず結論
++
++- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
++- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
++- **SBARは万能ではないが、電話での急変報告を標準化する道具として使いやすい。** 系統的レビューでは患者安全アウトカムの改善を示す研究はある一方、研究の質と異質性には限界があるとされる[9]。病棟急変時のSBAR導入前後研究では、看護師-医師間コミュニケーション改善と予期せぬ死亡の減少が報告された[10]。
++- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
++- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
++- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
++- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++## 判断の型
++
++1. **先に人を呼ぶか判断する**  
++   心停止、呼吸停止、ショック、意識障害、けいれん、急速な出血、気道閉塞疑いでは、報告文を整える前に応援要請・急変コール・RRS起動を考える。JRC蘇生ガイドラインは蘇生場面での早期認識とチーム対応を重視している[1]。
++2. **SBARの前に「場所」と「来てほしい」を言う**  
++   電話の冒頭は「○病棟○号室、今すぐ来てください」。相手が移動を始めてからSBARを続ける。
++3. **数値は現在値と変化をセットにする**  
++   「血圧80/50、普段は120台」「SpO2 88%、酸素5 Lで92%」「GCS E3V4M6からE2V2M5」など、悪化速度が伝わる形にする。
++4. **Rは3択で考える**  
++   「来てください」「指示ください」「相談先を一緒に決めてください」。この3つのどれかを明示する。
++5. **指示は復唱して記録する**  
++   電話指示はCheck-backで復唱し、時刻、相手、指示内容、自分の実施内容、再評価結果を残す[8]。
++
++## 初期対応
++
++- **安全確保と役割分担:** 患者のもとを離れず、看護師・同僚・救急カート・モニター・酸素・吸引・静脈路を同時に依頼する。
++- **ABCDEで崩れている場所を1つ言えるようにする:** A 気道、B 呼吸、C 循環、D 意識、E 外表・体温。NICE CG50は急性悪化を見逃さないため、観察値を記録し、track and trigger systemに結びつけることを推奨している[6]。
++- **早期警告スコアは共通言語として使う:** NEWS2のようなスコアは急性期重症度を標準化して伝える助けになるが、日本では法的・制度的に一律の起動基準ではなく、施設のRRS基準に合わせて使う[7]。
++- **報告前に最低限そろえる:** 場所、患者名/年齢、主病名、急変時刻、バイタル、酸素投与、意識、直近の処置、アレルギー、DNAR/治療方針の有無。
++- **迷ったら「不完全なSBAR」でよい:** すべて調べてから呼ぶのではなく、「背景は確認中ですが、低血圧が進んでいます。すぐ来てください」と言う。
++- **患者・家族への短い説明:** 「状態が急に悪くなったため、複数人で確認し、上級医にも来てもらっています」と不確実性と対応中であることを共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状態 | 報告で必ず入れること | 依頼の例 |
++|---|---|---|---|
++| 高 | 心停止・呼吸停止寸前 | 反応、呼吸、脈、CPR/AEDの状況 | 「コードを起動しました。蘇生チームとして来てください」 |
++| 高 | 気道閉塞・重症呼吸不全 | SpO2、呼吸数、酸素量、喘鳴/陥没呼吸 | 「気道確保と挿管適応を一緒に判断してください」 |
++| 高 | ショック | 血圧、脈拍、冷汗、尿量、乳酸、輸液反応 | 「ショックです。昇圧薬/ICU相談を含めて来てください」 |
++| 高 | 脳卒中・けいれん・意識障害 | 最終健常時刻、GCS、瞳孔、血糖、けいれん持続 | 「脳卒中/けいれん重積を疑い、専門科連絡を相談したいです」 |
++| 中 | 薬剤・輸液・処置関連 | 薬剤名、用量、投与時刻、ルート、アレルギー | 「薬剤関連の可能性があります。添付文書と院内手順を確認中です」 |
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++## 検査
++
++| 確認項目 | 目的 | 報告での言い方 |
++|---|---|---|
++| バイタル再測定 | 悪化速度と治療反応を見る | 「血圧は5分で95から78へ低下しています」 |
++| モニター/心電図 | 致死的不整脈・虚血の示唆 | 「モニター上VT疑い、12誘導は準備中です」 |
++| 血糖 | 意識障害の可逆因子 | 「血糖は58 mg/dLで補正中です」 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝異常 | 「乳酸上昇があり、ショックを疑っています」 |
++| 画像・培養・採血 | 原因検索 | 「撮影へ動かす安全性を相談したいです」 |
++
++検査は報告を遅らせる理由にしない。NICE CG50の考え方では、観察値の異常を認識したら、重症度に応じて反応する体制へつなげることが重要である[6]。
++
++## 治療・マネジメント
++
++- **報告しながら初期介入を進める:** 酸素、モニター、静脈路、体位、吸引、低血糖補正、出血圧迫など、施設で研修医が実施してよい範囲を確認しておく。
++- **薬剤は「一般名・量・単位・時刻・反応」で報告する:** 「アドレナリンを使いました」だけでなく、製剤、濃度、投与量、投与経路、時刻を言う。日本では医薬品の効能・用法・禁忌・注意はPMDAの添付文書情報で確認できる[5]。
++- **日本での注意:** このCQは薬剤選択や用量を決める記事ではない。アドレナリン、昇圧薬、鎮静薬、抗菌薬、輸血などの適応・用量・保険適用・承認内容は、院内プロトコル、各診療ガイドライン、PMDA添付文書、上級医判断に従う。
++- **RRSの使い方を施設内で確認する:** 日本集中治療医学会のRRS運用指針は、病状増悪を早期に察知し迅速対応する医療安全管理システムとしてRRSを位置づけ、起動基準の周知、教育、データ収集、フィードバックを重視している[2]。
++- **事故・ヒヤリハットの視点を持つ:** 急変時の連絡遅れ、情報不足、復唱不足は再発防止の対象になる。厚生労働省の医療事故情報収集等事業は、報告事例を分析し医療安全対策へ共有する仕組みであり[3]、日本医療機能評価機構が医療安全情報や報告書を公開している[4]。
++
++## 図解
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## 指導医に確認するポイント
++
++- この施設で、研修医が迷わず起動してよい急変コール/RRS基準は何か。
++- 当直帯に「まず電話する相手」と「同時に呼ぶ相手」は誰か。
++- 電話指示で実施してよい処置・薬剤の範囲はどこまでか。
++- DNAR、治療制限、ICU適応、転院搬送の判断は誰が最終確認するか。
++- 急変後の記録、インシデント報告、デブリーフィングはどの形式で残すか。
++
++## 患者説明
++
++- 「今、呼吸・血圧・意識などを確認しながら、状態が急に悪くなった原因を調べています。」
++- 「上級医と複数のスタッフに来てもらい、必要な処置を同時に進めています。」
++- 「現時点で確定していないこともありますが、危険な状態を見逃さないように対応しています。」
++- 「ご家族に確認したい病歴、普段の状態、薬、アレルギー、治療についての希望があれば教えてください。」
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## ピットフォール
++
++- **「診断がついてから報告する」と考える:** 急変報告の目的は診断発表ではなく、危険な状態を共有して人と資源を動かすこと。
++- **Rがない:** 「どうしましょう」だけでは遅い。「来てください」「指示ください」「ICU相談を一緒に判断してください」まで言う。
++- **数値がない:** 「苦しそう」だけでなく、呼吸数、SpO2、酸素量、血圧、脈拍、意識レベルを入れる。
++- **電話で指示を聞き流す:** 薬剤、量、単位、経路、時刻は復唱する。特に急変時は聞き間違いが患者安全上のリスクになる。
++- **家族説明を後回しにしすぎる:** 初期対応中でも、短く「急変し対応中」と伝える役割をチーム内で決める。
++
++## 関連ノート
++
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- 関連ノート候補: DNAR確認中に急変したらどう動くか
++- 関連ノート候補: 急変後のデブリーフィングをどう行うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] 中村京太, 飯尾純一郎, 鹿瀬陽一, ほか. Rapid Response System運用指針. 日本集中治療医学会雑誌. 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
++
++[3] 厚生労働省. 医療事故情報収集等事業について. https://www.mhlw.go.jp/stf/newpage_22786.html
++
++[4] 公益財団法人日本医療機能評価機構. 医療事故情報収集等事業. https://www.med-safe.jp/
++
++[5] 独立行政法人医薬品医療機器総合機構. 医療用医薬品 添付文書等情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++[6] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. Published 25 July 2007; surveillance decision January 2020. https://www.nice.org.uk/guidance/cg50
++
++[7] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
++
++[8] Agency for Healthcare Research and Quality. TeamSTEPPS Tools. Content last reviewed February 2024. https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
++
++[9] Muller M, Jurgens J, Redaelli M, et al. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. 2018;8:e022202. https://doi.org/10.1136/bmjopen-2018-022202
++
++[10] De Meester K, Verspuy M, Monsieurs KG, Van Bogaert P. SBAR improves nurse-physician communication and reduces unexpected death: a pre and post intervention study. Resuscitation. 2013;84(9):1192-1196. https://doi.org/10.1016/j.resuscitation.2013.03.016
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+未作成ノート2件は `[[...]]` から外し、確認済みの既存ノートだけ内部リンクに残しました。続けて、見出し、引用番号、画像実在、mojibakeの機械チェックをかけます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md'; "'$required=@('"'## クリニカルクエスチョン','## まず結論','## 判断の型','## 初期対応','## 鑑別・見逃し','## 検査','## 治療・マネジメント','## 図解','## 指導医に確認するポイント','## 患者説明','## ピットフォール','## 関連ノート','## 参考文献','## 更新ログ'); "'$text=Get-Content -Raw -LiteralPath $p; foreach($h in $required){ if($text.Contains($h)){"OK $h"} else {"MISSING $h"} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"縺|繧|荳|逶|譁|謨|蜿|鬆|蛹|�\" 'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md'; "'$text=Get-Content -Raw -LiteralPath $p; 1..10 | ForEach-Object { if($text -match "'"\\["'$_'"\\]\"){\"OK citation ["'$_]"} else {"MISSING citation [$_]"} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md'; "'$text=Get-Content -Raw -LiteralPath $p; $matches=[regex]::Matches($text,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)'); foreach("'$m in $matches){ $rel=$m.Groups[1].Value; $full=Join-Path (Split-Path $p) $rel; if(Test-Path -LiteralPath $full){"OK $rel"} else {"MISSING $rel"} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:57:56.479657Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+
+ exited 1 in 853ms:
+ succeeded in 869ms:
+MISSING ## クリニカルクエスチョン
+MISSING ## まず結論
+MISSING ## 判断の型
+MISSING ## 初期対応
+MISSING ## 鑑別・見逃し
+MISSING ## 検査
+MISSING ## 治療・マネジメント
+MISSING ## 図解
+MISSING ## 指導医に確認するポイント
+MISSING ## 患者説明
+MISSING ## ピットフォール
+MISSING ## 関連ノート
+MISSING ## 参考文献
+MISSING ## 更新ログ
+
+ succeeded in 867ms:
+OK citation [1]
+OK citation [2]
+OK citation [3]
+OK citation [4]
+OK citation [5]
+OK citation [6]
+OK citation [7]
+OK citation [8]
+OK citation [9]
+OK citation [10]
+
+ succeeded in 890ms:
+MISSING ../../assets/diagrams/諤･螟牙ｯｾ蠢應ｸｭ縺ｫ荳顔ｴ壼現縺ｸ縺ｩ縺・ｱ蜻翫☆繧九°/諤･螟牙ｯｾ蠢應ｸｭ縺ｫ荳顔ｴ壼現縺ｸ縺ｩ縺・ｱ蜻翫☆繧九°_01.png
+MISSING ../../assets/diagrams/諤･螟牙ｯｾ蠢應ｸｭ縺ｫ荳顔ｴ壼現縺ｸ縺ｩ縺・ｱ蜻翫☆繧九°/諤･螟牙ｯｾ蠢應ｸｭ縺ｫ荳顔ｴ壼現縺ｸ縺ｩ縺・ｱ蜻翫☆繧九°_02.png
+MISSING ../../assets/diagrams/諤･螟牙ｯｾ蠢應ｸｭ縺ｫ荳顔ｴ壼現縺ｸ縺ｩ縺・ｱ蜻翫☆繧九°/諤･螟牙ｯｾ蠢應ｸｭ縺ｫ荳顔ｴ壼現縺ｸ縺ｩ縺・ｱ蜻翫☆繧九°_01.png
+MISSING ../../assets/diagrams/諤･螟牙ｯｾ蠢應ｸｭ縺ｫ荳顔ｴ壼現縺ｸ縺ｩ縺・ｱ蜻翫☆繧九°/諤･螟牙ｯｾ蠢應ｸｭ縺ｫ荳顔ｴ壼現縺ｸ縺ｩ縺・ｱ蜻翫☆繧九°_02.png
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..096bfd6219fc39e197092ef96926de624688bd28
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+@@ -0,0 +1,163 @@
++---
++title: "急変対応中に上級医へどう報告するか"
++description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
++aliases:
++  - "急変時SBAR報告"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急変対応中に上級医へどう報告するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急変対応中に上級医へどう報告するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
++
++## クリニカルクエスチョン
++
++急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
++
++## まず結論
++
++- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
++- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
++- **SBARは万能ではないが、電話での急変報告を標準化する道具として使いやすい。** 系統的レビューでは患者安全アウトカムの改善を示す研究はある一方、研究の質と異質性には限界があるとされる[9]。病棟急変時のSBAR導入前後研究では、看護師-医師間コミュニケーション改善と予期せぬ死亡の減少が報告された[10]。
++- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
++- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
++- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
++- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++## 判断の型
++
++1. **先に人を呼ぶか判断する**  
++   心停止、呼吸停止、ショック、意識障害、けいれん、急速な出血、気道閉塞疑いでは、報告文を整える前に応援要請・急変コール・RRS起動を考える。JRC蘇生ガイドラインは蘇生場面での早期認識とチーム対応を重視している[1]。
++2. **SBARの前に「場所」と「来てほしい」を言う**  
++   電話の冒頭は「○病棟○号室、今すぐ来てください」。相手が移動を始めてからSBARを続ける。
++3. **数値は現在値と変化をセットにする**  
++   「血圧80/50、普段は120台」「SpO2 88%、酸素5 Lで92%」「GCS E3V4M6からE2V2M5」など、悪化速度が伝わる形にする。
++4. **Rは3択で考える**  
++   「来てください」「指示ください」「相談先を一緒に決めてください」。この3つのどれかを明示する。
++5. **指示は復唱して記録する**  
++   電話指示はCheck-backで復唱し、時刻、相手、指示内容、自分の実施内容、再評価結果を残す[8]。
++
++## 初期対応
++
++- **安全確保と役割分担:** 患者のもとを離れず、看護師・同僚・救急カート・モニター・酸素・吸引・静脈路を同時に依頼する。
++- **ABCDEで崩れている場所を1つ言えるようにする:** A 気道、B 呼吸、C 循環、D 意識、E 外表・体温。NICE CG50は急性悪化を見逃さないため、観察値を記録し、track and trigger systemに結びつけることを推奨している[6]。
++- **早期警告スコアは共通言語として使う:** NEWS2のようなスコアは急性期重症度を標準化して伝える助けになるが、日本では法的・制度的に一律の起動基準ではなく、施設のRRS基準に合わせて使う[7]。
++- **報告前に最低限そろえる:** 場所、患者名/年齢、主病名、急変時刻、バイタル、酸素投与、意識、直近の処置、アレルギー、DNAR/治療方針の有無。
++- **迷ったら「不完全なSBAR」でよい:** すべて調べてから呼ぶのではなく、「背景は確認中ですが、低血圧が進んでいます。すぐ来てください」と言う。
++- **患者・家族への短い説明:** 「状態が急に悪くなったため、複数人で確認し、上級医にも来てもらっています」と不確実性と対応中であることを共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状態 | 報告で必ず入れること | 依頼の例 |
++|---|---|---|---|
++| 高 | 心停止・呼吸停止寸前 | 反応、呼吸、脈、CPR/AEDの状況 | 「コードを起動しました。蘇生チームとして来てください」 |
++| 高 | 気道閉塞・重症呼吸不全 | SpO2、呼吸数、酸素量、喘鳴/陥没呼吸 | 「気道確保と挿管適応を一緒に判断してください」 |
++| 高 | ショック | 血圧、脈拍、冷汗、尿量、乳酸、輸液反応 | 「ショックです。昇圧薬/ICU相談を含めて来てください」 |
++| 高 | 脳卒中・けいれん・意識障害 | 最終健常時刻、GCS、瞳孔、血糖、けいれん持続 | 「脳卒中/けいれん重積を疑い、専門科連絡を相談したいです」 |
++| 中 | 薬剤・輸液・処置関連 | 薬剤名、用量、投与時刻、ルート、アレルギー | 「薬剤関連の可能性があります。添付文書と院内手順を確認中です」 |
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++## 検査
++
++| 確認項目 | 目的 | 報告での言い方 |
++|---|---|---|
++| バイタル再測定 | 悪化速度と治療反応を見る | 「血圧は5分で95から78へ低下しています」 |
++| モニター/心電図 | 致死的不整脈・虚血の示唆 | 「モニター上VT疑い、12誘導は準備中です」 |
++| 血糖 | 意識障害の可逆因子 | 「血糖は58 mg/dLで補正中です」 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝異常 | 「乳酸上昇があり、ショックを疑っています」 |
++| 画像・培養・採血 | 原因検索 | 「撮影へ動かす安全性を相談したいです」 |
++
++検査は報告を遅らせる理由にしない。NICE CG50の考え方では、観察値の異常を認識したら、重症度に応じて反応する体制へつなげることが重要である[6]。
++
++## 治療・マネジメント
++
++- **報告しながら初期介入を進める:** 酸素、モニター、静脈路、体位、吸引、低血糖補正、出血圧迫など、施設で研修医が実施してよい範囲を確認しておく。
++- **薬剤は「一般名・量・単位・時刻・反応」で報告する:** 「アドレナリンを使いました」だけでなく、製剤、濃度、投与量、投与経路、時刻を言う。日本では医薬品の効能・用法・禁忌・注意はPMDAの添付文書情報で確認できる[5]。
++- **日本での注意:** このCQは薬剤選択や用量を決める記事ではない。アドレナリン、昇圧薬、鎮静薬、抗菌薬、輸血などの適応・用量・保険適用・承認内容は、院内プロトコル、各診療ガイドライン、PMDA添付文書、上級医判断に従う。
++- **RRSの使い方を施設内で確認する:** 日本集中治療医学会のRRS運用指針は、病状増悪を早期に察知し迅速対応する医療安全管理システムとしてRRSを位置づけ、起動基準の周知、教育、データ収集、フィードバックを重視している[2]。
++- **事故・ヒヤリハットの視点を持つ:** 急変時の連絡遅れ、情報不足、復唱不足は再発防止の対象になる。厚生労働省の医療事故情報収集等事業は、報告事例を分析し医療安全対策へ共有する仕組みであり[3]、日本医療機能評価機構が医療安全情報や報告書を公開している[4]。
++
++## 図解
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## 指導医に確認するポイント
++
++- この施設で、研修医が迷わず起動してよい急変コール/RRS基準は何か。
++- 当直帯に「まず電話する相手」と「同時に呼ぶ相手」は誰か。
++- 電話指示で実施してよい処置・薬剤の範囲はどこまでか。
++- DNAR、治療制限、ICU適応、転院搬送の判断は誰が最終確認するか。
++- 急変後の記録、インシデント報告、デブリーフィングはどの形式で残すか。
++
++## 患者説明
++
++- 「今、呼吸・血圧・意識などを確認しながら、状態が急に悪くなった原因を調べています。」
++- 「上級医と複数のスタッフに来てもらい、必要な処置を同時に進めています。」
++- 「現時点で確定していないこともありますが、危険な状態を見逃さないように対応しています。」
++- 「ご家族に確認したい病歴、普段の状態、薬、アレルギー、治療についての希望があれば教えてください。」
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## ピットフォール
++
++- **「診断がついてから報告する」と考える:** 急変報告の目的は診断発表ではなく、危険な状態を共有して人と資源を動かすこと。
++- **Rがない:** 「どうしましょう」だけでは遅い。「来てください」「指示ください」「ICU相談を一緒に判断してください」まで言う。
++- **数値がない:** 「苦しそう」だけでなく、呼吸数、SpO2、酸素量、血圧、脈拍、意識レベルを入れる。
++- **電話で指示を聞き流す:** 薬剤、量、単位、経路、時刻は復唱する。特に急変時は聞き間違いが患者安全上のリスクになる。
++- **家族説明を後回しにしすぎる:** 初期対応中でも、短く「急変し対応中」と伝える役割をチーム内で決める。
++
++## 関連ノート
++
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- 関連ノート候補: DNAR確認中に急変したらどう動くか
++- 関連ノート候補: 急変後のデブリーフィングをどう行うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] 中村京太, 飯尾純一郎, 鹿瀬陽一, ほか. Rapid Response System運用指針. 日本集中治療医学会雑誌. 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
++
++[3] 厚生労働省. 医療事故情報収集等事業について. https://www.mhlw.go.jp/stf/newpage_22786.html
++
++[4] 公益財団法人日本医療機能評価機構. 医療事故情報収集等事業. https://www.med-safe.jp/
++
++[5] 独立行政法人医薬品医療機器総合機構. 医療用医薬品 添付文書等情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++[6] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. Published 25 July 2007; surveillance decision January 2020. https://www.nice.org.uk/guidance/cg50
++
++[7] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
++
++[8] Agency for Healthcare Research and Quality. TeamSTEPPS Tools. Content last reviewed February 2024. https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
++
++[9] Muller M, Jurgens J, Redaelli M, et al. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. 2018;8:e022202. https://doi.org/10.1136/bmjopen-2018-022202
++
++[10] De Meester K, Verspuy M, Monsieurs KG, Van Bogaert P. SBAR improves nurse-physician communication and reduces unexpected death: a pre and post intervention study. Resuscitation. 2013;84(9):1192-1196. https://doi.org/10.1016/j.resuscitation.2013.03.016
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md'; "'$required=@('"'## クリニカルクエスチョン','## まず結論','## 判断の型','## 初期対応','## 鑑別・見逃し','## 検査','## 治療・マネジメント','## 図解','## 指導医に確認するポイント','## 患者説明','## ピットフォール','## 関連ノート','## 参考文献','## 更新ログ'); "'$text=Get-Content -Raw -Encoding UTF8 -LiteralPath $p; foreach($h in $required){ if($text.Contains($h)){"OK $h"} else {"MISSING $h"} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p='"'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md'; "'$text=Get-Content -Raw -Encoding UTF8 -LiteralPath $p; $matches=[regex]::Matches($text,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)'); foreach("'$m in $matches){ $rel=$m.Groups[1].Value; $full=Join-Path (Split-Path $p) $rel; if(Test-Path -LiteralPath $full){"OK $rel"} else {"MISSING $rel"} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Encoding UTF8 -LiteralPath 'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md' | Select-Object -First 35" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 819ms:
+OK ## クリニカルクエスチョン
+OK ## まず結論
+OK ## 判断の型
+OK ## 初期対応
+OK ## 鑑別・見逃し
+OK ## 検査
+OK ## 治療・マネジメント
+OK ## 図解
+OK ## 指導医に確認するポイント
+OK ## 患者説明
+OK ## ピットフォール
+OK ## 関連ノート
+OK ## 参考文献
+OK ## 更新ログ
+
+ succeeded in 900ms:
+OK ../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png
+OK ../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png
+OK ../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png
+OK ../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png
+OK ../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png
+OK ../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png
+
+ succeeded in 921ms:
+---
+title: "急変対応中に上級医へどう報告するか"
+description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
+aliases:
+  - "急変時SBAR報告"
+tags:
+  - 領域/救急・初期対応
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "急変対応中に上級医へどう報告するか"
+clinical_area: "救急・初期対応"
+audience: "研修医"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 急変対応中に上級医へどう報告するか
+
+> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
+
+## クリニカルクエスチョン
+
+急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
+
+## まず結論
+
+- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
+- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
+- **SBARは万能ではないが、電話での急変報告を標準化する道具として使いやすい。** 系統的レビューでは患者安全アウトカムの改善を示す研究はある一方、研究の質と異質性には限界があるとされる[9]。病棟急変時のSBAR導入前後研究では、看護師-医師間コミュニケーション改善と予期せぬ死亡の減少が報告された[10]。
+- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
+- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
+- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
+- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..096bfd6219fc39e197092ef96926de624688bd28
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+@@ -0,0 +1,163 @@
++---
++title: "急変対応中に上級医へどう報告するか"
++description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
++aliases:
++  - "急変時SBAR報告"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急変対応中に上級医へどう報告するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急変対応中に上級医へどう報告するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
++
++## クリニカルクエスチョン
++
++急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
++
++## まず結論
++
++- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
++- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
++- **SBARは万能ではないが、電話での急変報告を標準化する道具として使いやすい。** 系統的レビューでは患者安全アウトカムの改善を示す研究はある一方、研究の質と異質性には限界があるとされる[9]。病棟急変時のSBAR導入前後研究では、看護師-医師間コミュニケーション改善と予期せぬ死亡の減少が報告された[10]。
++- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
++- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
++- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
++- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++## 判断の型
++
++1. **先に人を呼ぶか判断する**  
++   心停止、呼吸停止、ショック、意識障害、けいれん、急速な出血、気道閉塞疑いでは、報告文を整える前に応援要請・急変コール・RRS起動を考える。JRC蘇生ガイドラインは蘇生場面での早期認識とチーム対応を重視している[1]。
++2. **SBARの前に「場所」と「来てほしい」を言う**  
++   電話の冒頭は「○病棟○号室、今すぐ来てください」。相手が移動を始めてからSBARを続ける。
++3. **数値は現在値と変化をセットにする**  
++   「血圧80/50、普段は120台」「SpO2 88%、酸素5 Lで92%」「GCS E3V4M6からE2V2M5」など、悪化速度が伝わる形にする。
++4. **Rは3択で考える**  
++   「来てください」「指示ください」「相談先を一緒に決めてください」。この3つのどれかを明示する。
++5. **指示は復唱して記録する**  
++   電話指示はCheck-backで復唱し、時刻、相手、指示内容、自分の実施内容、再評価結果を残す[8]。
++
++## 初期対応
++
++- **安全確保と役割分担:** 患者のもとを離れず、看護師・同僚・救急カート・モニター・酸素・吸引・静脈路を同時に依頼する。
++- **ABCDEで崩れている場所を1つ言えるようにする:** A 気道、B 呼吸、C 循環、D 意識、E 外表・体温。NICE CG50は急性悪化を見逃さないため、観察値を記録し、track and trigger systemに結びつけることを推奨している[6]。
++- **早期警告スコアは共通言語として使う:** NEWS2のようなスコアは急性期重症度を標準化して伝える助けになるが、日本では法的・制度的に一律の起動基準ではなく、施設のRRS基準に合わせて使う[7]。
++- **報告前に最低限そろえる:** 場所、患者名/年齢、主病名、急変時刻、バイタル、酸素投与、意識、直近の処置、アレルギー、DNAR/治療方針の有無。
++- **迷ったら「不完全なSBAR」でよい:** すべて調べてから呼ぶのではなく、「背景は確認中ですが、低血圧が進んでいます。すぐ来てください」と言う。
++- **患者・家族への短い説明:** 「状態が急に悪くなったため、複数人で確認し、上級医にも来てもらっています」と不確実性と対応中であることを共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状態 | 報告で必ず入れること | 依頼の例 |
++|---|---|---|---|
++| 高 | 心停止・呼吸停止寸前 | 反応、呼吸、脈、CPR/AEDの状況 | 「コードを起動しました。蘇生チームとして来てください」 |
++| 高 | 気道閉塞・重症呼吸不全 | SpO2、呼吸数、酸素量、喘鳴/陥没呼吸 | 「気道確保と挿管適応を一緒に判断してください」 |
++| 高 | ショック | 血圧、脈拍、冷汗、尿量、乳酸、輸液反応 | 「ショックです。昇圧薬/ICU相談を含めて来てください」 |
++| 高 | 脳卒中・けいれん・意識障害 | 最終健常時刻、GCS、瞳孔、血糖、けいれん持続 | 「脳卒中/けいれん重積を疑い、専門科連絡を相談したいです」 |
++| 中 | 薬剤・輸液・処置関連 | 薬剤名、用量、投与時刻、ルート、アレルギー | 「薬剤関連の可能性があります。添付文書と院内手順を確認中です」 |
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++## 検査
++
++| 確認項目 | 目的 | 報告での言い方 |
++|---|---|---|
++| バイタル再測定 | 悪化速度と治療反応を見る | 「血圧は5分で95から78へ低下しています」 |
++| モニター/心電図 | 致死的不整脈・虚血の示唆 | 「モニター上VT疑い、12誘導は準備中です」 |
++| 血糖 | 意識障害の可逆因子 | 「血糖は58 mg/dLで補正中です」 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝異常 | 「乳酸上昇があり、ショックを疑っています」 |
++| 画像・培養・採血 | 原因検索 | 「撮影へ動かす安全性を相談したいです」 |
++
++検査は報告を遅らせる理由にしない。NICE CG50の考え方では、観察値の異常を認識したら、重症度に応じて反応する体制へつなげることが重要である[6]。
++
++## 治療・マネジメント
++
++- **報告しながら初期介入を進める:** 酸素、モニター、静脈路、体位、吸引、低血糖補正、出血圧迫など、施設で研修医が実施してよい範囲を確認しておく。
++- **薬剤は「一般名・量・単位・時刻・反応」で報告する:** 「アドレナリンを使いました」だけでなく、製剤、濃度、投与量、投与経路、時刻を言う。日本では医薬品の効能・用法・禁忌・注意はPMDAの添付文書情報で確認できる[5]。
++- **日本での注意:** このCQは薬剤選択や用量を決める記事ではない。アドレナリン、昇圧薬、鎮静薬、抗菌薬、輸血などの適応・用量・保険適用・承認内容は、院内プロトコル、各診療ガイドライン、PMDA添付文書、上級医判断に従う。
++- **RRSの使い方を施設内で確認する:** 日本集中治療医学会のRRS運用指針は、病状増悪を早期に察知し迅速対応する医療安全管理システムとしてRRSを位置づけ、起動基準の周知、教育、データ収集、フィードバックを重視している[2]。
++- **事故・ヒヤリハットの視点を持つ:** 急変時の連絡遅れ、情報不足、復唱不足は再発防止の対象になる。厚生労働省の医療事故情報収集等事業は、報告事例を分析し医療安全対策へ共有する仕組みであり[3]、日本医療機能評価機構が医療安全情報や報告書を公開している[4]。
++
++## 図解
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## 指導医に確認するポイント
++
++- この施設で、研修医が迷わず起動してよい急変コール/RRS基準は何か。
++- 当直帯に「まず電話する相手」と「同時に呼ぶ相手」は誰か。
++- 電話指示で実施してよい処置・薬剤の範囲はどこまでか。
++- DNAR、治療制限、ICU適応、転院搬送の判断は誰が最終確認するか。
++- 急変後の記録、インシデント報告、デブリーフィングはどの形式で残すか。
++
++## 患者説明
++
++- 「今、呼吸・血圧・意識などを確認しながら、状態が急に悪くなった原因を調べています。」
++- 「上級医と複数のスタッフに来てもらい、必要な処置を同時に進めています。」
++- 「現時点で確定していないこともありますが、危険な状態を見逃さないように対応しています。」
++- 「ご家族に確認したい病歴、普段の状態、薬、アレルギー、治療についての希望があれば教えてください。」
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## ピットフォール
++
++- **「診断がついてから報告する」と考える:** 急変報告の目的は診断発表ではなく、危険な状態を共有して人と資源を動かすこと。
++- **Rがない:** 「どうしましょう」だけでは遅い。「来てください」「指示ください」「ICU相談を一緒に判断してください」まで言う。
++- **数値がない:** 「苦しそう」だけでなく、呼吸数、SpO2、酸素量、血圧、脈拍、意識レベルを入れる。
++- **電話で指示を聞き流す:** 薬剤、量、単位、経路、時刻は復唱する。特に急変時は聞き間違いが患者安全上のリスクになる。
++- **家族説明を後回しにしすぎる:** 初期対応中でも、短く「急変し対応中」と伝える役割をチーム内で決める。
++
++## 関連ノート
++
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- 関連ノート候補: DNAR確認中に急変したらどう動くか
++- 関連ノート候補: 急変後のデブリーフィングをどう行うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] 中村京太, 飯尾純一郎, 鹿瀬陽一, ほか. Rapid Response System運用指針. 日本集中治療医学会雑誌. 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
++
++[3] 厚生労働省. 医療事故情報収集等事業について. https://www.mhlw.go.jp/stf/newpage_22786.html
++
++[4] 公益財団法人日本医療機能評価機構. 医療事故情報収集等事業. https://www.med-safe.jp/
++
++[5] 独立行政法人医薬品医療機器総合機構. 医療用医薬品 添付文書等情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++[6] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. Published 25 July 2007; surveillance decision January 2020. https://www.nice.org.uk/guidance/cg50
++
++[7] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
++
++[8] Agency for Healthcare Research and Quality. TeamSTEPPS Tools. Content last reviewed February 2024. https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
++
++[9] Muller M, Jurgens J, Redaelli M, et al. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. 2018;8:e022202. https://doi.org/10.1136/bmjopen-2018-022202
++
++[10] De Meester K, Verspuy M, Monsieurs KG, Van Bogaert P. SBAR improves nurse-physician communication and reduces unexpected death: a pre and post intervention study. Resuscitation. 2013;84(9):1192-1196. https://doi.org/10.1016/j.resuscitation.2013.03.016
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"\\[\\[["'^'"\\]]+\\]\\]\" 'content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/assets/diagrams/急変対応中に上級医へどう報告するか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:58:26.325001Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.8 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 779ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 759ms:
+128:- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
+129:- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
+
+ succeeded in 838ms:
+
+Name                      Length
+----                      ------
+急変対応中に上級医へどう報告するか_01.png 1587077
+急変対応中に上級医へどう報告するか_02.png 1139626
+急変対応中に上級医へどう報告するか_03.png 1391513
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..096bfd6219fc39e197092ef96926de624688bd28
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+@@ -0,0 +1,163 @@
++---
++title: "急変対応中に上級医へどう報告するか"
++description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
++aliases:
++  - "急変時SBAR報告"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急変対応中に上級医へどう報告するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急変対応中に上級医へどう報告するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
++
++## クリニカルクエスチョン
++
++急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
++
++## まず結論
++
++- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
++- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
++- **SBARは万能ではないが、電話での急変報告を標準化する道具として使いやすい。** 系統的レビューでは患者安全アウトカムの改善を示す研究はある一方、研究の質と異質性には限界があるとされる[9]。病棟急変時のSBAR導入前後研究では、看護師-医師間コミュニケーション改善と予期せぬ死亡の減少が報告された[10]。
++- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
++- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
++- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
++- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++## 判断の型
++
++1. **先に人を呼ぶか判断する**  
++   心停止、呼吸停止、ショック、意識障害、けいれん、急速な出血、気道閉塞疑いでは、報告文を整える前に応援要請・急変コール・RRS起動を考える。JRC蘇生ガイドラインは蘇生場面での早期認識とチーム対応を重視している[1]。
++2. **SBARの前に「場所」と「来てほしい」を言う**  
++   電話の冒頭は「○病棟○号室、今すぐ来てください」。相手が移動を始めてからSBARを続ける。
++3. **数値は現在値と変化をセットにする**  
++   「血圧80/50、普段は120台」「SpO2 88%、酸素5 Lで92%」「GCS E3V4M6からE2V2M5」など、悪化速度が伝わる形にする。
++4. **Rは3択で考える**  
++   「来てください」「指示ください」「相談先を一緒に決めてください」。この3つのどれかを明示する。
++5. **指示は復唱して記録する**  
++   電話指示はCheck-backで復唱し、時刻、相手、指示内容、自分の実施内容、再評価結果を残す[8]。
++
++## 初期対応
++
++- **安全確保と役割分担:** 患者のもとを離れず、看護師・同僚・救急カート・モニター・酸素・吸引・静脈路を同時に依頼する。
++- **ABCDEで崩れている場所を1つ言えるようにする:** A 気道、B 呼吸、C 循環、D 意識、E 外表・体温。NICE CG50は急性悪化を見逃さないため、観察値を記録し、track and trigger systemに結びつけることを推奨している[6]。
++- **早期警告スコアは共通言語として使う:** NEWS2のようなスコアは急性期重症度を標準化して伝える助けになるが、日本では法的・制度的に一律の起動基準ではなく、施設のRRS基準に合わせて使う[7]。
++- **報告前に最低限そろえる:** 場所、患者名/年齢、主病名、急変時刻、バイタル、酸素投与、意識、直近の処置、アレルギー、DNAR/治療方針の有無。
++- **迷ったら「不完全なSBAR」でよい:** すべて調べてから呼ぶのではなく、「背景は確認中ですが、低血圧が進んでいます。すぐ来てください」と言う。
++- **患者・家族への短い説明:** 「状態が急に悪くなったため、複数人で確認し、上級医にも来てもらっています」と不確実性と対応中であることを共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状態 | 報告で必ず入れること | 依頼の例 |
++|---|---|---|---|
++| 高 | 心停止・呼吸停止寸前 | 反応、呼吸、脈、CPR/AEDの状況 | 「コードを起動しました。蘇生チームとして来てください」 |
++| 高 | 気道閉塞・重症呼吸不全 | SpO2、呼吸数、酸素量、喘鳴/陥没呼吸 | 「気道確保と挿管適応を一緒に判断してください」 |
++| 高 | ショック | 血圧、脈拍、冷汗、尿量、乳酸、輸液反応 | 「ショックです。昇圧薬/ICU相談を含めて来てください」 |
++| 高 | 脳卒中・けいれん・意識障害 | 最終健常時刻、GCS、瞳孔、血糖、けいれん持続 | 「脳卒中/けいれん重積を疑い、専門科連絡を相談したいです」 |
++| 中 | 薬剤・輸液・処置関連 | 薬剤名、用量、投与時刻、ルート、アレルギー | 「薬剤関連の可能性があります。添付文書と院内手順を確認中です」 |
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++## 検査
++
++| 確認項目 | 目的 | 報告での言い方 |
++|---|---|---|
++| バイタル再測定 | 悪化速度と治療反応を見る | 「血圧は5分で95から78へ低下しています」 |
++| モニター/心電図 | 致死的不整脈・虚血の示唆 | 「モニター上VT疑い、12誘導は準備中です」 |
++| 血糖 | 意識障害の可逆因子 | 「血糖は58 mg/dLで補正中です」 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝異常 | 「乳酸上昇があり、ショックを疑っています」 |
++| 画像・培養・採血 | 原因検索 | 「撮影へ動かす安全性を相談したいです」 |
++
++検査は報告を遅らせる理由にしない。NICE CG50の考え方では、観察値の異常を認識したら、重症度に応じて反応する体制へつなげることが重要である[6]。
++
++## 治療・マネジメント
++
++- **報告しながら初期介入を進める:** 酸素、モニター、静脈路、体位、吸引、低血糖補正、出血圧迫など、施設で研修医が実施してよい範囲を確認しておく。
++- **薬剤は「一般名・量・単位・時刻・反応」で報告する:** 「アドレナリンを使いました」だけでなく、製剤、濃度、投与量、投与経路、時刻を言う。日本では医薬品の効能・用法・禁忌・注意はPMDAの添付文書情報で確認できる[5]。
++- **日本での注意:** このCQは薬剤選択や用量を決める記事ではない。アドレナリン、昇圧薬、鎮静薬、抗菌薬、輸血などの適応・用量・保険適用・承認内容は、院内プロトコル、各診療ガイドライン、PMDA添付文書、上級医判断に従う。
++- **RRSの使い方を施設内で確認する:** 日本集中治療医学会のRRS運用指針は、病状増悪を早期に察知し迅速対応する医療安全管理システムとしてRRSを位置づけ、起動基準の周知、教育、データ収集、フィードバックを重視している[2]。
++- **事故・ヒヤリハットの視点を持つ:** 急変時の連絡遅れ、情報不足、復唱不足は再発防止の対象になる。厚生労働省の医療事故情報収集等事業は、報告事例を分析し医療安全対策へ共有する仕組みであり[3]、日本医療機能評価機構が医療安全情報や報告書を公開している[4]。
++
++## 図解
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## 指導医に確認するポイント
++
++- この施設で、研修医が迷わず起動してよい急変コール/RRS基準は何か。
++- 当直帯に「まず電話する相手」と「同時に呼ぶ相手」は誰か。
++- 電話指示で実施してよい処置・薬剤の範囲はどこまでか。
++- DNAR、治療制限、ICU適応、転院搬送の判断は誰が最終確認するか。
++- 急変後の記録、インシデント報告、デブリーフィングはどの形式で残すか。
++
++## 患者説明
++
++- 「今、呼吸・血圧・意識などを確認しながら、状態が急に悪くなった原因を調べています。」
++- 「上級医と複数のスタッフに来てもらい、必要な処置を同時に進めています。」
++- 「現時点で確定していないこともありますが、危険な状態を見逃さないように対応しています。」
++- 「ご家族に確認したい病歴、普段の状態、薬、アレルギー、治療についての希望があれば教えてください。」
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## ピットフォール
++
++- **「診断がついてから報告する」と考える:** 急変報告の目的は診断発表ではなく、危険な状態を共有して人と資源を動かすこと。
++- **Rがない:** 「どうしましょう」だけでは遅い。「来てください」「指示ください」「ICU相談を一緒に判断してください」まで言う。
++- **数値がない:** 「苦しそう」だけでなく、呼吸数、SpO2、酸素量、血圧、脈拍、意識レベルを入れる。
++- **電話で指示を聞き流す:** 薬剤、量、単位、経路、時刻は復唱する。特に急変時は聞き間違いが患者安全上のリスクになる。
++- **家族説明を後回しにしすぎる:** 初期対応中でも、短く「急変し対応中」と伝える役割をチーム内で決める。
++
++## 関連ノート
++
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- 関連ノート候補: DNAR確認中に急変したらどう動くか
++- 関連ノート候補: 急変後のデブリーフィングをどう行うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] 中村京太, 飯尾純一郎, 鹿瀬陽一, ほか. Rapid Response System運用指針. 日本集中治療医学会雑誌. 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
++
++[3] 厚生労働省. 医療事故情報収集等事業について. https://www.mhlw.go.jp/stf/newpage_22786.html
++
++[4] 公益財団法人日本医療機能評価機構. 医療事故情報収集等事業. https://www.med-safe.jp/
++
++[5] 独立行政法人医薬品医療機器総合機構. 医療用医薬品 添付文書等情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++[6] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. Published 25 July 2007; surveillance decision January 2020. https://www.nice.org.uk/guidance/cg50
++
++[7] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
++
++[8] Agency for Healthcare Research and Quality. TeamSTEPPS Tools. Content last reviewed February 2024. https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
++
++[9] Muller M, Jurgens J, Redaelli M, et al. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. 2018;8:e022202. https://doi.org/10.1136/bmjopen-2018-022202
++
++[10] De Meester K, Verspuy M, Monsieurs KG, Van Bogaert P. SBAR improves nurse-physician communication and reduces unexpected death: a pre and post intervention study. Resuscitation. 2013;84(9):1192-1196. https://doi.org/10.1016/j.resuscitation.2013.03.016
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成しました。UTF-8で読めること、標準見出し、引用番号 `[1]`〜`[10]`、画像リンク先の実在、主要な mojibake パターンなしを確認済みです。
+
+**作成・更新した記事ファイル**
+- [急変対応中に上級医へどう報告するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md)
+
+**作成した図解ファイル**
+- [急変対応中に上級医へどう報告するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
+- [急変対応中に上級医へどう報告するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
+- [急変対応中に上級医へどう報告するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
+
+**確認した日本の主要ソース**
+- JRC蘇生ガイドライン2020: https://www.jrc-cpr.org/jrc-guideline-2020/
+- 日本集中治療医学会 Rapid Response System運用指針: https://doi.org/10.3918/jsicm.2400002
+- 厚生労働省 医療事故情報収集等事業: https://www.mhlw.go.jp/stf/newpage_22786.html
+- 日本医療機能評価機構 医療事故情報収集等事業: https://www.med-safe.jp/
+- PMDA 医療用医薬品 添付文書等情報検索: https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+
+**確認した海外・国際主要ソース**
+- NICE CG50: https://www.nice.org.uk/guidance/cg50
+- Royal College of Physicians NEWS2: https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
+- AHRQ TeamSTEPPS Tools: https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
+- SBAR systematic review: https://doi.org/10.1136/bmjopen-2018-022202
+- SBAR pre/post study: https://doi.org/10.1016/j.resuscitation.2013.03.016
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..096bfd6219fc39e197092ef96926de624688bd28
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md
+@@ -0,0 +1,163 @@
++---
++title: "急変対応中に上級医へどう報告するか"
++description: "SBARを使い、急変時の状況・背景・評価・依頼を短く正確に伝えるための実践メモ。"
++aliases:
++  - "急変時SBAR報告"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "急変対応中に上級医へどう報告するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 急変対応中に上級医へどう報告するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科・院内急変対応チームへ相談してください。
++
++## クリニカルクエスチョン
++
++急変対応中に、研修医は上級医へ何を、どの順番で、どの程度短く報告すればよいか。
++
++## まず結論
++
++- **急変時の報告は「診断名」ではなく「危険な状態と依頼」を伝える。** まず「今すぐ来てほしいのか」「電話指示がほしいのか」「ICU/RRS相談が必要か」を明確にする。
++- **型はSBARでよい。** S: 状況、B: 背景、A: 評価、R: 依頼の順に、30-60秒で伝える。TeamSTEPPSでもSBAR、Call-out、Check-backは医療チームの情報交換ツールとして位置づけられている[8]。
++- **SBARは万能ではないが、電話での急変報告を標準化する道具として使いやすい。** 系統的レビューでは患者安全アウトカムの改善を示す研究はある一方、研究の質と異質性には限界があるとされる[9]。病棟急変時のSBAR導入前後研究では、看護師-医師間コミュニケーション改善と予期せぬ死亡の減少が報告された[10]。
++- **Sには現在地・患者・一番危ない変化を入れる。** 例: 「7階病棟の70歳男性、肺炎入院中です。SpO2 88%で酸素を開始しました。すぐ来てください」。
++- **Aは「私の評価」まで言う。** 「敗血症性ショック疑い」「気道閉塞が心配」「脳卒中を除外したい」など、仮説を1つ置くと上級医が準備しやすい。
++- **Rは曖昧にしない。** 「今すぐベッドサイドへ来てください」「挿管準備を一緒に判断してください」「RRSを起動してよいか確認したいです」と依頼を動詞で終える。
++- **日本での注意:** RRS、院内急変コール、ICU相談、当直上級医への連絡基準は施設差が大きい。勤務開始時に電話番号、起動基準、誰が最終判断者かを確認しておく[2]。
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++## 判断の型
++
++1. **先に人を呼ぶか判断する**  
++   心停止、呼吸停止、ショック、意識障害、けいれん、急速な出血、気道閉塞疑いでは、報告文を整える前に応援要請・急変コール・RRS起動を考える。JRC蘇生ガイドラインは蘇生場面での早期認識とチーム対応を重視している[1]。
++2. **SBARの前に「場所」と「来てほしい」を言う**  
++   電話の冒頭は「○病棟○号室、今すぐ来てください」。相手が移動を始めてからSBARを続ける。
++3. **数値は現在値と変化をセットにする**  
++   「血圧80/50、普段は120台」「SpO2 88%、酸素5 Lで92%」「GCS E3V4M6からE2V2M5」など、悪化速度が伝わる形にする。
++4. **Rは3択で考える**  
++   「来てください」「指示ください」「相談先を一緒に決めてください」。この3つのどれかを明示する。
++5. **指示は復唱して記録する**  
++   電話指示はCheck-backで復唱し、時刻、相手、指示内容、自分の実施内容、再評価結果を残す[8]。
++
++## 初期対応
++
++- **安全確保と役割分担:** 患者のもとを離れず、看護師・同僚・救急カート・モニター・酸素・吸引・静脈路を同時に依頼する。
++- **ABCDEで崩れている場所を1つ言えるようにする:** A 気道、B 呼吸、C 循環、D 意識、E 外表・体温。NICE CG50は急性悪化を見逃さないため、観察値を記録し、track and trigger systemに結びつけることを推奨している[6]。
++- **早期警告スコアは共通言語として使う:** NEWS2のようなスコアは急性期重症度を標準化して伝える助けになるが、日本では法的・制度的に一律の起動基準ではなく、施設のRRS基準に合わせて使う[7]。
++- **報告前に最低限そろえる:** 場所、患者名/年齢、主病名、急変時刻、バイタル、酸素投与、意識、直近の処置、アレルギー、DNAR/治療方針の有無。
++- **迷ったら「不完全なSBAR」でよい:** すべて調べてから呼ぶのではなく、「背景は確認中ですが、低血圧が進んでいます。すぐ来てください」と言う。
++- **患者・家族への短い説明:** 「状態が急に悪くなったため、複数人で確認し、上級医にも来てもらっています」と不確実性と対応中であることを共有する。
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状態 | 報告で必ず入れること | 依頼の例 |
++|---|---|---|---|
++| 高 | 心停止・呼吸停止寸前 | 反応、呼吸、脈、CPR/AEDの状況 | 「コードを起動しました。蘇生チームとして来てください」 |
++| 高 | 気道閉塞・重症呼吸不全 | SpO2、呼吸数、酸素量、喘鳴/陥没呼吸 | 「気道確保と挿管適応を一緒に判断してください」 |
++| 高 | ショック | 血圧、脈拍、冷汗、尿量、乳酸、輸液反応 | 「ショックです。昇圧薬/ICU相談を含めて来てください」 |
++| 高 | 脳卒中・けいれん・意識障害 | 最終健常時刻、GCS、瞳孔、血糖、けいれん持続 | 「脳卒中/けいれん重積を疑い、専門科連絡を相談したいです」 |
++| 中 | 薬剤・輸液・処置関連 | 薬剤名、用量、投与時刻、ルート、アレルギー | 「薬剤関連の可能性があります。添付文書と院内手順を確認中です」 |
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++## 検査
++
++| 確認項目 | 目的 | 報告での言い方 |
++|---|---|---|
++| バイタル再測定 | 悪化速度と治療反応を見る | 「血圧は5分で95から78へ低下しています」 |
++| モニター/心電図 | 致死的不整脈・虚血の示唆 | 「モニター上VT疑い、12誘導は準備中です」 |
++| 血糖 | 意識障害の可逆因子 | 「血糖は58 mg/dLで補正中です」 |
++| 血液ガス・乳酸 | 呼吸不全、循環不全、代謝異常 | 「乳酸上昇があり、ショックを疑っています」 |
++| 画像・培養・採血 | 原因検索 | 「撮影へ動かす安全性を相談したいです」 |
++
++検査は報告を遅らせる理由にしない。NICE CG50の考え方では、観察値の異常を認識したら、重症度に応じて反応する体制へつなげることが重要である[6]。
++
++## 治療・マネジメント
++
++- **報告しながら初期介入を進める:** 酸素、モニター、静脈路、体位、吸引、低血糖補正、出血圧迫など、施設で研修医が実施してよい範囲を確認しておく。
++- **薬剤は「一般名・量・単位・時刻・反応」で報告する:** 「アドレナリンを使いました」だけでなく、製剤、濃度、投与量、投与経路、時刻を言う。日本では医薬品の効能・用法・禁忌・注意はPMDAの添付文書情報で確認できる[5]。
++- **日本での注意:** このCQは薬剤選択や用量を決める記事ではない。アドレナリン、昇圧薬、鎮静薬、抗菌薬、輸血などの適応・用量・保険適用・承認内容は、院内プロトコル、各診療ガイドライン、PMDA添付文書、上級医判断に従う。
++- **RRSの使い方を施設内で確認する:** 日本集中治療医学会のRRS運用指針は、病状増悪を早期に察知し迅速対応する医療安全管理システムとしてRRSを位置づけ、起動基準の周知、教育、データ収集、フィードバックを重視している[2]。
++- **事故・ヒヤリハットの視点を持つ:** 急変時の連絡遅れ、情報不足、復唱不足は再発防止の対象になる。厚生労働省の医療事故情報収集等事業は、報告事例を分析し医療安全対策へ共有する仕組みであり[3]、日本医療機能評価機構が医療安全情報や報告書を公開している[4]。
++
++## 図解
++
++![急変時SBAR報告の全体フロー](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_01.png)
++
++![報告前後の確認アルゴリズム](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_02.png)
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## 指導医に確認するポイント
++
++- この施設で、研修医が迷わず起動してよい急変コール/RRS基準は何か。
++- 当直帯に「まず電話する相手」と「同時に呼ぶ相手」は誰か。
++- 電話指示で実施してよい処置・薬剤の範囲はどこまでか。
++- DNAR、治療制限、ICU適応、転院搬送の判断は誰が最終確認するか。
++- 急変後の記録、インシデント報告、デブリーフィングはどの形式で残すか。
++
++## 患者説明
++
++- 「今、呼吸・血圧・意識などを確認しながら、状態が急に悪くなった原因を調べています。」
++- 「上級医と複数のスタッフに来てもらい、必要な処置を同時に進めています。」
++- 「現時点で確定していないこともありますが、危険な状態を見逃さないように対応しています。」
++- 「ご家族に確認したい病歴、普段の状態、薬、アレルギー、治療についての希望があれば教えてください。」
++
++![急変時の伝え方の型](../../assets/diagrams/急変対応中に上級医へどう報告するか/急変対応中に上級医へどう報告するか_03.png)
++
++## ピットフォール
++
++- **「診断がついてから報告する」と考える:** 急変報告の目的は診断発表ではなく、危険な状態を共有して人と資源を動かすこと。
++- **Rがない:** 「どうしましょう」だけでは遅い。「来てください」「指示ください」「ICU相談を一緒に判断してください」まで言う。
++- **数値がない:** 「苦しそう」だけでなく、呼吸数、SpO2、酸素量、血圧、脈拍、意識レベルを入れる。
++- **電話で指示を聞き流す:** 薬剤、量、単位、経路、時刻は復唱する。特に急変時は聞き間違いが患者安全上のリスクになる。
++- **家族説明を後回しにしすぎる:** 初期対応中でも、短く「急変し対応中」と伝える役割をチーム内で決める。
++
++## 関連ノート
++
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- 関連ノート候補: [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- 関連ノート候補: DNAR確認中に急変したらどう動くか
++- 関連ノート候補: 急変後のデブリーフィングをどう行うか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜医療安全・法律・倫理.md`
++- `content/00_MOC/MOC｜病棟管理・退院支援.md`
++
++## 参考文献
++
++[1] 日本蘇生協議会. JRC蘇生ガイドライン2020. https://www.jrc-cpr.org/jrc-guideline-2020/
++
++[2] 中村京太, 飯尾純一郎, 鹿瀬陽一, ほか. Rapid Response System運用指針. 日本集中治療医学会雑誌. 2025;32:2400002. https://doi.org/10.3918/jsicm.2400002
++
++[3] 厚生労働省. 医療事故情報収集等事業について. https://www.mhlw.go.jp/stf/newpage_22786.html
++
++[4] 公益財団法人日本医療機能評価機構. 医療事故情報収集等事業. https://www.med-safe.jp/
++
++[5] 独立行政法人医薬品医療機器総合機構. 医療用医薬品 添付文書等情報検索. https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
++
++[6] National Institute for Health and Care Excellence. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. Published 25 July 2007; surveillance decision January 2020. https://www.nice.org.uk/guidance/cg50
++
++[7] Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. Updated report of a working party. 2017. https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
++
++[8] Agency for Healthcare Research and Quality. TeamSTEPPS Tools. Content last reviewed February 2024. https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
++
++[9] Muller M, Jurgens J, Redaelli M, et al. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. 2018;8:e022202. https://doi.org/10.1136/bmjopen-2018-022202
++
++[10] De Meester K, Verspuy M, Monsieurs KG, Van Bogaert P. SBAR improves nurse-physician communication and reduces unexpected death: a pre and post intervention study. Resuscitation. 2013;84(9):1192-1196. https://doi.org/10.1016/j.resuscitation.2013.03.016
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:58:46.713051Z ERROR codex_core::session: failed to record rollout items: thread 019dce8f-1692-7822-920f-8fd406a92eae not found
+tokens used
+154,879
+

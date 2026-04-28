@@ -1,0 +1,109 @@
+:root {
+  --rq-accent: #0f766e;
+  --rq-accent-2: #1d4ed8;
+  --rq-accent-soft: #e8f7f4;
+  --rq-blue-soft: #edf5ff;
+  --rq-warn: #b45309;
+  --rq-warn-soft: #fff7ed;
+  --rq-danger: #b91c1c;
+  --rq-danger-soft: #fef2f2;
+  --rq-border: #d6e1dd;
+  --rq-text-muted: #52606d;
+}
+
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-scroller {
+  line-height: 1.82;
+}
+
+.markdown-preview-view h1 {
+  border-bottom: 3px solid var(--rq-accent);
+  padding-bottom: 0.35rem;
+  letter-spacing: 0;
+}
+
+.markdown-preview-view h2 {
+  margin-top: 2.2rem;
+  border-left: 5px solid var(--rq-accent);
+  padding: 0.25rem 0 0.25rem 0.75rem;
+  background: linear-gradient(90deg, var(--rq-accent-soft), transparent);
+  letter-spacing: 0;
+}
+
+.markdown-preview-view h2:has(+ p),
+.markdown-preview-view h2:has(+ ul),
+.markdown-preview-view h2:has(+ ol),
+.markdown-preview-view h2:has(+ table) {
+  scroll-margin-top: 5rem;
+}
+
+.markdown-preview-view blockquote {
+  border-left: 5px solid var(--rq-warn);
+  background: var(--rq-warn-soft);
+  color: #3f2b1d;
+  padding: 0.8rem 1rem;
+}
+
+.markdown-preview-view h2:nth-of-type(2) {
+  border-left-color: var(--rq-danger);
+  background: linear-gradient(90deg, var(--rq-danger-soft), transparent);
+}
+
+.markdown-preview-view h2:nth-of-type(3),
+.markdown-preview-view h2:nth-of-type(8) {
+  border-left-color: var(--rq-accent-2);
+  background: linear-gradient(90deg, var(--rq-blue-soft), transparent);
+}
+
+.markdown-preview-view table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.markdown-preview-view th {
+  background: #f2f7f5;
+  color: #19332e;
+  font-weight: 700;
+}
+
+.markdown-preview-view th,
+.markdown-preview-view td {
+  border: 1px solid var(--rq-border);
+  padding: 0.5rem 0.65rem;
+  vertical-align: top;
+}
+
+.markdown-preview-view a.internal-link {
+  color: var(--rq-accent);
+  text-decoration-thickness: 2px;
+}
+
+.markdown-preview-view img {
+  display: block;
+  max-width: 100%;
+  margin: 1rem auto;
+  border: 1px solid var(--rq-border);
+  border-radius: 6px;
+  background: #fff;
+}
+
+.markdown-preview-view .image-embed {
+  display: block;
+  margin: 1rem 0;
+}
+
+.markdown-preview-view code {
+  border: 1px solid var(--rq-border);
+  border-radius: 4px;
+  padding: 0.1rem 0.25rem;
+}
+
+.markdown-preview-view ul,
+.markdown-preview-view ol {
+  padding-inline-start: 1.35rem;
+}
+
+.markdown-preview-view li + li {
+  margin-top: 0.25rem;
+}

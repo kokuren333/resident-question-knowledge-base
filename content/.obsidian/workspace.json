@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "45ed7b1c16b6fba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "02dc6863cda75276",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b2c266b75b41fdf5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01_救急・初期対応/ショック・循環不全/アナフィラキシーによるショックをどう見抜き対応するか.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "アナフィラキシーによるショックをどう見抜き対応するか"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "65f8c29424c09eb7",
+    "type": "split",
+    "children": [
+      {
+        "id": "d9552b002eafebc8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ae4094a941e56d9b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "67ccceaf1708e301",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "1f3a8928779e05f8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6a796d29c54fd939",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d8c1c14e40131b0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3f795cf014d9402e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01_救急・初期対応/発熱・敗血症/尿路感染症による発熱で入院が必要な条件は何か.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "尿路感染症による発熱で入院が必要な条件は何かへのバックリンク"
+            }
+          },
+          {
+            "id": "374159516c60d904",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01_救急・初期対応/発熱・敗血症/尿路感染症による発熱で入院が必要な条件は何か.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "尿路感染症による発熱で入院が必要な条件は何かからのアウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "b7e6614f43c81a5c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "ef7c94ac84853b28",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "6d71040cf3c1cbf2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01_救急・初期対応/発熱・敗血症/尿路感染症による発熱で入院が必要な条件は何か.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "尿路感染症による発熱で入院が必要な条件は何かのアウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:新規ベースを作成": false
+    }
+  },
+  "active": "b2c266b75b41fdf5",
+  "lastOpenFiles": [
+    "00_MOC/MOC｜救急・初期対応.md",
+    "01_救急・初期対応/意識障害・けいれん/アルコール関連の意識障害をどう評価するか.md",
+    "01_救急・初期対応/発熱・敗血症/尿路感染症による発熱で入院が必要な条件は何か.md",
+    "01_救急・初期対応/外傷・熱傷・中毒/一酸化炭素中毒を疑う場面では何を確認するか.md",
+    "01_救急・初期対応/アナフィラキシー/造影剤アレルギー疑いの急変ではどう対応するか.md",
+    "assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_03.png",
+    "assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_02.png",
+    "assets/diagrams/造影剤アレルギー疑いの急変ではどう対応するか/造影剤アレルギー疑いの急変ではどう対応するか_01.png",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/急変患者のカルテには何を記録するか.md",
+    "assets/diagrams/一酸化炭素中毒を疑う場面では何を確認するか/一酸化炭素中毒を疑う場面では何を確認するか_03.png",
+    "assets/diagrams/一酸化炭素中毒を疑う場面では何を確認するか/一酸化炭素中毒を疑う場面では何を確認するか_02.png",
+    "assets/diagrams/一酸化炭素中毒を疑う場面では何を確認するか/一酸化炭素中毒を疑う場面では何を確認するか_01.png",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応後の振り返りでは何を確認するか.md",
+    "01_救急・初期対応/アナフィラキシー/アナフィラキシーと血管迷走神経反射をどう見分けるか.md",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/研修医が救急外来でパニックになったときどう立て直すか.md",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/救急外来で患者が治療を拒否したらどう対応するか.md",
+    "01_救急・初期対応/外傷・熱傷・中毒/動物咬傷・刺傷では何を確認するか.md",
+    "assets/diagrams/研修医が救急外来でパニックになったときどう立て直すか/研修医が救急外来でパニックになったときどう立て直すか_03.png",
+    "assets/diagrams/研修医が救急外来でパニックになったときどう立て直すか/研修医が救急外来でパニックになったときどう立て直すか_02.png",
+    "assets/diagrams/研修医が救急外来でパニックになったときどう立て直すか/研修医が救急外来でパニックになったときどう立て直すか_01.png",
+    "01_救急・初期対応/腹痛・消化管出血/消化管出血で輸血を考えるタイミングはいつか.md",
+    "assets/diagrams/急変患者のカルテには何を記録するか/急変患者のカルテには何を記録するか_03.png",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/終末期患者の救急搬送でどこまで治療するかどう考えるか.md",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/救急外来で虐待やネグレクトを疑ったら何をするか.md",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/急変後の家族説明で何を避けるべきか.md",
+    "01_救急・初期対応/アナフィラキシー/薬剤投与中に蕁麻疹と呼吸苦が出たら何をするか.md",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/心肺停止患者で蘇生を開始する前に何を確認するか.md",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/救急外来で死亡確認をする流れはどう進めるか.md",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/DNARがある患者の急変時に何を確認するか.md",
+    "01_救急・初期対応/アナフィラキシー/β遮断薬内服中のアナフィラキシーでは何に注意するか.md",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/急変時に家族へどのように第一報を伝えるか.md",
+    "01_救急・初期対応/外傷・熱傷・中毒/アセトアミノフェン中毒では何を急ぐべきか.md",
+    "01_救急・初期対応/外傷・熱傷・中毒/胸部外傷で緊張性気胸をどう見抜くか.md",
+    "01_救急・初期対応/DNAR・急変時コミュニケーション/急変対応中に上級医へどう報告するか.md",
+    "assets/diagrams/救急外来で死亡確認をする流れはどう進めるか",
+    "assets/diagrams/救急外来で患者が治療を拒否したらどう対応するか",
+    "assets/diagrams/救急外来で虐待やネグレクトを疑ったら何をするか",
+    "assets/diagrams/急変患者のカルテには何を記録するか",
+    "assets/diagrams/急変後の家族説明で何を避けるべきか",
+    "assets/diagrams/急変時に家族へどのように第一報を伝えるか",
+    "assets/diagrams/急変対応後の振り返りでは何を確認するか",
+    "assets/diagrams/アナフィラキシーと血管迷走神経反射をどう見分けるか",
+    "assets/diagrams/一酸化炭素中毒を疑う場面では何を確認するか",
+    "assets/diagrams/研修医が救急外来でパニックになったときどう立て直すか",
+    "01_救急・初期対応/アナフィラキシー/アナフィラキシー患者を帰宅させてよい条件は何か.md",
+    "01_救急・初期対応/アナフィラキシー/アナフィラキシーでアドレナリン筋注後は何を観察するか.md"
+  ]
+}

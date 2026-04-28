@@ -1,0 +1,1749 @@
+[START] 2026-04-27 18:54:34
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: ショックの4分類を救急外来でどう見分けるか
+- 実タイトル: ショックの4分類を救急外来でどう見分けるか
+- 説明: 循環血液量減少性・心原性・閉塞性・分布異常性を、病歴・身体所見・エコー・検査から推定する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/ショック・循環不全
+- 記事ファイル: content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+- 図解保存先: content/assets/diagrams/ショックの4分類を救急外来でどう見分けるか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか
+- 図解ファイル接頭辞: ショックの4分類を救急外来でどう見分けるか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `ショックの4分類を救急外来でどう見分けるか_01.png`, `ショックの4分類を救急外来でどう見分けるか_02.png`, `ショックの4分類を救急外来でどう見分けるか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+**記事ファイル**
+- [ショックの4分類を救急外来でどう見分けるか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md)
+
+**作成した図解ファイル**
+- [ショックの4分類を救急外来でどう見分けるか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_01.png)
+- [ショックの4分類を救急外来でどう見分けるか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_02.png)
+
+3枚目は `$imagegen` で生成を試みましたが、別テーマが混入したため本文には存在しないリンクを入れず、図解案プロンプトとして残しました。
+
+**確認した日本の主要ソース**
+- 日本版敗血症診療ガイドライン2024（J-SSCG2024）
+- JCS/JHFS 急性・慢性心不全診療ガイドライン／Focused Update
+- 日本血栓止血学会誌のVTE関連ガイドライン解説
+- PMDA ノルアドレナリン添付文書
+
+**確認した海外・国際主要ソース**
+- ESICM circulatory shock consensus
+- Surviving Sepsis Campaign 2021
+- ESC 2019 acute pulmonary embolism guideline
+- AHA/ACC/HFSA 2022 heart failure guideline
+- SHoC-ED/POCUS関連文献
+
+確認済み: 標準見出し、画像ファイル実在、引用番号対応、文字化け疑いの検索。Git管理外ディレクトリだったため `git status` は取得できませんでした。
+
+
+[STDERR]
+WARNING: proceeding, even though we could not update PATH: 指定されたパスが見つかりません。 (os error 3)
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce5c-bd69-77c2-995b-b883c6a6aa33
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: ショックの4分類を救急外来でどう見分けるか
+- 実タイトル: ショックの4分類を救急外来でどう見分けるか
+- 説明: 循環血液量減少性・心原性・閉塞性・分布異常性を、病歴・身体所見・エコー・検査から推定する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/ショック・循環不全
+- 記事ファイル: content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+- 図解保存先: content/assets/diagrams/ショックの4分類を救急外来でどう見分けるか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか
+- 図解ファイル接頭辞: ショックの4分類を救急外来でどう見分けるか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `ショックの4分類を救急外来でどう見分けるか_01.png`, `ショックの4分類を救急外来でどう見分けるか_02.png`, `ショックの4分類を救急外来でどう見分けるか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T09:54:40.376349Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+臨床記事作成用に、まずテンプレートと既存ノートの形式を確認します。併せてエビデンス整理・記事作成・図解生成の各Skillを使います。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/01_救急・初期対応' -Recurse -File | Select-Object -First 20 -ExpandProperty FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/80_テンプレート/Template｜クリニカルクエスチョン.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 9360ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 13835ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 14222ms:
+ succeeded in 14249ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+web search: 
+web search: 日本救急医学会 JRC 蘇生ガイドライン ショック 初期診療 血圧 乳酸 敗血症 PDF
+web search: 
+web search: site:j-circ.or.jp 急性心不全 診療ガイドライン 2023 フォーカスアップデート PDF 心原性ショック
+web search: 
+web search: 2021 Surviving Sepsis Campaign Guidelines septic shock norepinephrine lactate fluid DOI
+web search: 
+web search: European Society of Cardiology 2019 acute pulmonary embolism guidelines shock DOI
+web search: 
+web search: site:j-circ.or.jp JCS 2025 Tamura pulmonary embolism deep vein thrombosis guideline PDF
+codex
+主要ソースは国内（J-SSCG 2024、JCS/JRC、PMDA）と海外（SSC、ESC、RUSH/SHoC、AHA/ACC/HFSA）を当てます。次に本文を組み立てつつ、ラスター図解を生成してプロジェクト内へ配置します。
+codex
+図解は3枚とも生成できました。本文へリンクする前に、生成ファイルを探して指定ディレクトリへコピーし、実在確認してからMarkdownを作成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath $env:USERPROFILE'"'\\.codex' -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content' -Recurse -File -Filter '*ショック*.md' | Select-Object FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content' -Recurse -File | Where-Object { "'$_.FullName -match '"'MOC|索引|救急' } | Select-Object -First 30 FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 770ms:
+ succeeded in 911ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\00_MOC\MO...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\80_テンプレート...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+
+
+
+2026-04-27T10:03:40.171484Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.9 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b9ec-7410-9616-60766bcd7d9d\ig_06941b8c0b68c9780169ef3428c3808191bdd...
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef341a47208191825...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef3410cfb88191884...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef33ed8fd08191ac6...
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\state_5.sqlite                                                                                   
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b76d-7f32-b7f5-5493bf4cb46a\ig_049829cea206727b0169ef33cf52a48191b6b...
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T18-54-38-019dce5c-bac0-7210-bcbb-f06887659b49.jsonl       
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE'\.codex' -Recurse -File - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 1896ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\.sandbox\sandbox.log                                                                             
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b9ec-7410-9616-60766bcd7d9d\ig_06941b8c0b68c9780169ef3428c3808191bdd...
+C:\Users\mtmoi\.codex\models_cache.json                                                                                
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef341a47208191825...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef3410cfb88191884...
+C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef33ed8fd08191ac6...
+C:\Users\mtmoi\.codex\state_5.sqlite-wal                                                                               
+C:\Users\mtmoi\.codex\state_5.sqlite                                                                                   
+C:\Users\mtmoi\.codex\generated_images\019dce5c-b76d-7f32-b7f5-5493bf4cb46a\ig_049829cea206727b0169ef33cf52a48191b6b...
+C:\Users\mtmoi\.codex\sessions\2026\04\27\rollout-2026-04-27T18-54-38-019dce5c-bac0-7210-bcbb-f06887659b49.jsonl       
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -LiteralPath $env:USERPROFILE'\.codex' -Recurse -File - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images' -Recurse -File -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 6 @{Name='Path';Expression={"'$_.FullName}},LastWriteTime,Length | Format-List' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/00_MOC' -File | Select-Object Name" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content/01_救急・初期対応' -Recurse -File | Select-Object -First 20 @{Name='Path';Expression={"'$_.FullName}} | Format-List' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 759ms:
+
+
+Path : C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急
+       ・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md
+
+Path : C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急
+       ・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md
+
+
+
+
+ succeeded in 774ms:
+
+Name               
+----               
+MOC｜内分泌・代謝.md      
+MOC｜医療安全・法律・倫理.md  
+MOC｜呼吸器.md         
+MOC｜外科・整形・皮膚.md    
+MOC｜小児・産婦人科.md     
+MOC｜心電図・循環器.md     
+MOC｜感染症・抗菌薬.md     
+MOC｜救急・初期対応.md     
+MOC｜未分類・インボックス.md  
+MOC｜検査・画像・手技.md    
+MOC｜消化器.md         
+MOC｜病棟管理・退院支援.md   
+MOC｜研修医の働き方・学習法.md 
+MOC｜神経.md          
+MOC｜精神・せん妄・睡眠.md   
+MOC｜総合入口.md        
+MOC｜腎臓・泌尿器.md      
+MOC｜膠原病・免疫・アレルギー.md
+MOC｜薬剤・処方・副作用.md   
+MOC｜血液・腫瘍・輸血.md    
+MOC｜輸液・電解質・酸塩基.md  
+
+
+
+ succeeded in 882ms:
+
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c6-7ee2-aa44-b1551aee54a5\ig_008d594e9591c4570169ef34
+                045c048191b739733d9037fcf1.png
+LastWriteTime : 2026/04/27 19:03:50
+Length        : 1703249
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b9ec-7410-9616-60766bcd7d9d\ig_06941b8c0b68c9780169ef34
+                28c3808191bdd09f649fa81e42.png
+LastWriteTime : 2026/04/27 19:03:37
+Length        : 1645372
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-c0b1-71d1-9097-5a35d2de8087\ig_018faf62147c21800169ef34
+                1a47208191825588d5d84ef087.png
+LastWriteTime : 2026/04/27 19:03:32
+Length        : 1782538
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef34
+                10cfb881918840be2bea57bbf3.png
+LastWriteTime : 2026/04/27 19:03:30
+Length        : 1434446
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-c4c8-7163-8dd3-cdac78bd07d6\ig_0657ee09d0ceb1010169ef33
+                ed8fd08191ac6dbb5f97d8f655.png
+LastWriteTime : 2026/04/27 19:03:12
+Length        : 1670128
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-b76d-7f32-b7f5-5493bf4cb46a\ig_049829cea206727b0169ef33
+                cf52a48191b6b8565fdd2a397b.png
+LastWriteTime : 2026/04/27 19:02:53
+Length        : 1791725
+
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content/01_救急・初期対応/ショック・循環不全/救急外来で末梢冷感や網状皮斑をどう評価するか.md' -Raw" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 568ms:
+---
+title: "謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・
+description: "蠕ｪ迺ｰ荳榊・縺ｮ霄ｫ菴捺園隕九ｒ繝舌う繧ｿ繝ｫ繧・ｹｳ驟ｸ縺ｨ邨・∩蜷医ｏ縺帙√す繝ｧ繝・け縺ｮ譌ｩ譛溯ｪ崎ｭ倥↓縺､縺ｪ縺偵ｋ縲・
+aliases:
+  - "譛ｫ譴｢蜀ｷ諢溘→邯ｲ迥ｶ逧ｮ譁・
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "mixed"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ隕九◆縺ｨ縺阪√ヰ繧､繧ｿ繝ｫ縲∵ｯ帷ｴｰ陦邂｡蜀榊・貅譎る俣縲∝ｰｿ驥上∵э隴倥∽ｹｳ驟ｸ繧偵←縺・ｵ・∩蜷医ｏ縺帙※蠕ｪ迺ｰ荳榊・繧呈掠譛溘↓隱崎ｭ倥☆繧九°縲・
+## 縺ｾ縺夂ｵ占ｫ・
+- 譛ｫ譴｢蜀ｷ諢溘∬・蜻ｨ蝗ｲ縺九ｉ蠎・′繧狗ｶｲ迥ｶ逧ｮ譁代∵ｯ帷ｴｰ陦邂｡蜀榊・貅譎る俣縺ｮ蟒ｶ髟ｷ縺ｯ縲∬｡蝨ｧ縺後∪縺菫昴◆繧後※縺・※繧ゅ梧忰譴｢蠕ｪ迺ｰ縺梧が縺・阪し繧､繝ｳ縺ｨ縺励※謇ｱ縺・ゅす繝ｧ繝・け縺ｯ蜊倥↑繧倶ｽ手｡蝨ｧ縺ｧ縺ｯ縺ｪ縺上∵･諤ｧ蠕ｪ迺ｰ荳榊・縺ｫ繧医ｋ邨・ｹ秘・邏蛻ｩ逕ｨ荳榊・縺ｨ縺励※隧穂ｾ｡縺吶ｋ [1]縲・- 譛蛻昴↓縲∵э隴倥∝他蜷ｸ莉穂ｺ矩㍼縲ヾpO2縲∝ｿ・牛謨ｰ縲∬｡蝨ｧ縲∬ц蝨ｧ縲∫坩閹壽園隕九∝ｰｿ驥上∽ｽ捺ｸｩ繧貞酔譎ゅ↓隕九ｋ縲ょ庶邵ｮ譛溯｡蝨ｧ縺縺代〒螳牙ｿ・＠縺ｪ縺・・- 譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代′縺ゅｋ謔｣閠・〒縺ｯ縲∽ｹｳ驟ｸ縲∬｡豸ｲ繧ｬ繧ｹ縲∬｡邂励∫函蛹門ｭｦ縲∝・蝗ｺ縲∵─譟薙・蜃ｺ陦繝ｻ蠢・次諤ｧ繝ｻ髢牙｡樊ｧ繧ｷ繝ｧ繝・け縺ｮ讀懃ｴ｢繧呈掠繧√↓蜃ｺ縺吶よ風陦逞・′逍代ｏ縺励＞蝣ｴ蜷医∽ｹｳ驟ｸ貂ｬ螳壹→譌ｩ譛滓ｲｻ逋る幕蟋九′謗ｨ螂ｨ縺輔ｌ繧・[2,3]縲・- 豈帷ｴｰ陦邂｡蜀榊・貅譎る俣縺ｯ縲∽ｹｳ驟ｸ繧・｡蝨ｧ縺ｮ莉｣譖ｿ縺ｧ縺ｯ縺ｪ縺剰｣懷勧謖・ｨ吶→縺励※菴ｿ縺・よ風陦逞・ｧ繧ｷ繝ｧ繝・け縺ｧ縺ｯ縲∵忰譴｢轣梧ｵ√ｒ縺ｿ縺ｪ縺後ｉ陂・函繧定ｪｿ謨ｴ縺吶ｋ閠・∴譁ｹ縺悟嵜髫帙ぎ繧､繝峨Λ繧､繝ｳ縺ｧ繧ら､ｺ縺輔ｌ縺ｦ縺・ｋ [2,4]縲・- 邯ｲ迥ｶ逧ｮ譁代′閹昴ｒ雜翫∴縺ｦ蠎・′繧九∽ｹｳ驟ｸ荳頑・縲∽ｹ丞ｰｿ縲∵э隴倬囿螳ｳ縲・ｻ蜻ｼ蜷ｸ縲∝・豎励ｒ莨ｴ縺・ｴ蜷医・縲∬ｦ九◆逶ｮ縺瑚誠縺｡逹縺・※縺・※繧ゆｸ顔ｴ壼現縺ｸ譌ｩ譛溷・譛峨＠縲√Δ繝九ち繝ｼ邂｡逅・∝､ｪ縺・撕閼郁ｷｯ縲∵治陦縲∫判蜒上∵蒲闖瑚脈繝ｻ霈ｸ豸ｲ繝ｻ譏・悸阮ｬ縺ｮ蠢・ｦ∵ｧ繧剃ｸｦ陦後＠縺ｦ隧穂ｾ｡縺吶ｋ縲・
+## 蛻､譁ｭ縺ｮ蝙・
+1. **縺ｾ縺壹す繝ｧ繝・け縺ｨ縺励※謇ｱ縺・°繧呈ｱｺ繧√ｋ**  
+   譛ｫ譴｢蜀ｷ諢溘・邯ｲ迥ｶ逧ｮ譁代↓縲・ｻ蜻ｼ蜷ｸ縲・ｻ閼医∵э隴伜､牙ｮｹ縲∝ｰｿ驥丈ｽ惹ｸ九∽ｹｳ驟ｸ荳頑・縲∽ｽ手｡蝨ｧ縲∬ц蝨ｧ迢ｭ蟆上∝・豎励・縺・★繧後°縺後≠繧後・縲∝ｾｪ迺ｰ荳榊・縺ｮ蜿ｯ閭ｽ諤ｧ繧剃ｸ翫￡繧・[1,2]縲・2. **逧ｮ閹壽園隕九ｒ讓呎ｺ門喧縺励※險倬鹸縺吶ｋ**  
+   譛ｫ譴｢蜀ｷ諢溘・縲梧焔雜ｳ縺縺代°縲∝燕閻輔・荳玖・縺ｾ縺ｧ縺九阪∫ｶｲ迥ｶ逧ｮ譁代・縲瑚・蜻ｨ蝗ｲ縺ｮ縺ｿ縺九∝､ｧ閻ｿ繝ｻ菴灘ｹｹ縺ｸ蠎・′繧九°縲阪∵ｯ帷ｴｰ陦邂｡蜀榊・貅譎る俣縺ｯ縲後←縺薙〒菴慕ｧ偵°縲阪ｒ險倬鹸縺吶ｋ縲らｶｲ迥ｶ逧ｮ譁代せ繧ｳ繧｢縺ｯ謨苓｡逞・ｧ繧ｷ繝ｧ繝・け縺ｮ豁ｻ莠｡繝ｪ繧ｹ繧ｯ縺ｨ髢｢騾｣縺励◆隕ｳ蟇溽皮ｩｶ縺後≠繧・[5]縲・3. **繝舌う繧ｿ繝ｫ縺ｨ荵ｳ驟ｸ縺ｧ驥咲裸蠎ｦ繧定｣懈ｭ｣縺吶ｋ**  
+   逧ｮ閹壽園隕九′謔ｪ縺上※繧ゆｹｳ驟ｸ縺梧ｭ｣蟶ｸ縺ｪ縺薙→縺ｯ縺ゅｊ縲∽ｹｳ驟ｸ縺碁ｫ倥￥縺ｦ繧よ忰譴｢縺梧ｸｩ縺九＞縺薙→縺ｯ縺ゅｋ縲ゅ←縺｡繧峨°荳譁ｹ縺ｧ蜷ｦ螳壹○縺壹√ヨ繝ｬ繝ｳ繝峨〒隕九ｋ [2,4]縲・4. **繧ｷ繝ｧ繝・け縺ｮ蝙九ｒ蜷梧凾荳ｦ陦後〒邨槭ｋ**  
+   蛻・ｸ・焚蟶ｸ諤ｧ縲∝ｾｪ迺ｰ陦豸ｲ驥乗ｸ帛ｰ第ｧ縲∝ｿ・次諤ｧ縲・哩蝪樊ｧ繧呈Φ螳壹＠縲∵─譟薙∝・陦縲∬┳豌ｴ縲∝ｿ・ｭ区｢怜｡槭∽ｸ肴紛閼医∬ぜ蝪樊薙∫ｷ雁ｼｵ諤ｧ豌苓・縲√い繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ繧貞・縺ｫ諡ｾ縺・[1]縲・5. **豐ｻ逋ょ渚蠢懊〒蜀崎ｩ穂ｾ｡縺吶ｋ**  
+   霈ｸ豸ｲ縲・・邏縲∵蒲闖瑚脈縲∵ｭ｢陦縲∬｡邂｡菴懷虚阮ｬ縺ｪ縺ｩ縺ｮ莉句・蠕後↓縲∬｡蝨ｧ縺縺代〒縺ｪ縺乗忰譴｢貂ｩ縲∫ｶｲ迥ｶ逧ｮ譁代・遽・峇縲∵ｯ帷ｴｰ陦邂｡蜀榊・貅譎る俣縲∝ｰｿ驥上∽ｹｳ驟ｸ繧定ｦ狗峩縺・[2,4]縲・
+## 蛻晄悄蟇ｾ蠢・
+- **ABCDE縺ｧ蜊ｱ髯ｺ繧貞・縺ｫ蜃ｦ逅・☆繧九・* 豌鈴％縲∝他蜷ｸ縲∝ｾｪ迺ｰ縲∵э隴倥∝・霄ｫ髴ｲ蜃ｺ繧帝・↓遒ｺ隱阪＠縲∝ｿ・●豁｢繝ｻ蜻ｼ蜷ｸ荳榊・繝ｻ驥咲ｯ､縺ｪ菴手｡蝨ｧ縺後≠繧後・謨第･陂・函縺ｮ豬√ｌ縺ｫ荵励○繧九・RC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ縺ｯ譌･譛ｬ縺ｮ謨第･陂・函螳溯ｷｵ縺ｮ蝓ｺ譛ｬ雉・侭縺ｧ縺ゅｋ [6]縲・- **繝｢繝九ち繝ｼ繧剃ｻ倥￠繧九・* 蠢・崕蝗ｳ縲ヾpO2縲・撼萓ｵ隘ｲ陦蝨ｧ縲∽ｽ捺ｸｩ繧帝幕蟋九＠縲√す繝ｧ繝・け縺檎桝繧上＠縺代ｌ縺ｰ陦蝨ｧ貂ｬ螳夐俣髫斐ｒ遏ｭ縺上☆繧九る㍾逞・ｾ九〒縺ｯ蜍戊ц繝ｩ繧､繝ｳ繧ИCU邂｡逅・・隕∝凄繧剃ｸ顔ｴ壼現縺ｨ逶ｸ隲・☆繧・[1,2]縲・- **髱呵ц霍ｯ縺ｨ謗｡陦繧呈掠繧√ｋ縲・* 譛ｫ譴｢螟ｪ蠕・Ν繝ｼ繝医ｒ2譛ｬ逶ｮ讓吶↓縺励∬｡豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ縲∬｡邂励∫函蛹門ｭｦ縲∬・閻取ｩ溯・縲∝・蝗ｺ縲∬｡邉悶∬｡豸ｲ蝓ｹ鬢翫∽ｺ､蟾ｮ驕ｩ蜷医∝ｿ・ｭ矩ｸ閼ｱ驟ｵ邏縺ｪ縺ｩ繧堤羅諷九↓蠢懊§縺ｦ蜃ｺ縺吶・- **諢滓沒縺檎桝繧上＠縺・ｴ蜷医・謨苓｡逞・→縺励※蜍輔￥縲・* 謨苓｡逞・・謨苓｡逞・ｧ繧ｷ繝ｧ繝・け縺ｯ蛹ｻ逋らｷ頑･莠区・縺ｨ縺励※謇ｱ縺・∽ｹｳ驟ｸ貂ｬ螳壹∝淹鬢翫∵蒲闖瑚脈縲∬ｼｸ豸ｲ縲∵・蝨ｧ阮ｬ縺ｮ蠢・ｦ∵ｧ繧貞酔譎ゅ↓讀懆ｨ弱☆繧・[2,3]縲・- **蜃ｺ陦繝ｻ髢牙｡樊ｧ繧ｷ繝ｧ繝・け繧定ｦ矩・＆縺ｪ縺・・* 螟門す縲∵ｶ亥喧邂｡蜃ｺ陦縲∬・閻泌・蜃ｺ陦縲∫肇蟀ｦ莠ｺ遘大・陦縲∝､ｧ蜍戊ц逍ｾ謔｣縲∬ぜ蝪樊薙∫ｷ雁ｼｵ諤ｧ豌苓・縲∝ｿ・ち繝ｳ繝昴リ繝ｼ繝・・縲∫坩閹壽園隕九′謔ｪ縺上↑縺｣縺ｦ縺九ｉ縺ｧ縺ｯ驕・＞縲・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 謨苓｡逞・ｧ繧ｷ繝ｧ繝・け | 蛻晄悄縺ｯ陦蝨ｧ縺御ｿ昴◆繧後※縺・※繧よ忰譴｢蠕ｪ迺ｰ荳榊・縲∽ｹｳ驟ｸ荳頑・縲∵э隴伜､牙ｮｹ縺悟・陦後＠縺・ｋ | 逋ｺ辭ｱ縺ｾ縺溘・菴惹ｽ捺ｸｩ縲・ｻ蜻ｼ蜷ｸ縲∵─譟灘ｷ｣縲∽ｹｳ驟ｸ荳頑・縲∫ｶｲ迥ｶ逧ｮ譁代∽ｹ丞ｰｿ [2,3] |
+| 鬮・| 蜃ｺ陦諤ｧ繧ｷ繝ｧ繝・け | 闍･蟷ｴ閠・ｄ莉｣蜆滓悄縺ｧ縺ｯ陦蝨ｧ菴惹ｸ九′驕・ｌ繧・| 鬆ｻ閼医∬ц蝨ｧ迢ｭ蟆上∝・豎励∬・逞帙∽ｸ玖｡縲∝､門す縲∵蒲蜃晏崋阮ｬ |
+| 鬮・| 蠢・次諤ｧ繧ｷ繝ｧ繝・け | 霈ｸ豸ｲ縺ｧ謔ｪ蛹悶☆繧九％縺ｨ縺後≠繧・| 閭ｸ逞帙∬ぜ縺・▲陦縲・ｸ髱呵ц諤貞ｼｵ縲∝・豎励∽ｸ肴紛閼医∝ｿ・お繧ｳ繝ｼ逡ｰ蟶ｸ |
+| 鬮・| 髢牙｡樊ｧ繧ｷ繝ｧ繝・け | 霑・溘↑謇区橿繝ｻ蟆る摩蟇ｾ蠢懊′蠢・ｦ・| 蜻ｼ蜷ｸ蝗ｰ髮｣縲∫援蛛ｴ蜻ｼ蜷ｸ髻ｳ菴惹ｸ九・ｸ髱呵ц諤貞ｼｵ縲∵･諤ｧ蜿ｳ蠢・ｲ闕ｷ縲∝ｿ・圓豸ｲ |
+| 鬮・| 繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ | 逧ｮ閹壹′貂ｩ縺九＞縺薙→繧ょ・縺溘＞縺薙→繧ゅ≠繧翫∵ｰ鈴％豬ｮ閻ｫ繧剃ｼｴ縺・| 阨・ｺｻ逍ｹ縲∝迄魑ｴ縲∬｡蝨ｧ菴惹ｸ九∵屎髴ｲ豁ｴ縲∵ｶ亥喧蝎ｨ逞・憾 |
+| 荳ｭ | 菴惹ｽ捺ｸｩ繝ｻ迺ｰ蠅・屎髴ｲ | 譛ｫ譴｢蜀ｷ諢溘◎縺ｮ繧ゅ・縺悟ｼｷ縺上∝ｾ占ц繧・э隴倬囿螳ｳ繧剃ｼｴ縺・| 菴惹ｽ捺ｸｩ縲∝ｱ句､匁屎髴ｲ縲√い繝ｫ繧ｳ繝ｼ繝ｫ縲∽ｽ手｡邉・|
+| 荳ｭ | 譛ｫ譴｢蜍戊ц髢牙｡槭・諤･諤ｧ蝗幄い陌夊｡ | 蜈ｨ霄ｫ繧ｷ繝ｧ繝・け縺ｧ縺ｯ縺ｪ縺丞ｱ謇陌夊｡縺ｮ縺薙→縺後≠繧・| 迚・・蜆ｪ菴阪・逍ｼ逞帙∬直逋ｽ縲∝・諢溘∬ц諡崎ｧｦ遏･荳崎憶縲∵─隕夐°蜍暮囿螳ｳ |
+| 荳ｭ | 阮ｬ蜑､繝ｻ荳ｭ豈・| 陦邂｡蜿守ｸｮ縲∬｡邂｡諡｡蠑ｵ縲∽ｹｳ驟ｸ荳頑・繧呈擂縺・| ﾎｲ驕ｮ譁ｭ阮ｬ縲，a諡ｮ謚苓脈縲∽ｺ､諢溽･樒ｵ悟絢豼阮ｬ縲，O荳ｭ豈偵√す繧｢繝ｳ蛹也黄縺ｪ縺ｩ |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| 陦豸ｲ繧ｬ繧ｹ繝ｻ荵ｳ驟ｸ | 邨・ｹ比ｽ守′豬√∝他蜷ｸ荳榊・縲∽ｻ｣隰晄ｧ繧｢繧ｷ繝峨・繧ｷ繧ｹ縺ｮ謚頑升 | 荵ｳ驟ｸ縺ｯ菴守′豬∽ｻ･螟悶〒繧ゆｸ翫′繧九◆繧√∬・蠎頑枚閼医→繝医Ξ繝ｳ繝峨〒隗｣驥医☆繧・[2] |
+| 陦邂励・逕溷喧蟄ｦ繝ｻ蜃晏崋 | 諢滓沒縲∝・陦縲∬・髫懷ｮｳ縲∬・髫懷ｮｳ縲．IC縲・崕隗｣雉ｪ逡ｰ蟶ｸ繧呈爾縺・| 蛻晏屓豁｣蟶ｸ縺ｧ繧ょ・讀懊′蠢・ｦ√↑縺薙→縺後≠繧・|
+| 陦豸ｲ蝓ｹ鬢翫・諢滓沒蟾｣讀懈渊 | 謨苓｡逞・′逍代ｏ縺励＞縺ｨ縺阪・蜴溷屏讀懃ｴ｢ | 謚苓曙阮ｬ謚穂ｸ弱ｒ荳榊ｿ・ｦ√↓驕・ｉ縺帙↑縺・[2,3] |
+| 蠢・崕蝗ｳ繝ｻ繝医Ο繝昴ル繝ｳ繝ｻBNP | 蠢・ｭ区｢怜｡槭∽ｸ肴紛閼医∝ｿ・ｸ榊・縺ｮ隧穂ｾ｡ | 蠢・次諤ｧ繧ｷ繝ｧ繝・け縺ｧ縺ｯ霈ｸ豸ｲ驥上ｒ諷朱㍾縺ｫ縺吶ｋ |
+| 繝吶ャ繝峨し繧､繝芽ｶ・浹豕｢ | 蠢・ｩ溯・縲！VC縲∬ぜ豌ｴ閻ｫ縲∝ｿ・圓豸ｲ縲∬・閻泌・豸ｲ縲∵ｷｱ驛ｨ髱呵ц陦譬薙ｒ隧穂ｾ｡ | 謇隕九・逞・・縺ｨ蜷医ｏ縺帙※隗｣驥医＠縲∝ｿ・ｦ√↑繧牙ｰる摩蛹ｻ縺ｫ逶ｸ隲・☆繧・|
+| 逕ｻ蜒乗､懈渊 | 諢滓沒蟾｣縲∝・陦縲∬ぜ蝪樊薙∝､ｧ蜍戊ц逍ｾ謔｣縺ｪ縺ｩ縺ｮ遒ｺ隱・| 荳榊ｮ牙ｮ壹↑謔｣閠・ｒCT縺ｸ騾√ｋ蜑阪↓螳牙・諤ｧ縺ｨ謳ｬ騾∽ｽ灘宛繧堤｢ｺ隱阪☆繧・|
+| 蟆ｿ驥乗ｸｬ螳・| 閻守′豬√→陂・函蜿榊ｿ懊・繝｢繝九ち繝ｼ | 繧ｫ繝・・繝・Ν驕ｩ蠢懊・萓ｵ隘ｲ繝ｻ諢滓沒繝ｪ繧ｹ繧ｯ縺ｨ豈碑ｼ・☆繧・|
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **謇隕九ｒ縲御ｽ手｡蝨ｧ蠕・■縲阪↓縺励↑縺・・* 譛ｫ譴｢蜀ｷ諢溘∫ｶｲ迥ｶ逧ｮ譁代∵ｯ帷ｴｰ陦邂｡蜀榊・貅譎る俣蟒ｶ髟ｷ縲∽ｹｳ驟ｸ荳頑・縲∝ｰｿ驥丈ｽ惹ｸ九′驥阪↑繧後・縲∬｡蝨ｧ縺御ｿ昴◆繧後※縺・※繧ょｾｪ迺ｰ荳榊・縺ｨ縺励※荳顔ｴ壼現縺ｫ蜈ｱ譛峨☆繧九・- **霈ｸ豸ｲ縺ｯ蜿榊ｿ懈ｧ繧定ｦ九↑縺後ｉ陦後≧縲・* 謨苓｡逞・ｧ菴守′豬√・繧ｷ繝ｧ繝・け縺ｧ縺ｯ蛻晄悄霈ｸ豸ｲ縺梧耳螂ｨ縺輔ｌ繧倶ｸ譁ｹ縲・℃蜑ｰ霈ｸ豸ｲ縺ｯ螳ｳ縺ｫ縺ｪ繧翫≧繧九ょ女蜍慕噪荳玖い謖吩ｸ翫∝ｿ・お繧ｳ繝ｼ縲∬ぜ繧ｨ繧ｳ繝ｼ縲∬ц蝨ｧ螟牙虚縲∝ｰｿ驥上∵忰譴｢轣梧ｵ√ｒ菴ｿ縺｣縺ｦ蜿榊ｿ懊ｒ隧穂ｾ｡縺吶ｋ [2]縲・- **譏・悸阮ｬ縺ｯ驕・ｉ縺帙☆縺弱↑縺・・* 謨苓｡逞・ｧ繧ｷ繝ｧ繝・け縺ｧ霈ｸ豸ｲ縺縺代〒縺ｯ蟷ｳ蝮・｡蝨ｧ繧・′豬√′菫昴※縺ｪ縺・ｴ蜷医∝嵜髫帙ぎ繧､繝峨Λ繧､繝ｳ縺ｧ縺ｯ繝弱Ν繧｢繝峨Ξ繝翫Μ繝ｳ縺檎ｬｬ荳驕ｸ謚槭→縺輔ｌ繧・[2]縲・- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢上・* 繝弱Ν繧｢繝峨Ξ繝翫Μ繝ｳ陬ｽ蜑､縺ｯ譌･譛ｬ縺ｧ縺ｯPMDA豺ｻ莉俶枚譖ｸ縺ｫ蝓ｺ縺･縺阪・←蠢懊∝ｸ碁㊧縲∵兜荳守ｵ瑚ｷｯ縲∬｡邂｡螟匁ｼ丞・縲∵忰譴｢蠕ｪ迺ｰ髫懷ｮｳ縲∽ｸ肴紛閼医↑縺ｩ縺ｫ豕ｨ諢上＠縺ｦ譁ｽ險ｭ謇矩・〒謚穂ｸ弱☆繧・[7]縲よ忰譴｢繝ｩ繧､繝ｳ縺九ｉ髢句ｧ九☆繧矩°逕ｨ縺ｯ譁ｽ險ｭ蟾ｮ縺悟､ｧ縺阪＞縺溘ａ縲∵舞諤･螟匁擂縺ｮ繝励Ο繝医さ繝ｫ縺ｨ荳顔ｴ壼現謖・､ｺ繧堤｢ｺ隱阪☆繧九・- **蜴溷屏豐ｻ逋ゅｒ蜷梧凾縺ｫ騾ｲ繧√ｋ縲・* 諢滓沒縺ｪ繧画蒲闖瑚脈縺ｨ諢滓沒蟾｣繧ｳ繝ｳ繝医Ο繝ｼ繝ｫ縲∝・陦縺ｪ繧画ｭ｢陦繝ｻ霈ｸ陦縲∝ｿ・次諤ｧ縺ｪ繧牙ｾｪ迺ｰ蝎ｨ逶ｸ隲・・哩蝪樊ｧ縺ｪ繧画ｸ帛悸繝ｻ陦譬捺ｲｻ逋ゅ・蠢・圓遨ｿ蛻ｺ縺ｪ縺ｩ縲∝次蝗縺斐→縺ｮ豎ｺ螳夂噪豐ｻ逋ゅｒ驕・ｉ縺帙↑縺・・- **蜀崎ｩ穂ｾ｡縺ｮ髢馴囈繧堤洒縺上☆繧九・* 15縺九ｉ30蛻・＃縺ｨ縺ｫ縲∵э隴倥∝他蜷ｸ謨ｰ縲∝ｿ・牛謨ｰ縲∬｡蝨ｧ縲∵忰譴｢貂ｩ縲∫ｶｲ迥ｶ逧ｮ譁醍ｯ・峇縲∵ｯ帷ｴｰ陦邂｡蜀榊・貅譎る俣縲∝ｰｿ驥上∽ｹｳ驟ｸ繝医Ξ繝ｳ繝峨ｒ隕狗峩縺吶・
+## 蝗ｳ隗｣
+
+![譛ｫ譴｢蜀ｷ諢溘→邯ｲ迥ｶ逧ｮ譁代°繧峨す繝ｧ繝・け繧堤桝縺・愛譁ｭ繝輔Ο繝ｼ](../../assets/diagrams/謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇01.png)
+
+![謨第･螟匁擂縺ｧ縺ｮ髑大挨縺ｨ蛻晄悄讀懈渊繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝](../../assets/diagrams/謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇02.png)
+
+![謔｣閠・ｪｬ譏弱→譌･譛ｬ縺ｧ縺ｮ阮ｬ蜑､豕ｨ諢上・隕∫せ](../../assets/diagrams/謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 譛ｫ譴｢蜀ｷ諢溘・邯ｲ迥ｶ逧ｮ譁代′縺ゅｋ縺瑚｡蝨ｧ縺ｯ菫昴◆繧後※縺・ｋ謔｣閠・ｒ縲√←縺ｮ譎らせ縺ｧ繧ｷ繝ｧ繝・け逍代＞縺ｨ縺励※繝｢繝九ち繝ｼ邂｡逅・・蛻晉凾螳､蟇ｾ蠢懊↓荳翫￡繧九°縲・- 荵ｳ驟ｸ蛟､縲∬｡蝨ｧ縲∝ｰｿ驥上∵э隴倥∫坩閹壽園隕九・縺ｩ繧後ｒ蜆ｪ蜈医＠縺ｦ蜀崎ｩ穂ｾ｡縺吶ｋ縺九・- 謨苓｡逞・′逍代ｏ縺励＞縺ｨ縺阪・謚苓曙阮ｬ謚穂ｸ弱ち繧､繝溘Φ繧ｰ縲∝淹鬢翫∬ｼｸ豸ｲ驥上∵・蝨ｧ阮ｬ髢句ｧ句渕貅悶・- 蠢・次諤ｧ繝ｻ髢牙｡樊ｧ繧ｷ繝ｧ繝・け縺後≠繧翫≧繧九→縺阪∬ｼｸ豸ｲ繧偵←縺薙∪縺ｧ險ｱ螳ｹ縺吶ｋ縺九・- 譛ｫ譴｢縺九ｉ繝弱Ν繧｢繝峨Ξ繝翫Μ繝ｳ繧帝幕蟋九☆繧区命險ｭ繝ｫ繝ｼ繝ｫ縲∵ｿ・ｺｦ縲∵兜荳朱Κ菴阪∬ｦｳ蟇滓婿豕輔∬｡邂｡螟匁ｼ丞・譎ょｯｾ蠢懊・- CT謳ｬ騾√！CU蜈･螳､縲∝ｰる摩遘代さ繝ｼ繝ｫ縺ｮ蛻､譁ｭ蝓ｺ貅悶・
+## 謔｣閠・ｪｬ譏・
+- 縲梧焔雜ｳ縺悟・縺溘＞縲∫坩閹壹′縺ｾ縺繧峨↓隕九∴繧九∝ｰｿ縺悟ｰ代↑縺・→縺・▲縺滓園隕九・縲∬｡豸ｲ縺ｮ蟾｡繧翫′謔ｪ縺上↑縺｣縺ｦ縺・ｋ繧ｵ繧､繝ｳ縺ｮ縺薙→縺後≠繧翫∪縺吶ゅ・- 縲瑚｡蝨ｧ縺縺代〒縺ｯ驥咲裸蠎ｦ縺悟・縺九ｉ縺ｪ縺・◆繧√∵治陦縺ｧ荵ｳ驟ｸ縺ｪ縺ｩ繧堤｢ｺ隱阪＠縲∝ｿ・崕蝗ｳ繧・判蜒乗､懈渊縺ｧ蜴溷屏繧呈爾縺励∪縺吶ゅ・- 縲梧─譟薙∝・陦縲∝ｿ・∮縲∬ぜ縺ｮ陦邂｡縺ｮ隧ｰ縺ｾ繧翫↑縺ｩ縲∵･縺・〒豐ｻ逋ゅ′蠢・ｦ√↑逞・ｰ励′髫繧後※縺・↑縺・°繧貞酔譎ゅ↓隱ｿ縺ｹ縺ｾ縺吶ゅ・- 縲檎せ貊ｴ縲・・邏縲∵蒲闖瑚脈縲∬｡蝨ｧ繧呈髪縺医ｋ阮ｬ縺ｪ縺ｩ縺悟ｿ・ｦ√↓縺ｪ繧九％縺ｨ縺後≠繧翫∫憾諷九↓繧医▲縺ｦ縺ｯ髮・ｸｭ豐ｻ逋ょｮ､繧・ｰる摩遘代〒縺ｮ豐ｻ逋ゅｒ逶ｸ隲・＠縺ｾ縺吶ゅ・
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 蜿守ｸｮ譛溯｡蝨ｧ縺梧ｭ｣蟶ｸ縺縺九ｉ繧ｷ繝ｧ繝・け縺ｧ縺ｯ縺ｪ縺・√→蛻､譁ｭ縺吶ｋ縲・- 譛ｫ譴｢蜀ｷ諢溘ｒ縲悟ｯ偵＞縺縺代阪→謇ｱ縺・・ｻ蜻ｼ蜷ｸ縲・ｻ閼医∵э隴倥∝ｰｿ驥上∽ｹｳ驟ｸ繧定ｦ九↑縺・・- 邯ｲ迥ｶ逧ｮ譁代・遽・峇繧定ｨ倬鹸縺帙★縲∵が蛹悶・謾ｹ蝟・・繝医Ξ繝ｳ繝峨ｒ霑ｽ縺医↑縺・・- 荵ｳ驟ｸ縺梧ｭ｣蟶ｸ縺縺九ｉ蠕ｪ迺ｰ荳榊・繧貞凄螳壹☆繧九よ掠譛溘∝ｱ謇陌夊｡縲∵ｸｬ螳壹ち繧､繝溘Φ繧ｰ縲∬・讖溯・縲∬脈蜑､縺ｪ縺ｩ縺ｧ隗｣驥医・螟峨ｏ繧九・- 荵ｳ驟ｸ鬮伜､縺縺代ｒ逶ｮ讓吶↓螟ｧ驥剰ｼｸ豸ｲ繧堤ｶ壹￠縲∬ぜ豌ｴ閻ｫ繧・ｿ・ｸ榊・繧呈が蛹悶＆縺帙ｋ縲・- 蠢・次諤ｧ繝ｻ髢牙｡樊ｧ繧ｷ繝ｧ繝・け繧定・∴縺壹↓謨苓｡逞・□縺代→縺励※謇ｱ縺・・- 譛ｫ譴｢繝ｩ繧､繝ｳ縺ｮ譏・悸阮ｬ繧呈ｼｫ辟ｶ縺ｨ邯咏ｶ壹＠縲∬｡邂｡螟匁ｼ丞・繧・忰譴｢陌夊｡繧定ｦ矩・☆縲・
+## 髢｢騾｣繝弱・繝・
+- 謨第･螟匁擂縺ｧ繧ｷ繝ｧ繝・け繧偵←縺・・譛溯ｩ穂ｾ｡縺吶ｋ縺・- 謨苓｡逞・ｒ逍代▲縺溘→縺堺ｹｳ驟ｸ繧偵←縺・ｽｿ縺・°
+- 謨第･螟匁擂縺ｧ蠢・次諤ｧ繧ｷ繝ｧ繝・け繧偵←縺・ｦ区栢縺上°
+- 諤･諤ｧ蝗幄い陌夊｡繧偵←縺・・譛溷ｯｾ蠢懊☆繧九°
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md`
+- `content/00_MOC/MOC・懊す繝ｧ繝・け繝ｻ蠕ｪ迺ｰ荳榊・.md`
+
+## 蜿り・枚迪ｮ
+
+[1] Cecconi M, De Backer D, Antonelli M, et al. Consensus on circulatory shock and hemodynamic monitoring. Task force of the European Society of Intensive Care Medicine. Intensive Care Med. 2014;40(12):1795-1815. https://doi.org/10.1007/s00134-014-3525-z
+
+[2] Evans L, Rhodes A, Alhazzani W, et al. Surviving sepsis campaign: international guidelines for management of sepsis and septic shock 2021. Intensive Care Med. 2021;47(11):1181-1247. https://doi.org/10.1007/s00134-021-06506-y
+
+[3] 譌･譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2020迚ｹ蛻･蟋泌藤莨・ 譌･譛ｬ迚域風陦逞・ｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ2020. 譌･譛ｬ髮・ｸｭ豐ｻ逋ょ現蟄ｦ莨夐尅隱・ 2021;28(Supplement):S1-S411. https://doi.org/10.3918/jsicm.27S0001
+
+[4] Hernﾃ｡ndez G, Ospina-Tascﾃｳn GA, Damiani LP, et al. Effect of a resuscitation strategy targeting peripheral perfusion status vs serum lactate levels on 28-day mortality among patients with septic shock: The ANDROMEDA-SHOCK randomized clinical trial. JAMA. 2019;321(7):654-664. https://doi.org/10.1001/jama.2019.0071
+
+[5] Ait-Oufella H, Lemoinne S, Boelle PY, et al. Mottling score predicts survival in septic shock. Intensive Care Med. 2011;37(5):801-807. https://doi.org/10.1007/s00134-011-2163-y
+
+[6] 譌･譛ｬ陂・函蜊碑ｭｰ莨・ JRC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[7] 蛹ｻ阮ｬ蜩∝現逋よｩ溷勣邱丞粋讖滓ｧ・ 繝弱Ν繧｢繝峨Μ繝翫Μ繝ｳ豕ｨ1mg 蛹ｻ逋ら畑蛹ｻ阮ｬ蜩∵ュ蝣ｱ繝ｻ豺ｻ莉俶枚譖ｸ. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲・
+
+codex
+直近の生成物を確認したところ、少なくとも一部は今回のCQと一致しない内容でした。本文には誤った画像リンクを入れず、再生成して適合するものだけを配置します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images' -Recurse -File -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 3 @{Name='Path';Expression={"'$_.FullName}},LastWriteTime,Length | Format-List' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -Path 'content/01_救急・初期対応/ショック・循環不全','content/assets/diagrams/ショックの4分類を救急外来でどう見分けるか' | Select-Object FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 672ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対...
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+
+
+
+ succeeded in 784ms:
+
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce69-5439-7100-8027-257770198129\ig_0182aa0886887fa00169ef35
+                e245d88191a4a3d0c49e3d9c80.png
+LastWriteTime : 2026/04/27 19:10:46
+Length        : 1517303
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce69-0682-7a83-b4a2-940ac7afc9b4\ig_0ecdf0be0c57af5f0169ef35
+                e19590819197958d88db39e0a9.png
+LastWriteTime : 2026/04/27 19:10:41
+Length        : 1571579
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef35
+                c860288191a4e321755a959c39.png
+LastWriteTime : 2026/04/27 19:10:38
+Length        : 1581107
+
+
+
+
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+codex
+再生成した3枚のうち、本文に使える内容は「分類後の初期対応」の1枚だけでした。残り2枚は別テーマが混ざったため、さらにテキスト量を絞って再生成します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images' -Recurse -File -Filter '*.png' | Sort-Object LastWriteTime -Descending | Select-Object -First 5 @{Name='Path';Expression={"'$_.FullName}},LastWriteTime,Length | Format-List' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 968ms:
+
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce5c-bd69-77c2-995b-b883c6a6aa33\ig_05f6f0c58a4617be0169ef36
+                b0d0e88191a3435d4fcc9f22c8.png
+LastWriteTime : 2026/04/27 19:15:00
+Length        : 1735459
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce6b-a816-70e2-8120-44b4fd1115a4\ig_0291c48aa30c55e00169ef36
+                dfeec481918139a4fd03fd5569.png
+LastWriteTime : 2026/04/27 19:14:54
+Length        : 1222673
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce68-75fe-73f1-9d91-d73667e77ab6\ig_0f2455f0c2dca9430169ef36
+                c5448c8191b3d628b9307c1830.png
+LastWriteTime : 2026/04/27 19:14:31
+Length        : 1499270
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce69-0682-7a83-b4a2-940ac7afc9b4\ig_0ecdf0be0c57af5f0169ef36
+                2241948191a86e3ac725c2ed0f.png
+LastWriteTime : 2026/04/27 19:14:19
+Length        : 1616707
+
+Path          : C:\Users\mtmoi\.codex\generated_images\019dce6a-406b-7003-b531-f61011d92251\ig_062ee87f3c0f730c0169ef36
+                aba7a0819184a70883c8a13b1f.png
+LastWriteTime : 2026/04/27 19:14:10
+Length        : 1548545
+
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest='"'content/assets/diagrams/ショックの4分類を救急外来でどう見分けるか';
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce5c-bd69-77c2-995b-b883c6a6aa33\\ig_05f6f0c58a4617be0169ef36b0d0e88191a3435d4fcc9f22c8.png' -Destination (Join-Path "'$dest '"'ショックの4分類を救急外来でどう見分けるか_01.png') -Force;
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce5c-bd69-77c2-995b-b883c6a6aa33\\ig_05f6f0c58a4617be0169ef35c860288191a4e321755a959c39.png' -Destination (Join-Path "'$dest '"'ショックの4分類を救急外来でどう見分けるか_02.png') -Force;
+Get-ChildItem -LiteralPath "'$dest -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 678ms:
+
+Name                          Length
+----                          ------
+ショックの4分類を救急外来でどう見分けるか_01.png 1735459
+ショックの4分類を救急外来でどう見分けるか_02.png 1581107
+
+
+
+web search: 
+web search: 
+web search: 
+web search: Surviving sepsis campaign international guidelines management sepsis septic shock 2021 DOI norepinephrine lactate
+web search: 
+web search: 日本版敗血症診療ガイドライン 2024 J-SSCG 2024 URL
+web search: 
+web search: JCS 2017 Guidelines Diagnosis Treatment Acute Chronic Heart Failure cardiogenic shock PDF DOI
+web search: 
+web search: ESC Guidelines diagnosis management acute pulmonary embolism 2019 DOI shock hypotension
+web search: 
+web search: 厚生労働省 医薬品 医療機器 PMDA ノルアドレナリン 添付文書
+codex
+国内外ソースと画像配置は固まりました。これから指定パスに、テンプレート準拠のfrontmatter・標準見出しでMarkdown本文を作成します。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4f02edd0217f1f1cb82a25b37a0684aed7a49cea
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+@@ -0,0 +1,166 @@
++---
++title: "ショックの4分類を救急外来でどう見分けるか"
++description: "循環血液量減少性・心原性・閉塞性・分布異常性ショックを、病歴、身体所見、POCUS、初期検査から推定するための研修医向け整理。"
++aliases:
++  - "ショック4分類"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショックの4分類を救急外来でどう見分けるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショックの4分類を救急外来でどう見分けるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で低血圧、頻脈、意識障害、冷汗、乏尿、乳酸上昇などからショックを疑う患者を診たとき、循環血液量減少性・心原性・閉塞性・分布異常性を、病歴・身体所見・エコー・検査からどう推定するか。
++
++## まず結論
++
++- ショックは「低血圧」ではなく「酸素供給が需要に足りない全身性循環不全」として扱う。血圧が保たれていても、意識障害、冷汗、末梢冷感、皮膚網状斑、尿量低下、乳酸上昇があれば早期ショックを疑う [1,2]。
++- 最初の5分は、分類を決め切るよりも、ABCDE、酸素、モニタ、静脈路、採血、乳酸、12誘導心電図、ベッドサイドエコーを同時に進める [2,3]。
++- 4分類は「前負荷が足りない」「ポンプが悪い」「戻れない・出られない」「血管が開きすぎる」と言い換えると整理しやすい [1]。
++- 循環血液量減少性は出血・脱水、平坦な頸静脈、肺うっ血なし、小さく虚脱するIVCが手がかり。心原性は胸痛・心不全歴、肺うっ血、頸静脈怒張、左室収縮低下や壁運動異常が手がかり [1,4,5]。
++- 閉塞性は肺塞栓、心タンポナーデ、緊張性気胸を先に探す。右室拡大、心嚢液、片側肺スライディング消失、頸静脈怒張、急な低酸素があれば見逃さない [1,6,7]。
++- 分布異常性は敗血症、アナフィラキシー、神経原性などを考える。皮膚が温かいこともあるため、「温かいから軽い」と判断しない [2,3]。
++- 日本での注意: ノルアドレナリンなど循環作動薬の用量、希釈、投与経路、血管外漏出時対応はPMDA添付文書と院内手順に従う。末梢投与の可否や運用は施設差が大きい [10]。
++
++## 判断の型
++
++1. **ショックらしさを先に判定する**  
++   収縮期血圧や平均血圧だけでなく、意識、皮膚、呼吸数、脈圧、尿量、乳酸、毛細血管再充満時間を組み合わせる。敗血症性ショックでは乳酸や毛細血管再充満時間も蘇生評価の補助に使われる [2,3]。
++
++2. **4分類を「血管内量・ポンプ・閉塞・血管トーン」で分ける**  
++   出血・脱水なら血管内量、心筋梗塞・心不全・不整脈ならポンプ、PE・タンポナーデ・緊張性気胸なら閉塞、敗血症・アナフィラキシーなら血管トーンを中心に考える [1]。
++
++3. **病歴で事前確率を上げる**  
++   外傷、吐下血、黒色便、発熱、悪寒、胸痛、突然の呼吸困難、手術後・長期臥床、透析、心不全、薬剤、アレルゲン曝露、妊娠・産褥を短く拾う。
++
++4. **身体所見で「冷たいショック」と「温かいショック」を仮置きする**  
++   冷汗・末梢冷感・狭い脈圧は低心拍出や血管収縮を示唆する。温かい四肢・広い脈圧は分布異常性を示唆するが、敗血症の進行例では冷たくなるため経時変化を見る [1,2]。
++
++5. **POCUSで危険な仮説を潰す**  
++   左室収縮、右室拡大、心嚢液、肺Bライン、気胸所見、IVC、腹腔内液体、大動脈を観察する。SHoC-ED試験では、未分化低血圧患者でPOCUSが診断精度を改善するかが検証されており、POCUSは単独診断ではなく病歴・診察・検査に足す情報として使う [8]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温・全身観察を確認する。
++- 心電図、SpO2、非侵襲血圧を装着し、重症なら動脈ラインやICU管理を早期に相談する。
++- 太い末梢静脈路を2本目標にし、採血、血液ガス、乳酸、血算、生化学、凝固、交差適合、血液培養を病態に応じて提出する。
++- 12誘導心電図、胸部X線、POCUSを早期に行う。CTへ行く前に、搬送に耐えられる循環・呼吸かを上級医と確認する。
++- 敗血症が疑わしければ、培養採取と抗菌薬、感染源コントロール、輸液、昇圧薬の必要性を同時に考える [2,3]。
++- 出血が疑わしければ、輸液だけで時間を使わず、止血、輸血、外科・IVR・産婦人科などの介入先を早く呼ぶ。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 出血性ショック | 初期は血圧が保たれることがある | 外傷、吐下血、黒色便、腹痛、抗凝固薬、Hb低下、腹腔内液体 |
++| 高 | 急性冠症候群・心原性ショック | 胸痛が乏しい例がある | 心電図変化、肺うっ血、冷汗、壁運動異常、トロポニン |
++| 高 | 肺塞栓 | 呼吸苦・失神だけで来る | 低酸素、頻呼吸、右室拡大、DVTリスク、Dダイマーは低リスク除外で使う [6,7] |
++| 高 | 心タンポナーデ | Beck三徴がそろわない | 頸静脈怒張、微弱脈、心嚢液、右房・右室虚脱 |
++| 高 | 緊張性気胸 | X線待ちで遅れる | 片側呼吸音低下、頸静脈怒張、肺スライディング消失、急な低酸素 |
++| 高 | 敗血症性ショック | 発熱がないことがある | 感染巣、意識変容、頻呼吸、乳酸上昇、皮膚温の変化 [2,3] |
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 薬剤・食物・造影剤曝露、喘鳴、粘膜症状、急な血圧低下 |
++| 中 | 薬剤性・中毒 | 病歴が取れないことがある | β遮断薬、Ca拮抗薬、三環系、鎮静薬、オピオイド、農薬など |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、重症度の補助評価 | 乳酸は低灌流以外でも上がる。正常でもショックを完全には否定しない [2] |
++| 血算・生化学・凝固 | 出血、感染、腎肝障害、DIC、電解質異常 | 初回正常でも再検が必要なことがある |
++| 血液培養・各種培養 | 敗血症疑いで原因微生物を拾う | 抗菌薬を不必要に遅らせない [2,3] |
++| 12誘導心電図・トロポニン・BNP | ACS、不整脈、心不全を評価 | 心原性ショックでは輸液負荷を慎重にする [4,5] |
++| POCUS | 心臓、肺、IVC、腹部、大動脈を迅速に見る | 所見は病歴・診察と統合し、単独で確定診断にしない [8] |
++| 造影CT | PE、大動脈疾患、出血、感染巣の確認 | 不安定ならCT搬送リスクを上級医と相談 |
++
++## 治療・マネジメント
++
++- **循環血液量減少性**: 出血なら止血と輸血を優先する。脱水なら晶質液で反応を見る。輸液反応性は血圧だけでなく、意識、脈圧、尿量、肺うっ血、エコーで再評価する [1,2]。
++- **心原性**: 肺うっ血、低心拍出、ACS、不整脈を評価する。漫然とした大量輸液は肺うっ血を悪化させる可能性がある。再灌流、強心薬、血管作動薬、補助循環の要否を循環器・集中治療へ早期相談する [4,5,9]。
++- **閉塞性**: 原因解除が治療の中心。PE、心タンポナーデ、緊張性気胸は、画像確定を待つより先に救命処置が必要になる場面がある [1,6]。
++- **分布異常性**: 敗血症なら感染源制御、抗菌薬、晶質液、昇圧薬を遅らせない。SSC 2021は敗血症性ショックでノルアドレナリンを第一選択昇圧薬として推奨している [2]。
++- **日本での注意**: J-SSCG 2024は日本の救急・集中治療現場に合わせた敗血症診療の枠組みを示す。薬剤量、希釈、末梢投与、中心静脈路、血管外漏出対応は添付文書・院内プロトコルを確認する [3,10]。
++
++## 図解
++
++![ショック分類をエコーで確認する流れ](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_01.png)
++
++![ショック分類後の初期対応](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_02.png)
++
++`$imagegen`で生成を試みた追加図解案: 「病歴・身体所見・POCUSから循環血液量減少性、心原性、閉塞性、分布異常性へ分岐する日本語ラスター判断フロー」。生成物に別テーマが混入したため、存在しない画像リンクは挿入していない。
++
++## 指導医に確認するポイント
++
++- いま最も疑う分類と、同時に除外したい致死的原因は何か。
++- 追加輸液を続けてよいか、肺うっ血・心機能・IVC・尿量からどう判断するか。
++- 昇圧薬を開始する基準、投与経路、濃度、観察項目は院内手順と一致しているか。
++- CTへ移動できる安定性か、先に処置・挿管・輸血・専門科コールが必要か。
++- 心原性または閉塞性ショックを疑う所見があるとき、循環器、心外、呼吸器、IVR、集中治療へいつ相談するか。
++
++## 患者説明
++
++- 「血圧だけでなく、意識、尿、皮膚、血液検査から、全身に血液と酸素が足りているかを見ています。」
++- 「原因は、血液や水分が足りない、心臓のポンプが弱い、血液の流れが詰まっている、感染やアレルギーで血管が広がりすぎている、などに分けて考えます。」
++- 「原因を探す検査と、酸素、点滴、輸血、抗菌薬、血圧を支える薬、詰まりを解除する治療を、状態に応じて同時に進めます。」
++
++## ピットフォール
++
++- 収縮期血圧が正常だからショックではないと判断する。
++- 敗血症性ショックを「四肢が温かいから軽症」とみなす。
++- 心原性・閉塞性ショックを考えずに大量輸液を続ける。
++- 乳酸だけで重症度を決め、皮膚所見、尿量、意識、呼吸数を見落とす。
++- POCUS所見だけで確定診断し、病歴や検査と統合しない。
++- ノルアドレナリンの濃度、投与経路、血管外漏出時対応を院内手順で確認しない。
++
++## 関連ノート
++
++- [[救急外来で末梢冷感や網状皮斑をどう評価するか]]
++
++関連ノート候補:
++- 救急外来でショックをどう初期評価するか
++- 敗血症性ショックで乳酸をどう使うか
++- 救急外来で心原性ショックをどう見抜くか
++- 急性肺塞栓症を疑ったら初期対応をどう進めるか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜心電図・循環器.md`
++- `content/00_MOC/MOC｜感染症・抗菌薬.md`
++
++## 参考文献
++
++[1] Cecconi M, De Backer D, Antonelli M, et al. Consensus on circulatory shock and hemodynamic monitoring. Intensive Care Med. 2014;40(12):1795-1815. https://doi.org/10.1007/s00134-014-3525-z
++
++[2] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. https://doi.org/10.1007/s00134-021-06506-y
++
++[3] 日本版敗血症診療ガイドライン2024特別委員会. 日本版敗血症診療ガイドライン2024 (J-SSCG2024). 日本集中治療医学会・日本救急医学会. https://www.jstage.jst.go.jp/article/jsicm/advpub/0/advpub_2400001/_article/-char/ja/
++
++[4] Tsutsui H, Ide T, Ito H, et al. JCS/JHFS 2021 Guideline Focused Update on Diagnosis and Treatment of Acute and Chronic Heart Failure. Circ J. 2021;85(12):2252-2291. https://doi.org/10.1253/circj.CJ-21-0431
++
++[5] Tsutsui H, Isobe M, Ito H, et al. JCS 2017/JHFS 2017 Guideline on Diagnosis and Treatment of Acute and Chronic Heart Failure - Digest Version. Circ J. 2019;83:2084-2184. https://doi.org/10.1253/circj.CJ-19-0342
++
++[6] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[7] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[8] Peach M, Milne J, Diegelmann L, et al. Does point-of-care ultrasonography improve diagnostic accuracy in emergency department patients with undifferentiated hypotension? CJEM. 2023;25(1):48-56. https://doi.org/10.1007/s43678-022-00431-9
++
++[9] Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022;145:e895-e1032. https://doi.org/10.1161/CIR.0000000000001063
++
++[10] 医薬品医療機器総合機構. ノルアドリナリン注1mg 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4f02edd0217f1f1cb82a25b37a0684aed7a49cea
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+@@ -0,0 +1,166 @@
++---
++title: "ショックの4分類を救急外来でどう見分けるか"
++description: "循環血液量減少性・心原性・閉塞性・分布異常性ショックを、病歴、身体所見、POCUS、初期検査から推定するための研修医向け整理。"
++aliases:
++  - "ショック4分類"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショックの4分類を救急外来でどう見分けるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショックの4分類を救急外来でどう見分けるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で低血圧、頻脈、意識障害、冷汗、乏尿、乳酸上昇などからショックを疑う患者を診たとき、循環血液量減少性・心原性・閉塞性・分布異常性を、病歴・身体所見・エコー・検査からどう推定するか。
++
++## まず結論
++
++- ショックは「低血圧」ではなく「酸素供給が需要に足りない全身性循環不全」として扱う。血圧が保たれていても、意識障害、冷汗、末梢冷感、皮膚網状斑、尿量低下、乳酸上昇があれば早期ショックを疑う [1,2]。
++- 最初の5分は、分類を決め切るよりも、ABCDE、酸素、モニタ、静脈路、採血、乳酸、12誘導心電図、ベッドサイドエコーを同時に進める [2,3]。
++- 4分類は「前負荷が足りない」「ポンプが悪い」「戻れない・出られない」「血管が開きすぎる」と言い換えると整理しやすい [1]。
++- 循環血液量減少性は出血・脱水、平坦な頸静脈、肺うっ血なし、小さく虚脱するIVCが手がかり。心原性は胸痛・心不全歴、肺うっ血、頸静脈怒張、左室収縮低下や壁運動異常が手がかり [1,4,5]。
++- 閉塞性は肺塞栓、心タンポナーデ、緊張性気胸を先に探す。右室拡大、心嚢液、片側肺スライディング消失、頸静脈怒張、急な低酸素があれば見逃さない [1,6,7]。
++- 分布異常性は敗血症、アナフィラキシー、神経原性などを考える。皮膚が温かいこともあるため、「温かいから軽い」と判断しない [2,3]。
++- 日本での注意: ノルアドレナリンなど循環作動薬の用量、希釈、投与経路、血管外漏出時対応はPMDA添付文書と院内手順に従う。末梢投与の可否や運用は施設差が大きい [10]。
++
++## 判断の型
++
++1. **ショックらしさを先に判定する**  
++   収縮期血圧や平均血圧だけでなく、意識、皮膚、呼吸数、脈圧、尿量、乳酸、毛細血管再充満時間を組み合わせる。敗血症性ショックでは乳酸や毛細血管再充満時間も蘇生評価の補助に使われる [2,3]。
++
++2. **4分類を「血管内量・ポンプ・閉塞・血管トーン」で分ける**  
++   出血・脱水なら血管内量、心筋梗塞・心不全・不整脈ならポンプ、PE・タンポナーデ・緊張性気胸なら閉塞、敗血症・アナフィラキシーなら血管トーンを中心に考える [1]。
++
++3. **病歴で事前確率を上げる**  
++   外傷、吐下血、黒色便、発熱、悪寒、胸痛、突然の呼吸困難、手術後・長期臥床、透析、心不全、薬剤、アレルゲン曝露、妊娠・産褥を短く拾う。
++
++4. **身体所見で「冷たいショック」と「温かいショック」を仮置きする**  
++   冷汗・末梢冷感・狭い脈圧は低心拍出や血管収縮を示唆する。温かい四肢・広い脈圧は分布異常性を示唆するが、敗血症の進行例では冷たくなるため経時変化を見る [1,2]。
++
++5. **POCUSで危険な仮説を潰す**  
++   左室収縮、右室拡大、心嚢液、肺Bライン、気胸所見、IVC、腹腔内液体、大動脈を観察する。SHoC-ED試験では、未分化低血圧患者でPOCUSが診断精度を改善するかが検証されており、POCUSは単独診断ではなく病歴・診察・検査に足す情報として使う [8]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温・全身観察を確認する。
++- 心電図、SpO2、非侵襲血圧を装着し、重症なら動脈ラインやICU管理を早期に相談する。
++- 太い末梢静脈路を2本目標にし、採血、血液ガス、乳酸、血算、生化学、凝固、交差適合、血液培養を病態に応じて提出する。
++- 12誘導心電図、胸部X線、POCUSを早期に行う。CTへ行く前に、搬送に耐えられる循環・呼吸かを上級医と確認する。
++- 敗血症が疑わしければ、培養採取と抗菌薬、感染源コントロール、輸液、昇圧薬の必要性を同時に考える [2,3]。
++- 出血が疑わしければ、輸液だけで時間を使わず、止血、輸血、外科・IVR・産婦人科などの介入先を早く呼ぶ。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 出血性ショック | 初期は血圧が保たれることがある | 外傷、吐下血、黒色便、腹痛、抗凝固薬、Hb低下、腹腔内液体 |
++| 高 | 急性冠症候群・心原性ショック | 胸痛が乏しい例がある | 心電図変化、肺うっ血、冷汗、壁運動異常、トロポニン |
++| 高 | 肺塞栓 | 呼吸苦・失神だけで来る | 低酸素、頻呼吸、右室拡大、DVTリスク、Dダイマーは低リスク除外で使う [6,7] |
++| 高 | 心タンポナーデ | Beck三徴がそろわない | 頸静脈怒張、微弱脈、心嚢液、右房・右室虚脱 |
++| 高 | 緊張性気胸 | X線待ちで遅れる | 片側呼吸音低下、頸静脈怒張、肺スライディング消失、急な低酸素 |
++| 高 | 敗血症性ショック | 発熱がないことがある | 感染巣、意識変容、頻呼吸、乳酸上昇、皮膚温の変化 [2,3] |
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 薬剤・食物・造影剤曝露、喘鳴、粘膜症状、急な血圧低下 |
++| 中 | 薬剤性・中毒 | 病歴が取れないことがある | β遮断薬、Ca拮抗薬、三環系、鎮静薬、オピオイド、農薬など |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、重症度の補助評価 | 乳酸は低灌流以外でも上がる。正常でもショックを完全には否定しない [2] |
++| 血算・生化学・凝固 | 出血、感染、腎肝障害、DIC、電解質異常 | 初回正常でも再検が必要なことがある |
++| 血液培養・各種培養 | 敗血症疑いで原因微生物を拾う | 抗菌薬を不必要に遅らせない [2,3] |
++| 12誘導心電図・トロポニン・BNP | ACS、不整脈、心不全を評価 | 心原性ショックでは輸液負荷を慎重にする [4,5] |
++| POCUS | 心臓、肺、IVC、腹部、大動脈を迅速に見る | 所見は病歴・診察と統合し、単独で確定診断にしない [8] |
++| 造影CT | PE、大動脈疾患、出血、感染巣の確認 | 不安定ならCT搬送リスクを上級医と相談 |
++
++## 治療・マネジメント
++
++- **循環血液量減少性**: 出血なら止血と輸血を優先する。脱水なら晶質液で反応を見る。輸液反応性は血圧だけでなく、意識、脈圧、尿量、肺うっ血、エコーで再評価する [1,2]。
++- **心原性**: 肺うっ血、低心拍出、ACS、不整脈を評価する。漫然とした大量輸液は肺うっ血を悪化させる可能性がある。再灌流、強心薬、血管作動薬、補助循環の要否を循環器・集中治療へ早期相談する [4,5,9]。
++- **閉塞性**: 原因解除が治療の中心。PE、心タンポナーデ、緊張性気胸は、画像確定を待つより先に救命処置が必要になる場面がある [1,6]。
++- **分布異常性**: 敗血症なら感染源制御、抗菌薬、晶質液、昇圧薬を遅らせない。SSC 2021は敗血症性ショックでノルアドレナリンを第一選択昇圧薬として推奨している [2]。
++- **日本での注意**: J-SSCG 2024は日本の救急・集中治療現場に合わせた敗血症診療の枠組みを示す。薬剤量、希釈、末梢投与、中心静脈路、血管外漏出対応は添付文書・院内プロトコルを確認する [3,10]。
++
++## 図解
++
++![ショック分類をエコーで確認する流れ](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_01.png)
++
++![ショック分類後の初期対応](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_02.png)
++
++`$imagegen`で生成を試みた追加図解案: 「病歴・身体所見・POCUSから循環血液量減少性、心原性、閉塞性、分布異常性へ分岐する日本語ラスター判断フロー」。生成物に別テーマが混入したため、存在しない画像リンクは挿入していない。
++
++## 指導医に確認するポイント
++
++- いま最も疑う分類と、同時に除外したい致死的原因は何か。
++- 追加輸液を続けてよいか、肺うっ血・心機能・IVC・尿量からどう判断するか。
++- 昇圧薬を開始する基準、投与経路、濃度、観察項目は院内手順と一致しているか。
++- CTへ移動できる安定性か、先に処置・挿管・輸血・専門科コールが必要か。
++- 心原性または閉塞性ショックを疑う所見があるとき、循環器、心外、呼吸器、IVR、集中治療へいつ相談するか。
++
++## 患者説明
++
++- 「血圧だけでなく、意識、尿、皮膚、血液検査から、全身に血液と酸素が足りているかを見ています。」
++- 「原因は、血液や水分が足りない、心臓のポンプが弱い、血液の流れが詰まっている、感染やアレルギーで血管が広がりすぎている、などに分けて考えます。」
++- 「原因を探す検査と、酸素、点滴、輸血、抗菌薬、血圧を支える薬、詰まりを解除する治療を、状態に応じて同時に進めます。」
++
++## ピットフォール
++
++- 収縮期血圧が正常だからショックではないと判断する。
++- 敗血症性ショックを「四肢が温かいから軽症」とみなす。
++- 心原性・閉塞性ショックを考えずに大量輸液を続ける。
++- 乳酸だけで重症度を決め、皮膚所見、尿量、意識、呼吸数を見落とす。
++- POCUS所見だけで確定診断し、病歴や検査と統合しない。
++- ノルアドレナリンの濃度、投与経路、血管外漏出時対応を院内手順で確認しない。
++
++## 関連ノート
++
++- [[救急外来で末梢冷感や網状皮斑をどう評価するか]]
++
++関連ノート候補:
++- 救急外来でショックをどう初期評価するか
++- 敗血症性ショックで乳酸をどう使うか
++- 救急外来で心原性ショックをどう見抜くか
++- 急性肺塞栓症を疑ったら初期対応をどう進めるか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜心電図・循環器.md`
++- `content/00_MOC/MOC｜感染症・抗菌薬.md`
++
++## 参考文献
++
++[1] Cecconi M, De Backer D, Antonelli M, et al. Consensus on circulatory shock and hemodynamic monitoring. Intensive Care Med. 2014;40(12):1795-1815. https://doi.org/10.1007/s00134-014-3525-z
++
++[2] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. https://doi.org/10.1007/s00134-021-06506-y
++
++[3] 日本版敗血症診療ガイドライン2024特別委員会. 日本版敗血症診療ガイドライン2024 (J-SSCG2024). 日本集中治療医学会・日本救急医学会. https://www.jstage.jst.go.jp/article/jsicm/advpub/0/advpub_2400001/_article/-char/ja/
++
++[4] Tsutsui H, Ide T, Ito H, et al. JCS/JHFS 2021 Guideline Focused Update on Diagnosis and Treatment of Acute and Chronic Heart Failure. Circ J. 2021;85(12):2252-2291. https://doi.org/10.1253/circj.CJ-21-0431
++
++[5] Tsutsui H, Isobe M, Ito H, et al. JCS 2017/JHFS 2017 Guideline on Diagnosis and Treatment of Acute and Chronic Heart Failure - Digest Version. Circ J. 2019;83:2084-2184. https://doi.org/10.1253/circj.CJ-19-0342
++
++[6] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[7] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[8] Peach M, Milne J, Diegelmann L, et al. Does point-of-care ultrasonography improve diagnostic accuracy in emergency department patients with undifferentiated hypotension? CJEM. 2023;25(1):48-56. https://doi.org/10.1007/s43678-022-00431-9
++
++[9] Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022;145:e895-e1032. https://doi.org/10.1161/CIR.0000000000001063
++
++[10] 医薬品医療機器総合機構. ノルアドリナリン注1mg 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+Markdownを作成しました。最後に、画像リンクの実在、標準見出し、引用番号、文字化け疑いの文字列が残っていないかを確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md';
+Get-Content -LiteralPath "'$note -Raw | Select-String -Pattern '"'## クリニカルクエスチョン|## まず結論|## 判断の型|## 初期対応|## 鑑別・見逃し|## 検査|## 治療・マネジメント|## 図解|## 指導医に確認するポイント|## 患者説明|## ピットフォール|## 関連ノート|## 参考文献|## 更新ログ' -AllMatches | ForEach-Object { "'$_.Matches.Value }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md';
+Select-String -LiteralPath "'$note -Pattern '"'縺|繧|譁|逕|譛|�|Ã|ﾃ|鬆|蠑|蛯|蜷|霈|邱' -SimpleMatch" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dir='"'content/assets/diagrams/ショックの4分類を救急外来でどう見分けるか';
+"'$files=@('"'ショックの4分類を救急外来でどう見分けるか_01.png','ショックの4分類を救急外来でどう見分けるか_02.png');
+foreach("'$f in $files){ $p=Join-Path $dir $f; [PSCustomObject]@{File=$f; Exists=(Test-Path -LiteralPath $p); Bytes=(Get-Item -LiteralPath $p).Length} }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md';
+Select-String -LiteralPath "'$note -Pattern '"'\\[[0-9]+\\]' -AllMatches | ForEach-Object { "'$_.Matches.Value } | Group-Object | Sort-Object Name | Select-Object Name,Count' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 940ms:
+
+Name Count
+---- -----
+[1]      3
+[10]     2
+[2]      3
+[3]      1
+[4]      1
+[5]      1
+[6]      1
+[7]      1
+[8]      3
+[9]      1
+
+
+
+ succeeded in 946ms:
+ succeeded in 970ms:
+ succeeded in 981ms:
+
+File                         Exists   Bytes
+----                         ------   -----
+ショックの4分類を救急外来でどう見分けるか_01.png   True 1735459
+ショックの4分類を救急外来でどう見分けるか_02.png   True 1581107
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4f02edd0217f1f1cb82a25b37a0684aed7a49cea
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+@@ -0,0 +1,166 @@
++---
++title: "ショックの4分類を救急外来でどう見分けるか"
++description: "循環血液量減少性・心原性・閉塞性・分布異常性ショックを、病歴、身体所見、POCUS、初期検査から推定するための研修医向け整理。"
++aliases:
++  - "ショック4分類"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショックの4分類を救急外来でどう見分けるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショックの4分類を救急外来でどう見分けるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で低血圧、頻脈、意識障害、冷汗、乏尿、乳酸上昇などからショックを疑う患者を診たとき、循環血液量減少性・心原性・閉塞性・分布異常性を、病歴・身体所見・エコー・検査からどう推定するか。
++
++## まず結論
++
++- ショックは「低血圧」ではなく「酸素供給が需要に足りない全身性循環不全」として扱う。血圧が保たれていても、意識障害、冷汗、末梢冷感、皮膚網状斑、尿量低下、乳酸上昇があれば早期ショックを疑う [1,2]。
++- 最初の5分は、分類を決め切るよりも、ABCDE、酸素、モニタ、静脈路、採血、乳酸、12誘導心電図、ベッドサイドエコーを同時に進める [2,3]。
++- 4分類は「前負荷が足りない」「ポンプが悪い」「戻れない・出られない」「血管が開きすぎる」と言い換えると整理しやすい [1]。
++- 循環血液量減少性は出血・脱水、平坦な頸静脈、肺うっ血なし、小さく虚脱するIVCが手がかり。心原性は胸痛・心不全歴、肺うっ血、頸静脈怒張、左室収縮低下や壁運動異常が手がかり [1,4,5]。
++- 閉塞性は肺塞栓、心タンポナーデ、緊張性気胸を先に探す。右室拡大、心嚢液、片側肺スライディング消失、頸静脈怒張、急な低酸素があれば見逃さない [1,6,7]。
++- 分布異常性は敗血症、アナフィラキシー、神経原性などを考える。皮膚が温かいこともあるため、「温かいから軽い」と判断しない [2,3]。
++- 日本での注意: ノルアドレナリンなど循環作動薬の用量、希釈、投与経路、血管外漏出時対応はPMDA添付文書と院内手順に従う。末梢投与の可否や運用は施設差が大きい [10]。
++
++## 判断の型
++
++1. **ショックらしさを先に判定する**  
++   収縮期血圧や平均血圧だけでなく、意識、皮膚、呼吸数、脈圧、尿量、乳酸、毛細血管再充満時間を組み合わせる。敗血症性ショックでは乳酸や毛細血管再充満時間も蘇生評価の補助に使われる [2,3]。
++
++2. **4分類を「血管内量・ポンプ・閉塞・血管トーン」で分ける**  
++   出血・脱水なら血管内量、心筋梗塞・心不全・不整脈ならポンプ、PE・タンポナーデ・緊張性気胸なら閉塞、敗血症・アナフィラキシーなら血管トーンを中心に考える [1]。
++
++3. **病歴で事前確率を上げる**  
++   外傷、吐下血、黒色便、発熱、悪寒、胸痛、突然の呼吸困難、手術後・長期臥床、透析、心不全、薬剤、アレルゲン曝露、妊娠・産褥を短く拾う。
++
++4. **身体所見で「冷たいショック」と「温かいショック」を仮置きする**  
++   冷汗・末梢冷感・狭い脈圧は低心拍出や血管収縮を示唆する。温かい四肢・広い脈圧は分布異常性を示唆するが、敗血症の進行例では冷たくなるため経時変化を見る [1,2]。
++
++5. **POCUSで危険な仮説を潰す**  
++   左室収縮、右室拡大、心嚢液、肺Bライン、気胸所見、IVC、腹腔内液体、大動脈を観察する。SHoC-ED試験では、未分化低血圧患者でPOCUSが診断精度を改善するかが検証されており、POCUSは単独診断ではなく病歴・診察・検査に足す情報として使う [8]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温・全身観察を確認する。
++- 心電図、SpO2、非侵襲血圧を装着し、重症なら動脈ラインやICU管理を早期に相談する。
++- 太い末梢静脈路を2本目標にし、採血、血液ガス、乳酸、血算、生化学、凝固、交差適合、血液培養を病態に応じて提出する。
++- 12誘導心電図、胸部X線、POCUSを早期に行う。CTへ行く前に、搬送に耐えられる循環・呼吸かを上級医と確認する。
++- 敗血症が疑わしければ、培養採取と抗菌薬、感染源コントロール、輸液、昇圧薬の必要性を同時に考える [2,3]。
++- 出血が疑わしければ、輸液だけで時間を使わず、止血、輸血、外科・IVR・産婦人科などの介入先を早く呼ぶ。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 出血性ショック | 初期は血圧が保たれることがある | 外傷、吐下血、黒色便、腹痛、抗凝固薬、Hb低下、腹腔内液体 |
++| 高 | 急性冠症候群・心原性ショック | 胸痛が乏しい例がある | 心電図変化、肺うっ血、冷汗、壁運動異常、トロポニン |
++| 高 | 肺塞栓 | 呼吸苦・失神だけで来る | 低酸素、頻呼吸、右室拡大、DVTリスク、Dダイマーは低リスク除外で使う [6,7] |
++| 高 | 心タンポナーデ | Beck三徴がそろわない | 頸静脈怒張、微弱脈、心嚢液、右房・右室虚脱 |
++| 高 | 緊張性気胸 | X線待ちで遅れる | 片側呼吸音低下、頸静脈怒張、肺スライディング消失、急な低酸素 |
++| 高 | 敗血症性ショック | 発熱がないことがある | 感染巣、意識変容、頻呼吸、乳酸上昇、皮膚温の変化 [2,3] |
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 薬剤・食物・造影剤曝露、喘鳴、粘膜症状、急な血圧低下 |
++| 中 | 薬剤性・中毒 | 病歴が取れないことがある | β遮断薬、Ca拮抗薬、三環系、鎮静薬、オピオイド、農薬など |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、重症度の補助評価 | 乳酸は低灌流以外でも上がる。正常でもショックを完全には否定しない [2] |
++| 血算・生化学・凝固 | 出血、感染、腎肝障害、DIC、電解質異常 | 初回正常でも再検が必要なことがある |
++| 血液培養・各種培養 | 敗血症疑いで原因微生物を拾う | 抗菌薬を不必要に遅らせない [2,3] |
++| 12誘導心電図・トロポニン・BNP | ACS、不整脈、心不全を評価 | 心原性ショックでは輸液負荷を慎重にする [4,5] |
++| POCUS | 心臓、肺、IVC、腹部、大動脈を迅速に見る | 所見は病歴・診察と統合し、単独で確定診断にしない [8] |
++| 造影CT | PE、大動脈疾患、出血、感染巣の確認 | 不安定ならCT搬送リスクを上級医と相談 |
++
++## 治療・マネジメント
++
++- **循環血液量減少性**: 出血なら止血と輸血を優先する。脱水なら晶質液で反応を見る。輸液反応性は血圧だけでなく、意識、脈圧、尿量、肺うっ血、エコーで再評価する [1,2]。
++- **心原性**: 肺うっ血、低心拍出、ACS、不整脈を評価する。漫然とした大量輸液は肺うっ血を悪化させる可能性がある。再灌流、強心薬、血管作動薬、補助循環の要否を循環器・集中治療へ早期相談する [4,5,9]。
++- **閉塞性**: 原因解除が治療の中心。PE、心タンポナーデ、緊張性気胸は、画像確定を待つより先に救命処置が必要になる場面がある [1,6]。
++- **分布異常性**: 敗血症なら感染源制御、抗菌薬、晶質液、昇圧薬を遅らせない。SSC 2021は敗血症性ショックでノルアドレナリンを第一選択昇圧薬として推奨している [2]。
++- **日本での注意**: J-SSCG 2024は日本の救急・集中治療現場に合わせた敗血症診療の枠組みを示す。薬剤量、希釈、末梢投与、中心静脈路、血管外漏出対応は添付文書・院内プロトコルを確認する [3,10]。
++
++## 図解
++
++![ショック分類をエコーで確認する流れ](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_01.png)
++
++![ショック分類後の初期対応](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_02.png)
++
++`$imagegen`で生成を試みた追加図解案: 「病歴・身体所見・POCUSから循環血液量減少性、心原性、閉塞性、分布異常性へ分岐する日本語ラスター判断フロー」。生成物に別テーマが混入したため、存在しない画像リンクは挿入していない。
++
++## 指導医に確認するポイント
++
++- いま最も疑う分類と、同時に除外したい致死的原因は何か。
++- 追加輸液を続けてよいか、肺うっ血・心機能・IVC・尿量からどう判断するか。
++- 昇圧薬を開始する基準、投与経路、濃度、観察項目は院内手順と一致しているか。
++- CTへ移動できる安定性か、先に処置・挿管・輸血・専門科コールが必要か。
++- 心原性または閉塞性ショックを疑う所見があるとき、循環器、心外、呼吸器、IVR、集中治療へいつ相談するか。
++
++## 患者説明
++
++- 「血圧だけでなく、意識、尿、皮膚、血液検査から、全身に血液と酸素が足りているかを見ています。」
++- 「原因は、血液や水分が足りない、心臓のポンプが弱い、血液の流れが詰まっている、感染やアレルギーで血管が広がりすぎている、などに分けて考えます。」
++- 「原因を探す検査と、酸素、点滴、輸血、抗菌薬、血圧を支える薬、詰まりを解除する治療を、状態に応じて同時に進めます。」
++
++## ピットフォール
++
++- 収縮期血圧が正常だからショックではないと判断する。
++- 敗血症性ショックを「四肢が温かいから軽症」とみなす。
++- 心原性・閉塞性ショックを考えずに大量輸液を続ける。
++- 乳酸だけで重症度を決め、皮膚所見、尿量、意識、呼吸数を見落とす。
++- POCUS所見だけで確定診断し、病歴や検査と統合しない。
++- ノルアドレナリンの濃度、投与経路、血管外漏出時対応を院内手順で確認しない。
++
++## 関連ノート
++
++- [[救急外来で末梢冷感や網状皮斑をどう評価するか]]
++
++関連ノート候補:
++- 救急外来でショックをどう初期評価するか
++- 敗血症性ショックで乳酸をどう使うか
++- 救急外来で心原性ショックをどう見抜くか
++- 急性肺塞栓症を疑ったら初期対応をどう進めるか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜心電図・循環器.md`
++- `content/00_MOC/MOC｜感染症・抗菌薬.md`
++
++## 参考文献
++
++[1] Cecconi M, De Backer D, Antonelli M, et al. Consensus on circulatory shock and hemodynamic monitoring. Intensive Care Med. 2014;40(12):1795-1815. https://doi.org/10.1007/s00134-014-3525-z
++
++[2] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. https://doi.org/10.1007/s00134-021-06506-y
++
++[3] 日本版敗血症診療ガイドライン2024特別委員会. 日本版敗血症診療ガイドライン2024 (J-SSCG2024). 日本集中治療医学会・日本救急医学会. https://www.jstage.jst.go.jp/article/jsicm/advpub/0/advpub_2400001/_article/-char/ja/
++
++[4] Tsutsui H, Ide T, Ito H, et al. JCS/JHFS 2021 Guideline Focused Update on Diagnosis and Treatment of Acute and Chronic Heart Failure. Circ J. 2021;85(12):2252-2291. https://doi.org/10.1253/circj.CJ-21-0431
++
++[5] Tsutsui H, Isobe M, Ito H, et al. JCS 2017/JHFS 2017 Guideline on Diagnosis and Treatment of Acute and Chronic Heart Failure - Digest Version. Circ J. 2019;83:2084-2184. https://doi.org/10.1253/circj.CJ-19-0342
++
++[6] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[7] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[8] Peach M, Milne J, Diegelmann L, et al. Does point-of-care ultrasonography improve diagnostic accuracy in emergency department patients with undifferentiated hypotension? CJEM. 2023;25(1):48-56. https://doi.org/10.1007/s43678-022-00431-9
++
++[9] Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022;145:e895-e1032. https://doi.org/10.1161/CIR.0000000000001063
++
++[10] 医薬品医療機器総合機構. ノルアドリナリン注1mg 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Select-String -LiteralPath 'content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md' -Pattern '"'^## '"'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Select-String -LiteralPath 'content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md' -Pattern '"'^!'"\\['" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1916ms:
+
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:23:## クリニカルクエスチョン
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:27:## まず結論
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:37:## 判断の型
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:54:## 初期対応
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:63:## 鑑別・見逃し
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:76:## 検査
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:87:## 治療・マネジメント
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:95:## 図解
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:103:## 指導医に確認するポイント
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:111:## 患者説明
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:117:## ピットフォール
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:126:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:136:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:142:## 参考文献
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:164:## 更新ログ
+
+
+
+2026-04-27T10:22:30.247891Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1980ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 2587ms:
+
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:97:![ショック分類をエコーで確認する流れ](../../assets/diagrams/ショックの4分類を救急外来でどう見分け
+るか/ショックの4分類を救急外来でどう見分けるか_01.png)
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:99:![ショック分類後の初期対応](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショ
+ックの4分類を救急外来でどう見分けるか_02.png)
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4f02edd0217f1f1cb82a25b37a0684aed7a49cea
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+@@ -0,0 +1,166 @@
++---
++title: "ショックの4分類を救急外来でどう見分けるか"
++description: "循環血液量減少性・心原性・閉塞性・分布異常性ショックを、病歴、身体所見、POCUS、初期検査から推定するための研修医向け整理。"
++aliases:
++  - "ショック4分類"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショックの4分類を救急外来でどう見分けるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショックの4分類を救急外来でどう見分けるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で低血圧、頻脈、意識障害、冷汗、乏尿、乳酸上昇などからショックを疑う患者を診たとき、循環血液量減少性・心原性・閉塞性・分布異常性を、病歴・身体所見・エコー・検査からどう推定するか。
++
++## まず結論
++
++- ショックは「低血圧」ではなく「酸素供給が需要に足りない全身性循環不全」として扱う。血圧が保たれていても、意識障害、冷汗、末梢冷感、皮膚網状斑、尿量低下、乳酸上昇があれば早期ショックを疑う [1,2]。
++- 最初の5分は、分類を決め切るよりも、ABCDE、酸素、モニタ、静脈路、採血、乳酸、12誘導心電図、ベッドサイドエコーを同時に進める [2,3]。
++- 4分類は「前負荷が足りない」「ポンプが悪い」「戻れない・出られない」「血管が開きすぎる」と言い換えると整理しやすい [1]。
++- 循環血液量減少性は出血・脱水、平坦な頸静脈、肺うっ血なし、小さく虚脱するIVCが手がかり。心原性は胸痛・心不全歴、肺うっ血、頸静脈怒張、左室収縮低下や壁運動異常が手がかり [1,4,5]。
++- 閉塞性は肺塞栓、心タンポナーデ、緊張性気胸を先に探す。右室拡大、心嚢液、片側肺スライディング消失、頸静脈怒張、急な低酸素があれば見逃さない [1,6,7]。
++- 分布異常性は敗血症、アナフィラキシー、神経原性などを考える。皮膚が温かいこともあるため、「温かいから軽い」と判断しない [2,3]。
++- 日本での注意: ノルアドレナリンなど循環作動薬の用量、希釈、投与経路、血管外漏出時対応はPMDA添付文書と院内手順に従う。末梢投与の可否や運用は施設差が大きい [10]。
++
++## 判断の型
++
++1. **ショックらしさを先に判定する**  
++   収縮期血圧や平均血圧だけでなく、意識、皮膚、呼吸数、脈圧、尿量、乳酸、毛細血管再充満時間を組み合わせる。敗血症性ショックでは乳酸や毛細血管再充満時間も蘇生評価の補助に使われる [2,3]。
++
++2. **4分類を「血管内量・ポンプ・閉塞・血管トーン」で分ける**  
++   出血・脱水なら血管内量、心筋梗塞・心不全・不整脈ならポンプ、PE・タンポナーデ・緊張性気胸なら閉塞、敗血症・アナフィラキシーなら血管トーンを中心に考える [1]。
++
++3. **病歴で事前確率を上げる**  
++   外傷、吐下血、黒色便、発熱、悪寒、胸痛、突然の呼吸困難、手術後・長期臥床、透析、心不全、薬剤、アレルゲン曝露、妊娠・産褥を短く拾う。
++
++4. **身体所見で「冷たいショック」と「温かいショック」を仮置きする**  
++   冷汗・末梢冷感・狭い脈圧は低心拍出や血管収縮を示唆する。温かい四肢・広い脈圧は分布異常性を示唆するが、敗血症の進行例では冷たくなるため経時変化を見る [1,2]。
++
++5. **POCUSで危険な仮説を潰す**  
++   左室収縮、右室拡大、心嚢液、肺Bライン、気胸所見、IVC、腹腔内液体、大動脈を観察する。SHoC-ED試験では、未分化低血圧患者でPOCUSが診断精度を改善するかが検証されており、POCUSは単独診断ではなく病歴・診察・検査に足す情報として使う [8]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温・全身観察を確認する。
++- 心電図、SpO2、非侵襲血圧を装着し、重症なら動脈ラインやICU管理を早期に相談する。
++- 太い末梢静脈路を2本目標にし、採血、血液ガス、乳酸、血算、生化学、凝固、交差適合、血液培養を病態に応じて提出する。
++- 12誘導心電図、胸部X線、POCUSを早期に行う。CTへ行く前に、搬送に耐えられる循環・呼吸かを上級医と確認する。
++- 敗血症が疑わしければ、培養採取と抗菌薬、感染源コントロール、輸液、昇圧薬の必要性を同時に考える [2,3]。
++- 出血が疑わしければ、輸液だけで時間を使わず、止血、輸血、外科・IVR・産婦人科などの介入先を早く呼ぶ。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 出血性ショック | 初期は血圧が保たれることがある | 外傷、吐下血、黒色便、腹痛、抗凝固薬、Hb低下、腹腔内液体 |
++| 高 | 急性冠症候群・心原性ショック | 胸痛が乏しい例がある | 心電図変化、肺うっ血、冷汗、壁運動異常、トロポニン |
++| 高 | 肺塞栓 | 呼吸苦・失神だけで来る | 低酸素、頻呼吸、右室拡大、DVTリスク、Dダイマーは低リスク除外で使う [6,7] |
++| 高 | 心タンポナーデ | Beck三徴がそろわない | 頸静脈怒張、微弱脈、心嚢液、右房・右室虚脱 |
++| 高 | 緊張性気胸 | X線待ちで遅れる | 片側呼吸音低下、頸静脈怒張、肺スライディング消失、急な低酸素 |
++| 高 | 敗血症性ショック | 発熱がないことがある | 感染巣、意識変容、頻呼吸、乳酸上昇、皮膚温の変化 [2,3] |
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 薬剤・食物・造影剤曝露、喘鳴、粘膜症状、急な血圧低下 |
++| 中 | 薬剤性・中毒 | 病歴が取れないことがある | β遮断薬、Ca拮抗薬、三環系、鎮静薬、オピオイド、農薬など |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、重症度の補助評価 | 乳酸は低灌流以外でも上がる。正常でもショックを完全には否定しない [2] |
++| 血算・生化学・凝固 | 出血、感染、腎肝障害、DIC、電解質異常 | 初回正常でも再検が必要なことがある |
++| 血液培養・各種培養 | 敗血症疑いで原因微生物を拾う | 抗菌薬を不必要に遅らせない [2,3] |
++| 12誘導心電図・トロポニン・BNP | ACS、不整脈、心不全を評価 | 心原性ショックでは輸液負荷を慎重にする [4,5] |
++| POCUS | 心臓、肺、IVC、腹部、大動脈を迅速に見る | 所見は病歴・診察と統合し、単独で確定診断にしない [8] |
++| 造影CT | PE、大動脈疾患、出血、感染巣の確認 | 不安定ならCT搬送リスクを上級医と相談 |
++
++## 治療・マネジメント
++
++- **循環血液量減少性**: 出血なら止血と輸血を優先する。脱水なら晶質液で反応を見る。輸液反応性は血圧だけでなく、意識、脈圧、尿量、肺うっ血、エコーで再評価する [1,2]。
++- **心原性**: 肺うっ血、低心拍出、ACS、不整脈を評価する。漫然とした大量輸液は肺うっ血を悪化させる可能性がある。再灌流、強心薬、血管作動薬、補助循環の要否を循環器・集中治療へ早期相談する [4,5,9]。
++- **閉塞性**: 原因解除が治療の中心。PE、心タンポナーデ、緊張性気胸は、画像確定を待つより先に救命処置が必要になる場面がある [1,6]。
++- **分布異常性**: 敗血症なら感染源制御、抗菌薬、晶質液、昇圧薬を遅らせない。SSC 2021は敗血症性ショックでノルアドレナリンを第一選択昇圧薬として推奨している [2]。
++- **日本での注意**: J-SSCG 2024は日本の救急・集中治療現場に合わせた敗血症診療の枠組みを示す。薬剤量、希釈、末梢投与、中心静脈路、血管外漏出対応は添付文書・院内プロトコルを確認する [3,10]。
++
++## 図解
++
++![ショック分類をエコーで確認する流れ](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_01.png)
++
++![ショック分類後の初期対応](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_02.png)
++
++`$imagegen`で生成を試みた追加図解案: 「病歴・身体所見・POCUSから循環血液量減少性、心原性、閉塞性、分布異常性へ分岐する日本語ラスター判断フロー」。生成物に別テーマが混入したため、存在しない画像リンクは挿入していない。
++
++## 指導医に確認するポイント
++
++- いま最も疑う分類と、同時に除外したい致死的原因は何か。
++- 追加輸液を続けてよいか、肺うっ血・心機能・IVC・尿量からどう判断するか。
++- 昇圧薬を開始する基準、投与経路、濃度、観察項目は院内手順と一致しているか。
++- CTへ移動できる安定性か、先に処置・挿管・輸血・専門科コールが必要か。
++- 心原性または閉塞性ショックを疑う所見があるとき、循環器、心外、呼吸器、IVR、集中治療へいつ相談するか。
++
++## 患者説明
++
++- 「血圧だけでなく、意識、尿、皮膚、血液検査から、全身に血液と酸素が足りているかを見ています。」
++- 「原因は、血液や水分が足りない、心臓のポンプが弱い、血液の流れが詰まっている、感染やアレルギーで血管が広がりすぎている、などに分けて考えます。」
++- 「原因を探す検査と、酸素、点滴、輸血、抗菌薬、血圧を支える薬、詰まりを解除する治療を、状態に応じて同時に進めます。」
++
++## ピットフォール
++
++- 収縮期血圧が正常だからショックではないと判断する。
++- 敗血症性ショックを「四肢が温かいから軽症」とみなす。
++- 心原性・閉塞性ショックを考えずに大量輸液を続ける。
++- 乳酸だけで重症度を決め、皮膚所見、尿量、意識、呼吸数を見落とす。
++- POCUS所見だけで確定診断し、病歴や検査と統合しない。
++- ノルアドレナリンの濃度、投与経路、血管外漏出時対応を院内手順で確認しない。
++
++## 関連ノート
++
++- [[救急外来で末梢冷感や網状皮斑をどう評価するか]]
++
++関連ノート候補:
++- 救急外来でショックをどう初期評価するか
++- 敗血症性ショックで乳酸をどう使うか
++- 救急外来で心原性ショックをどう見抜くか
++- 急性肺塞栓症を疑ったら初期対応をどう進めるか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜心電図・循環器.md`
++- `content/00_MOC/MOC｜感染症・抗菌薬.md`
++
++## 参考文献
++
++[1] Cecconi M, De Backer D, Antonelli M, et al. Consensus on circulatory shock and hemodynamic monitoring. Intensive Care Med. 2014;40(12):1795-1815. https://doi.org/10.1007/s00134-014-3525-z
++
++[2] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. https://doi.org/10.1007/s00134-021-06506-y
++
++[3] 日本版敗血症診療ガイドライン2024特別委員会. 日本版敗血症診療ガイドライン2024 (J-SSCG2024). 日本集中治療医学会・日本救急医学会. https://www.jstage.jst.go.jp/article/jsicm/advpub/0/advpub_2400001/_article/-char/ja/
++
++[4] Tsutsui H, Ide T, Ito H, et al. JCS/JHFS 2021 Guideline Focused Update on Diagnosis and Treatment of Acute and Chronic Heart Failure. Circ J. 2021;85(12):2252-2291. https://doi.org/10.1253/circj.CJ-21-0431
++
++[5] Tsutsui H, Isobe M, Ito H, et al. JCS 2017/JHFS 2017 Guideline on Diagnosis and Treatment of Acute and Chronic Heart Failure - Digest Version. Circ J. 2019;83:2084-2184. https://doi.org/10.1253/circj.CJ-19-0342
++
++[6] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[7] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[8] Peach M, Milne J, Diegelmann L, et al. Does point-of-care ultrasonography improve diagnostic accuracy in emergency department patients with undifferentiated hypotension? CJEM. 2023;25(1):48-56. https://doi.org/10.1007/s43678-022-00431-9
++
++[9] Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022;145:e895-e1032. https://doi.org/10.1161/CIR.0000000000001063
++
++[10] 医薬品医療機器総合機構. ノルアドリナリン注1mg 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成しました。
+
+**記事ファイル**
+- [ショックの4分類を救急外来でどう見分けるか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md)
+
+**作成した図解ファイル**
+- [ショックの4分類を救急外来でどう見分けるか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_01.png)
+- [ショックの4分類を救急外来でどう見分けるか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_02.png)
+
+3枚目は `$imagegen` で生成を試みましたが、別テーマが混入したため本文には存在しないリンクを入れず、図解案プロンプトとして残しました。
+
+**確認した日本の主要ソース**
+- 日本版敗血症診療ガイドライン2024（J-SSCG2024）
+- JCS/JHFS 急性・慢性心不全診療ガイドライン／Focused Update
+- 日本血栓止血学会誌のVTE関連ガイドライン解説
+- PMDA ノルアドレナリン添付文書
+
+**確認した海外・国際主要ソース**
+- ESICM circulatory shock consensus
+- Surviving Sepsis Campaign 2021
+- ESC 2019 acute pulmonary embolism guideline
+- AHA/ACC/HFSA 2022 heart failure guideline
+- SHoC-ED/POCUS関連文献
+
+確認済み: 標準見出し、画像ファイル実在、引用番号対応、文字化け疑いの検索。Git管理外ディレクトリだったため `git status` は取得できませんでした。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4f02edd0217f1f1cb82a25b37a0684aed7a49cea
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/ショック・循環不全/ショックの4分類を救急外来でどう見分けるか.md
+@@ -0,0 +1,166 @@
++---
++title: "ショックの4分類を救急外来でどう見分けるか"
++description: "循環血液量減少性・心原性・閉塞性・分布異常性ショックを、病歴、身体所見、POCUS、初期検査から推定するための研修医向け整理。"
++aliases:
++  - "ショック4分類"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "ショックの4分類を救急外来でどう見分けるか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "mixed"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# ショックの4分類を救急外来でどう見分けるか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++救急外来で低血圧、頻脈、意識障害、冷汗、乏尿、乳酸上昇などからショックを疑う患者を診たとき、循環血液量減少性・心原性・閉塞性・分布異常性を、病歴・身体所見・エコー・検査からどう推定するか。
++
++## まず結論
++
++- ショックは「低血圧」ではなく「酸素供給が需要に足りない全身性循環不全」として扱う。血圧が保たれていても、意識障害、冷汗、末梢冷感、皮膚網状斑、尿量低下、乳酸上昇があれば早期ショックを疑う [1,2]。
++- 最初の5分は、分類を決め切るよりも、ABCDE、酸素、モニタ、静脈路、採血、乳酸、12誘導心電図、ベッドサイドエコーを同時に進める [2,3]。
++- 4分類は「前負荷が足りない」「ポンプが悪い」「戻れない・出られない」「血管が開きすぎる」と言い換えると整理しやすい [1]。
++- 循環血液量減少性は出血・脱水、平坦な頸静脈、肺うっ血なし、小さく虚脱するIVCが手がかり。心原性は胸痛・心不全歴、肺うっ血、頸静脈怒張、左室収縮低下や壁運動異常が手がかり [1,4,5]。
++- 閉塞性は肺塞栓、心タンポナーデ、緊張性気胸を先に探す。右室拡大、心嚢液、片側肺スライディング消失、頸静脈怒張、急な低酸素があれば見逃さない [1,6,7]。
++- 分布異常性は敗血症、アナフィラキシー、神経原性などを考える。皮膚が温かいこともあるため、「温かいから軽い」と判断しない [2,3]。
++- 日本での注意: ノルアドレナリンなど循環作動薬の用量、希釈、投与経路、血管外漏出時対応はPMDA添付文書と院内手順に従う。末梢投与の可否や運用は施設差が大きい [10]。
++
++## 判断の型
++
++1. **ショックらしさを先に判定する**  
++   収縮期血圧や平均血圧だけでなく、意識、皮膚、呼吸数、脈圧、尿量、乳酸、毛細血管再充満時間を組み合わせる。敗血症性ショックでは乳酸や毛細血管再充満時間も蘇生評価の補助に使われる [2,3]。
++
++2. **4分類を「血管内量・ポンプ・閉塞・血管トーン」で分ける**  
++   出血・脱水なら血管内量、心筋梗塞・心不全・不整脈ならポンプ、PE・タンポナーデ・緊張性気胸なら閉塞、敗血症・アナフィラキシーなら血管トーンを中心に考える [1]。
++
++3. **病歴で事前確率を上げる**  
++   外傷、吐下血、黒色便、発熱、悪寒、胸痛、突然の呼吸困難、手術後・長期臥床、透析、心不全、薬剤、アレルゲン曝露、妊娠・産褥を短く拾う。
++
++4. **身体所見で「冷たいショック」と「温かいショック」を仮置きする**  
++   冷汗・末梢冷感・狭い脈圧は低心拍出や血管収縮を示唆する。温かい四肢・広い脈圧は分布異常性を示唆するが、敗血症の進行例では冷たくなるため経時変化を見る [1,2]。
++
++5. **POCUSで危険な仮説を潰す**  
++   左室収縮、右室拡大、心嚢液、肺Bライン、気胸所見、IVC、腹腔内液体、大動脈を観察する。SHoC-ED試験では、未分化低血圧患者でPOCUSが診断精度を改善するかが検証されており、POCUSは単独診断ではなく病歴・診察・検査に足す情報として使う [8]。
++
++## 初期対応
++
++- ABCDEで気道、呼吸、循環、意識、体温・全身観察を確認する。
++- 心電図、SpO2、非侵襲血圧を装着し、重症なら動脈ラインやICU管理を早期に相談する。
++- 太い末梢静脈路を2本目標にし、採血、血液ガス、乳酸、血算、生化学、凝固、交差適合、血液培養を病態に応じて提出する。
++- 12誘導心電図、胸部X線、POCUSを早期に行う。CTへ行く前に、搬送に耐えられる循環・呼吸かを上級医と確認する。
++- 敗血症が疑わしければ、培養採取と抗菌薬、感染源コントロール、輸液、昇圧薬の必要性を同時に考える [2,3]。
++- 出血が疑わしければ、輸液だけで時間を使わず、止血、輸血、外科・IVR・産婦人科などの介入先を早く呼ぶ。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・病態 | 見逃しやすい理由 | 手がかり |
++|---|---|---|---|
++| 高 | 出血性ショック | 初期は血圧が保たれることがある | 外傷、吐下血、黒色便、腹痛、抗凝固薬、Hb低下、腹腔内液体 |
++| 高 | 急性冠症候群・心原性ショック | 胸痛が乏しい例がある | 心電図変化、肺うっ血、冷汗、壁運動異常、トロポニン |
++| 高 | 肺塞栓 | 呼吸苦・失神だけで来る | 低酸素、頻呼吸、右室拡大、DVTリスク、Dダイマーは低リスク除外で使う [6,7] |
++| 高 | 心タンポナーデ | Beck三徴がそろわない | 頸静脈怒張、微弱脈、心嚢液、右房・右室虚脱 |
++| 高 | 緊張性気胸 | X線待ちで遅れる | 片側呼吸音低下、頸静脈怒張、肺スライディング消失、急な低酸素 |
++| 高 | 敗血症性ショック | 発熱がないことがある | 感染巣、意識変容、頻呼吸、乳酸上昇、皮膚温の変化 [2,3] |
++| 高 | アナフィラキシー | 皮疹が目立たないことがある | 薬剤・食物・造影剤曝露、喘鳴、粘膜症状、急な血圧低下 |
++| 中 | 薬剤性・中毒 | 病歴が取れないことがある | β遮断薬、Ca拮抗薬、三環系、鎮静薬、オピオイド、農薬など |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 血液ガス・乳酸 | 低灌流、換気、酸塩基、重症度の補助評価 | 乳酸は低灌流以外でも上がる。正常でもショックを完全には否定しない [2] |
++| 血算・生化学・凝固 | 出血、感染、腎肝障害、DIC、電解質異常 | 初回正常でも再検が必要なことがある |
++| 血液培養・各種培養 | 敗血症疑いで原因微生物を拾う | 抗菌薬を不必要に遅らせない [2,3] |
++| 12誘導心電図・トロポニン・BNP | ACS、不整脈、心不全を評価 | 心原性ショックでは輸液負荷を慎重にする [4,5] |
++| POCUS | 心臓、肺、IVC、腹部、大動脈を迅速に見る | 所見は病歴・診察と統合し、単独で確定診断にしない [8] |
++| 造影CT | PE、大動脈疾患、出血、感染巣の確認 | 不安定ならCT搬送リスクを上級医と相談 |
++
++## 治療・マネジメント
++
++- **循環血液量減少性**: 出血なら止血と輸血を優先する。脱水なら晶質液で反応を見る。輸液反応性は血圧だけでなく、意識、脈圧、尿量、肺うっ血、エコーで再評価する [1,2]。
++- **心原性**: 肺うっ血、低心拍出、ACS、不整脈を評価する。漫然とした大量輸液は肺うっ血を悪化させる可能性がある。再灌流、強心薬、血管作動薬、補助循環の要否を循環器・集中治療へ早期相談する [4,5,9]。
++- **閉塞性**: 原因解除が治療の中心。PE、心タンポナーデ、緊張性気胸は、画像確定を待つより先に救命処置が必要になる場面がある [1,6]。
++- **分布異常性**: 敗血症なら感染源制御、抗菌薬、晶質液、昇圧薬を遅らせない。SSC 2021は敗血症性ショックでノルアドレナリンを第一選択昇圧薬として推奨している [2]。
++- **日本での注意**: J-SSCG 2024は日本の救急・集中治療現場に合わせた敗血症診療の枠組みを示す。薬剤量、希釈、末梢投与、中心静脈路、血管外漏出対応は添付文書・院内プロトコルを確認する [3,10]。
++
++## 図解
++
++![ショック分類をエコーで確認する流れ](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_01.png)
++
++![ショック分類後の初期対応](../../assets/diagrams/ショックの4分類を救急外来でどう見分けるか/ショックの4分類を救急外来でどう見分けるか_02.png)
++
++`$imagegen`で生成を試みた追加図解案: 「病歴・身体所見・POCUSから循環血液量減少性、心原性、閉塞性、分布異常性へ分岐する日本語ラスター判断フロー」。生成物に別テーマが混入したため、存在しない画像リンクは挿入していない。
++
++## 指導医に確認するポイント
++
++- いま最も疑う分類と、同時に除外したい致死的原因は何か。
++- 追加輸液を続けてよいか、肺うっ血・心機能・IVC・尿量からどう判断するか。
++- 昇圧薬を開始する基準、投与経路、濃度、観察項目は院内手順と一致しているか。
++- CTへ移動できる安定性か、先に処置・挿管・輸血・専門科コールが必要か。
++- 心原性または閉塞性ショックを疑う所見があるとき、循環器、心外、呼吸器、IVR、集中治療へいつ相談するか。
++
++## 患者説明
++
++- 「血圧だけでなく、意識、尿、皮膚、血液検査から、全身に血液と酸素が足りているかを見ています。」
++- 「原因は、血液や水分が足りない、心臓のポンプが弱い、血液の流れが詰まっている、感染やアレルギーで血管が広がりすぎている、などに分けて考えます。」
++- 「原因を探す検査と、酸素、点滴、輸血、抗菌薬、血圧を支える薬、詰まりを解除する治療を、状態に応じて同時に進めます。」
++
++## ピットフォール
++
++- 収縮期血圧が正常だからショックではないと判断する。
++- 敗血症性ショックを「四肢が温かいから軽症」とみなす。
++- 心原性・閉塞性ショックを考えずに大量輸液を続ける。
++- 乳酸だけで重症度を決め、皮膚所見、尿量、意識、呼吸数を見落とす。
++- POCUS所見だけで確定診断し、病歴や検査と統合しない。
++- ノルアドレナリンの濃度、投与経路、血管外漏出時対応を院内手順で確認しない。
++
++## 関連ノート
++
++- [[救急外来で末梢冷感や網状皮斑をどう評価するか]]
++
++関連ノート候補:
++- 救急外来でショックをどう初期評価するか
++- 敗血症性ショックで乳酸をどう使うか
++- 救急外来で心原性ショックをどう見抜くか
++- 急性肺塞栓症を疑ったら初期対応をどう進めるか
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜心電図・循環器.md`
++- `content/00_MOC/MOC｜感染症・抗菌薬.md`
++
++## 参考文献
++
++[1] Cecconi M, De Backer D, Antonelli M, et al. Consensus on circulatory shock and hemodynamic monitoring. Intensive Care Med. 2014;40(12):1795-1815. https://doi.org/10.1007/s00134-014-3525-z
++
++[2] Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Intensive Care Med. 2021;47:1181-1247. https://doi.org/10.1007/s00134-021-06506-y
++
++[3] 日本版敗血症診療ガイドライン2024特別委員会. 日本版敗血症診療ガイドライン2024 (J-SSCG2024). 日本集中治療医学会・日本救急医学会. https://www.jstage.jst.go.jp/article/jsicm/advpub/0/advpub_2400001/_article/-char/ja/
++
++[4] Tsutsui H, Ide T, Ito H, et al. JCS/JHFS 2021 Guideline Focused Update on Diagnosis and Treatment of Acute and Chronic Heart Failure. Circ J. 2021;85(12):2252-2291. https://doi.org/10.1253/circj.CJ-21-0431
++
++[5] Tsutsui H, Isobe M, Ito H, et al. JCS 2017/JHFS 2017 Guideline on Diagnosis and Treatment of Acute and Chronic Heart Failure - Digest Version. Circ J. 2019;83:2084-2184. https://doi.org/10.1253/circj.CJ-19-0342
++
++[6] Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J. 2020;41(4):543-603. https://doi.org/10.1093/eurheartj/ehz405
++
++[7] 孟真, 立石綾, 原田裕輔. 「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓症の診断. 日本血栓止血学会誌. 2025;36(6):737-743. https://doi.org/10.2491/jjsth.36.737
++
++[8] Peach M, Milne J, Diegelmann L, et al. Does point-of-care ultrasonography improve diagnostic accuracy in emergency department patients with undifferentiated hypotension? CJEM. 2023;25(1):48-56. https://doi.org/10.1007/s43678-022-00431-9
++
++[9] Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022;145:e895-e1032. https://doi.org/10.1161/CIR.0000000000001063
++
++[10] 医薬品医療機器総合機構. ノルアドリナリン注1mg 医療用医薬品情報・添付文書. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2451401A1034_2?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:23:03.646448Z ERROR codex_core::session: failed to record rollout items: thread 019dce5c-bd69-77c2-995b-b883c6a6aa33 not found
+tokens used
+205,589
+

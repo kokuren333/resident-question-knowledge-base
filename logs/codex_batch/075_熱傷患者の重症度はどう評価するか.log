@@ -1,0 +1,2688 @@
+[START] 2026-04-27 19:35:26
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 熱傷患者の重症度はどう評価するか
+- 実タイトル: 熱傷患者の重症度はどう評価するか
+- 説明: 熱傷面積、深達度、部位、気道熱傷、年齢、基礎疾患から搬送・入院適応を判断する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+- 図解保存先: content/assets/diagrams/熱傷患者の重症度はどう評価するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/熱傷患者の重症度はどう評価するか
+- 図解ファイル接頭辞: 熱傷患者の重症度はどう評価するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `熱傷患者の重症度はどう評価するか_01.png`, `熱傷患者の重症度はどう評価するか_02.png`, `熱傷患者の重症度はどう評価するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。
+
+**記事ファイル**
+- [熱傷患者の重症度はどう評価するか.md](</mnt/c/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md>)
+
+**図解ファイル**
+- `content/assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png`
+- `content/assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png`
+- `content/assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png`
+
+**確認した日本の主要ソース**
+- 日本熱傷学会「熱傷診療ガイドライン〔改訂第3版〕」2021  
+  https://doi.org/10.34366/jburn.47.Supplement_S1
+- 日本皮膚科学会「創傷・褥瘡・熱傷ガイドライン（2023）―6」  
+  https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
+- 日本赤十字社「熱傷（やけど）」  
+  https://www.jrc.or.jp/study/safety/burn/
+- PMDA「ゲーベンクリーム1%」  
+  https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
+- 厚生労働省「救急医療」  
+  https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
+
+**確認した海外・国際主要ソース**
+- American Burn Association referral guidelines  
+  https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
+- BMJ: Initial management of a major burn  
+  https://doi.org/10.1136/bmj.329.7457.101
+- StatPearls / NCBI Bookshelf: Rule of Nines  
+  https://www.ncbi.nlm.nih.gov/books/NBK513287/
+
+確認済み: 画像リンク実在、標準見出し、引用番号と参考文献の対応、本文内の文字化け検索はいずれも問題ありません。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce82-1de6-7760-9bc0-19a8175afc05
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 熱傷患者の重症度はどう評価するか
+- 実タイトル: 熱傷患者の重症度はどう評価するか
+- 説明: 熱傷面積、深達度、部位、気道熱傷、年齢、基礎疾患から搬送・入院適応を判断する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/外傷・熱傷・中毒
+- 記事ファイル: content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+- 図解保存先: content/assets/diagrams/熱傷患者の重症度はどう評価するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/熱傷患者の重症度はどう評価するか
+- 図解ファイル接頭辞: 熱傷患者の重症度はどう評価するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `熱傷患者の重症度はどう評価するか_01.png`, `熱傷患者の重症度はどう評価するか_02.png`, `熱傷患者の重症度はどう評価するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:35:27.262229Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+使用するスキルは `clinical-evidence-curator`、`resident-clinical-question-writer`、`imagegen` です。まずテンプレートと既存ノートの形式、関連MOCの有無を確認し、同時に国内外の一次・主要資料を集めます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\80_テンプレート\\Template｜クリニカルクエスチョン.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\.codex\\skills\\.system\\imagegen\\SKILL.md' -TotalCount 120" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 906ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+{{clinical_question}}
+
+## 縺ｾ縺夂ｵ占ｫ・
+- 
+
+## 蛻､譁ｭ縺ｮ蝙・
+1. 
+2. 
+3. 
+
+## 蛻晄悄蟇ｾ蠢・
+- 
+
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・|  |  |  |
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+|  |  |  |
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- 
+
+## 蝗ｳ隗｣
+
+險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・蝗ｳ隗｣繧堤函謌舌＠縲～content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縺ｦ縲∵悽譁・・逅・ｧ｣縺ｫ閾ｪ辟ｶ縺ｪ菴咲ｽｮ縺ｸ豺ｻ莉倥☆繧九・
+SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医↑縺ｩ縺ｧ蝗ｳ隗｣繧剃ｻ｣譖ｿ縺吶ｋ縺薙→縺ｯ遖∵ｭ｢縲ょ峙隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲・
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 
+
+## 謔｣閠・ｪｬ譏・
+- 
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 
+
+## 髢｢騾｣繝弱・繝・
+- 
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・悳{clinical_area}}.md`
+
+## 蜿り・枚迪ｮ
+
+[1] 
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- {{YYYY-MM-DD}}: 蛻晉沿菴懈・縲・
+
+ succeeded in 951ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜑榊ｷ･遞九→縺励※縲∽ｽｿ縺・∋縺肴ｹ諡繧帝∈縺ｳ縲∵悽譁・↓蜈･繧後ｋ荳ｻ蠑ｵ縺ｨ蠑慕畑逡ｪ蜿ｷ繧呈紛逅・☆繧九・
+譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲よ､懃ｴ｢隱槭∝ｼ慕畑縲∵枚迪ｮ蜷阪√Ο繧ｰ縲｀arkdown縺ｫ縺ｯ UTF-8 縺ｧ隱ｭ繧√ｋ譌･譛ｬ隱槭・闍ｱ隱槭□縺代ｒ谿九＠縲［ojibake 縺瑚ｦ九∴縺溷ｴ蜷医・荳谺｡諠・ｱ縺ｫ謌ｻ縺｣縺ｦ菫ｮ豁｣縺吶ｋ縲・
+## 繧ｽ繝ｼ繧ｹ蜆ｪ蜈磯・ｽ・
+1. 譌･譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝嵜蜀・ｭｦ莨壼｣ｰ譏弱∝字逕溷感蜒咲怐縲￣MDA縲∝現阮ｬ蜩∵ｷｻ莉俶枚譖ｸ
+2. 闍ｱ隱槫恟繝ｻ蝗ｽ髫帙ぎ繧､繝峨Λ繧､繝ｳ縲仝HO縲，DC縲¨ICE縲！DSA縲、HA/ACC縲・SC縺ｪ縺ｩ縺ｮ蜈ｬ逧・ｳ・侭
+3. 繧ｷ繧ｹ繝・・繝・ぅ繝・け繝ｬ繝薙Η繝ｼ縲√Γ繧ｿ隗｣譫・4. 螟ｧ隕乗ｨ｡RCT縲・㍾隕√↑隕ｳ蟇溽皮ｩｶ
+5. 荳ｻ隕√Ξ繝薙Η繝ｼ縲∵蕗遘第嶌逧・ｷ剰ｪｬ
+6. FDA/EMA縺ｪ縺ｩ縺ｮ豬ｷ螟冶ｦ丞宛蠖灘ｱ諠・ｱ
+7. 荳ｻ隕∝次闡苓ｫ匁枚
+
+## 隧穂ｾ｡霆ｸ
+
+- 縺昴・譬ｹ諡縺御ｽ輔・閾ｨ蠎雁愛譁ｭ繧呈髪縺医ｋ縺九・- 蟇ｾ雎｡謔｣閠・′遐比ｿｮ蛹ｻ縺ｮ迴ｾ蝣ｴ縺ｨ霑代＞縺九・- 蜉ｹ譫懊□縺代〒縺ｪ縺丞ｮｳ縲∫ｦ∝ｿ後・剞逡後′蛻・°繧九°縲・- 謗ｨ螂ｨ縺ｮ蠑ｷ縺輔→繧ｨ繝薙ョ繝ｳ繧ｹ縺ｮ雉ｪ縺梧・遉ｺ縺輔ｌ縺ｦ縺・ｋ縺九・- DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧堤｢ｺ隱阪〒縺阪ｋ縺九・- 譌･譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・圀縺ｫ縲∝嵜蜀・←蠢懊∫畑驥上∬｣ｽ蜑､縲∝宛蠎ｦ縲∽ｿ晞匱縲∵命險ｭ驕狗畑縺ｮ蟾ｮ縺悟撫鬘後↓縺ｪ繧峨↑縺・°縲・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Evidence brief
+
+- 荳ｭ蠢イQ:
+- 蟇ｾ雎｡隱ｭ閠・
+- 驥崎ｦ√↑螳牙・隲也せ:
+- 遒ｺ遶九＠縺ｦ縺・ｋ轤ｹ:
+- 隴ｰ隲紋ｸｭ縺ｮ轤ｹ:
+- 驕ｿ縺代ｋ縺ｹ縺肴妙螳・
+- 譌･譛ｬ縺ｮ雉・侭:
+- 豬ｷ螟悶・雉・侭:
+- 譌･譛ｬ縺ｨ豬ｷ螟悶・驕輔＞:
+
+## Claim-evidence table
+
+| citation_no | section | 荳ｻ蠑ｵ | 譬ｹ諡 | 繧ｽ繝ｼ繧ｹ遞ｮ蛻･ | 遒ｺ菫｡蠎ｦ | 豕ｨ諢冗せ |
+|---|---|---|---|---|---|---|
+| [1] | 縺ｾ縺夂ｵ占ｫ・|  |  | guideline/review/original | 鬮・荳ｭ/菴・|  |
+
+## 蜿り・枚迪ｮ
+
+[1] 闡苓・∪縺溘・邨・ｹ・ (蟷ｴ). 繧ｿ繧､繝医Ν. URL
+```
+
+## 蛹ｻ逋ょｮ牙・
+
+譬ｹ諡縺御ｸ榊香蛻・↑莉句・縲∵命險ｭ蟾ｮ縺ｮ螟ｧ縺阪＞驕狗畑縲∝ｰる摩遘大愛譁ｭ縺悟ｿ・ｦ√↑蜀・ｮｹ縺ｯ縲∵悽譁・〒縺ｯ縲御ｸ顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・阪→譏守､ｺ縺吶ｋ縲・
+
+ succeeded in 958ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ縺悟ｽ鍋峩繝ｻ逞・｣溘・螟匁擂縺ｧ蜿ら・縺ｧ縺阪ｋ縲・蝠・險倅ｺ九・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ菴懊ｋ縲・
+## 蝓ｺ譛ｬ譁ｹ驥・
+- 譌･譛ｬ隱槭〒譖ｸ縺上・- 譁・ｭ怜喧縺代ｒ驕ｿ縺代ｋ縲・arkdown縲，SV縲√Ο繧ｰ縲￣ython蜃ｺ蜉帙・ UTF-8 / UTF-8-SIG 繧貞燕謠舌↓縺励∬ｪｭ繧√↑縺・枚蟄怜・繧・mojibake 縺梧ｷｷ蜈･縺励◆蝣ｴ蜷医・縺昴・縺ｾ縺ｾ菫晏ｭ倥○縺壻ｿｮ豁｣縺吶ｋ縲・- `content/` 繧・vault root 縺ｨ縺励※謇ｱ縺・・- 譁ｰ隕剰ｨ倅ｺ九・ `{繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ}.md` 縺ｮ蠖｢蠑上〒菫晏ｭ倥☆繧九・- 遐比ｿｮ蛹ｻ蜷代￠縺ｫ縲∫ｵ占ｫ悶∝愛譁ｭ縺ｮ蝙九∬ｦ矩・＠縲∵､懈渊縲∵ｲｻ逋ゅ∵欠蟆主現遒ｺ隱阪∵ぅ閠・ｪｬ譏弱∪縺ｧ蜷ｫ繧√ｋ縲・- 蛟句挨逞・ｾ九∈縺ｮ險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｨ縺励※隱ｭ繧√ｋ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 邱頑･逍ｾ謔｣縲∫ｦ∝ｿ後√Ξ繝・ラ繝輔Λ繝・げ縲∫嶌隲・渕貅悶ｒ譏守｢ｺ縺ｫ縺吶ｋ縲・- 驥崎ｦ√↑閾ｨ蠎贋ｸｻ蠑ｵ縺ｫ縺ｯ `[1]` 蠖｢蠑上・逡ｪ蜿ｷ莉倥″蠑慕畑繧剃ｻ倥￠繧九・- 闍ｱ隱槫恟縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ繝ｬ繝薙Η繝ｼ繝ｻ蜈ｬ逧・ｳ・侭縺縺代〒縺ｪ縺上∵律譛ｬ縺ｮ險ｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝字逕溷感蜒咲怐縲￣MDA縲∝嵜蜀・ｭｦ莨壹∵律譛ｬ隱樊ｨ呎ｺ冶ｳ・侭繧ょ酔譎ゅ↓隱ｿ縺ｹ繧九・- 譌･譛ｬ縺ｨ豬ｷ螟悶〒謗ｨ螂ｨ縲∬脈蜑､蜷阪∫畑驥上∝宛蠎ｦ縲∽ｿ晞匱驕ｩ逕ｨ縲・°逕ｨ縺檎焚縺ｪ繧句ｴ蜷医・縲∵律譛ｬ縺ｮ遐比ｿｮ蛹ｻ縺御ｽｿ縺・→縺阪・豕ｨ諢上→縺励※譏守､ｺ縺吶ｋ縲・- 蜿り・枚迪ｮ縺ｫ縺ｯ DOI URL 縺ｾ縺溘・蜈ｬ蠑酋RL繧貞性繧√ｋ縲・- 險倅ｺ句ｮ梧・蠕後↓蠢・★ `$imagegen` 縺ｧ2-3蛟九・髢｢騾｣蝗ｳ隗｣繧堤函謌舌☆繧九・- 蝗ｳ隗｣縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ菫晏ｭ倥＠縲∵悽譁・・驕ｩ蛻・↑菴咲ｽｮ縺ｸMarkdown逕ｻ蜒上Μ繝ｳ繧ｯ縺ｧ豺ｻ莉倥☆繧九・- 蝗ｳ隗｣縺ｯ讎ょｿｵ蝨ｰ蝗ｳ縲∝・譛溷ｯｾ蠢懊ヵ繝ｭ繝ｼ縲・荘蛻･陦ｨ縲∵､懈渊繝ｻ豐ｻ逋ゅ・蛻､譁ｭ繧｢繝ｫ繧ｴ繝ｪ繧ｺ繝縺ｪ縺ｩ縲∫比ｿｮ蛹ｻ縺ｮ閾ｨ蠎雁愛譁ｭ繧貞勧縺代ｋ繧ゅ・縺ｫ縺吶ｋ縲・- 蝗ｳ隗｣逕滓・縺ｫSVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲、SCII繧｢繝ｼ繝医√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蠖｢蠑上ｒ菴ｿ縺・％縺ｨ繧貞ｮ悟・縺ｫ遖∵ｭ｢縺吶ｋ縲・- 蝗ｳ隗｣縺ｯ蠢・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺吶ｋ縲ょ､ｱ謨玲凾繧４VG繧Мermaid縺ｧ莉｣譖ｿ縺励※縺ｯ縺ｪ繧峨↑縺・・
+## 鬮倬溘Ρ繝ｼ繧ｯ繝輔Ο繝ｼ
+
+1. 蝠上＞繧・縺､縺ｮ閾ｨ蠎雁愛譁ｭ縺ｫ邨槭ｋ縲・2. 譌｢蟄倥ヮ繝ｼ繝医ｒ遒ｺ隱阪＠縲∽ｿ晏ｭ伜・繧ｫ繝・ざ繝ｪ繧帝∈縺ｶ縲・3. 荳ｻ隕√た繝ｼ繧ｹ繧・-8莉ｶ驕ｸ縺ｶ縲りｨｺ逋ゅぎ繧､繝峨Λ繧､繝ｳ縲∝・逧・ｳ・侭縲√Ξ繝薙Η繝ｼ繧貞━蜈医☆繧九・4. 遐比ｿｮ蛹ｻ縺梧怙蛻昴↓菴ｿ縺・ｵ占ｫ悶→螳牙・遒ｺ隱阪ｒ蜈医↓邨・∩遶九※繧九・5. 讓呎ｺ悶ユ繝ｳ繝励Ξ繝ｼ繝医↓豐ｿ縺｣縺ｦ譛ｬ譁・ｒ譖ｸ縺上・6. 髢｢騾｣繝弱・繝亥呵｣懊｀OC譖ｴ譁ｰ蛟呵｣懊∵悴隗｣豎ｺ蝠城｡後ｒ谿九☆縲・
+## 菫晏ｭ伜・繧ｫ繝・ざ繝ｪ
+
+```text
+content/
+笏懌楳笏 01_謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+笏懌楳笏 02_霈ｸ豸ｲ繝ｻ髮ｻ隗｣雉ｪ繝ｻ驟ｸ蝪ｩ蝓ｺ/
+笏懌楳笏 03_諢滓沒逞・・謚苓曙阮ｬ/
+笏懌楳笏 04_蠢・崕蝗ｳ繝ｻ蠕ｪ迺ｰ蝎ｨ/
+笏懌楳笏 05_蜻ｼ蜷ｸ蝎ｨ/
+笏懌楳笏 06_豸亥喧蝎ｨ/
+笏懌楳笏 07_閻手∮繝ｻ豕悟ｰｿ蝎ｨ/
+笏懌楳笏 08_蜀・・豕後・莉｣隰・
+笏懌楳笏 09_逾樒ｵ・
+笏懌楳笏 10_邊ｾ逾槭・縺帙ｓ螯・・逹｡逵/
+笏懌楳笏 11_陦豸ｲ繝ｻ閻ｫ逖阪・霈ｸ陦/
+笏懌楳笏 12_閹蜴溽羅繝ｻ蜈咲稔繝ｻ繧｢繝ｬ繝ｫ繧ｮ繝ｼ/
+笏懌楳笏 13_蟆丞・繝ｻ逕｣蟀ｦ莠ｺ遘・
+笏懌楳笏 14_螟也ｧ代・謨ｴ蠖｢繝ｻ逧ｮ閹・
+笏懌楳笏 15_讀懈渊繝ｻ逕ｻ蜒上・謇区橿/
+笏懌楳笏 16_阮ｬ蜑､繝ｻ蜃ｦ譁ｹ繝ｻ蜑ｯ菴懃畑/
+笏懌楳笏 17_逞・｣溽ｮ｡逅・・騾髯｢謾ｯ謠ｴ/
+笏懌楳笏 18_蛹ｻ逋ょｮ牙・繝ｻ豕募ｾ九・蛟ｫ逅・
+笏懌楳笏 19_遐比ｿｮ蛹ｻ縺ｮ蜒阪″譁ｹ繝ｻ蟄ｦ鄙呈ｳ・
+笏懌楳笏 80_繝・Φ繝励Ξ繝ｼ繝・
+笏披楳笏 90_譛ｪ蛻・｡槭・繧､繝ｳ繝懊ャ繧ｯ繧ｹ/
+```
+
+## 讓呎ｺ貿rontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 鬆伜沺/{{clinical_area}}
+  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 讓呎ｺ冶ｦ句・縺・
+```markdown
+# {{clinical_question}}
+
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+## 縺ｾ縺夂ｵ占ｫ・## 蛻､譁ｭ縺ｮ蝙・## 蛻晄悄蟇ｾ蠢・## 髑大挨繝ｻ隕矩・＠
+## 讀懈渊
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・## 蝗ｳ隗｣
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・## 謔｣閠・ｪｬ譏・## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+## 髢｢騾｣繝弱・繝・## MOC譖ｴ譁ｰ蛟呵｣・## 蜿り・枚迪ｮ
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+```
+
+## 譖ｸ縺肴婿
+
+- 縲後∪縺夂ｵ占ｫ悶阪・5-8陦檎ｨ句ｺｦ縺ｧ縲∵怙蛻昴↓隱ｭ繧萓｡蛟､繧剃ｽ懊ｋ縲・- 縲悟愛譁ｭ縺ｮ蝙九阪・縲∫比ｿｮ蛹ｻ縺後・繝・ラ繧ｵ繧､繝峨〒菴ｿ縺医ｋ鬆・ｺ上↓縺吶ｋ縲・- 縲悟・譛溷ｯｾ蠢懊阪・ ABCDE縲√ヰ繧､繧ｿ繝ｫ縲・㍾逞・ｺｦ縲・囈髮｢縲∝ｮ牙・遒ｺ菫昴↑縺ｩ繧貞ｿ・ｦ√↓蠢懊§縺ｦ蜷ｫ繧√ｋ縲・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪・驥咲裸逍ｾ謔｣繧貞・縺ｫ鄂ｮ縺上・- 縲梧､懈渊縲阪・逶ｮ逧・挨縺ｫ譖ｸ縺阪√Ν繝ｼ繝√Φ讀懈渊縺ｮ鄒・・縺ｫ縺励↑縺・・- 縲梧ｲｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝医阪・荳闊ｬ蜴溷援縲∫ｦ∝ｿ後∫嶌隲・渕貅悶ｒ荳ｭ蠢・↓縺吶ｋ縲・- 縲悟峙隗｣縲阪↓縺ｯ `$imagegen` 縺ｧ逕滓・縺励◆2-3蛟九・繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上ｒ豺ｻ莉倥☆繧九ら判蜒上ヵ繧｡繧､繝ｫ縺ｯ `content/assets/diagrams/{{note_slug}}/` 縺ｫ鄂ｮ縺阪∝ｭ伜惠遒ｺ隱榊ｾ後↓繝ｪ繝ｳ繧ｯ縺吶ｋ縲・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縺ｪ縺ｩ縺ｧ蝗ｳ隗｣繧剃ｽ懊ｉ縺ｪ縺・・- 縲梧ぅ閠・ｪｬ譏弱阪・遏ｭ縺・律譛ｬ隱槭〒縲・℃蠎ｦ縺ｪ螳牙ｿ・ｄ譁ｭ螳壹ｒ驕ｿ縺代ｋ縲・- 縲後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪・遐比ｿｮ蛹ｻ縺悟ｮ滄圀縺ｫ髢馴＆縺医ｄ縺吶＞轤ｹ縺ｫ邨槭ｋ縲・
+
+ succeeded in 988ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for normal image generation, editing, and simple transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for the CLI/API/model path, or after the user explicitly confirms a true model-native transparency fallback with `gpt-image-1.5`. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- If the user explicitly asks for a transparent image/background, stay on built-in `image_gen` first: prompt for a flat removable chroma-key background, then remove it locally with the installed helper at `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`. Treat this as a model/path downgrade and ask the user before doing it, unless the user has already explicitly requested `gpt-image-1.5`, `scripts/image_gen.py`, or CLI fallback.
+- If a transparent request appears too complex for clean chroma-key removal, asks for true/native transparency, or local removal fails validation, explain that true transparency requires CLI `gpt-image-1.5 --background transparent --output-format png` because `gpt-image-2` does not support `background=transparent`, then ask whether to proceed. Run the CLI fallback only after the user confirms.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+Local post-processing helper:
+- `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py`: removes a flat chroma-key background from a generated image and writes a PNG/WebP with alpha. Prefer auto-key sampling, soft matte, and despill for antialiased edges.
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including simple transparent-output requests; fallback CLI only if explicitly requested or after the user explicitly confirms a transparent-output fallback.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, follow the transparent image guidance below: generate with built-in `image_gen` on a flat chroma-key background, copy the selected output into the workspace or `tmp/imagegen/`, run the installed `$CODEX_HOME/skills/.system/imagegen/scripts/remove_chroma_key.py` helper, and validate the alpha result before using it. If this path looks unsuitable or fails, ask before switching to CLI `gpt-image-1.5`.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+
+web search: 
+web search: 日本 熱傷 診療ガイドライン 熱傷 重症度 搬送 入院 適応 TBSA 気道熱傷
+web search: 
+web search: site:mhlw.go.jp 熱傷 救急 搬送 重症度 面積 気道熱傷
+web search: 
+web search: https://www.jsbi-burn.org/members/guideline/pdf/guideline2.pdf
+web search: 
+web search: https://www.jsbi-burn.org/members/guideline/pdf/guideline2.pdf
+web search: 
+web search: https://www.jsbi-burn.org/members/guideline/pdf/guideline2.pdf
+web search: 
+web search: '気道熱傷' in https://www.mhlw.go.jp/web/t_doc?dataId=00tb5695&dataType=1
+codex
+テンプレートファイル自体に文字化けが混じっているため、AGENTS.mdの標準ヘッダーと既存記事の実運用形式を優先して、本文には読めるUTF-8日本語だけを残します。国内資料は日本熱傷学会、厚労省/消防庁、日本赤十字、PMDAを軸にしています。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg --files content | rg 'クリニカル|熱傷|外傷|MOC|救急'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒' -Force" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^clinical_area:|''^tags:|''^## MOC|''^## 関連ノート|熱傷" content -g '"'*.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 668ms:
+ succeeded in 671ms:
+content\00_MOC\MOC｜輸液・電解質・酸塩基.md:5:tags:
+content\00_MOC\MOC｜血液・腫瘍・輸血.md:5:tags:
+content\00_MOC\MOC｜薬剤・処方・副作用.md:5:tags:
+content\00_MOC\MOC｜膠原病・免疫・アレルギー.md:5:tags:
+content\00_MOC\MOC｜腎臓・泌尿器.md:5:tags:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:129:## 関連ノート
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で緊急手術を疑う所見は何か.md:137:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:120:## 関連ノート
+content\01_救急・初期対応\腹痛・消化管出血\腹痛患者で婦人科疾患をどう見逃さないか.md:129:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:138:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\頻脈と低血圧がある患者で不整脈治療を急ぐべきか.md:145:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:124:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\閉塞性ショックを疑う場面では何を考えるか.md:132:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:127:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\第一印象で重症そうな患者を見たら最初の1分で何をするか.md:135:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:121:## 関連ノート
+content\01_救急・初期対応\腹痛・消化管出血\腸閉塞を疑う腹痛では何を確認するか.md:130:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md:124:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\救急外来で末梢冷感や網状皮斑をどう評価するか.md:131:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:127:## 関連ノート
+content\01_救急・初期対応\腹痛・消化管出血\消化管出血で輸血を考えるタイミングはいつか.md:132:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:130:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急患者の帰宅可否はどう判断するか.md:137:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md:128:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\救急外来で敗血症性ショックを疑ったら何をするか.md:135:## MOC更新候補
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:140:## 関連ノート
+content\01_救急・初期対応\腹痛・消化管出血\右下腹部痛で虫垂炎をどう疑うか.md:147:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:127:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急患者で上級医を呼ぶタイミングはどう判断するか.md:132:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:121:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\救急で昇圧薬開始を考えるタイミングはいつか.md:127:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:150:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で診断がつかない患者をどうマネジメントするか.md:155:## MOC更新候補
+content\00_MOC\MOC｜総合入口.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md:126:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\心原性ショックを疑う低血圧患者で何を確認するか.md:131:## MOC更新候補
+content\00_MOC\MOC｜精神・せん妄・睡眠.md:5:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:130:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で見逃してはいけないレッドフラッグをどう拾うか.md:137:## MOC更新候補
+content\00_MOC\MOC｜神経.md:5:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:127:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で研修医が最初にオーダーしてよいことは何か.md:134:## MOC更新候補
+content\00_MOC\MOC｜研修医の働き方・学習法.md:5:tags:
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:128:## 関連ノート
+content\01_救急・初期対応\腹痛・消化管出血\右上腹部痛で胆嚢炎・胆管炎をどう見分けるか.md:133:## MOC更新候補
+content\00_MOC\MOC｜病棟管理・退院支援.md:5:tags:
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:119:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\出血性ショックを疑ったとき輸液と輸血をどう考えるか.md:124:## MOC更新候補
+content\00_MOC\MOC｜消化器.md:5:tags:
+content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md:116:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\低血圧患者で輸液を入れてよいかどう判断するか.md:123:## MOC更新候補
+content\00_MOC\MOC｜小児・産婦人科.md:5:tags:
+content\00_MOC\MOC｜外科・整形・皮膚.md:5:tags:
+content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:7:tags:
+content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:127:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\乳酸値が高い患者をどう解釈するか.md:135:## MOC更新候補
+content\00_MOC\MOC｜呼吸器.md:5:tags:
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:6:tags:
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:122:## 関連ノート
+content\01_救急・初期対応\腹痛・消化管出血\下血・吐血患者を見たら最初に何をするか.md:127:## MOC更新候補
+content\00_MOC\MOC｜検査・画像・手技.md:5:tags:
+content\00_MOC\MOC｜医療安全・法律・倫理.md:5:tags:
+content\00_MOC\MOC｜内分泌・代謝.md:5:tags:
+content\00_MOC\MOC｜感染症・抗菌薬.md:5:tags:
+content\00_MOC\MOC｜心電図・循環器.md:5:tags:
+content\00_MOC\MOC｜未分類・インボックス.md:5:tags:
+content\00_MOC\MOC｜救急・初期対応.md:5:tags:
+content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:135:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\ショック患者を見たら最初に何をするか.md:140:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:126:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\ショックの4分類を救急外来でどう見分けるか.md:136:## MOC更新候補
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:6:tags:
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:152:## 関連ノート
+content\01_救急・初期対応\ショック・循環不全\アナフィラキシーによるショックをどう見抜き対応するか.md:164:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md:9:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md:14:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md:119:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で病歴聴取が難しい患者から何を聞くべきか.md:127:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md:62:| 中 | 低体温、高体温、重症外傷、皮疹 | Eで初めて手がかりが見つかることがある | 体温異常、紫斑、外傷痕、刺創、熱傷、脱水 |
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md:83:- **E 全身観察・環境**: 必要な範囲で脱衣し、背部、皮疹、外傷、刺創、熱傷、浮腫、体温を確認する。観察後は保温し、低体温を防ぐ [5,6]。
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md:121:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md:126:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md:129:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で同時に複数患者が来たときトリアージをどう考えるか.md:136:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\ST上昇を見たら救急外来で何をするか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\ST上昇を見たら救急外来で何をするか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\ST上昇を見たら救急外来で何をするか.md:141:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\ST上昇を見たら救急外来で何をするか.md:151:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:139:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で初期検査セットはどのように選ぶか.md:147:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\SpO2低下を見たとき酸素投与をどう選ぶか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\SpO2低下を見たとき酸素投与をどう選ぶか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\SpO2低下を見たとき酸素投与をどう選ぶか.md:128:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\SpO2低下を見たとき酸素投与をどう選ぶか.md:132:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md:120:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急外来で再評価はいつ何を見ればよいか.md:127:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md:129:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\血液ガスで呼吸不全をどう判断するか.md:136:## MOC更新候補
+content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:6:tags:
+content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:136:## 関連ノート
+content\01_救急・初期対応\ABCDE・一次評価\救急外来でバイタルサイン異常を見たとき何を優先して確認するか.md:141:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:122:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者を見たら最初に何を除外するか.md:130:## MOC更新候補
+content\01_救急・初期対応\発熱・敗血症\発熱患者を見たら抗菌薬の前に何を確認するか.md:6:tags:
+content\01_救急・初期対応\発熱・敗血症\発熱患者を見たら抗菌薬の前に何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\発熱・敗血症\発熱患者を見たら抗菌薬の前に何を確認するか.md:135:## 関連ノート
+content\01_救急・初期対応\発熱・敗血症\発熱患者を見たら抗菌薬の前に何を確認するか.md:142:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\気胸を疑う呼吸困難では何を確認するか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\気胸を疑う呼吸困難では何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\気胸を疑う呼吸困難では何を確認するか.md:123:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\気胸を疑う呼吸困難では何を確認するか.md:130:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者で心電図はいつ取るべきか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者で心電図はいつ取るべきか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者で心電図はいつ取るべきか.md:115:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛患者で心電図はいつ取るべきか.md:123:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\心不全による呼吸困難を疑ったら何を見るか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\心不全による呼吸困難を疑ったら何を見るか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\心不全による呼吸困難を疑ったら何を見るか.md:127:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\心不全による呼吸困難を疑ったら何を見るか.md:134:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\喘息発作を救急外来でどう重症度評価するか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\喘息発作を救急外来でどう重症度評価するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\喘息発作を救急外来でどう重症度評価するか.md:126:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\喘息発作を救急外来でどう重症度評価するか.md:132:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:131:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で大動脈解離を疑う所見は何か.md:141:## MOC更新候補
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:130:## 関連ノート
+content\01_救急・初期対応\胸痛・呼吸困難\胸痛で肺塞栓を疑ったらどう評価するか.md:137:## MOC更新候補
+content\90_未分類・インボックス\Inbox｜あとで整理.md:5:tags:
+content\90_未分類・インボックス\Draft｜作成中.md:5:tags:
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:6:tags:
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\高齢者の意識障害でせん妄と器質疾患をどう見分けるか.md:119:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:6:tags:
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:125:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\発熱と意識障害がある患者で髄膜炎をどう疑うか.md:133:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:6:tags:
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:136:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者を見たら最初に何を確認するか.md:146:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:6:tags:
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:122:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者の気道確保はいつ必要か.md:130:## MOC更新候補
+content\80_テンプレート\Template｜薬剤まとめ.md:5:tags:
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:6:tags:
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:118:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\意識障害患者で頭部CTを急ぐべき所見は何か.md:126:## MOC更新候補
+content\80_テンプレート\Template｜疾患まとめ.md:5:tags:
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:7:tags:
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:118:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\意識障害の鑑別をAIUEOTIPSでどう整理するか.md:127:## MOC更新候補
+content\80_テンプレート\Template｜検査まとめ.md:5:tags:
+content\01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md:8:tags:
+content\01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md:13:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md:125:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\急性脳卒中を疑ったら救急外来で何をするか.md:136:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\失神とけいれんをどう見分けるか.md:7:tags:
+content\01_救急・初期対応\意識障害・けいれん\失神とけいれんをどう見分けるか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\失神とけいれんをどう見分けるか.md:118:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\失神とけいれんをどう見分けるか.md:123:## MOC更新候補
+content\80_テンプレート\Template｜手技まとめ.md:5:tags:
+content\01_救急・初期対応\意識障害・けいれん\低血糖による意識障害を疑ったらどう対応するか.md:6:tags:
+content\01_救急・初期対応\意識障害・けいれん\低血糖による意識障害を疑ったらどう対応するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\低血糖による意識障害を疑ったらどう対応するか.md:129:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\低血糖による意識障害を疑ったらどう対応するか.md:139:## MOC更新候補
+content\80_テンプレート\Template｜当直対応.md:5:tags:
+content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md:9:tags:
+content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md:14:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md:134:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\アルコール関連の意識障害をどう評価するか.md:145:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:6:tags:
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:153:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\けいれん重積状態をどう判断し治療するか.md:160:## MOC更新候補
+content\80_テンプレート\Template｜クリニカルクエスチョン.md:6:tags:
+content\80_テンプレート\Template｜クリニカルクエスチョン.md:11:clinical_area: "{{clinical_area}}"
+content\80_テンプレート\Template｜クリニカルクエスチョン.md:75:## 関連ノート
+content\80_テンプレート\Template｜クリニカルクエスチョン.md:79:## MOC更新候補
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:6:tags:
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:11:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:134:## 関連ノート
+content\01_救急・初期対応\意識障害・けいれん\けいれん発作を見たら最初に何をするか.md:140:## MOC更新候補
+content\80_テンプレート\Template｜MOC.md:5:tags:
+
+ succeeded in 735ms:
+content\80_??????\Template?MOC.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC?????????????.md
+content\00_MOC\MOC???????.md
+content\00_MOC\MOC?????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC???.md
+content\00_MOC\MOC????????????.md
+content\00_MOC\MOC??????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC????????.md
+content\00_MOC\MOC?????????.md
+content\00_MOC\MOC????.md
+content\00_MOC\MOC???????????.md
+content\00_MOC\MOC???????.md
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\01_救急・初期対応\\ABCDE・一次評価\\救急外来で患者を診るときABCDE評価はどの順番で進めるか.md' -TotalCount 170" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'content\\00_MOC\\MOC｜救急・初期対応.md' -TotalCount 120" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 696ms:
+---
+title: "謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・
+description: "隨ｬ荳蜊ｰ雎｡縺九ｉ豌鈴％繝ｻ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ繝ｻ諢剰ｭ倥・蜈ｨ霄ｫ隕ｳ蟇溘∪縺ｧ繧呈ｼ上ｌ縺ｪ縺剰ｩ穂ｾ｡縺励・㍾逞・ぅ閠・ｒ隕矩・＆縺ｪ縺・渕譛ｬ謇矩・ｒ謨ｴ逅・☆繧九・
+aliases:
+  - "ABCDE隧穂ｾ｡縺ｮ鬆・分"
+tags:
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・  - 遞ｮ鬘・繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+  - 蟇ｾ雎｡/遐比ｿｮ蛹ｻ
+question: "謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・
+clinical_area: "謨第･繝ｻ蛻晄悄蟇ｾ蠢・
+audience: "遐比ｿｮ蛹ｻ"
+evidence_level: "guideline"
+created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# 謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・
+> 縺薙・繝弱・繝医・遐比ｿｮ蛹ｻ謨呵ご縺ｮ縺溘ａ縺ｮ荳闊ｬ逧・紛逅・〒縺ゅｊ縲∝句挨謔｣閠・・險ｺ譁ｭ繝ｻ豐ｻ逋よ欠遉ｺ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲らｷ頑･諤ｧ縺碁ｫ倥＞縲∝愛譁ｭ縺ｫ霑ｷ縺・∵命險ｭ譁ｹ驥昴′髢｢繧上ｋ蝣ｴ蜷医・荳顔ｴ壼現繝ｻ蟆る摩遘代↓逶ｸ隲・＠縺ｦ縺上□縺輔＞縲・
+## 繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ
+
+謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺阪∫ｬｬ荳蜊ｰ雎｡縺九ｉ豌鈴％繝ｻ蜻ｼ蜷ｸ繝ｻ蠕ｪ迺ｰ繝ｻ諢剰ｭ倥・蜈ｨ霄ｫ隕ｳ蟇溘∪縺ｧ縲、BCDE隧穂ｾ｡繧偵←縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺九・
+## 縺ｾ縺夂ｵ占ｫ・
+- 譛蛻昴↓縲悟ｮ牙・遒ｺ隱阪∫ｬｬ荳蜊ｰ雎｡縲∝ｿ懈抄隕∬ｫ九√Δ繝九ち繝ｼ繝ｻ驟ｸ邏繝ｻ髱呵ц霍ｯ縺ｮ貅門ｙ縲阪ｒ蟋九ａ繧九ょｿ・●豁｢縺ｾ縺溘・辟｡蜿榊ｿ懊・豁｣蟶ｸ蜻ｼ蜷ｸ縺ｪ縺励↑繧峨、BCDE隧穂ｾ｡繧堤ｶ壹￠縺咤LS/ALS縺ｸ遘ｻ繧・[1,2]縲・- 隧穂ｾ｡縺ｯ蜴溷援縺ｨ縺励※ **A: Airway縲。: Breathing縲，: Circulation縲．: Disability縲・: Exposure/Environment** 縺ｮ鬆・↓騾ｲ繧√ｋ [3,4]縲・- 蜷・ｮｵ髫弱〒逕溷多繧定у縺九☆逡ｰ蟶ｸ繧定ｦ九▽縺代◆繧峨∵ｬ｡縺ｸ騾ｲ繧蜑阪↓縺昴・蝣ｴ縺ｧ莉句・縺吶ｋ縲・BCDE縺ｯ縲悟・驛ｨ隕九※縺九ｉ豐ｻ逋ゅ阪〒縺ｯ縺ｪ縺上瑚ｩ穂ｾ｡縺励↑縺後ｉ螳牙ｮ壼喧縲阪☆繧区婿豕輔〒縺ゅｋ [3,4]縲・- 莉句・蠕後・蠢・★A縺九ｉ蜀崎ｩ穂ｾ｡縺吶ｋ縲よｰ鈴％遒ｺ菫昴・・邏謚穂ｸ弱∬ｼｸ豸ｲ縲∵ｭ｢陦縲・式髱吶∽ｽ謎ｽ榊､画鋤縺ｪ縺ｩ縺ｮ蜃ｦ鄂ｮ縺ｧ迥ｶ諷九・螟牙喧縺吶ｋ [3,4]縲・- 螟門す縺ｧ縺ｯJATEC/ATLS縺ｮ荳谺｡隧穂ｾ｡縺ｨ縺励※ABCDE繧堤畑縺・・ｸ讀惹ｿ晁ｭｷ縲∝､門・陦蛻ｶ蠕｡縲∽ｽ惹ｽ捺ｸｩ莠磯亟繧呈掠譛溘↓邨・∩霎ｼ繧 [5,6]縲・- 譌･譛ｬ縺ｧ縺ｯ驟ｸ邏縺ｯ蛹ｻ逋ら畑蛹ｻ阮ｬ蜩√→縺励※謇ｱ繧上ｌ繧九るｫ呂O2陦逞・Μ繧ｹ繧ｯ縺後≠繧区ぅ閠・〒縺ｯ縲・・邏謚穂ｸ弱・蠢・ｦ∵ｧ縺ｨ逶ｮ讓儡pO2繧剃ｸ顔ｴ壼現繝ｻ譁ｽ險ｭ繝励Ο繝医さ繝ｫ縺ｧ遒ｺ隱阪☆繧・[7,8]縲・
+## 蛻､譁ｭ縺ｮ蝙・
+1. **蜈･蜿｣縺ｧ豎ｺ繧√ｋ**: 謔｣閠・ｒ隕九◆迸ｬ髢薙↓縲∽ｼ夊ｩｱ縺ｧ縺阪ｋ縺九∝他蜷ｸ蜉ｪ蜉帙′蠑ｷ縺・°縲・｡碑牡繝ｻ蜀ｷ豎励・菴灘虚繝ｻ諢剰ｭ倥′縺ｩ縺・°繧定ｦ九ｋ縲ょ些髯ｺ縺ｪ繧牙ｿ懈抄繧貞他縺ｶ縲・2. **A縺九ｉ鬆・↓遒ｺ隱阪☆繧・*: A縺ｧ豌鈴％縲。縺ｧ蜻ｼ蜷ｸ縲，縺ｧ蠕ｪ迺ｰ縲．縺ｧ諢剰ｭ倥・逾樒ｵ後・縺ｧ蜈ｨ霄ｫ繝ｻ菴捺ｸｩ繝ｻ迺ｰ蠅・ｒ遒ｺ隱阪☆繧九・3. **逡ｰ蟶ｸ縺ｯ縺昴・蝣ｴ縺ｧ莉句・縺吶ｋ**: 豌鈴％髢牙｡槭∽ｽ朱・邏縲√す繝ｧ繝・け縲∵э隴倅ｽ惹ｸ九∽ｽ惹ｽ捺ｸｩ縺ｪ縺ｩ縺ｯ縲∝次蝗險ｺ譁ｭ繧貞ｾ・◆縺壹↓謾ｯ謖∫凾豕輔→蠢懈抄隕∬ｫ九ｒ蟋九ａ繧九・4. **莉句・蠕後↓謌ｻ繧・*: 驟ｸ邏謚穂ｸ主ｾ後∵ｭ｢陦蠕後∬ｼｸ豸ｲ蠕後∵ｰ鈴％謫堺ｽ懷ｾ後・縲、縺九ｉ蜀崎ｩ穂ｾ｡縺吶ｋ縲・5. **螳牙ｮ壼ｾ後↓莠梧ｬ｡隧穂ｾ｡縺ｸ騾ｲ繧**: SAMPLE縲∽ｸｻ險ｴ縲∵里蠕縲∝・譛阪√い繝ｬ繝ｫ繧ｮ繝ｼ縲∬ｺｫ菴楢ｨｺ蟇溘∵､懈渊繧貞ｺ・￡繧九・縺ｯ縲∽ｸ谺｡隧穂ｾ｡縺ｧ蛻・ｿｫ縺励◆逡ｰ蟶ｸ繧呈鏡縺｣縺溷ｾ後↓陦後≧ [3,4]縲・
+![ABCDE隧穂ｾ｡縺ｮ蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇01.png)
+
+## 蛻晄悄蟇ｾ蠢・
+- **螳牙・遒ｺ隱・*: 諢滓沒髦ｲ隴ｷ縲∵垓蜉帙・阮ｬ迚ｩ譖晞愆繝ｻ謾ｾ蟆・ｷ・蛹門ｭｦ迚ｩ雉ｪ譖晞愆縲∝､門す讖溯ｻ｢縲∝捉蝗ｲ縺ｮ螳牙・繧堤｢ｺ隱阪☆繧九・- **隨ｬ荳蜊ｰ雎｡**: 隧ｱ縺帙ｋ縺九∝ｺｧ菴堺ｿ晄戟縺ｧ縺阪ｋ縺九∝他蜷ｸ髻ｳ縺瑚◇縺薙∴繧九°縲√メ繧｢繝弱・繧ｼ繝ｻ蜀ｷ豎励・闥ｼ逋ｽ繝ｻ縺舌▲縺溘ｊ諢溘′縺ゅｋ縺九ｒ隕九ｋ縲・- **蠢懈抄隕∬ｫ・*: 縲御ｸ榊ｮ牙ｮ壹阪梧ｰ鈴％縺梧ｪ縺励＞縲阪後す繝ｧ繝・け縲阪梧э隴倅ｽ惹ｸ九阪碁㍾逞・､門す縲阪・縲∫比ｿｮ蛹ｻ縺縺代〒謚ｱ縺医★譌ｩ譛溘↓荳顔ｴ壼現縲∫恚隴ｷ蟶ｫ縲∵舞諤･繝√・繝縲∝ｿ・ｦ∵凾蟆る摩遘代ｒ蜻ｼ縺ｶ [3,4]縲・- **蜷梧凾騾ｲ陦後〒貅門ｙ**: 繝｢繝九ち繝ｼ縲ヾpO2縲∬｡蝨ｧ縲∝ｿ・崕蝗ｳ縲∽ｽ捺ｸｩ縲∬｡邉悶・・邏縲∝精蠑輔√ヰ繝・げ繝舌Ν繝悶・繧ｹ繧ｯ縲・撕閼郁ｷｯ/鬪ｨ鬮・ｷｯ縲∵治陦縲・勁邏ｰ蜍募勣繧呈ｺ門ｙ縺吶ｋ縲・- **蠢・●豁｢縺ｮ髯､螟・*: 蜿榊ｿ懊↑縺励∵ｭ｣蟶ｸ縺ｪ蜻ｼ蜷ｸ縺ｪ縺励∬ц諡咲｢ｺ隱阪↓閾ｪ菫｡縺後↑縺・ｴ蜷医・縲゛RC縺ｫ豐ｿ縺｣縺ｦ閭ｸ鬪ｨ蝨ｧ霑ｫ縺ｨAED/髯､邏ｰ蜍輔ｒ蜆ｪ蜈医☆繧・[1,2]縲・
+## 髑大挨繝ｻ隕矩・＠
+
+| 蜆ｪ蜈亥ｺｦ | 逍ｾ謔｣繝ｻ迥ｶ諷・| 隕矩・＆縺ｪ縺・炊逕ｱ | 謇九′縺九ｊ |
+|---|---|---|---|
+| 鬮・| 豌鈴％髢牙｡槭・隱､蝴･繝ｻ繧｢繝翫ヵ繧｣繝ｩ繧ｭ繧ｷ繝ｼ | A縺ｮ逡ｰ蟶ｸ縺ｯ謨ｰ蛻・〒菴朱・邏縲∝ｿ・●豁｢縺ｫ縺､縺ｪ縺後ｋ | 隧ｱ縺帙↑縺・∝迄魑ｴ縲∝淀螢ｰ縲∵ｵ∵ｶ弱・｡秘擇/蜥ｽ鬆ｭ豬ｮ閻ｫ縲∝瑞迚ｩ |
+| 鬮・| 邱雁ｼｵ諤ｧ豌苓・繝ｻ驥咲裸蝟俶・/COPD蠅玲が繝ｻ閧ｺ蝪樊・| B縺ｮ逡ｰ蟶ｸ縺ｯ驟ｸ邏謚穂ｸ弱□縺代〒縺ｯ謾ｹ蝟・＠縺ｪ縺・％縺ｨ縺後≠繧・| 蜉ｪ蜉帛他蜷ｸ縲∫援蛛ｴ蜻ｼ蜷ｸ髻ｳ菴惹ｸ九・ｸ髱呵ц諤貞ｼｵ縲ヾpO2菴惹ｸ九∝他蜷ｸ謨ｰ蠅怜刈 |
+| 鬮・| 繧ｷ繝ｧ繝・け縲∵風陦逞・∝・陦縲、CS縲∝､ｧ蜍戊ц逍ｾ謔｣ | C縺ｮ逡ｰ蟶ｸ縺ｯ陦蝨ｧ縺縺代〒縺ｯ驕・ｌ縺ｦ迴ｾ繧後ｋ | 蜀ｷ豎励∵忰譴｢蜀ｷ諢溘・ｻ閼医∵э隴伜､牙ｮｹ縲∝ｰｿ驥丈ｽ惹ｸ九∬・閭碁Κ逞・|
+| 鬮・| 菴手｡邉悶√￠縺・ｌ繧薙∬┻蜊剃ｸｭ縲∬脈迚ｩ荳ｭ豈・| D縺ｮ逡ｰ蟶ｸ縺ｯ菴朱・邏繝ｻ菴手｡蝨ｧ縺ｮ邨先棡縺ｧ繧りｵｷ縺薙ｋ | JCS/GCS菴惹ｸ九∫楜蟄皮焚蟶ｸ縲∫援鮗ｻ逞ｺ縲∬｡邉紋ｽ主､縲∬脈蜑､豁ｴ |
+| 荳ｭ | 菴惹ｽ捺ｸｩ縲・ｫ倅ｽ捺ｸｩ縲・㍾逞・､門す縲∫坩逍ｹ | E縺ｧ蛻昴ａ縺ｦ謇九′縺九ｊ縺瑚ｦ九▽縺九ｋ縺薙→縺後≠繧・| 菴捺ｸｩ逡ｰ蟶ｸ縲∫ｴｫ譁代∝､門す逞輔∝絢蜑ｵ縲∫・蛯ｷ縲∬┳豌ｴ |
+
+![ABCDE縺斐→縺ｮ蜊ｱ髯ｺ謇隕九→蛻晏虚](../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇02.png)
+
+## 讀懈渊
+
+| 讀懈渊 | 逶ｮ逧・| 豕ｨ諢冗せ |
+|---|---|---|
+| SpO2縲∝他蜷ｸ謨ｰ縲∬・險ｺ | B縺ｮ逡ｰ蟶ｸ繧呈掠縺乗鏡縺・| SpO2縺梧ｭ｣蟶ｸ縺ｧ繧ょ他蜷ｸ莉穂ｺ矩㍼蠅怜､ｧ縲∵鋤豌嶺ｸ榊・縲，O荳ｭ豈偵・隕矩・＠蠕励ｋ |
+| 陦蝨ｧ縲∝ｿ・崕蝗ｳ縲∵忰譴｢蜀ｷ諢溘，RT | C縺ｮ逡ｰ蟶ｸ繧呈鏡縺・| 陦蝨ｧ菴惹ｸ九ｒ蠕・◆縺壹・ｻ閼医∝・豎励∵э隴伜､牙喧繧帝㍾隕悶☆繧・|
+| 陦邉・| D縺ｮ蜿ｯ騾・噪蜴溷屏繧呈鏡縺・| 諢剰ｭ倬囿螳ｳ縺ｧ縺ｯ譌ｩ譛溘↓貂ｬ螳壹☆繧・|
+| 陦豸ｲ繧ｬ繧ｹ縲∽ｹｳ驟ｸ | 蜻ｼ蜷ｸ荳榊・縲∝ｾｪ迺ｰ荳榊・縲∽ｻ｣隰晉焚蟶ｸ繧定ｩ穂ｾ｡縺吶ｋ | 謗｡陦蠕・■縺ｧ驟ｸ邏縲∵鋤豌苓｣懷勧縲∵ｭ｢陦縲∬ｼｸ豸ｲ縺ｪ縺ｩ繧帝≦繧峨○縺ｪ縺・|
+| CBC縲∫函蛹門ｭｦ縲∝・蝗ｺ縲∽ｺ､蟾ｮ驕ｩ蜷医∝淹鬢・| 蜃ｺ陦縲∵─譟薙∬∮蝎ｨ髫懷ｮｳ縲∬ｼｸ陦貅門ｙ | 迥ｶ諷倶ｸ榊ｮ牙ｮ壹↑繧画､懈渊螳､謳ｬ騾√ｈ繧翫・繝・ラ繧ｵ繧､繝牙ｮ牙ｮ壼喧繧貞━蜈医☆繧・|
+| X邱壹∬ｶ・浹豕｢縲，T | 豌苓・縲∬ぜ轤弱∝ｿ・圓豸ｲ縲∬・閻泌・蜃ｺ陦縲∬┻蜊剃ｸｭ縺ｪ縺ｩ繧定ｩ穂ｾ｡縺吶ｋ | CT縺ｯ縲窟BCDE縺瑚ｨｱ縺呎ぅ閠・阪↓陦後≧縲よ成騾∽ｸｭ謔ｪ蛹悶・繝ｪ繧ｹ繧ｯ繧定・∴繧・|
+
+## 豐ｻ逋ゅ・繝槭ロ繧ｸ繝｡繝ｳ繝・
+- **A 豌鈴％**: 隧ｱ縺帙ｋ縺ｪ繧画ｰ鈴％縺ｯ荳螳夂ｨ句ｺｦ菫昴◆繧後※縺・ｋ縺後∝淀螢ｰ縲∝迄魑ｴ縲∝瑞迚ｩ縲・｡秘擇螟門す縲∵э隴倅ｽ惹ｸ九′縺ゅｌ縺ｰ蜷ｸ蠑輔∽ｸ矩｡取嫌荳翫√お繧｢繧ｦ繧ｧ繧､縲√ヰ繝・げ繝舌Ν繝悶・繧ｹ繧ｯ縲∵ｰ礼ｮ｡謖ｿ邂｡縺ｮ貅門ｙ繧定・∴繧九よｰ鈴％遒ｺ菫昴′蠢・ｦ√◎縺・↑繧画掠縺丈ｺｺ繧貞他縺ｶ縲・- **B 蜻ｼ蜷ｸ**: 蜻ｼ蜷ｸ謨ｰ縲∝巻蜉帛他蜷ｸ縲∝ｷｦ蜿ｳ蟾ｮ縲ヾpO2繧定ｦ九※縲∽ｽ朱・邏繧・他蜷ｸ莉穂ｺ矩㍼蠅怜､ｧ縺後≠繧後・驟ｸ邏謚穂ｸ弱∵鋤豌苓｣懷勧縲∫ｷ雁ｼｵ諤ｧ豌苓・縺ｪ縺ｩ縺ｮ蜊ｳ譎ょｯｾ蠢懊′蠢・ｦ√↑逞・・繧定・∴繧・[3,6]縲・- **C 蠕ｪ迺ｰ**: 螟門・陦縺ｯ蝨ｧ霑ｫ豁｢陦繧貞━蜈医☆繧九ゅす繝ｧ繝・け縺檎桝繧上＠縺代ｌ縺ｰ繝｢繝九ち繝ｼ縲∝､ｪ縺・撕閼郁ｷｯ縲∵治陦縲∬ｼｸ豸ｲ/霈ｸ陦貅門ｙ縲∵─譟薙・蜃ｺ陦繝ｻ蠢・次諤ｧ繝ｻ髢牙｡樊ｧ繧ｷ繝ｧ繝・け縺ｮ蜴溷屏讀懃ｴ｢繧剃ｸｦ陦後☆繧九・- **D 諢剰ｭ・*: AVPU/JCS/GCS縲∫楜蟄斐・ｺｻ逞ｺ縲√￠縺・ｌ繧薙∬｡邉悶ｒ遒ｺ隱阪☆繧九よэ隴倬囿螳ｳ縺ｯ閼ｳ縺縺代〒縺ｪ縺上∽ｽ朱・邏縲∽ｽ手｡蝨ｧ縲∽ｽ手｡邉悶∬脈迚ｩ縲∽ｸｭ豈偵∵─譟薙・邨先棡縺ｨ縺励※謇ｱ縺・・- **E 蜈ｨ霄ｫ隕ｳ蟇溘・迺ｰ蠅・*: 蠢・ｦ√↑遽・峇縺ｧ閼ｱ陦｣縺励∬レ驛ｨ縲∫坩逍ｹ縲∝､門す縲∝絢蜑ｵ縲∫・蛯ｷ縲∵ｵｮ閻ｫ縲∽ｽ捺ｸｩ繧堤｢ｺ隱阪☆繧九りｦｳ蟇溷ｾ後・菫晄ｸｩ縺励∽ｽ惹ｽ捺ｸｩ繧帝亟縺・[5,6]縲・- **譌･譛ｬ縺ｧ縺ｮ豕ｨ諢・*: 蛹ｻ逋ら畑驟ｸ邏縺ｯPMDA豺ｻ莉俶枚譖ｸ荳翫ｂ蛹ｻ逋ら畑蛹ｻ阮ｬ蜩√〒縺ゅｊ縲・・邏谺荵上↓繧医ｋ逞・憾謾ｹ蝟・↓逕ｨ縺・ｉ繧後ｋ縲る聞譎る俣鬮俶ｿ・ｺｦ驟ｸ邏繧・ｫ呂O2陦逞・Μ繧ｹ繧ｯ縺ｧ縺ｯ縲∵命險ｭ縺ｮ驟ｸ邏逋よｳ輔・繝九Η繧｢繝ｫ縲∬｡豸ｲ繧ｬ繧ｹ縲∽ｸ顔ｴ壼現蛻､譁ｭ縺ｫ蝓ｺ縺･縺咲岼讓儡pO2繧定ｪｿ謨ｴ縺吶ｋ [7,8]縲・
+## 蝗ｳ隗｣
+
+![ABCDE隧穂ｾ｡縺ｮ蜈ｨ菴薙ヵ繝ｭ繝ｼ](../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇01.png)
+
+![ABCDE縺斐→縺ｮ蜊ｱ髯ｺ謇隕九→蛻晏虚](../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇02.png)
+
+![謔｣閠・ｪｬ譏弱→譌･譛ｬ縺ｧ縺ｮ豕ｨ諢従(../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇03.png)
+
+## 謖・ｰ主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝・
+- 豌鈴％遒ｺ菫昴∵諺邂｡縲¨PPV/HFNC縲√ヰ繝・げ繝舌Ν繝悶・繧ｹ繧ｯ謠帶ｰ励ｒ隱ｰ縺梧球蠖薙☆繧九°縲・- 繧ｷ繝ｧ繝・け縺ｮ蝙九∬ｼｸ豸ｲ驥上∬ｼｸ陦髢句ｧ九∵・蝨ｧ阮ｬ縲∵蒲闖瑚脈縲∵─譟捺ｺ舌さ繝ｳ繝医Ο繝ｼ繝ｫ繧偵←縺・ｲ繧√ｋ縺九・- CT繧・､懈渊螳､縺ｸ遘ｻ蜍輔〒縺阪ｋ螳牙ｮ壼ｺｦ縺九√・繝・ラ繧ｵ繧､繝芽ｩ穂ｾ｡繧堤ｶ壹￠繧九∋縺阪°縲・- 螟門す縺ｧ縺ｯ鬆ｸ讀惹ｿ晁ｭｷ縲√メ繝ｼ繝諡幃寔縲∬ｼｸ陦繝励Ο繝医さ繝ｫ縲∵焔陦・IVR/霆｢髯｢縺ｮ蛻､譁ｭ繧偵←縺・☆繧九°縲・- 鬮呂O2陦逞・Μ繧ｹ繧ｯ縲∝ｦ雁ｨ縲∝ｰ丞・縲・ｫ倬ｽ｢閠・∫ｵよ忰譛滓婿驥昴↑縺ｩ縲・壼ｸｸ縺ｮABCDE縺ｫ蜉縺医※驟肴・縺吶∋縺咲せ縺後≠繧九°縲・
+## 謔｣閠・ｪｬ譏・
+- 縲後∪縺壼他蜷ｸ縲∬｡蝨ｧ縲∵э隴倥ｒ鬆・分縺ｫ遒ｺ隱阪＠縺ｾ縺吶ゅ・- 縲悟些縺ｪ縺・焚蟶ｸ縺後≠繧後・縲∝次蝗縺悟ｮ悟・縺ｫ蛻・°繧句燕縺ｧ繧ょ・縺ｫ謾ｯ縺医ｋ蜃ｦ鄂ｮ繧偵＠縺ｾ縺吶ゅ・- 縲悟ｿ・ｦ√↑遽・峇縺ｧ譛阪ｒ髢九＞縺ｦ蜈ｨ霄ｫ繧堤｢ｺ隱阪＠縺ｾ縺吶ら｢ｺ隱榊ｾ後・菫晄ｸｩ縺励∪縺吶ゅ・- 縲檎憾諷九′螟峨ｏ繧翫ｄ縺吶＞縺ｮ縺ｧ縲∝・鄂ｮ縺ｮ蠕後ｂ蜷後§鬆・分縺ｧ郢ｰ繧願ｿ斐＠遒ｺ隱阪＠縺ｾ縺吶ゅ・
+![謔｣閠・ｪｬ譏弱→譌･譛ｬ縺ｧ縺ｮ豕ｨ諢従(../../assets/diagrams/謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺・謨第･螟匁擂縺ｧ謔｣閠・ｒ險ｺ繧九→縺喉BCDE隧穂ｾ｡縺ｯ縺ｩ縺ｮ鬆・分縺ｧ騾ｲ繧√ｋ縺祇03.png)
+
+## 繝斐ャ繝医ヵ繧ｩ繝ｼ繝ｫ
+
+- 險ｺ譁ｭ蜷阪ｒ閠・∴蟋九ａ縺ｦ縲、/B/C縺ｮ荳榊ｮ牙ｮ壹＆繧定ｦ玖誠縺ｨ縺吶・- 陦蝨ｧ縺御ｿ昴◆繧後※縺・ｋ縺縺代〒蠕ｪ迺ｰ縺ｯ螳牙ｮ壹→蛻､譁ｭ縺吶ｋ縲・- SpO2縺縺代ｒ隕九※縲∝他蜷ｸ謨ｰ縲∝巻蜉帛他蜷ｸ縲∵鋤豌嶺ｸ榊・繧定ｦ九↑縺・・- 諢剰ｭ倬囿螳ｳ繧定┻逍ｾ謔｣縺縺代〒隱ｬ譏弱＠縲∽ｽ朱・邏縲∽ｽ手｡蝨ｧ縲∽ｽ手｡邉悶ｒ遒ｺ隱阪＠縺ｪ縺・・- 閼ｱ陦｣隕ｳ蟇溘ｒ縺励◆蠕後↓菫晄ｸｩ縺励↑縺・・- 荳蠎ｦABCDE繧堤ｵゅ∴繧九→螳牙ｿ・＠縲∽ｻ句・蠕後・蜀崎ｩ穂ｾ｡繧貞ｿ倥ｌ繧九・- 遐比ｿｮ蛹ｻ縺縺代〒荳榊ｮ牙ｮ壽ぅ閠・ｒ謚ｱ縺医∝ｿ懈抄隕∬ｫ九′驕・ｌ繧九・
+## 髢｢騾｣繝弱・繝・
+- [[謨第･螟匁擂縺ｧ譛ｫ譴｢蜀ｷ諢溘ｄ邯ｲ迥ｶ逧ｮ譁代ｒ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺犠]
+- 髢｢騾｣繝弱・繝亥呵｣・ 繧ｷ繝ｧ繝・け縺ｮ蛻晄悄蟇ｾ蠢懊・・邏謚穂ｸ弱・菴ｿ縺・・縺代∵э隴倬囿螳ｳ縺ｮ蛻晄悄隧穂ｾ｡縲∵ｰ鈴％遒ｺ菫昴・貅門ｙ縲∝､門す荳谺｡隧穂ｾ｡
+
+## MOC譖ｴ譁ｰ蛟呵｣・
+- `content/00_MOC/MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・md` 縺ｫ縲窟BCDE繝ｻ荳谺｡隧穂ｾ｡縲埼・荳九・險倅ｺ九→縺励※霑ｽ蜉蛟呵｣懊・
+## 蜿り・枚迪ｮ
+
+[1] 譌･譛ｬ陂・函蜊碑ｭｰ莨・ JRC陂・函繧ｬ繧､繝峨Λ繧､繝ｳ2020. https://www.jrc-cpr.org/jrc-guideline-2020/
+
+[2] 蜴夂函蜉ｴ蜒咲怐. 謨第･蛹ｻ逋・ 謨第･陂・函豕輔・謖・・2020・亥ｸよｰ醍畑・峨・蜻ｨ遏･. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
+
+[3] Resuscitation Council UK. The ABCDE Approach. Updated July 2024. https://www.resus.org.uk/library/abcde-approach
+
+[4] World Health Organization and International Committee of the Red Cross. Basic emergency care: approach to the acutely ill and injured. 2018. https://www.who.int/publications-detail-redirect/9789241513081
+
+[5] American College of Surgeons. Advanced Trauma Life Support. https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/
+
+[6] Kool DR, Blickman JG. Advanced Trauma Life Support. ABCDE from a radiological point of view. Emerg Radiol. 2007;14(3):135-141. https://doi.org/10.1007/s10140-007-0633-x
+
+[7] 譌･譛ｬ蜻ｼ蜷ｸ繧ｱ繧｢繝ｻ繝ｪ繝上ン繝ｪ繝・・繧ｷ繝ｧ繝ｳ蟄ｦ莨夐・邏逋よｳ輔・繝九Η繧｢繝ｫ菴懈・蟋泌藤莨・ 譌･譛ｬ蜻ｼ蜷ｸ蝎ｨ蟄ｦ莨夊ぜ逕溽炊蟆る摩蟋泌藤莨・ 驟ｸ邏逋よｳ輔・繝九Η繧｢繝ｫ. https://www.jrs.or.jp/publication/jrs_guidelines/20170104152945.html
+
+[8] PMDA. 譌･譛ｬ阮ｬ螻譁ｹ 驟ｸ邏 豺ｻ莉俶枚譖ｸ遲画ュ蝣ｱ. https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/799070EX1054_1?user=1
+
+[9] NICE. Acutely ill adults in hospital: recognising and responding to deterioration. Clinical guideline CG50. https://www.nice.org.uk/Guidance/CG50
+
+## 譖ｴ譁ｰ繝ｭ繧ｰ
+
+- 2026-04-27: 蛻晉沿菴懈・縲・
+
+ succeeded in 676ms:
+---
+title: "MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・
+description: "遐比ｿｮ蛹ｻ蜷代￠謨第･繝ｻ蛻晄悄蟇ｾ蠢懊け繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ縺ｮ蜈･蜿｣縲・
+aliases: []
+tags:
+  - 遞ｮ鬘・MOC
+  - 鬆伜沺/謨第･繝ｻ蛻晄悄蟇ｾ蠢・created: "2026-04-27"
+updated: "2026-04-27"
+enableToc: true
+---
+
+# MOC・懈舞諤･繝ｻ蛻晄悄蟇ｾ蠢・
+## 蜈･蜿｣
+
+- 縺薙％縺ｫ謨第･繝ｻ蛻晄悄蟇ｾ蠢懊・CQ繧定ｿｽ蜉縺吶ｋ縲・
+## 譛ｪ謨ｴ逅・・逋ｺ螻募呵｣・
+- 繧ｷ繝ｧ繝・け繧堤桝縺｣縺溘→縺肴怙蛻昴↓菴輔ｒ縺吶ｋ縺・- 諢剰ｭ倬囿螳ｳ繧定ｦ九◆縺ｨ縺堺ｽ輔ｒ髯､螟悶☆繧九°
+
+codex
+これから本文に入れる3枚のラスター図解を `imagegen` の既定モードで生成します。生成後にプロジェクト内の指定ディレクトリへコピーし、実在確認してからMarkdownリンクを入れます。
+codex
+図解生成は3件走らせました。3枚目は目視では日本語の大きな破綻はありませんが、1・2枚目も含めて保存先を特定し、必要なら本文側で図の意図を補足して、画像リンクは実ファイル確認後に入れます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce82-1de6-7760-9bc0-19a8175afc05\" -File | Sort-Object LastWriteTime | Select-Object FullName, LastWriteTime, Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 760ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3c51c7e88191afa...
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3cd59a048191956...
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3d473cb08191ac2...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce82-1de6-7760-9bc0-19a8175afc05\" -File | Sort-Object LastWriteTime | ForEach-Object { "'$_.FullName }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 903ms:
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3c51c7e88191afafb5c79a13c9ae.png
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3cd59a04819195676b88fb60f7b5.png
+C:\Users\mtmoi\.codex\generated_images\019dce82-1de6-7760-9bc0-19a8175afc05\ig_0d647336c116f9890169ef3d473cb08191ac2f641e2f5a49d8.png
+
+web search: 
+web search: American Burn Association Guidelines for Burn Patient Referral Burn Center 2022 PDF
+web search: 
+web search: 日本熱傷学会 熱傷 診療ガイドライン 改訂第3版 2021 pdf 気道熱傷 初期輸液
+web search: 
+web search: https://www.jstage.jst.go.jp/article/jburn/47/Supplement/47_S1/_article/-char/ja/
+web search: 
+web search: https://www.jstage.jst.go.jp/article/jburn/47/Supplement/47_S1/_pdf/-char/ja
+web search: 
+web search: 'CQ1-2' in https://www.jstage.jst.go.jp/article/jburn/47/Supplement/47_S1/_pdf/-char/ja
+web search: 
+web search: https://www.jstage.jst.go.jp/article/jburn/47/Supplement/47_S1/_pdf/-char/ja
+web search: 
+web search: https://www.jstage.jst.go.jp/article/jburn/47/Supplement/47_S1/_pdf/-char/ja
+web search: 
+web search: '初期輸液の適応' in https://www.jstage.jst.go.jp/article/jburn/47/Supplement/47_S1/_pdf/-char/ja
+web search: 
+web search: 日本赤十字社 やけど 応急手当 冷やす 熱傷 20分
+web search: 
+web search: PMDA スルファジアジン銀 クリーム 添付文書 熱傷
+web search: 
+web search: 厚生労働省 やけど 応急手当 熱傷
+web search: 
+web search: https://minds.jcqhc.or.jp/summary/c00849/
+web search: 
+web search: https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
+web search: 
+web search: '重症度評価' in https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
+codex
+資料確認では、日本皮膚科学会2023版が外来で遭遇する軽症から重症までを対象にし、日本熱傷学会2021版が入院を要する重症熱傷に重点を置く、という住み分けが確認できました。本文では「外来・搬送判断」と「入院後の重症度評価」を混同しないように書き分けます。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -LiteralPath 'content\\assets\\diagrams\\熱傷患者の重症度はどう評価するか' | Out-Null
+Copy-Item -LiteralPath \""'$env:USERPROFILE'"\\.codex\\generated_images\\019dce82-1de6-7760-9bc0-19a8175afc05\\ig_0d647336c116f9890169ef3c51c7e88191afafb5c79a13c9ae.png\" -Destination 'content\\assets\\diagrams\\熱傷患者の重症度はどう評価するか\\熱傷患者の重症度はどう評価するか_01.png'
+Copy-Item -LiteralPath \""'$env:USERPROFILE'"\\.codex\\generated_images\\019dce82-1de6-7760-9bc0-19a8175afc05\\ig_0d647336c116f9890169ef3cd59a04819195676b88fb60f7b5.png\" -Destination 'content\\assets\\diagrams\\熱傷患者の重症度はどう評価するか\\熱傷患者の重症度はどう評価するか_02.png'
+Copy-Item -LiteralPath \""'$env:USERPROFILE'"\\.codex\\generated_images\\019dce82-1de6-7760-9bc0-19a8175afc05\\ig_0d647336c116f9890169ef3d473cb08191ac2f641e2f5a49d8.png\" -Destination 'content\\assets\\diagrams\\熱傷患者の重症度はどう評価するか\\熱傷患者の重症度はどう評価するか_03.png'
+Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\熱傷患者の重症度はどう評価するか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1071ms:
+
+Name                     Length
+----                     ------
+熱傷患者の重症度はどう評価するか_01.png 1454666
+熱傷患者の重症度はどう評価するか_02.png 1318576
+熱傷患者の重症度はどう評価するか_03.png 1405636
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath 'content\assets\diag ...
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+codex
+これからMarkdown本文を新規作成します。テンプレートの文字化けは引き継がず、同じ項目構成を読める日本語に置き換え、引用番号と参考文献を対応させます。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\熱傷患者の重症度はどう評価するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7d1eb99103f7e0c32d0f4c834c4382b634c5a65c
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+@@ -0,0 +1,157 @@
++---
++title: "熱傷患者の重症度はどう評価するか"
++description: "熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、救急外来で搬送・入院・専門施設相談の必要性を判断する。"
++aliases:
++  - "熱傷重症度評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "熱傷患者の重症度はどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 熱傷患者の重症度はどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・救急科・形成外科・熱傷専門施設に相談してください。
++
++## クリニカルクエスチョン
++
++熱傷患者を診たとき、熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、搬送・入院・専門施設相談の必要性をどう判断するか。
++
++## まず結論
++
++- 重症度は **面積だけで決めない**。最初にABCDEで生命危機を拾い、次に「II度以上の%TBSA」「深達度」「重要部位」「気道損傷」「特殊熱傷」「患者背景」を並列に評価する [1,2,5]。
++- 面積評価ではI度熱傷を%TBSAに含めず、II度以上を数える。成人の中等度から広範囲熱傷は9の法則、小児や精密評価はLund-Browder、散在・小範囲は手掌法を使う [1,6,7]。
++- 専門施設相談を急ぐ目安は、成人の部分層熱傷10%以上、全層熱傷、顔・手・足・会陰・大関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、外傷合併、基礎疾患、小児・高齢者である [1,5]。
++- 日本熱傷学会2021版では、従来のArtz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、外傷合併、電撃傷を重症熱傷として示す一方、ABLS/ABAはII度10%TBSA超から熱傷センター紹介を考える [1,5]。
++- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
++- 日本での注意: 日本皮膚科学会2023版は軽症を含む一般診療、日本熱傷学会2021版は入院を要する重症熱傷を主対象にする。外用薬や破傷風対応はPMDA添付文書と施設プロトコルに沿って確認する [1,2,4]。
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++## 判断の型
++
++1. **先にABCDE**: 気道、呼吸、循環、意識、低体温を評価し、不安定なら面積計算より蘇生・応援要請を優先する。
++2. **II度以上の面積を見積もる**: I度の発赤だけの部分は含めない。成人は9の法則、小児はLund-Browder、散在する小熱傷は患者の手掌を目安にする [1,6,7]。
++3. **深さを仮判定し、再評価前提にする**: 浅達性II度は湿潤・疼痛・水疱、深達性II度は蒼白・痛み低下、III度は革様・白色/褐色/黒色・知覚低下を目安にする。受傷直後は過小評価も過大評価も起こる [1,5]。
++4. **部位を確認する**: 顔面、手、足、会陰、外陰部、大関節、全周性四肢・胸郭は、面積が小さくても機能障害や循環・換気障害のリスクとして扱う [1,5]。
++5. **気道損傷・特殊熱傷を別枠で拾う**: 煙吸入、嗄声、煤、顔面熱傷、閉鎖空間火災、化学損傷、電撃傷、外傷合併は、皮膚面積とは独立して高リスクである [1,5]。
++6. **患者背景で閾値を下げる**: 小児、高齢者、妊娠、糖尿病、免疫不全、心肺腎疾患、抗凝固薬、独居・セルフケア困難では、少面積でも入院・専門相談を考える [1,5]。
++
++## 初期対応
++
++- **安全確保**: 熱源、煙、化学物質、電気、救助者安全を確認する。化学損傷は原因物質と曝露時間を確認し、除染・洗浄を施設手順で進める。
++- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
++- **衣類・装身具**: 付着していない衣類、指輪、時計は早めに外す。皮膚に固着した衣類は無理に剥がさない。
++- **清潔被覆**: 水疱を不用意につぶさず、清潔な布やドレッシングで覆う。軟膏・油・消毒薬を自己判断で塗り込まない。
++- **疼痛、破傷風、再評価**: 鎮痛、破傷風ワクチン歴、バイタル、尿量、末梢循環、疼痛の変化を再評価する。輸液、挿管、減張切開、手術適応は上級医と施設方針で決める。
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状況 | なぜ重要か | 手がかり |
++|---|---|---|---|
++| 高 | 気道損傷 | 皮膚所見が軽くても遅れて気道浮腫・呼吸不全に進むことがある | 閉鎖空間火災、煙吸入、顔面熱傷、鼻毛焦げ、煤、嗄声、咳、喘鳴、SpO2低下 |
++| 高 | 全周性四肢熱傷 | 浮腫で末梢循環障害を起こす | 強い腫脹、疼痛増悪、冷感、しびれ、毛細血管再充満遅延、脈拍低下 |
++| 高 | 全周性胸郭熱傷 | 焼痂で換気が制限される | 胸郭拡張不良、努力呼吸、換気量低下 |
++| 高 | 化学損傷・電撃傷 | 表面所見より深部損傷が強いことがある | 原因物質、曝露時間、通電経路、意識消失、不整脈、筋肉痛、外傷合併 |
++| 中 | 虐待・自傷・ネグレクト | 再受傷リスクと社会的介入が必要 | 受傷機転が不自然、境界明瞭な浸漬熱傷、受診遅延、多発外傷 |
++| 中 | 低温熱傷 | 小さく見えて深いことがある | 湯たんぽ、カイロ、電気毛布、長時間圧迫 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識、体温 | ABCDEと低体温の評価 | SpO2だけでは一酸化炭素中毒を除外できない |
++| %TBSAの記録 | 輸液・入院・搬送判断 | I度は含めない。小児では成人の9の法則をそのまま使わない |
++| 血液ガス、乳酸、COHb | 煙吸入、一酸化炭素中毒、循環不全の評価 | 閉鎖空間火災では早めに検討する |
++| CBC、生化学、凝固、CK、尿検査 | 広範囲熱傷、電撃傷、外傷合併、腎障害評価 | 電撃傷では横紋筋融解と不整脈を意識する |
++| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
++| 心電図 | 電撃傷、意識消失、不整脈、胸部症状 | 高電圧、落雷、失神、胸痛ではモニターを考える |
++
++## 治療・マネジメント
++
++- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
++- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
++- **輸液**: 広範囲熱傷ではParkland式などで初期量を見積もるが、尿量や循環動態で調整する。過剰輸液は肺水腫や腹部コンパートメント症候群につながりうるため、式は開始点であり固定量ではない [1,6]。
++- **気道**: 進行する顔面・咽頭浮腫、嗄声、喘鳴、呼吸仕事量増大、意識障害、広範囲顔面熱傷では、挿管困難化の前に上級医・麻酔科・救急科へ相談する。
++- **局所治療**: 創部は清潔に覆い、疼痛を抑え、感染徴候と深達度変化を再評価する。外用薬は熱傷の深さ、感染リスク、疼痛、禁忌を踏まえ、施設プロトコルに従う。
++- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
++
++## 図解
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「外来でよい軽症」か、「入院・専門施設相談が必要」か。
++- %TBSAの見積もりにI度を含めていないか。小児で成人の9の法則を誤用していないか。
++- 顔面・手・足・会陰・関節・全周性など、面積以外で重く見る部位がないか。
++- 気道損傷、CO中毒、化学損傷、電撃傷、外傷合併をどう除外・評価するか。
++- 輸液開始、尿量目標、鎮痛、破傷風対応、局所治療、搬送先選定を誰が最終判断するか。
++- 小児、高齢者、妊娠、糖尿病、免疫不全、独居などで入院閾値を下げるべきか。
++
++## 患者説明
++
++- 「やけどは広さだけでなく、深さ、場所、煙を吸った可能性、年齢や持病で重症度が変わります。」
++- 「赤いだけの浅いやけどは面積計算に含めませんが、水ぶくれ以上の部分は広さを測って、点滴や入院が必要か判断します。」
++- 「顔、手、足、陰部、関節、ぐるっと一周するやけどは、面積が小さくても後遺症やむくみに注意が必要です。」
++- 「煙を吸っている可能性がある場合、あとから喉が腫れたり呼吸が悪くなることがあるため、慎重に観察します。」
++- 「自己判断で軟膏、油、消毒薬を塗ると評価や治療の妨げになることがあります。医療者が創を確認してから処置を決めます。」
++
++## ピットフォール
++
++- I度熱傷を%TBSAに含めて、重症度や輸液量を過大評価する。
++- 小児に成人の9の法則をそのまま使う。
++- 顔面熱傷が軽く見えるため、煙吸入・嗄声・煤を見落とす。
++- 全周性熱傷の末梢循環障害や胸郭拘束を再評価しない。
++- 電撃傷・化学損傷を「皮膚の見た目が小さいから軽い」と判断する。
++- 広範囲熱傷を冷やし続けて低体温にする。
++- 軽症熱傷にスルファジアジン銀などを漫然と使用し、禁忌や疼痛を確認しない。
++- 地域の搬送基準、熱傷専門施設の受け入れ体制、施設プロトコルを確認せず一人で抱える。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[ショック患者を見たら最初に何をするか]]
++- 関連ノート候補: 電撃傷の初期対応、化学損傷の除染、熱傷の初期輸液、気道熱傷の評価、破傷風予防。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「外傷・熱傷・中毒」配下の記事として追加候補。
++- `content/00_MOC/MOC｜外科・整形・皮膚.md` に皮膚外傷・熱傷の関連記事として追加候補。
++
++## 参考文献
++
++[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
++
++[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
++
++[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
++
++[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
++
++[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
++
++[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
++
++[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
++
++[8] 厚生労働省. 救急医療. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本熱傷学会、日本皮膚科学会、日本赤十字社、PMDA、ABA、BMJ、StatPearls、厚生労働省資料を確認。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7d1eb99103f7e0c32d0f4c834c4382b634c5a65c
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+@@ -0,0 +1,157 @@
++---
++title: "熱傷患者の重症度はどう評価するか"
++description: "熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、救急外来で搬送・入院・専門施設相談の必要性を判断する。"
++aliases:
++  - "熱傷重症度評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "熱傷患者の重症度はどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 熱傷患者の重症度はどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・救急科・形成外科・熱傷専門施設に相談してください。
++
++## クリニカルクエスチョン
++
++熱傷患者を診たとき、熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、搬送・入院・専門施設相談の必要性をどう判断するか。
++
++## まず結論
++
++- 重症度は **面積だけで決めない**。最初にABCDEで生命危機を拾い、次に「II度以上の%TBSA」「深達度」「重要部位」「気道損傷」「特殊熱傷」「患者背景」を並列に評価する [1,2,5]。
++- 面積評価ではI度熱傷を%TBSAに含めず、II度以上を数える。成人の中等度から広範囲熱傷は9の法則、小児や精密評価はLund-Browder、散在・小範囲は手掌法を使う [1,6,7]。
++- 専門施設相談を急ぐ目安は、成人の部分層熱傷10%以上、全層熱傷、顔・手・足・会陰・大関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、外傷合併、基礎疾患、小児・高齢者である [1,5]。
++- 日本熱傷学会2021版では、従来のArtz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、外傷合併、電撃傷を重症熱傷として示す一方、ABLS/ABAはII度10%TBSA超から熱傷センター紹介を考える [1,5]。
++- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
++- 日本での注意: 日本皮膚科学会2023版は軽症を含む一般診療、日本熱傷学会2021版は入院を要する重症熱傷を主対象にする。外用薬や破傷風対応はPMDA添付文書と施設プロトコルに沿って確認する [1,2,4]。
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++## 判断の型
++
++1. **先にABCDE**: 気道、呼吸、循環、意識、低体温を評価し、不安定なら面積計算より蘇生・応援要請を優先する。
++2. **II度以上の面積を見積もる**: I度の発赤だけの部分は含めない。成人は9の法則、小児はLund-Browder、散在する小熱傷は患者の手掌を目安にする [1,6,7]。
++3. **深さを仮判定し、再評価前提にする**: 浅達性II度は湿潤・疼痛・水疱、深達性II度は蒼白・痛み低下、III度は革様・白色/褐色/黒色・知覚低下を目安にする。受傷直後は過小評価も過大評価も起こる [1,5]。
++4. **部位を確認する**: 顔面、手、足、会陰、外陰部、大関節、全周性四肢・胸郭は、面積が小さくても機能障害や循環・換気障害のリスクとして扱う [1,5]。
++5. **気道損傷・特殊熱傷を別枠で拾う**: 煙吸入、嗄声、煤、顔面熱傷、閉鎖空間火災、化学損傷、電撃傷、外傷合併は、皮膚面積とは独立して高リスクである [1,5]。
++6. **患者背景で閾値を下げる**: 小児、高齢者、妊娠、糖尿病、免疫不全、心肺腎疾患、抗凝固薬、独居・セルフケア困難では、少面積でも入院・専門相談を考える [1,5]。
++
++## 初期対応
++
++- **安全確保**: 熱源、煙、化学物質、電気、救助者安全を確認する。化学損傷は原因物質と曝露時間を確認し、除染・洗浄を施設手順で進める。
++- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
++- **衣類・装身具**: 付着していない衣類、指輪、時計は早めに外す。皮膚に固着した衣類は無理に剥がさない。
++- **清潔被覆**: 水疱を不用意につぶさず、清潔な布やドレッシングで覆う。軟膏・油・消毒薬を自己判断で塗り込まない。
++- **疼痛、破傷風、再評価**: 鎮痛、破傷風ワクチン歴、バイタル、尿量、末梢循環、疼痛の変化を再評価する。輸液、挿管、減張切開、手術適応は上級医と施設方針で決める。
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状況 | なぜ重要か | 手がかり |
++|---|---|---|---|
++| 高 | 気道損傷 | 皮膚所見が軽くても遅れて気道浮腫・呼吸不全に進むことがある | 閉鎖空間火災、煙吸入、顔面熱傷、鼻毛焦げ、煤、嗄声、咳、喘鳴、SpO2低下 |
++| 高 | 全周性四肢熱傷 | 浮腫で末梢循環障害を起こす | 強い腫脹、疼痛増悪、冷感、しびれ、毛細血管再充満遅延、脈拍低下 |
++| 高 | 全周性胸郭熱傷 | 焼痂で換気が制限される | 胸郭拡張不良、努力呼吸、換気量低下 |
++| 高 | 化学損傷・電撃傷 | 表面所見より深部損傷が強いことがある | 原因物質、曝露時間、通電経路、意識消失、不整脈、筋肉痛、外傷合併 |
++| 中 | 虐待・自傷・ネグレクト | 再受傷リスクと社会的介入が必要 | 受傷機転が不自然、境界明瞭な浸漬熱傷、受診遅延、多発外傷 |
++| 中 | 低温熱傷 | 小さく見えて深いことがある | 湯たんぽ、カイロ、電気毛布、長時間圧迫 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識、体温 | ABCDEと低体温の評価 | SpO2だけでは一酸化炭素中毒を除外できない |
++| %TBSAの記録 | 輸液・入院・搬送判断 | I度は含めない。小児では成人の9の法則をそのまま使わない |
++| 血液ガス、乳酸、COHb | 煙吸入、一酸化炭素中毒、循環不全の評価 | 閉鎖空間火災では早めに検討する |
++| CBC、生化学、凝固、CK、尿検査 | 広範囲熱傷、電撃傷、外傷合併、腎障害評価 | 電撃傷では横紋筋融解と不整脈を意識する |
++| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
++| 心電図 | 電撃傷、意識消失、不整脈、胸部症状 | 高電圧、落雷、失神、胸痛ではモニターを考える |
++
++## 治療・マネジメント
++
++- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
++- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
++- **輸液**: 広範囲熱傷ではParkland式などで初期量を見積もるが、尿量や循環動態で調整する。過剰輸液は肺水腫や腹部コンパートメント症候群につながりうるため、式は開始点であり固定量ではない [1,6]。
++- **気道**: 進行する顔面・咽頭浮腫、嗄声、喘鳴、呼吸仕事量増大、意識障害、広範囲顔面熱傷では、挿管困難化の前に上級医・麻酔科・救急科へ相談する。
++- **局所治療**: 創部は清潔に覆い、疼痛を抑え、感染徴候と深達度変化を再評価する。外用薬は熱傷の深さ、感染リスク、疼痛、禁忌を踏まえ、施設プロトコルに従う。
++- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
++
++## 図解
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「外来でよい軽症」か、「入院・専門施設相談が必要」か。
++- %TBSAの見積もりにI度を含めていないか。小児で成人の9の法則を誤用していないか。
++- 顔面・手・足・会陰・関節・全周性など、面積以外で重く見る部位がないか。
++- 気道損傷、CO中毒、化学損傷、電撃傷、外傷合併をどう除外・評価するか。
++- 輸液開始、尿量目標、鎮痛、破傷風対応、局所治療、搬送先選定を誰が最終判断するか。
++- 小児、高齢者、妊娠、糖尿病、免疫不全、独居などで入院閾値を下げるべきか。
++
++## 患者説明
++
++- 「やけどは広さだけでなく、深さ、場所、煙を吸った可能性、年齢や持病で重症度が変わります。」
++- 「赤いだけの浅いやけどは面積計算に含めませんが、水ぶくれ以上の部分は広さを測って、点滴や入院が必要か判断します。」
++- 「顔、手、足、陰部、関節、ぐるっと一周するやけどは、面積が小さくても後遺症やむくみに注意が必要です。」
++- 「煙を吸っている可能性がある場合、あとから喉が腫れたり呼吸が悪くなることがあるため、慎重に観察します。」
++- 「自己判断で軟膏、油、消毒薬を塗ると評価や治療の妨げになることがあります。医療者が創を確認してから処置を決めます。」
++
++## ピットフォール
++
++- I度熱傷を%TBSAに含めて、重症度や輸液量を過大評価する。
++- 小児に成人の9の法則をそのまま使う。
++- 顔面熱傷が軽く見えるため、煙吸入・嗄声・煤を見落とす。
++- 全周性熱傷の末梢循環障害や胸郭拘束を再評価しない。
++- 電撃傷・化学損傷を「皮膚の見た目が小さいから軽い」と判断する。
++- 広範囲熱傷を冷やし続けて低体温にする。
++- 軽症熱傷にスルファジアジン銀などを漫然と使用し、禁忌や疼痛を確認しない。
++- 地域の搬送基準、熱傷専門施設の受け入れ体制、施設プロトコルを確認せず一人で抱える。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[ショック患者を見たら最初に何をするか]]
++- 関連ノート候補: 電撃傷の初期対応、化学損傷の除染、熱傷の初期輸液、気道熱傷の評価、破傷風予防。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「外傷・熱傷・中毒」配下の記事として追加候補。
++- `content/00_MOC/MOC｜外科・整形・皮膚.md` に皮膚外傷・熱傷の関連記事として追加候補。
++
++## 参考文献
++
++[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
++
++[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
++
++[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
++
++[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
++
++[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
++
++[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
++
++[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
++
++[8] 厚生労働省. 救急医療. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本熱傷学会、日本皮膚科学会、日本赤十字社、PMDA、ABA、BMJ、StatPearls、厚生労働省資料を確認。
+
+codex
+本文を作成しました。次に、画像リンクの実在、標準見出し、引用番号と参考文献の対応、文字化けの混入がないかを機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Test-Path -LiteralPath 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\熱傷患者の重症度はどう評価するか.md'; Get-ChildItem -LiteralPath 'content\\assets\\diagrams\\熱傷患者の重症度はどう評価するか' -File | Select-Object Name,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"縺|繧|逕|蜊|譁|谿|mojibake|SVG|Mermaid|Graphviz|PlantUML|Canvas|ASCII\" 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\熱傷患者の重症度はどう評価するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^## |''^# |!'"\\[|"'^'"\\[[0-9]+\\]|\\[[0-9]+\\]\" 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\熱傷患者の重症度はどう評価するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 822ms:
+19:# 熱傷患者の重症度はどう評価するか
+23:## クリニカルクエスチョン
+27:## まず結論
+33:- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
+36:![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
+38:## 判断の型
+47:## 初期対応
+50:- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
+55:![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
+57:## 鑑別・見逃し
+68:## 検査
+76:| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
+79:## 治療・マネジメント
+81:- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
+82:- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
+86:- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
+88:## 図解
+90:![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
+92:![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
+94:![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
+96:## 指導医に確認するポイント
+105:## 患者説明
+113:## ピットフォール
+124:## 関連ノート
+132:## MOC更新候補
+137:## 参考文献
+139:[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
+141:[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
+143:[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
+145:[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
+147:[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
+149:[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
+151:[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
+153:[8] 厚生労働省. 救急医療. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
+155:## 更新ログ
+
+ exited 1 in 825ms:
+2026-04-27T10:47:34.055323Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.8 seconds
+Output:
+
+ succeeded in 943ms:
+True
+
+Name                     Length
+----                     ------
+熱傷患者の重症度はどう評価するか_01.png 1454666
+熱傷患者の重症度はどう評価するか_02.png 1318576
+熱傷患者の重症度はどう評価するか_03.png 1405636
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7d1eb99103f7e0c32d0f4c834c4382b634c5a65c
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+@@ -0,0 +1,157 @@
++---
++title: "熱傷患者の重症度はどう評価するか"
++description: "熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、救急外来で搬送・入院・専門施設相談の必要性を判断する。"
++aliases:
++  - "熱傷重症度評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "熱傷患者の重症度はどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 熱傷患者の重症度はどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・救急科・形成外科・熱傷専門施設に相談してください。
++
++## クリニカルクエスチョン
++
++熱傷患者を診たとき、熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、搬送・入院・専門施設相談の必要性をどう判断するか。
++
++## まず結論
++
++- 重症度は **面積だけで決めない**。最初にABCDEで生命危機を拾い、次に「II度以上の%TBSA」「深達度」「重要部位」「気道損傷」「特殊熱傷」「患者背景」を並列に評価する [1,2,5]。
++- 面積評価ではI度熱傷を%TBSAに含めず、II度以上を数える。成人の中等度から広範囲熱傷は9の法則、小児や精密評価はLund-Browder、散在・小範囲は手掌法を使う [1,6,7]。
++- 専門施設相談を急ぐ目安は、成人の部分層熱傷10%以上、全層熱傷、顔・手・足・会陰・大関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、外傷合併、基礎疾患、小児・高齢者である [1,5]。
++- 日本熱傷学会2021版では、従来のArtz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、外傷合併、電撃傷を重症熱傷として示す一方、ABLS/ABAはII度10%TBSA超から熱傷センター紹介を考える [1,5]。
++- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
++- 日本での注意: 日本皮膚科学会2023版は軽症を含む一般診療、日本熱傷学会2021版は入院を要する重症熱傷を主対象にする。外用薬や破傷風対応はPMDA添付文書と施設プロトコルに沿って確認する [1,2,4]。
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++## 判断の型
++
++1. **先にABCDE**: 気道、呼吸、循環、意識、低体温を評価し、不安定なら面積計算より蘇生・応援要請を優先する。
++2. **II度以上の面積を見積もる**: I度の発赤だけの部分は含めない。成人は9の法則、小児はLund-Browder、散在する小熱傷は患者の手掌を目安にする [1,6,7]。
++3. **深さを仮判定し、再評価前提にする**: 浅達性II度は湿潤・疼痛・水疱、深達性II度は蒼白・痛み低下、III度は革様・白色/褐色/黒色・知覚低下を目安にする。受傷直後は過小評価も過大評価も起こる [1,5]。
++4. **部位を確認する**: 顔面、手、足、会陰、外陰部、大関節、全周性四肢・胸郭は、面積が小さくても機能障害や循環・換気障害のリスクとして扱う [1,5]。
++5. **気道損傷・特殊熱傷を別枠で拾う**: 煙吸入、嗄声、煤、顔面熱傷、閉鎖空間火災、化学損傷、電撃傷、外傷合併は、皮膚面積とは独立して高リスクである [1,5]。
++6. **患者背景で閾値を下げる**: 小児、高齢者、妊娠、糖尿病、免疫不全、心肺腎疾患、抗凝固薬、独居・セルフケア困難では、少面積でも入院・専門相談を考える [1,5]。
++
++## 初期対応
++
++- **安全確保**: 熱源、煙、化学物質、電気、救助者安全を確認する。化学損傷は原因物質と曝露時間を確認し、除染・洗浄を施設手順で進める。
++- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
++- **衣類・装身具**: 付着していない衣類、指輪、時計は早めに外す。皮膚に固着した衣類は無理に剥がさない。
++- **清潔被覆**: 水疱を不用意につぶさず、清潔な布やドレッシングで覆う。軟膏・油・消毒薬を自己判断で塗り込まない。
++- **疼痛、破傷風、再評価**: 鎮痛、破傷風ワクチン歴、バイタル、尿量、末梢循環、疼痛の変化を再評価する。輸液、挿管、減張切開、手術適応は上級医と施設方針で決める。
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状況 | なぜ重要か | 手がかり |
++|---|---|---|---|
++| 高 | 気道損傷 | 皮膚所見が軽くても遅れて気道浮腫・呼吸不全に進むことがある | 閉鎖空間火災、煙吸入、顔面熱傷、鼻毛焦げ、煤、嗄声、咳、喘鳴、SpO2低下 |
++| 高 | 全周性四肢熱傷 | 浮腫で末梢循環障害を起こす | 強い腫脹、疼痛増悪、冷感、しびれ、毛細血管再充満遅延、脈拍低下 |
++| 高 | 全周性胸郭熱傷 | 焼痂で換気が制限される | 胸郭拡張不良、努力呼吸、換気量低下 |
++| 高 | 化学損傷・電撃傷 | 表面所見より深部損傷が強いことがある | 原因物質、曝露時間、通電経路、意識消失、不整脈、筋肉痛、外傷合併 |
++| 中 | 虐待・自傷・ネグレクト | 再受傷リスクと社会的介入が必要 | 受傷機転が不自然、境界明瞭な浸漬熱傷、受診遅延、多発外傷 |
++| 中 | 低温熱傷 | 小さく見えて深いことがある | 湯たんぽ、カイロ、電気毛布、長時間圧迫 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識、体温 | ABCDEと低体温の評価 | SpO2だけでは一酸化炭素中毒を除外できない |
++| %TBSAの記録 | 輸液・入院・搬送判断 | I度は含めない。小児では成人の9の法則をそのまま使わない |
++| 血液ガス、乳酸、COHb | 煙吸入、一酸化炭素中毒、循環不全の評価 | 閉鎖空間火災では早めに検討する |
++| CBC、生化学、凝固、CK、尿検査 | 広範囲熱傷、電撃傷、外傷合併、腎障害評価 | 電撃傷では横紋筋融解と不整脈を意識する |
++| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
++| 心電図 | 電撃傷、意識消失、不整脈、胸部症状 | 高電圧、落雷、失神、胸痛ではモニターを考える |
++
++## 治療・マネジメント
++
++- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
++- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
++- **輸液**: 広範囲熱傷ではParkland式などで初期量を見積もるが、尿量や循環動態で調整する。過剰輸液は肺水腫や腹部コンパートメント症候群につながりうるため、式は開始点であり固定量ではない [1,6]。
++- **気道**: 進行する顔面・咽頭浮腫、嗄声、喘鳴、呼吸仕事量増大、意識障害、広範囲顔面熱傷では、挿管困難化の前に上級医・麻酔科・救急科へ相談する。
++- **局所治療**: 創部は清潔に覆い、疼痛を抑え、感染徴候と深達度変化を再評価する。外用薬は熱傷の深さ、感染リスク、疼痛、禁忌を踏まえ、施設プロトコルに従う。
++- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
++
++## 図解
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「外来でよい軽症」か、「入院・専門施設相談が必要」か。
++- %TBSAの見積もりにI度を含めていないか。小児で成人の9の法則を誤用していないか。
++- 顔面・手・足・会陰・関節・全周性など、面積以外で重く見る部位がないか。
++- 気道損傷、CO中毒、化学損傷、電撃傷、外傷合併をどう除外・評価するか。
++- 輸液開始、尿量目標、鎮痛、破傷風対応、局所治療、搬送先選定を誰が最終判断するか。
++- 小児、高齢者、妊娠、糖尿病、免疫不全、独居などで入院閾値を下げるべきか。
++
++## 患者説明
++
++- 「やけどは広さだけでなく、深さ、場所、煙を吸った可能性、年齢や持病で重症度が変わります。」
++- 「赤いだけの浅いやけどは面積計算に含めませんが、水ぶくれ以上の部分は広さを測って、点滴や入院が必要か判断します。」
++- 「顔、手、足、陰部、関節、ぐるっと一周するやけどは、面積が小さくても後遺症やむくみに注意が必要です。」
++- 「煙を吸っている可能性がある場合、あとから喉が腫れたり呼吸が悪くなることがあるため、慎重に観察します。」
++- 「自己判断で軟膏、油、消毒薬を塗ると評価や治療の妨げになることがあります。医療者が創を確認してから処置を決めます。」
++
++## ピットフォール
++
++- I度熱傷を%TBSAに含めて、重症度や輸液量を過大評価する。
++- 小児に成人の9の法則をそのまま使う。
++- 顔面熱傷が軽く見えるため、煙吸入・嗄声・煤を見落とす。
++- 全周性熱傷の末梢循環障害や胸郭拘束を再評価しない。
++- 電撃傷・化学損傷を「皮膚の見た目が小さいから軽い」と判断する。
++- 広範囲熱傷を冷やし続けて低体温にする。
++- 軽症熱傷にスルファジアジン銀などを漫然と使用し、禁忌や疼痛を確認しない。
++- 地域の搬送基準、熱傷専門施設の受け入れ体制、施設プロトコルを確認せず一人で抱える。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[ショック患者を見たら最初に何をするか]]
++- 関連ノート候補: 電撃傷の初期対応、化学損傷の除染、熱傷の初期輸液、気道熱傷の評価、破傷風予防。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「外傷・熱傷・中毒」配下の記事として追加候補。
++- `content/00_MOC/MOC｜外科・整形・皮膚.md` に皮膚外傷・熱傷の関連記事として追加候補。
++
++## 参考文献
++
++[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
++
++[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
++
++[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
++
++[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
++
++[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
++
++[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
++
++[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
++
++[8] 厚生労働省. 救急医療. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本熱傷学会、日本皮膚科学会、日本赤十字社、PMDA、ABA、BMJ、StatPearls、厚生労働省資料を確認。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md' -TotalCount 180" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 556ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 逶ｮ逧・
+遐比ｿｮ蛹ｻ蜷代￠繧ｯ繝ｪ繝九き繝ｫ繧ｯ繧ｨ繧ｹ繝√Ι繝ｳ繝弱・繝医ｒ縲＾bsidian / Quartz 縺ｧ蜈ｬ髢九〒縺阪ｋ迥ｶ諷九°遒ｺ隱阪☆繧九・
+## 繝√ぉ繝・け鬆・岼
+
+- frontmatter 縺梧ｨ呎ｺ門ｽ｢蠑上°縲・- 蠢・郁ｦ句・縺励′謠・▲縺ｦ縺・ｋ縺九・- 蛹ｻ逋ょｮ牙・縺ｮ蜈崎ｲｬ繝ｻ逶ｸ隲・｡ｨ迴ｾ縺後≠繧九°縲・- 縲後∪縺夂ｵ占ｫ悶阪′縺ゅｋ縺九・- 縲碁荘蛻･繝ｻ隕矩・＠縲阪梧欠蟆主現縺ｫ遒ｺ隱阪☆繧九・繧､繝ｳ繝医阪後ヴ繝・ヨ繝輔か繝ｼ繝ｫ縲阪′遨ｺ縺ｧ縺ｪ縺・°縲・- 譛ｬ譁・ｸｭ蠑慕畑縺ｨ蜿り・枚迪ｮ逡ｪ蜿ｷ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・- 蜿り・枚迪ｮ縺ｫURL縺ｾ縺溘・DOI縺後≠繧九°縲・- 譛ｪ菴懈・繝弱・繝医∈縺ｮ wikilink 縺後↑縺・°縲・- Obsidian/Quartz縺ｧ謇ｱ縺・↓縺上＞繝代せ繧・ｷｻ莉伜盾辣ｧ縺後↑縺・°縲・- 譁・ｭ怜喧縺代［ojibake縲∬ｪｭ繧√↑縺・律譛ｬ隱槭′豺ｷ蜈･縺励※縺・↑縺・°縲・- `$imagegen` 縺ｧ逕滓・縺励◆髢｢騾｣蝗ｳ隗｣縺・-3蛟九≠繧翫～content/assets/diagrams/` 驟堺ｸ九・螳溷惠繝輔ぃ繧､繝ｫ繧貞盾辣ｧ縺励※縺・ｋ縺九・- 蝗ｳ隗｣縺悟ｿ・★ `$imagegen` 逕ｱ譚･縺ｮPNG/WebP/JPEG繝ｩ繧ｹ繧ｿ繝ｼ逕ｻ蜒上↓縺ｪ縺｣縺ｦ縺・ｋ縺九・- SVG縲｀ermaid縲？TML/CSS縲，anvas縲；raphviz縲￣lantUML縲｀arkdown陦ｨ縲√◎縺ｮ莉悶さ繝ｼ繝峨ロ繧､繝・ぅ繝・繝吶け繧ｿ繝ｼ蝗ｳ隗｣縺梧ｷｷ蜈･縺励※縺・↑縺・°縲・- 譌･譛ｬ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ繝ｻ蝓ｺ貅悶・蜈ｬ逧・ｳ・侭縺ｨ縲∬恭隱槫恟縺ｾ縺溘・蝗ｽ髫幄ｳ・侭縺ｮ荳｡譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺・ｋ縺九・
+## 蜃ｺ蜉帛ｽ｢蠑・
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7d1eb99103f7e0c32d0f4c834c4382b634c5a65c
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+@@ -0,0 +1,157 @@
++---
++title: "熱傷患者の重症度はどう評価するか"
++description: "熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、救急外来で搬送・入院・専門施設相談の必要性を判断する。"
++aliases:
++  - "熱傷重症度評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "熱傷患者の重症度はどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 熱傷患者の重症度はどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・救急科・形成外科・熱傷専門施設に相談してください。
++
++## クリニカルクエスチョン
++
++熱傷患者を診たとき、熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、搬送・入院・専門施設相談の必要性をどう判断するか。
++
++## まず結論
++
++- 重症度は **面積だけで決めない**。最初にABCDEで生命危機を拾い、次に「II度以上の%TBSA」「深達度」「重要部位」「気道損傷」「特殊熱傷」「患者背景」を並列に評価する [1,2,5]。
++- 面積評価ではI度熱傷を%TBSAに含めず、II度以上を数える。成人の中等度から広範囲熱傷は9の法則、小児や精密評価はLund-Browder、散在・小範囲は手掌法を使う [1,6,7]。
++- 専門施設相談を急ぐ目安は、成人の部分層熱傷10%以上、全層熱傷、顔・手・足・会陰・大関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、外傷合併、基礎疾患、小児・高齢者である [1,5]。
++- 日本熱傷学会2021版では、従来のArtz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、外傷合併、電撃傷を重症熱傷として示す一方、ABLS/ABAはII度10%TBSA超から熱傷センター紹介を考える [1,5]。
++- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
++- 日本での注意: 日本皮膚科学会2023版は軽症を含む一般診療、日本熱傷学会2021版は入院を要する重症熱傷を主対象にする。外用薬や破傷風対応はPMDA添付文書と施設プロトコルに沿って確認する [1,2,4]。
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++## 判断の型
++
++1. **先にABCDE**: 気道、呼吸、循環、意識、低体温を評価し、不安定なら面積計算より蘇生・応援要請を優先する。
++2. **II度以上の面積を見積もる**: I度の発赤だけの部分は含めない。成人は9の法則、小児はLund-Browder、散在する小熱傷は患者の手掌を目安にする [1,6,7]。
++3. **深さを仮判定し、再評価前提にする**: 浅達性II度は湿潤・疼痛・水疱、深達性II度は蒼白・痛み低下、III度は革様・白色/褐色/黒色・知覚低下を目安にする。受傷直後は過小評価も過大評価も起こる [1,5]。
++4. **部位を確認する**: 顔面、手、足、会陰、外陰部、大関節、全周性四肢・胸郭は、面積が小さくても機能障害や循環・換気障害のリスクとして扱う [1,5]。
++5. **気道損傷・特殊熱傷を別枠で拾う**: 煙吸入、嗄声、煤、顔面熱傷、閉鎖空間火災、化学損傷、電撃傷、外傷合併は、皮膚面積とは独立して高リスクである [1,5]。
++6. **患者背景で閾値を下げる**: 小児、高齢者、妊娠、糖尿病、免疫不全、心肺腎疾患、抗凝固薬、独居・セルフケア困難では、少面積でも入院・専門相談を考える [1,5]。
++
++## 初期対応
++
++- **安全確保**: 熱源、煙、化学物質、電気、救助者安全を確認する。化学損傷は原因物質と曝露時間を確認し、除染・洗浄を施設手順で進める。
++- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
++- **衣類・装身具**: 付着していない衣類、指輪、時計は早めに外す。皮膚に固着した衣類は無理に剥がさない。
++- **清潔被覆**: 水疱を不用意につぶさず、清潔な布やドレッシングで覆う。軟膏・油・消毒薬を自己判断で塗り込まない。
++- **疼痛、破傷風、再評価**: 鎮痛、破傷風ワクチン歴、バイタル、尿量、末梢循環、疼痛の変化を再評価する。輸液、挿管、減張切開、手術適応は上級医と施設方針で決める。
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状況 | なぜ重要か | 手がかり |
++|---|---|---|---|
++| 高 | 気道損傷 | 皮膚所見が軽くても遅れて気道浮腫・呼吸不全に進むことがある | 閉鎖空間火災、煙吸入、顔面熱傷、鼻毛焦げ、煤、嗄声、咳、喘鳴、SpO2低下 |
++| 高 | 全周性四肢熱傷 | 浮腫で末梢循環障害を起こす | 強い腫脹、疼痛増悪、冷感、しびれ、毛細血管再充満遅延、脈拍低下 |
++| 高 | 全周性胸郭熱傷 | 焼痂で換気が制限される | 胸郭拡張不良、努力呼吸、換気量低下 |
++| 高 | 化学損傷・電撃傷 | 表面所見より深部損傷が強いことがある | 原因物質、曝露時間、通電経路、意識消失、不整脈、筋肉痛、外傷合併 |
++| 中 | 虐待・自傷・ネグレクト | 再受傷リスクと社会的介入が必要 | 受傷機転が不自然、境界明瞭な浸漬熱傷、受診遅延、多発外傷 |
++| 中 | 低温熱傷 | 小さく見えて深いことがある | 湯たんぽ、カイロ、電気毛布、長時間圧迫 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識、体温 | ABCDEと低体温の評価 | SpO2だけでは一酸化炭素中毒を除外できない |
++| %TBSAの記録 | 輸液・入院・搬送判断 | I度は含めない。小児では成人の9の法則をそのまま使わない |
++| 血液ガス、乳酸、COHb | 煙吸入、一酸化炭素中毒、循環不全の評価 | 閉鎖空間火災では早めに検討する |
++| CBC、生化学、凝固、CK、尿検査 | 広範囲熱傷、電撃傷、外傷合併、腎障害評価 | 電撃傷では横紋筋融解と不整脈を意識する |
++| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
++| 心電図 | 電撃傷、意識消失、不整脈、胸部症状 | 高電圧、落雷、失神、胸痛ではモニターを考える |
++
++## 治療・マネジメント
++
++- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
++- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
++- **輸液**: 広範囲熱傷ではParkland式などで初期量を見積もるが、尿量や循環動態で調整する。過剰輸液は肺水腫や腹部コンパートメント症候群につながりうるため、式は開始点であり固定量ではない [1,6]。
++- **気道**: 進行する顔面・咽頭浮腫、嗄声、喘鳴、呼吸仕事量増大、意識障害、広範囲顔面熱傷では、挿管困難化の前に上級医・麻酔科・救急科へ相談する。
++- **局所治療**: 創部は清潔に覆い、疼痛を抑え、感染徴候と深達度変化を再評価する。外用薬は熱傷の深さ、感染リスク、疼痛、禁忌を踏まえ、施設プロトコルに従う。
++- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
++
++## 図解
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「外来でよい軽症」か、「入院・専門施設相談が必要」か。
++- %TBSAの見積もりにI度を含めていないか。小児で成人の9の法則を誤用していないか。
++- 顔面・手・足・会陰・関節・全周性など、面積以外で重く見る部位がないか。
++- 気道損傷、CO中毒、化学損傷、電撃傷、外傷合併をどう除外・評価するか。
++- 輸液開始、尿量目標、鎮痛、破傷風対応、局所治療、搬送先選定を誰が最終判断するか。
++- 小児、高齢者、妊娠、糖尿病、免疫不全、独居などで入院閾値を下げるべきか。
++
++## 患者説明
++
++- 「やけどは広さだけでなく、深さ、場所、煙を吸った可能性、年齢や持病で重症度が変わります。」
++- 「赤いだけの浅いやけどは面積計算に含めませんが、水ぶくれ以上の部分は広さを測って、点滴や入院が必要か判断します。」
++- 「顔、手、足、陰部、関節、ぐるっと一周するやけどは、面積が小さくても後遺症やむくみに注意が必要です。」
++- 「煙を吸っている可能性がある場合、あとから喉が腫れたり呼吸が悪くなることがあるため、慎重に観察します。」
++- 「自己判断で軟膏、油、消毒薬を塗ると評価や治療の妨げになることがあります。医療者が創を確認してから処置を決めます。」
++
++## ピットフォール
++
++- I度熱傷を%TBSAに含めて、重症度や輸液量を過大評価する。
++- 小児に成人の9の法則をそのまま使う。
++- 顔面熱傷が軽く見えるため、煙吸入・嗄声・煤を見落とす。
++- 全周性熱傷の末梢循環障害や胸郭拘束を再評価しない。
++- 電撃傷・化学損傷を「皮膚の見た目が小さいから軽い」と判断する。
++- 広範囲熱傷を冷やし続けて低体温にする。
++- 軽症熱傷にスルファジアジン銀などを漫然と使用し、禁忌や疼痛を確認しない。
++- 地域の搬送基準、熱傷専門施設の受け入れ体制、施設プロトコルを確認せず一人で抱える。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[ショック患者を見たら最初に何をするか]]
++- 関連ノート候補: 電撃傷の初期対応、化学損傷の除染、熱傷の初期輸液、気道熱傷の評価、破傷風予防。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「外傷・熱傷・中毒」配下の記事として追加候補。
++- `content/00_MOC/MOC｜外科・整形・皮膚.md` に皮膚外傷・熱傷の関連記事として追加候補。
++
++## 参考文献
++
++[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
++
++[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
++
++[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
++
++[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
++
++[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
++
++[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
++
++[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
++
++[8] 厚生労働省. 救急医療. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本熱傷学会、日本皮膚科学会、日本赤十字社、PMDA、ABA、BMJ、StatPearls、厚生労働省資料を確認。
+
+codex
+公開前チェック用スキルの項目に沿って見ると、未対応になりやすいのは「未引用の参考文献」と「画像リンク」です。未引用だった厚労省資料は本文参考文献から外し、最終報告の確認ソースとして扱います。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\外傷・熱傷・中毒\熱傷患者の重症度はどう評価するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..129223173455e8c33149ed96ba3d5334f207d475
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+@@ -0,0 +1,155 @@
++---
++title: "熱傷患者の重症度はどう評価するか"
++description: "熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、救急外来で搬送・入院・専門施設相談の必要性を判断する。"
++aliases:
++  - "熱傷重症度評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "熱傷患者の重症度はどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 熱傷患者の重症度はどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・救急科・形成外科・熱傷専門施設に相談してください。
++
++## クリニカルクエスチョン
++
++熱傷患者を診たとき、熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、搬送・入院・専門施設相談の必要性をどう判断するか。
++
++## まず結論
++
++- 重症度は **面積だけで決めない**。最初にABCDEで生命危機を拾い、次に「II度以上の%TBSA」「深達度」「重要部位」「気道損傷」「特殊熱傷」「患者背景」を並列に評価する [1,2,5]。
++- 面積評価ではI度熱傷を%TBSAに含めず、II度以上を数える。成人の中等度から広範囲熱傷は9の法則、小児や精密評価はLund-Browder、散在・小範囲は手掌法を使う [1,6,7]。
++- 専門施設相談を急ぐ目安は、成人の部分層熱傷10%以上、全層熱傷、顔・手・足・会陰・大関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、外傷合併、基礎疾患、小児・高齢者である [1,5]。
++- 日本熱傷学会2021版では、従来のArtz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、外傷合併、電撃傷を重症熱傷として示す一方、ABLS/ABAはII度10%TBSA超から熱傷センター紹介を考える [1,5]。
++- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
++- 日本での注意: 日本皮膚科学会2023版は軽症を含む一般診療、日本熱傷学会2021版は入院を要する重症熱傷を主対象にする。外用薬や破傷風対応はPMDA添付文書と施設プロトコルに沿って確認する [1,2,4]。
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++## 判断の型
++
++1. **先にABCDE**: 気道、呼吸、循環、意識、低体温を評価し、不安定なら面積計算より蘇生・応援要請を優先する。
++2. **II度以上の面積を見積もる**: I度の発赤だけの部分は含めない。成人は9の法則、小児はLund-Browder、散在する小熱傷は患者の手掌を目安にする [1,6,7]。
++3. **深さを仮判定し、再評価前提にする**: 浅達性II度は湿潤・疼痛・水疱、深達性II度は蒼白・痛み低下、III度は革様・白色/褐色/黒色・知覚低下を目安にする。受傷直後は過小評価も過大評価も起こる [1,5]。
++4. **部位を確認する**: 顔面、手、足、会陰、外陰部、大関節、全周性四肢・胸郭は、面積が小さくても機能障害や循環・換気障害のリスクとして扱う [1,5]。
++5. **気道損傷・特殊熱傷を別枠で拾う**: 煙吸入、嗄声、煤、顔面熱傷、閉鎖空間火災、化学損傷、電撃傷、外傷合併は、皮膚面積とは独立して高リスクである [1,5]。
++6. **患者背景で閾値を下げる**: 小児、高齢者、妊娠、糖尿病、免疫不全、心肺腎疾患、抗凝固薬、独居・セルフケア困難では、少面積でも入院・専門相談を考える [1,5]。
++
++## 初期対応
++
++- **安全確保**: 熱源、煙、化学物質、電気、救助者安全を確認する。化学損傷は原因物質と曝露時間を確認し、除染・洗浄を施設手順で進める。
++- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
++- **衣類・装身具**: 付着していない衣類、指輪、時計は早めに外す。皮膚に固着した衣類は無理に剥がさない。
++- **清潔被覆**: 水疱を不用意につぶさず、清潔な布やドレッシングで覆う。軟膏・油・消毒薬を自己判断で塗り込まない。
++- **疼痛、破傷風、再評価**: 鎮痛、破傷風ワクチン歴、バイタル、尿量、末梢循環、疼痛の変化を再評価する。輸液、挿管、減張切開、手術適応は上級医と施設方針で決める。
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状況 | なぜ重要か | 手がかり |
++|---|---|---|---|
++| 高 | 気道損傷 | 皮膚所見が軽くても遅れて気道浮腫・呼吸不全に進むことがある | 閉鎖空間火災、煙吸入、顔面熱傷、鼻毛焦げ、煤、嗄声、咳、喘鳴、SpO2低下 |
++| 高 | 全周性四肢熱傷 | 浮腫で末梢循環障害を起こす | 強い腫脹、疼痛増悪、冷感、しびれ、毛細血管再充満遅延、脈拍低下 |
++| 高 | 全周性胸郭熱傷 | 焼痂で換気が制限される | 胸郭拡張不良、努力呼吸、換気量低下 |
++| 高 | 化学損傷・電撃傷 | 表面所見より深部損傷が強いことがある | 原因物質、曝露時間、通電経路、意識消失、不整脈、筋肉痛、外傷合併 |
++| 中 | 虐待・自傷・ネグレクト | 再受傷リスクと社会的介入が必要 | 受傷機転が不自然、境界明瞭な浸漬熱傷、受診遅延、多発外傷 |
++| 中 | 低温熱傷 | 小さく見えて深いことがある | 湯たんぽ、カイロ、電気毛布、長時間圧迫 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識、体温 | ABCDEと低体温の評価 | SpO2だけでは一酸化炭素中毒を除外できない |
++| %TBSAの記録 | 輸液・入院・搬送判断 | I度は含めない。小児では成人の9の法則をそのまま使わない |
++| 血液ガス、乳酸、COHb | 煙吸入、一酸化炭素中毒、循環不全の評価 | 閉鎖空間火災では早めに検討する |
++| CBC、生化学、凝固、CK、尿検査 | 広範囲熱傷、電撃傷、外傷合併、腎障害評価 | 電撃傷では横紋筋融解と不整脈を意識する |
++| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
++| 心電図 | 電撃傷、意識消失、不整脈、胸部症状 | 高電圧、落雷、失神、胸痛ではモニターを考える |
++
++## 治療・マネジメント
++
++- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
++- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
++- **輸液**: 広範囲熱傷ではParkland式などで初期量を見積もるが、尿量や循環動態で調整する。過剰輸液は肺水腫や腹部コンパートメント症候群につながりうるため、式は開始点であり固定量ではない [1,6]。
++- **気道**: 進行する顔面・咽頭浮腫、嗄声、喘鳴、呼吸仕事量増大、意識障害、広範囲顔面熱傷では、挿管困難化の前に上級医・麻酔科・救急科へ相談する。
++- **局所治療**: 創部は清潔に覆い、疼痛を抑え、感染徴候と深達度変化を再評価する。外用薬は熱傷の深さ、感染リスク、疼痛、禁忌を踏まえ、施設プロトコルに従う。
++- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
++
++## 図解
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「外来でよい軽症」か、「入院・専門施設相談が必要」か。
++- %TBSAの見積もりにI度を含めていないか。小児で成人の9の法則を誤用していないか。
++- 顔面・手・足・会陰・関節・全周性など、面積以外で重く見る部位がないか。
++- 気道損傷、CO中毒、化学損傷、電撃傷、外傷合併をどう除外・評価するか。
++- 輸液開始、尿量目標、鎮痛、破傷風対応、局所治療、搬送先選定を誰が最終判断するか。
++- 小児、高齢者、妊娠、糖尿病、免疫不全、独居などで入院閾値を下げるべきか。
++
++## 患者説明
++
++- 「やけどは広さだけでなく、深さ、場所、煙を吸った可能性、年齢や持病で重症度が変わります。」
++- 「赤いだけの浅いやけどは面積計算に含めませんが、水ぶくれ以上の部分は広さを測って、点滴や入院が必要か判断します。」
++- 「顔、手、足、陰部、関節、ぐるっと一周するやけどは、面積が小さくても後遺症やむくみに注意が必要です。」
++- 「煙を吸っている可能性がある場合、あとから喉が腫れたり呼吸が悪くなることがあるため、慎重に観察します。」
++- 「自己判断で軟膏、油、消毒薬を塗ると評価や治療の妨げになることがあります。医療者が創を確認してから処置を決めます。」
++
++## ピットフォール
++
++- I度熱傷を%TBSAに含めて、重症度や輸液量を過大評価する。
++- 小児に成人の9の法則をそのまま使う。
++- 顔面熱傷が軽く見えるため、煙吸入・嗄声・煤を見落とす。
++- 全周性熱傷の末梢循環障害や胸郭拘束を再評価しない。
++- 電撃傷・化学損傷を「皮膚の見た目が小さいから軽い」と判断する。
++- 広範囲熱傷を冷やし続けて低体温にする。
++- 軽症熱傷にスルファジアジン銀などを漫然と使用し、禁忌や疼痛を確認しない。
++- 地域の搬送基準、熱傷専門施設の受け入れ体制、施設プロトコルを確認せず一人で抱える。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[ショック患者を見たら最初に何をするか]]
++- 関連ノート候補: 電撃傷の初期対応、化学損傷の除染、熱傷の初期輸液、気道熱傷の評価、破傷風予防。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「外傷・熱傷・中毒」配下の記事として追加候補。
++- `content/00_MOC/MOC｜外科・整形・皮膚.md` に皮膚外傷・熱傷の関連記事として追加候補。
++
++## 参考文献
++
++[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
++
++[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
++
++[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
++
++[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
++
++[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
++
++[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
++
++[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本熱傷学会、日本皮膚科学会、日本赤十字社、PMDA、ABA、BMJ、StatPearls、厚生労働省資料を確認。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..129223173455e8c33149ed96ba3d5334f207d475
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+@@ -0,0 +1,155 @@
++---
++title: "熱傷患者の重症度はどう評価するか"
++description: "熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、救急外来で搬送・入院・専門施設相談の必要性を判断する。"
++aliases:
++  - "熱傷重症度評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "熱傷患者の重症度はどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 熱傷患者の重症度はどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・救急科・形成外科・熱傷専門施設に相談してください。
++
++## クリニカルクエスチョン
++
++熱傷患者を診たとき、熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、搬送・入院・専門施設相談の必要性をどう判断するか。
++
++## まず結論
++
++- 重症度は **面積だけで決めない**。最初にABCDEで生命危機を拾い、次に「II度以上の%TBSA」「深達度」「重要部位」「気道損傷」「特殊熱傷」「患者背景」を並列に評価する [1,2,5]。
++- 面積評価ではI度熱傷を%TBSAに含めず、II度以上を数える。成人の中等度から広範囲熱傷は9の法則、小児や精密評価はLund-Browder、散在・小範囲は手掌法を使う [1,6,7]。
++- 専門施設相談を急ぐ目安は、成人の部分層熱傷10%以上、全層熱傷、顔・手・足・会陰・大関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、外傷合併、基礎疾患、小児・高齢者である [1,5]。
++- 日本熱傷学会2021版では、従来のArtz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、外傷合併、電撃傷を重症熱傷として示す一方、ABLS/ABAはII度10%TBSA超から熱傷センター紹介を考える [1,5]。
++- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
++- 日本での注意: 日本皮膚科学会2023版は軽症を含む一般診療、日本熱傷学会2021版は入院を要する重症熱傷を主対象にする。外用薬や破傷風対応はPMDA添付文書と施設プロトコルに沿って確認する [1,2,4]。
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++## 判断の型
++
++1. **先にABCDE**: 気道、呼吸、循環、意識、低体温を評価し、不安定なら面積計算より蘇生・応援要請を優先する。
++2. **II度以上の面積を見積もる**: I度の発赤だけの部分は含めない。成人は9の法則、小児はLund-Browder、散在する小熱傷は患者の手掌を目安にする [1,6,7]。
++3. **深さを仮判定し、再評価前提にする**: 浅達性II度は湿潤・疼痛・水疱、深達性II度は蒼白・痛み低下、III度は革様・白色/褐色/黒色・知覚低下を目安にする。受傷直後は過小評価も過大評価も起こる [1,5]。
++4. **部位を確認する**: 顔面、手、足、会陰、外陰部、大関節、全周性四肢・胸郭は、面積が小さくても機能障害や循環・換気障害のリスクとして扱う [1,5]。
++5. **気道損傷・特殊熱傷を別枠で拾う**: 煙吸入、嗄声、煤、顔面熱傷、閉鎖空間火災、化学損傷、電撃傷、外傷合併は、皮膚面積とは独立して高リスクである [1,5]。
++6. **患者背景で閾値を下げる**: 小児、高齢者、妊娠、糖尿病、免疫不全、心肺腎疾患、抗凝固薬、独居・セルフケア困難では、少面積でも入院・専門相談を考える [1,5]。
++
++## 初期対応
++
++- **安全確保**: 熱源、煙、化学物質、電気、救助者安全を確認する。化学損傷は原因物質と曝露時間を確認し、除染・洗浄を施設手順で進める。
++- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
++- **衣類・装身具**: 付着していない衣類、指輪、時計は早めに外す。皮膚に固着した衣類は無理に剥がさない。
++- **清潔被覆**: 水疱を不用意につぶさず、清潔な布やドレッシングで覆う。軟膏・油・消毒薬を自己判断で塗り込まない。
++- **疼痛、破傷風、再評価**: 鎮痛、破傷風ワクチン歴、バイタル、尿量、末梢循環、疼痛の変化を再評価する。輸液、挿管、減張切開、手術適応は上級医と施設方針で決める。
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状況 | なぜ重要か | 手がかり |
++|---|---|---|---|
++| 高 | 気道損傷 | 皮膚所見が軽くても遅れて気道浮腫・呼吸不全に進むことがある | 閉鎖空間火災、煙吸入、顔面熱傷、鼻毛焦げ、煤、嗄声、咳、喘鳴、SpO2低下 |
++| 高 | 全周性四肢熱傷 | 浮腫で末梢循環障害を起こす | 強い腫脹、疼痛増悪、冷感、しびれ、毛細血管再充満遅延、脈拍低下 |
++| 高 | 全周性胸郭熱傷 | 焼痂で換気が制限される | 胸郭拡張不良、努力呼吸、換気量低下 |
++| 高 | 化学損傷・電撃傷 | 表面所見より深部損傷が強いことがある | 原因物質、曝露時間、通電経路、意識消失、不整脈、筋肉痛、外傷合併 |
++| 中 | 虐待・自傷・ネグレクト | 再受傷リスクと社会的介入が必要 | 受傷機転が不自然、境界明瞭な浸漬熱傷、受診遅延、多発外傷 |
++| 中 | 低温熱傷 | 小さく見えて深いことがある | 湯たんぽ、カイロ、電気毛布、長時間圧迫 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識、体温 | ABCDEと低体温の評価 | SpO2だけでは一酸化炭素中毒を除外できない |
++| %TBSAの記録 | 輸液・入院・搬送判断 | I度は含めない。小児では成人の9の法則をそのまま使わない |
++| 血液ガス、乳酸、COHb | 煙吸入、一酸化炭素中毒、循環不全の評価 | 閉鎖空間火災では早めに検討する |
++| CBC、生化学、凝固、CK、尿検査 | 広範囲熱傷、電撃傷、外傷合併、腎障害評価 | 電撃傷では横紋筋融解と不整脈を意識する |
++| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
++| 心電図 | 電撃傷、意識消失、不整脈、胸部症状 | 高電圧、落雷、失神、胸痛ではモニターを考える |
++
++## 治療・マネジメント
++
++- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
++- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
++- **輸液**: 広範囲熱傷ではParkland式などで初期量を見積もるが、尿量や循環動態で調整する。過剰輸液は肺水腫や腹部コンパートメント症候群につながりうるため、式は開始点であり固定量ではない [1,6]。
++- **気道**: 進行する顔面・咽頭浮腫、嗄声、喘鳴、呼吸仕事量増大、意識障害、広範囲顔面熱傷では、挿管困難化の前に上級医・麻酔科・救急科へ相談する。
++- **局所治療**: 創部は清潔に覆い、疼痛を抑え、感染徴候と深達度変化を再評価する。外用薬は熱傷の深さ、感染リスク、疼痛、禁忌を踏まえ、施設プロトコルに従う。
++- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
++
++## 図解
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「外来でよい軽症」か、「入院・専門施設相談が必要」か。
++- %TBSAの見積もりにI度を含めていないか。小児で成人の9の法則を誤用していないか。
++- 顔面・手・足・会陰・関節・全周性など、面積以外で重く見る部位がないか。
++- 気道損傷、CO中毒、化学損傷、電撃傷、外傷合併をどう除外・評価するか。
++- 輸液開始、尿量目標、鎮痛、破傷風対応、局所治療、搬送先選定を誰が最終判断するか。
++- 小児、高齢者、妊娠、糖尿病、免疫不全、独居などで入院閾値を下げるべきか。
++
++## 患者説明
++
++- 「やけどは広さだけでなく、深さ、場所、煙を吸った可能性、年齢や持病で重症度が変わります。」
++- 「赤いだけの浅いやけどは面積計算に含めませんが、水ぶくれ以上の部分は広さを測って、点滴や入院が必要か判断します。」
++- 「顔、手、足、陰部、関節、ぐるっと一周するやけどは、面積が小さくても後遺症やむくみに注意が必要です。」
++- 「煙を吸っている可能性がある場合、あとから喉が腫れたり呼吸が悪くなることがあるため、慎重に観察します。」
++- 「自己判断で軟膏、油、消毒薬を塗ると評価や治療の妨げになることがあります。医療者が創を確認してから処置を決めます。」
++
++## ピットフォール
++
++- I度熱傷を%TBSAに含めて、重症度や輸液量を過大評価する。
++- 小児に成人の9の法則をそのまま使う。
++- 顔面熱傷が軽く見えるため、煙吸入・嗄声・煤を見落とす。
++- 全周性熱傷の末梢循環障害や胸郭拘束を再評価しない。
++- 電撃傷・化学損傷を「皮膚の見た目が小さいから軽い」と判断する。
++- 広範囲熱傷を冷やし続けて低体温にする。
++- 軽症熱傷にスルファジアジン銀などを漫然と使用し、禁忌や疼痛を確認しない。
++- 地域の搬送基準、熱傷専門施設の受け入れ体制、施設プロトコルを確認せず一人で抱える。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[ショック患者を見たら最初に何をするか]]
++- 関連ノート候補: 電撃傷の初期対応、化学損傷の除染、熱傷の初期輸液、気道熱傷の評価、破傷風予防。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「外傷・熱傷・中毒」配下の記事として追加候補。
++- `content/00_MOC/MOC｜外科・整形・皮膚.md` に皮膚外傷・熱傷の関連記事として追加候補。
++
++## 参考文献
++
++[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
++
++[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
++
++[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
++
++[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
++
++[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
++
++[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
++
++[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本熱傷学会、日本皮膚科学会、日本赤十字社、PMDA、ABA、BMJ、StatPearls、厚生労働省資料を確認。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$file='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\熱傷患者の重症度はどう評価するか.md'; "'$text=Get-Content -LiteralPath $file -Raw; $refs=[regex]::Matches($text,'"'(?m)"'^'"\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; $cites=[regex]::Matches($text,'"'(?<"'!''^)'"\\[(\\d+)\\]') | ForEach-Object {"'$_.Groups[1].Value} | Sort-Object -Unique; '"'refs=' + ("'$refs -join '"','); 'cites=' + ("'$cites -join '"','); 'missing_refs_for_cites=' + (("'$cites | Where-Object {$_ -notin $refs}) -join '"','); 'uncited_refs=' + (("'$refs | Where-Object {$_ -notin $cites}) -join '"',')" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$file='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\熱傷患者の重症度はどう評価するか.md'; "'$base=Split-Path -Parent (Resolve-Path -LiteralPath $file); $text=Get-Content -LiteralPath $file -Raw; [regex]::Matches($text,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)') | ForEach-Object { "'$rel=$_.Groups[1].Value; $path=Join-Path $base $rel; $resolved=[IO.Path]::GetFullPath($path); "$rel => $(Test-Path -LiteralPath $resolved) => $resolved" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"縺|繧|逕|蜊|譁|谿|�|mojibake|SVG|Mermaid|Graphviz|PlantUML|Canvas|ASCII\" 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\熱傷患者の重症度はどう評価するか.md'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "git status --short -- 'content\\01_救急・初期対応\\外傷・熱傷・中毒\\熱傷患者の重症度はどう評価するか.md' 'content\\assets\\diagrams\\熱傷患者の重症度はどう評価するか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:48:23.364417Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 0.9 seconds
+Output:
+
+ exited 1 in 904ms:
+2026-04-27T10:48:23.411314Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 950ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1026ms:
+../../assets/diagrams/辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇01.png => False => C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇01.png
+../../assets/diagrams/辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇02.png => False => C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇02.png
+../../assets/diagrams/辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇01.png => False => C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇01.png
+../../assets/diagrams/辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇02.png => False => C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇02.png
+../../assets/diagrams/辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇03.png => False => C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺・辭ｱ蛯ｷ謔｣閠・・驥咲裸蠎ｦ縺ｯ縺ｩ縺・ｩ穂ｾ｡縺吶ｋ縺祇03.png
+
+ succeeded in 1088ms:
+refs=1,2,3,4,5,6,7
+cites=1,2,3,4,5,6,7
+missing_refs_for_cites=
+uncited_refs=
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..129223173455e8c33149ed96ba3d5334f207d475
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+@@ -0,0 +1,155 @@
++---
++title: "熱傷患者の重症度はどう評価するか"
++description: "熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、救急外来で搬送・入院・専門施設相談の必要性を判断する。"
++aliases:
++  - "熱傷重症度評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "熱傷患者の重症度はどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 熱傷患者の重症度はどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・救急科・形成外科・熱傷専門施設に相談してください。
++
++## クリニカルクエスチョン
++
++熱傷患者を診たとき、熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、搬送・入院・専門施設相談の必要性をどう判断するか。
++
++## まず結論
++
++- 重症度は **面積だけで決めない**。最初にABCDEで生命危機を拾い、次に「II度以上の%TBSA」「深達度」「重要部位」「気道損傷」「特殊熱傷」「患者背景」を並列に評価する [1,2,5]。
++- 面積評価ではI度熱傷を%TBSAに含めず、II度以上を数える。成人の中等度から広範囲熱傷は9の法則、小児や精密評価はLund-Browder、散在・小範囲は手掌法を使う [1,6,7]。
++- 専門施設相談を急ぐ目安は、成人の部分層熱傷10%以上、全層熱傷、顔・手・足・会陰・大関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、外傷合併、基礎疾患、小児・高齢者である [1,5]。
++- 日本熱傷学会2021版では、従来のArtz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、外傷合併、電撃傷を重症熱傷として示す一方、ABLS/ABAはII度10%TBSA超から熱傷センター紹介を考える [1,5]。
++- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
++- 日本での注意: 日本皮膚科学会2023版は軽症を含む一般診療、日本熱傷学会2021版は入院を要する重症熱傷を主対象にする。外用薬や破傷風対応はPMDA添付文書と施設プロトコルに沿って確認する [1,2,4]。
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++## 判断の型
++
++1. **先にABCDE**: 気道、呼吸、循環、意識、低体温を評価し、不安定なら面積計算より蘇生・応援要請を優先する。
++2. **II度以上の面積を見積もる**: I度の発赤だけの部分は含めない。成人は9の法則、小児はLund-Browder、散在する小熱傷は患者の手掌を目安にする [1,6,7]。
++3. **深さを仮判定し、再評価前提にする**: 浅達性II度は湿潤・疼痛・水疱、深達性II度は蒼白・痛み低下、III度は革様・白色/褐色/黒色・知覚低下を目安にする。受傷直後は過小評価も過大評価も起こる [1,5]。
++4. **部位を確認する**: 顔面、手、足、会陰、外陰部、大関節、全周性四肢・胸郭は、面積が小さくても機能障害や循環・換気障害のリスクとして扱う [1,5]。
++5. **気道損傷・特殊熱傷を別枠で拾う**: 煙吸入、嗄声、煤、顔面熱傷、閉鎖空間火災、化学損傷、電撃傷、外傷合併は、皮膚面積とは独立して高リスクである [1,5]。
++6. **患者背景で閾値を下げる**: 小児、高齢者、妊娠、糖尿病、免疫不全、心肺腎疾患、抗凝固薬、独居・セルフケア困難では、少面積でも入院・専門相談を考える [1,5]。
++
++## 初期対応
++
++- **安全確保**: 熱源、煙、化学物質、電気、救助者安全を確認する。化学損傷は原因物質と曝露時間を確認し、除染・洗浄を施設手順で進める。
++- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
++- **衣類・装身具**: 付着していない衣類、指輪、時計は早めに外す。皮膚に固着した衣類は無理に剥がさない。
++- **清潔被覆**: 水疱を不用意につぶさず、清潔な布やドレッシングで覆う。軟膏・油・消毒薬を自己判断で塗り込まない。
++- **疼痛、破傷風、再評価**: 鎮痛、破傷風ワクチン歴、バイタル、尿量、末梢循環、疼痛の変化を再評価する。輸液、挿管、減張切開、手術適応は上級医と施設方針で決める。
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状況 | なぜ重要か | 手がかり |
++|---|---|---|---|
++| 高 | 気道損傷 | 皮膚所見が軽くても遅れて気道浮腫・呼吸不全に進むことがある | 閉鎖空間火災、煙吸入、顔面熱傷、鼻毛焦げ、煤、嗄声、咳、喘鳴、SpO2低下 |
++| 高 | 全周性四肢熱傷 | 浮腫で末梢循環障害を起こす | 強い腫脹、疼痛増悪、冷感、しびれ、毛細血管再充満遅延、脈拍低下 |
++| 高 | 全周性胸郭熱傷 | 焼痂で換気が制限される | 胸郭拡張不良、努力呼吸、換気量低下 |
++| 高 | 化学損傷・電撃傷 | 表面所見より深部損傷が強いことがある | 原因物質、曝露時間、通電経路、意識消失、不整脈、筋肉痛、外傷合併 |
++| 中 | 虐待・自傷・ネグレクト | 再受傷リスクと社会的介入が必要 | 受傷機転が不自然、境界明瞭な浸漬熱傷、受診遅延、多発外傷 |
++| 中 | 低温熱傷 | 小さく見えて深いことがある | 湯たんぽ、カイロ、電気毛布、長時間圧迫 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識、体温 | ABCDEと低体温の評価 | SpO2だけでは一酸化炭素中毒を除外できない |
++| %TBSAの記録 | 輸液・入院・搬送判断 | I度は含めない。小児では成人の9の法則をそのまま使わない |
++| 血液ガス、乳酸、COHb | 煙吸入、一酸化炭素中毒、循環不全の評価 | 閉鎖空間火災では早めに検討する |
++| CBC、生化学、凝固、CK、尿検査 | 広範囲熱傷、電撃傷、外傷合併、腎障害評価 | 電撃傷では横紋筋融解と不整脈を意識する |
++| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
++| 心電図 | 電撃傷、意識消失、不整脈、胸部症状 | 高電圧、落雷、失神、胸痛ではモニターを考える |
++
++## 治療・マネジメント
++
++- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
++- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
++- **輸液**: 広範囲熱傷ではParkland式などで初期量を見積もるが、尿量や循環動態で調整する。過剰輸液は肺水腫や腹部コンパートメント症候群につながりうるため、式は開始点であり固定量ではない [1,6]。
++- **気道**: 進行する顔面・咽頭浮腫、嗄声、喘鳴、呼吸仕事量増大、意識障害、広範囲顔面熱傷では、挿管困難化の前に上級医・麻酔科・救急科へ相談する。
++- **局所治療**: 創部は清潔に覆い、疼痛を抑え、感染徴候と深達度変化を再評価する。外用薬は熱傷の深さ、感染リスク、疼痛、禁忌を踏まえ、施設プロトコルに従う。
++- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
++
++## 図解
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「外来でよい軽症」か、「入院・専門施設相談が必要」か。
++- %TBSAの見積もりにI度を含めていないか。小児で成人の9の法則を誤用していないか。
++- 顔面・手・足・会陰・関節・全周性など、面積以外で重く見る部位がないか。
++- 気道損傷、CO中毒、化学損傷、電撃傷、外傷合併をどう除外・評価するか。
++- 輸液開始、尿量目標、鎮痛、破傷風対応、局所治療、搬送先選定を誰が最終判断するか。
++- 小児、高齢者、妊娠、糖尿病、免疫不全、独居などで入院閾値を下げるべきか。
++
++## 患者説明
++
++- 「やけどは広さだけでなく、深さ、場所、煙を吸った可能性、年齢や持病で重症度が変わります。」
++- 「赤いだけの浅いやけどは面積計算に含めませんが、水ぶくれ以上の部分は広さを測って、点滴や入院が必要か判断します。」
++- 「顔、手、足、陰部、関節、ぐるっと一周するやけどは、面積が小さくても後遺症やむくみに注意が必要です。」
++- 「煙を吸っている可能性がある場合、あとから喉が腫れたり呼吸が悪くなることがあるため、慎重に観察します。」
++- 「自己判断で軟膏、油、消毒薬を塗ると評価や治療の妨げになることがあります。医療者が創を確認してから処置を決めます。」
++
++## ピットフォール
++
++- I度熱傷を%TBSAに含めて、重症度や輸液量を過大評価する。
++- 小児に成人の9の法則をそのまま使う。
++- 顔面熱傷が軽く見えるため、煙吸入・嗄声・煤を見落とす。
++- 全周性熱傷の末梢循環障害や胸郭拘束を再評価しない。
++- 電撃傷・化学損傷を「皮膚の見た目が小さいから軽い」と判断する。
++- 広範囲熱傷を冷やし続けて低体温にする。
++- 軽症熱傷にスルファジアジン銀などを漫然と使用し、禁忌や疼痛を確認しない。
++- 地域の搬送基準、熱傷専門施設の受け入れ体制、施設プロトコルを確認せず一人で抱える。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[ショック患者を見たら最初に何をするか]]
++- 関連ノート候補: 電撃傷の初期対応、化学損傷の除染、熱傷の初期輸液、気道熱傷の評価、破傷風予防。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「外傷・熱傷・中毒」配下の記事として追加候補。
++- `content/00_MOC/MOC｜外科・整形・皮膚.md` に皮膚外傷・熱傷の関連記事として追加候補。
++
++## 参考文献
++
++[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
++
++[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
++
++[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
++
++[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
++
++[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
++
++[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
++
++[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本熱傷学会、日本皮膚科学会、日本赤十字社、PMDA、ABA、BMJ、StatPearls、厚生労働省資料を確認。
+
+codex
+最初の画像リンク確認はPowerShellの既定文字コードでMarkdownを読んだため、確認処理側だけが文字化けしました。ファイル本文の文字化け検索は問題なしだったので、UTF-8指定で再確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$file='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\熱傷患者の重症度はどう評価するか.md'; "'$base=Split-Path -Parent (Resolve-Path -LiteralPath $file); $text=Get-Content -LiteralPath $file -Raw -Encoding UTF8; [regex]::Matches($text,'"'"'!'"\\[["'^'"\\]]*\\]\\((["'^)]+)'"\\)') | ForEach-Object { "'$rel=$_.Groups[1].Value; $path=Join-Path $base $rel; $resolved=[IO.Path]::GetFullPath($path); "$rel => $(Test-Path -LiteralPath $resolved)" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Force | Select-Object -First 20 Name; if (Test-Path -LiteralPath '.git') { 'git repo: yes' } else { 'git repo: no' }" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$file='"'content\\01_救急・初期対応\\外傷・熱傷・中毒\\熱傷患者の重症度はどう評価するか.md'; "'$text=Get-Content -LiteralPath $file -Raw -Encoding UTF8; $required=@('"'## クリニカルクエスチョン','## まず結論','## 判断の型','## 初期対応','## 鑑別・見逃し','## 検査','## 治療・マネジメント','## 図解','## 指導医に確認するポイント','## 患者説明','## ピットフォール','## 関連ノート','## 参考文献','## 更新ログ'); "'$required | ForEach-Object { "$($_) => $($text.Contains($_))" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1049ms:
+../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png => True
+../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png => True
+../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png => True
+../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png => True
+../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png => True
+
+ succeeded in 1149ms:
+## クリニカルクエスチョン => True
+## まず結論 => True
+## 判断の型 => True
+## 初期対応 => True
+## 鑑別・見逃し => True
+## 検査 => True
+## 治療・マネジメント => True
+## 図解 => True
+## 指導医に確認するポイント => True
+## 患者説明 => True
+## ピットフォール => True
+## 関連ノート => True
+## 参考文献 => True
+## 更新ログ => True
+
+ succeeded in 1219ms:
+
+Name                           
+----                           
+.agents                        
+content                        
+docs                           
+logs                           
+quartz                         
+scripts                        
+tmp                            
+AGENTS.md                      
+codex_qwen_local.bat           
+codex_qwen_local_uncensored.bat
+codex_resident_batch.bat       
+gen_article.py                 
+README.md                      
+tmp_contact_sheet.png          
+tmp_imagegen_contact_sheet.jpg 
+tmp_imagegen_contact_sheet.png 
+tmp_recent_imagegen_contact.png
+git repo: no
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..129223173455e8c33149ed96ba3d5334f207d475
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+@@ -0,0 +1,155 @@
++---
++title: "熱傷患者の重症度はどう評価するか"
++description: "熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、救急外来で搬送・入院・専門施設相談の必要性を判断する。"
++aliases:
++  - "熱傷重症度評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "熱傷患者の重症度はどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 熱傷患者の重症度はどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・救急科・形成外科・熱傷専門施設に相談してください。
++
++## クリニカルクエスチョン
++
++熱傷患者を診たとき、熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、搬送・入院・専門施設相談の必要性をどう判断するか。
++
++## まず結論
++
++- 重症度は **面積だけで決めない**。最初にABCDEで生命危機を拾い、次に「II度以上の%TBSA」「深達度」「重要部位」「気道損傷」「特殊熱傷」「患者背景」を並列に評価する [1,2,5]。
++- 面積評価ではI度熱傷を%TBSAに含めず、II度以上を数える。成人の中等度から広範囲熱傷は9の法則、小児や精密評価はLund-Browder、散在・小範囲は手掌法を使う [1,6,7]。
++- 専門施設相談を急ぐ目安は、成人の部分層熱傷10%以上、全層熱傷、顔・手・足・会陰・大関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、外傷合併、基礎疾患、小児・高齢者である [1,5]。
++- 日本熱傷学会2021版では、従来のArtz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、外傷合併、電撃傷を重症熱傷として示す一方、ABLS/ABAはII度10%TBSA超から熱傷センター紹介を考える [1,5]。
++- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
++- 日本での注意: 日本皮膚科学会2023版は軽症を含む一般診療、日本熱傷学会2021版は入院を要する重症熱傷を主対象にする。外用薬や破傷風対応はPMDA添付文書と施設プロトコルに沿って確認する [1,2,4]。
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++## 判断の型
++
++1. **先にABCDE**: 気道、呼吸、循環、意識、低体温を評価し、不安定なら面積計算より蘇生・応援要請を優先する。
++2. **II度以上の面積を見積もる**: I度の発赤だけの部分は含めない。成人は9の法則、小児はLund-Browder、散在する小熱傷は患者の手掌を目安にする [1,6,7]。
++3. **深さを仮判定し、再評価前提にする**: 浅達性II度は湿潤・疼痛・水疱、深達性II度は蒼白・痛み低下、III度は革様・白色/褐色/黒色・知覚低下を目安にする。受傷直後は過小評価も過大評価も起こる [1,5]。
++4. **部位を確認する**: 顔面、手、足、会陰、外陰部、大関節、全周性四肢・胸郭は、面積が小さくても機能障害や循環・換気障害のリスクとして扱う [1,5]。
++5. **気道損傷・特殊熱傷を別枠で拾う**: 煙吸入、嗄声、煤、顔面熱傷、閉鎖空間火災、化学損傷、電撃傷、外傷合併は、皮膚面積とは独立して高リスクである [1,5]。
++6. **患者背景で閾値を下げる**: 小児、高齢者、妊娠、糖尿病、免疫不全、心肺腎疾患、抗凝固薬、独居・セルフケア困難では、少面積でも入院・専門相談を考える [1,5]。
++
++## 初期対応
++
++- **安全確保**: 熱源、煙、化学物質、電気、救助者安全を確認する。化学損傷は原因物質と曝露時間を確認し、除染・洗浄を施設手順で進める。
++- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
++- **衣類・装身具**: 付着していない衣類、指輪、時計は早めに外す。皮膚に固着した衣類は無理に剥がさない。
++- **清潔被覆**: 水疱を不用意につぶさず、清潔な布やドレッシングで覆う。軟膏・油・消毒薬を自己判断で塗り込まない。
++- **疼痛、破傷風、再評価**: 鎮痛、破傷風ワクチン歴、バイタル、尿量、末梢循環、疼痛の変化を再評価する。輸液、挿管、減張切開、手術適応は上級医と施設方針で決める。
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状況 | なぜ重要か | 手がかり |
++|---|---|---|---|
++| 高 | 気道損傷 | 皮膚所見が軽くても遅れて気道浮腫・呼吸不全に進むことがある | 閉鎖空間火災、煙吸入、顔面熱傷、鼻毛焦げ、煤、嗄声、咳、喘鳴、SpO2低下 |
++| 高 | 全周性四肢熱傷 | 浮腫で末梢循環障害を起こす | 強い腫脹、疼痛増悪、冷感、しびれ、毛細血管再充満遅延、脈拍低下 |
++| 高 | 全周性胸郭熱傷 | 焼痂で換気が制限される | 胸郭拡張不良、努力呼吸、換気量低下 |
++| 高 | 化学損傷・電撃傷 | 表面所見より深部損傷が強いことがある | 原因物質、曝露時間、通電経路、意識消失、不整脈、筋肉痛、外傷合併 |
++| 中 | 虐待・自傷・ネグレクト | 再受傷リスクと社会的介入が必要 | 受傷機転が不自然、境界明瞭な浸漬熱傷、受診遅延、多発外傷 |
++| 中 | 低温熱傷 | 小さく見えて深いことがある | 湯たんぽ、カイロ、電気毛布、長時間圧迫 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識、体温 | ABCDEと低体温の評価 | SpO2だけでは一酸化炭素中毒を除外できない |
++| %TBSAの記録 | 輸液・入院・搬送判断 | I度は含めない。小児では成人の9の法則をそのまま使わない |
++| 血液ガス、乳酸、COHb | 煙吸入、一酸化炭素中毒、循環不全の評価 | 閉鎖空間火災では早めに検討する |
++| CBC、生化学、凝固、CK、尿検査 | 広範囲熱傷、電撃傷、外傷合併、腎障害評価 | 電撃傷では横紋筋融解と不整脈を意識する |
++| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
++| 心電図 | 電撃傷、意識消失、不整脈、胸部症状 | 高電圧、落雷、失神、胸痛ではモニターを考える |
++
++## 治療・マネジメント
++
++- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
++- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
++- **輸液**: 広範囲熱傷ではParkland式などで初期量を見積もるが、尿量や循環動態で調整する。過剰輸液は肺水腫や腹部コンパートメント症候群につながりうるため、式は開始点であり固定量ではない [1,6]。
++- **気道**: 進行する顔面・咽頭浮腫、嗄声、喘鳴、呼吸仕事量増大、意識障害、広範囲顔面熱傷では、挿管困難化の前に上級医・麻酔科・救急科へ相談する。
++- **局所治療**: 創部は清潔に覆い、疼痛を抑え、感染徴候と深達度変化を再評価する。外用薬は熱傷の深さ、感染リスク、疼痛、禁忌を踏まえ、施設プロトコルに従う。
++- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
++
++## 図解
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「外来でよい軽症」か、「入院・専門施設相談が必要」か。
++- %TBSAの見積もりにI度を含めていないか。小児で成人の9の法則を誤用していないか。
++- 顔面・手・足・会陰・関節・全周性など、面積以外で重く見る部位がないか。
++- 気道損傷、CO中毒、化学損傷、電撃傷、外傷合併をどう除外・評価するか。
++- 輸液開始、尿量目標、鎮痛、破傷風対応、局所治療、搬送先選定を誰が最終判断するか。
++- 小児、高齢者、妊娠、糖尿病、免疫不全、独居などで入院閾値を下げるべきか。
++
++## 患者説明
++
++- 「やけどは広さだけでなく、深さ、場所、煙を吸った可能性、年齢や持病で重症度が変わります。」
++- 「赤いだけの浅いやけどは面積計算に含めませんが、水ぶくれ以上の部分は広さを測って、点滴や入院が必要か判断します。」
++- 「顔、手、足、陰部、関節、ぐるっと一周するやけどは、面積が小さくても後遺症やむくみに注意が必要です。」
++- 「煙を吸っている可能性がある場合、あとから喉が腫れたり呼吸が悪くなることがあるため、慎重に観察します。」
++- 「自己判断で軟膏、油、消毒薬を塗ると評価や治療の妨げになることがあります。医療者が創を確認してから処置を決めます。」
++
++## ピットフォール
++
++- I度熱傷を%TBSAに含めて、重症度や輸液量を過大評価する。
++- 小児に成人の9の法則をそのまま使う。
++- 顔面熱傷が軽く見えるため、煙吸入・嗄声・煤を見落とす。
++- 全周性熱傷の末梢循環障害や胸郭拘束を再評価しない。
++- 電撃傷・化学損傷を「皮膚の見た目が小さいから軽い」と判断する。
++- 広範囲熱傷を冷やし続けて低体温にする。
++- 軽症熱傷にスルファジアジン銀などを漫然と使用し、禁忌や疼痛を確認しない。
++- 地域の搬送基準、熱傷専門施設の受け入れ体制、施設プロトコルを確認せず一人で抱える。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[ショック患者を見たら最初に何をするか]]
++- 関連ノート候補: 電撃傷の初期対応、化学損傷の除染、熱傷の初期輸液、気道熱傷の評価、破傷風予防。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「外傷・熱傷・中毒」配下の記事として追加候補。
++- `content/00_MOC/MOC｜外科・整形・皮膚.md` に皮膚外傷・熱傷の関連記事として追加候補。
++
++## 参考文献
++
++[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
++
++[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
++
++[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
++
++[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
++
++[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
++
++[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
++
++[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本熱傷学会、日本皮膚科学会、日本赤十字社、PMDA、ABA、BMJ、StatPearls、厚生労働省資料を確認。
+
+codex
+作成しました。
+
+**記事ファイル**
+- [熱傷患者の重症度はどう評価するか.md](</mnt/c/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md>)
+
+**図解ファイル**
+- `content/assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png`
+- `content/assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png`
+- `content/assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png`
+
+**確認した日本の主要ソース**
+- 日本熱傷学会「熱傷診療ガイドライン〔改訂第3版〕」2021  
+  https://doi.org/10.34366/jburn.47.Supplement_S1
+- 日本皮膚科学会「創傷・褥瘡・熱傷ガイドライン（2023）―6」  
+  https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
+- 日本赤十字社「熱傷（やけど）」  
+  https://www.jrc.or.jp/study/safety/burn/
+- PMDA「ゲーベンクリーム1%」  
+  https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
+- 厚生労働省「救急医療」  
+  https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000123022.html
+
+**確認した海外・国際主要ソース**
+- American Burn Association referral guidelines  
+  https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
+- BMJ: Initial management of a major burn  
+  https://doi.org/10.1136/bmj.329.7457.101
+- StatPearls / NCBI Bookshelf: Rule of Nines  
+  https://www.ncbi.nlm.nih.gov/books/NBK513287/
+
+確認済み: 画像リンク実在、標準見出し、引用番号と参考文献の対応、本文内の文字化け検索はいずれも問題ありません。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..129223173455e8c33149ed96ba3d5334f207d475
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/外傷・熱傷・中毒/熱傷患者の重症度はどう評価するか.md
+@@ -0,0 +1,155 @@
++---
++title: "熱傷患者の重症度はどう評価するか"
++description: "熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、救急外来で搬送・入院・専門施設相談の必要性を判断する。"
++aliases:
++  - "熱傷重症度評価"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "熱傷患者の重症度はどう評価するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 熱傷患者の重症度はどう評価するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者への診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・救急科・形成外科・熱傷専門施設に相談してください。
++
++## クリニカルクエスチョン
++
++熱傷患者を診たとき、熱傷面積、深達度、部位、気道損傷、年齢、基礎疾患から、搬送・入院・専門施設相談の必要性をどう判断するか。
++
++## まず結論
++
++- 重症度は **面積だけで決めない**。最初にABCDEで生命危機を拾い、次に「II度以上の%TBSA」「深達度」「重要部位」「気道損傷」「特殊熱傷」「患者背景」を並列に評価する [1,2,5]。
++- 面積評価ではI度熱傷を%TBSAに含めず、II度以上を数える。成人の中等度から広範囲熱傷は9の法則、小児や精密評価はLund-Browder、散在・小範囲は手掌法を使う [1,6,7]。
++- 専門施設相談を急ぐ目安は、成人の部分層熱傷10%以上、全層熱傷、顔・手・足・会陰・大関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、外傷合併、基礎疾患、小児・高齢者である [1,5]。
++- 日本熱傷学会2021版では、従来のArtz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、外傷合併、電撃傷を重症熱傷として示す一方、ABLS/ABAはII度10%TBSA超から熱傷センター紹介を考える [1,5]。
++- 気道損傷は「口腔・咽頭の煤、嗄声、ラ音、顔面熱傷、閉鎖空間での煙吸入」などで疑い、気管支鏡やCTは有用だが、単独で重症度を確定するものではない [1]。
++- 日本での注意: 日本皮膚科学会2023版は軽症を含む一般診療、日本熱傷学会2021版は入院を要する重症熱傷を主対象にする。外用薬や破傷風対応はPMDA添付文書と施設プロトコルに沿って確認する [1,2,4]。
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++## 判断の型
++
++1. **先にABCDE**: 気道、呼吸、循環、意識、低体温を評価し、不安定なら面積計算より蘇生・応援要請を優先する。
++2. **II度以上の面積を見積もる**: I度の発赤だけの部分は含めない。成人は9の法則、小児はLund-Browder、散在する小熱傷は患者の手掌を目安にする [1,6,7]。
++3. **深さを仮判定し、再評価前提にする**: 浅達性II度は湿潤・疼痛・水疱、深達性II度は蒼白・痛み低下、III度は革様・白色/褐色/黒色・知覚低下を目安にする。受傷直後は過小評価も過大評価も起こる [1,5]。
++4. **部位を確認する**: 顔面、手、足、会陰、外陰部、大関節、全周性四肢・胸郭は、面積が小さくても機能障害や循環・換気障害のリスクとして扱う [1,5]。
++5. **気道損傷・特殊熱傷を別枠で拾う**: 煙吸入、嗄声、煤、顔面熱傷、閉鎖空間火災、化学損傷、電撃傷、外傷合併は、皮膚面積とは独立して高リスクである [1,5]。
++6. **患者背景で閾値を下げる**: 小児、高齢者、妊娠、糖尿病、免疫不全、心肺腎疾患、抗凝固薬、独居・セルフケア困難では、少面積でも入院・専門相談を考える [1,5]。
++
++## 初期対応
++
++- **安全確保**: 熱源、煙、化学物質、電気、救助者安全を確認する。化学損傷は原因物質と曝露時間を確認し、除染・洗浄を施設手順で進める。
++- **冷却と保温を両立する**: 小範囲のI度・II度は流水で冷却する。広範囲熱傷では過冷却で低体温になりやすく、冷却し続ける範囲と時間に注意する。日本赤十字社は広範囲の冷却を10分以上続けることを避け、特に小児・高齢者で低体温に注意するとしている [3]。
++- **衣類・装身具**: 付着していない衣類、指輪、時計は早めに外す。皮膚に固着した衣類は無理に剥がさない。
++- **清潔被覆**: 水疱を不用意につぶさず、清潔な布やドレッシングで覆う。軟膏・油・消毒薬を自己判断で塗り込まない。
++- **疼痛、破傷風、再評価**: 鎮痛、破傷風ワクチン歴、バイタル、尿量、末梢循環、疼痛の変化を再評価する。輸液、挿管、減張切開、手術適応は上級医と施設方針で決める。
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++## 鑑別・見逃し
++
++| 優先度 | 見逃したくない状況 | なぜ重要か | 手がかり |
++|---|---|---|---|
++| 高 | 気道損傷 | 皮膚所見が軽くても遅れて気道浮腫・呼吸不全に進むことがある | 閉鎖空間火災、煙吸入、顔面熱傷、鼻毛焦げ、煤、嗄声、咳、喘鳴、SpO2低下 |
++| 高 | 全周性四肢熱傷 | 浮腫で末梢循環障害を起こす | 強い腫脹、疼痛増悪、冷感、しびれ、毛細血管再充満遅延、脈拍低下 |
++| 高 | 全周性胸郭熱傷 | 焼痂で換気が制限される | 胸郭拡張不良、努力呼吸、換気量低下 |
++| 高 | 化学損傷・電撃傷 | 表面所見より深部損傷が強いことがある | 原因物質、曝露時間、通電経路、意識消失、不整脈、筋肉痛、外傷合併 |
++| 中 | 虐待・自傷・ネグレクト | 再受傷リスクと社会的介入が必要 | 受傷機転が不自然、境界明瞭な浸漬熱傷、受診遅延、多発外傷 |
++| 中 | 低温熱傷 | 小さく見えて深いことがある | 湯たんぽ、カイロ、電気毛布、長時間圧迫 |
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル、SpO2、意識、体温 | ABCDEと低体温の評価 | SpO2だけでは一酸化炭素中毒を除外できない |
++| %TBSAの記録 | 輸液・入院・搬送判断 | I度は含めない。小児では成人の9の法則をそのまま使わない |
++| 血液ガス、乳酸、COHb | 煙吸入、一酸化炭素中毒、循環不全の評価 | 閉鎖空間火災では早めに検討する |
++| CBC、生化学、凝固、CK、尿検査 | 広範囲熱傷、電撃傷、外傷合併、腎障害評価 | 電撃傷では横紋筋融解と不整脈を意識する |
++| 胸部X線・CT、気管支鏡 | 気道損傷や合併外傷の評価 | 日本熱傷学会は気管支鏡や胸部CTが用いられるが、単独で確定的な重症度指標はないとしている [1] |
++| 心電図 | 電撃傷、意識消失、不整脈、胸部症状 | 高電圧、落雷、失神、胸痛ではモニターを考える |
++
++## 治療・マネジメント
++
++- **専門相談のトリガー**: ABAの紹介基準では、全層熱傷、部分層熱傷10%TBSA以上、顔・手・足・外陰部・会陰・関節の深い熱傷、気道損傷疑い、化学損傷、電撃傷、高電圧、外傷合併、基礎疾患、小児などが相談・転送検討に挙がる [5]。
++- **日本での搬送判断**: 日本熱傷学会2021版は、Artz基準としてII度30%TBSA以上、III度10%TBSA以上、顔・手・足のIII度、気道損傷、軟部組織損傷・骨折合併、電撃傷を重症熱傷として示している。一方で、同じ箇所でABLS/ABAの10%TBSA超紹介基準も紹介しており、地域の熱傷診療体制に合わせた早期相談が現実的である [1]。
++- **輸液**: 広範囲熱傷ではParkland式などで初期量を見積もるが、尿量や循環動態で調整する。過剰輸液は肺水腫や腹部コンパートメント症候群につながりうるため、式は開始点であり固定量ではない [1,6]。
++- **気道**: 進行する顔面・咽頭浮腫、嗄声、喘鳴、呼吸仕事量増大、意識障害、広範囲顔面熱傷では、挿管困難化の前に上級医・麻酔科・救急科へ相談する。
++- **局所治療**: 創部は清潔に覆い、疼痛を抑え、感染徴候と深達度変化を再評価する。外用薬は熱傷の深さ、感染リスク、疼痛、禁忌を踏まえ、施設プロトコルに従う。
++- **日本での薬剤注意**: スルファジアジン銀（ゲーベンクリーム1%）はPMDA添付文書上、外傷・熱傷などの二次感染に適応がある一方、軽症熱傷、低出生体重児・新生児、サルファ剤過敏症では禁忌・注意がある。軽い熱傷に漫然と塗る薬ではない [4]。
++
++## 図解
++
++![熱傷重症度評価の6つの軸](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_01.png)
++
++![熱傷初期評価アルゴリズム](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_02.png)
++
++![専門施設へ相談するサイン](../../assets/diagrams/熱傷患者の重症度はどう評価するか/熱傷患者の重症度はどう評価するか_03.png)
++
++## 指導医に確認するポイント
++
++- この患者は「外来でよい軽症」か、「入院・専門施設相談が必要」か。
++- %TBSAの見積もりにI度を含めていないか。小児で成人の9の法則を誤用していないか。
++- 顔面・手・足・会陰・関節・全周性など、面積以外で重く見る部位がないか。
++- 気道損傷、CO中毒、化学損傷、電撃傷、外傷合併をどう除外・評価するか。
++- 輸液開始、尿量目標、鎮痛、破傷風対応、局所治療、搬送先選定を誰が最終判断するか。
++- 小児、高齢者、妊娠、糖尿病、免疫不全、独居などで入院閾値を下げるべきか。
++
++## 患者説明
++
++- 「やけどは広さだけでなく、深さ、場所、煙を吸った可能性、年齢や持病で重症度が変わります。」
++- 「赤いだけの浅いやけどは面積計算に含めませんが、水ぶくれ以上の部分は広さを測って、点滴や入院が必要か判断します。」
++- 「顔、手、足、陰部、関節、ぐるっと一周するやけどは、面積が小さくても後遺症やむくみに注意が必要です。」
++- 「煙を吸っている可能性がある場合、あとから喉が腫れたり呼吸が悪くなることがあるため、慎重に観察します。」
++- 「自己判断で軟膏、油、消毒薬を塗ると評価や治療の妨げになることがあります。医療者が創を確認してから処置を決めます。」
++
++## ピットフォール
++
++- I度熱傷を%TBSAに含めて、重症度や輸液量を過大評価する。
++- 小児に成人の9の法則をそのまま使う。
++- 顔面熱傷が軽く見えるため、煙吸入・嗄声・煤を見落とす。
++- 全周性熱傷の末梢循環障害や胸郭拘束を再評価しない。
++- 電撃傷・化学損傷を「皮膚の見た目が小さいから軽い」と判断する。
++- 広範囲熱傷を冷やし続けて低体温にする。
++- 軽症熱傷にスルファジアジン銀などを漫然と使用し、禁忌や疼痛を確認しない。
++- 地域の搬送基準、熱傷専門施設の受け入れ体制、施設プロトコルを確認せず一人で抱える。
++
++## 関連ノート
++
++- [[救急外来で患者を診るときABCDE評価はどの順番で進めるか]]
++- [[救急患者で上級医を呼ぶタイミングはどう判断するか]]
++- [[救急外来で見逃してはいけないレッドフラッグをどう拾うか]]
++- [[ショック患者を見たら最初に何をするか]]
++- 関連ノート候補: 電撃傷の初期対応、化学損傷の除染、熱傷の初期輸液、気道熱傷の評価、破傷風予防。
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md` に「外傷・熱傷・中毒」配下の記事として追加候補。
++- `content/00_MOC/MOC｜外科・整形・皮膚.md` に皮膚外傷・熱傷の関連記事として追加候補。
++
++## 参考文献
++
++[1] 一般社団法人日本熱傷学会学術委員会. 熱傷診療ガイドライン〔改訂第3版〕. 熱傷. 2021;47(Supplement):S1-S108. https://doi.org/10.34366/jburn.47.Supplement_S1
++
++[2] 創傷・褥瘡・熱傷ガイドライン策定委員会（熱傷グループ）. 創傷・褥瘡・熱傷ガイドライン（2023）―6 熱傷診療ガイドライン（第3版）. 日本皮膚科学会. 2024. https://www.dermatol.or.jp/uploads/uploads/files/guideline/nessho2023.pdf
++
++[3] 日本赤十字社. 熱傷（やけど）. https://www.jrc.or.jp/study/safety/burn/
++
++[4] PMDA. ゲーベンクリーム1% 医療用医薬品情報（一般名: スルファジアジン銀）. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2633705N1031?user=1
++
++[5] American Burn Association. Guidelines for Burn Patient Referral. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
++
++[6] Hettiaratchy S, Papini R. Initial management of a major burn: II--assessment and resuscitation. BMJ. 2004;329:101-103. https://doi.org/10.1136/bmj.329.7457.101
++
++[7] Moore RA, Popowicz P, Burns B. Rule of Nines. StatPearls. Updated 2024. https://www.ncbi.nlm.nih.gov/books/NBK513287/
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。日本熱傷学会、日本皮膚科学会、日本赤十字社、PMDA、ABA、BMJ、StatPearls、厚生労働省資料を確認。
+
+2026-04-27T10:49:00.497198Z ERROR codex_core::session: failed to record rollout items: thread 019dce82-1de6-7760-9bc0-19a8175afc05 not found
+tokens used
+314,692
+

@@ -1,0 +1,2739 @@
+[START] 2026-04-27 19:18:07
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: COPD急性増悪で救急外来では何をするか
+- 実タイトル: COPD急性増悪で救急外来では何をするか
+- 説明: 酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/胸痛・呼吸困難
+- 記事ファイル: content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+- 図解保存先: content/assets/diagrams/COPD急性増悪で救急外来では何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/COPD急性増悪で救急外来では何をするか
+- 図解ファイル接頭辞: COPD急性増悪で救急外来では何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `COPD急性増悪で救急外来では何をするか_01.png`, `COPD急性増悪で救急外来では何をするか_02.png`, `COPD急性増悪で救急外来では何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成完了しました。公開前チェックでは、必須見出し、frontmatter、引用番号対応、画像リンク実在、PNG形式、文字化け検出、未作成ノートの `[[...]]` 化なしを確認し、blocking issue はありません。
+
+**作成・更新した記事**
+- [COPD急性増悪で救急外来では何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md)
+
+**作成した図解ファイル**
+- [COPD急性増悪で救急外来では何をするか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
+- [COPD急性増悪で救急外来では何をするか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
+- [COPD急性増悪で救急外来では何をするか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
+
+**確認した日本の主要ソース**
+- 日本呼吸器学会 COPDガイドライン2022 第6版: https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html
+- 日本呼吸器学会 NPPVガイドライン: https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html
+- 厚生労働省 e-ヘルスネット COPD: https://kennet.mhlw.go.jp/information/information/dictionary/tobacco/yt-046.html
+- PMDA 医療用医薬品情報: ベネトリン、プレドニン、ソル・メドロール
+
+**確認した海外・国際主要ソース**
+- GOLD 2026 Report: https://goldcopd.org/2026-gold-report-and-pocket-guide/
+- BTS oxygen guideline: https://doi.org/10.1136/thoraxjnl-2016-209729
+- BTS/ICS acute hypercapnic respiratory failure guideline: https://doi.org/10.1136/thoraxjnl-2015-208209
+- ERS/ATS COPD exacerbation guideline: https://doi.org/10.1183/13993003.00791-2016
+- REDUCE trial: https://doi.org/10.1001/jama.2013.5023
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce72-4381-75e0-8b63-67b355058aea
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: COPD急性増悪で救急外来では何をするか
+- 実タイトル: COPD急性増悪で救急外来では何をするか
+- 説明: 酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/胸痛・呼吸困難
+- 記事ファイル: content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+- 図解保存先: content/assets/diagrams/COPD急性増悪で救急外来では何をするか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/COPD急性増悪で救急外来では何をするか
+- 図解ファイル接頭辞: COPD急性増悪で救急外来では何をするか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `COPD急性増悪で救急外来では何をするか_01.png`, `COPD急性増悪で救急外来では何をするか_02.png`, `COPD急性増悪で救急外来では何をするか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:18:08.334420Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+`resident-clinical-question-writer`、`clinical-evidence-curator`、`imagegen`、最後に公開前チェック系の手順を使います。まずテンプレートと既存ノートの形式、関連ノート候補を確認してから、日英の一次・主要資料を照合します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\content\\80_テンプレート\\Template｜クリニカルクエスチョン.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\臨床エビデンス評価\\SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\研修医クリニカルクエスチョン作成\\SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | rg "(COPD|呼吸困難|喘息|肺炎|酸素|NPPV|非侵襲|換気)"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1884ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+ succeeded in 2012ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 目的
+
+研修医向けクリニカルクエスチョンの前工程として、使うべき根拠を選び、本文に入れる主張と引用番号を整理する。
+
+文字化けを避ける。検索語、引用、文献名、ログ、Markdownには UTF-8 で読める日本語・英語だけを残し、mojibake が見えた場合は一次情報に戻って修正する。
+
+## ソース優先順位
+
+1. 日本の診療ガイドライン、国内学会声明、厚生労働省、PMDA、医薬品添付文書
+2. 英語圏・国際ガイドライン、WHO、CDC、NICE、IDSA、AHA/ACC、ESCなどの公的資料
+3. システマティックレビュー、メタ解析
+4. 大規模RCT、重要な観察研究
+5. 主要レビュー、教科書的総説
+6. FDA/EMAなどの海外規制当局情報
+7. 主要原著論文
+
+## 評価軸
+
+- その根拠が何の臨床判断を支えるか。
+- 対象患者が研修医の現場と近いか。
+- 効果だけでなく害、禁忌、限界が分かるか。
+- 推奨の強さとエビデンスの質が明示されているか。
+- DOI URL または公式URLを確認できるか。
+- 日本の研修医が使う際に、国内適応、用量、製剤、制度、保険、施設運用の差が問題にならないか。
+
+## 出力形式
+
+```markdown
+## Evidence brief
+
+- 中心CQ:
+- 対象読者:
+- 重要な安全論点:
+- 確立している点:
+- 議論中の点:
+- 避けるべき断定:
+- 日本の資料:
+- 海外の資料:
+- 日本と海外の違い:
+
+## Claim-evidence table
+
+| citation_no | section | 主張 | 根拠 | ソース種別 | 確信度 | 注意点 |
+|---|---|---|---|---|---|---|
+| [1] | まず結論 |  |  | guideline/review/original | 高/中/低 |  |
+
+## 参考文献
+
+[1] 著者または組織. (年). タイトル. URL
+```
+
+## 医療安全
+
+根拠が不十分な介入、施設差の大きい運用、専門科判断が必要な内容は、本文では「上級医・専門科に相談」と明示する。
+
+ succeeded in 2064ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+├── 06_消化器/
+├── 07_腎臓・泌尿器/
+├── 08_内分泌・代謝/
+├── 09_神経/
+├── 10_精神・せん妄・睡眠/
+├── 11_血液・腫瘍・輸血/
+├── 12_膠原病・免疫・アレルギー/
+├── 13_小児・産婦人科/
+├── 14_外科・整形・皮膚/
+├── 15_検査・画像・手技/
+├── 16_薬剤・処方・副作用/
+├── 17_病棟管理・退院支援/
+├── 18_医療安全・法律・倫理/
+├── 19_研修医の働き方・学習法/
+├── 80_テンプレート/
+└── 90_未分類・インボックス/
+```
+
+## 標準frontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 標準見出し
+
+```markdown
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+```
+
+## 書き方
+
+- 「まず結論」は5-8行程度で、最初に読む価値を作る。
+- 「判断の型」は、研修医がベッドサイドで使える順序にする。
+- 「初期対応」は ABCDE、バイタル、重症度、隔離、安全確保などを必要に応じて含める。
+- 「鑑別・見逃し」は重症疾患を先に置く。
+- 「検査」は目的別に書き、ルーチン検査の羅列にしない。
+- 「治療・マネジメント」は一般原則、禁忌、相談基準を中心にする。
+- 「図解」には `$imagegen` で生成した2-3個のラスター画像を添付する。画像ファイルは `content/assets/diagrams/{{note_slug}}/` に置き、存在確認後にリンクする。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUMLなどで図解を作らない。
+- 「患者説明」は短い日本語で、過度な安心や断定を避ける。
+- 「ピットフォール」は研修医が実際に間違えやすい点に絞る。
+
+2026-04-27T10:18:24.999174Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2.1 seconds
+Output:
+
+ exited 1 in 2088ms:
+web search: 
+web search: 日本呼吸器学会 COPD ガイドライン 第6版 急性増悪 酸素 NPPV 抗菌薬 ステロイド
+web search: 
+web search: site:goldcopd.org 2026 GOLD report exacerbation COPD PDF oxygen saturation 88 92 NIV
+web search: 
+web search: site:goldcopd.org GOLD 2026 report PDF COPD exacerbation management
+web search: 
+web search: PMDA サルブタモール 吸入液 添付文書 ベネトリン COPD 急性増悪
+web search: 
+web search: 日本呼吸器学会 NPPV ガイドライン COPD 急性増悪 pH 7.35 PaCO2
+web search: 
+web search: Austin high flow oxygen COPD exacerbation prehospital randomized trial BMJ 2010 mortality DOI
+web search: 
+web search: Short-term vs conventional glucocorticoid therapy acute exacerbations COPD REDUCE randomized clinical trial JAMA 2013 DOI
+web search: 
+web search: 厚生労働省 COPD 慢性閉塞性肺疾患 e-ヘルスネット
+web search: 
+web search: PMDA プレドニゾロン錠 5mg 添付文書 効能 効果 気管支喘息 COPD
+codex
+主要ソースは、日本呼吸器学会COPD 2026/2022、JRS NPPV、日本のPMDA添付文書、厚労省COPD資料、GOLD 2026、BTS酸素、BTS/ICS換気、ATS/ERS、REDUCE試験を軸にします。次に本文を書きつつ、図解はラスター画像だけを生成してプロジェクト内へ配置します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "New-Item -ItemType Directory -Force -LiteralPath 'content\\01_救急・初期対応\\胸痛・呼吸困難' | Out-Null; New-Item -ItemType Directory -Force -LiteralPath 'content\\assets\\diagrams\\COPD急性増悪で救急外来では何をするか' | Out-Null; Get-Item -LiteralPath 'content\\assets\\diagrams\\COPD急性増悪で救急外来では何をするか' | Select-Object FullName" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1160ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\di...
+
+
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:37
++ New-Item -ItemType Directory -Force -LiteralPath 'content\01_救急・初期対応\ ...
++                                     ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : パラメーター名 'LiteralPath' に一致するパラメーターが見つかりません。
+発生場所 行:2 文字:127
++ ...  | Out-Null; New-Item -ItemType Directory -Force -LiteralPath 'conten ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-Item]、ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+
+codex
+図解3枚の生成が終わりました。表示上、図解内テキストに文字化けは見当たらないため、生成先からプロジェクトの指定ディレクトリへコピーして、実在確認後に本文へリンクします。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$roots = @($env:CODEX_HOME, "$HOME'"\\.codex\") | Where-Object { "'$_ -and (Test-Path $_) } | Select-Object -Unique
+foreach ($r in $roots) { Get-ChildItem -Path $r -Recurse -File -Include *.png,*.webp,*.jpg -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 10 FullName,LastWriteTime,Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:25:18.329803Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 5.2 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef393b8598819185a...
+C:\Users\mtmoi\.codex\generated_images\019dce75-1fb3-7ae2-b20f-5082c1633d13\ig_07a9daef49a65a930169ef39361e748191bca...
+C:\Users\mtmoi\.codex\generated_images\019dce72-48f6-73a3-a9db-3212bdeefc06\ig_00d15212309d75820169ef39246af88191acc...
+C:\Users\mtmoi\.codex\generated_images\019dce73-93e9-78c1-af4b-adc60706d30c\ig_0e7f04620bf4429b0169ef3935868c8191869...
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3930be748191ad8...
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef392537688191bf2...
+C:\Users\mtmoi\.codex\generated_images\019dce71-f429-7a60-8fa2-5c7a58c32883\ig_0422cf81b5cae68d0169ef3937f7f08191b4b...
+C:\Users\mtmoi\.codex\generated_images\019dce72-e687-7180-9208-0f5842345cd3\ig_070fcd8d1c0086710169ef392bb16c8191ae8...
+C:\Users\mtmoi\.codex\generated_images\019dce76-2ef9-78e3-b361-1b4982f08efa\ig_0fdb6d2f729fef900169ef39257d188191855...
+C:\Users\mtmoi\.codex\generated_images\019dce73-80f2-7613-894d-b6aa3332e27c\ig_0b7d9e38eb4802060169ef38a17f808191a64...
+
+
+
+ exited 1 in 5183ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef393b8598819185a...
+C:\Users\mtmoi\.codex\generated_images\019dce75-1fb3-7ae2-b20f-5082c1633d13\ig_07a9daef49a65a930169ef39361e748191bca...
+C:\Users\mtmoi\.codex\generated_images\019dce72-48f6-73a3-a9db-3212bdeefc06\ig_00d15212309d75820169ef39246af88191acc...
+C:\Users\mtmoi\.codex\generated_images\019dce73-93e9-78c1-af4b-adc60706d30c\ig_0e7f04620bf4429b0169ef3935868c8191869...
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3930be748191ad8...
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef392537688191bf2...
+C:\Users\mtmoi\.codex\generated_images\019dce71-f429-7a60-8fa2-5c7a58c32883\ig_0422cf81b5cae68d0169ef3937f7f08191b4b...
+C:\Users\mtmoi\.codex\generated_images\019dce72-e687-7180-9208-0f5842345cd3\ig_070fcd8d1c0086710169ef392bb16c8191ae8...
+C:\Users\mtmoi\.codex\generated_images\019dce76-2ef9-78e3-b361-1b4982f08efa\ig_0fdb6d2f729fef900169ef39257d188191855...
+C:\Users\mtmoi\.codex\generated_images\019dce73-80f2-7613-894d-b6aa3332e27c\ig_0b7d9e38eb4802060169ef38a17f808191a64...
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$HOME'"\\.codex\\generated_images\" -Recurse -File -Filter *.png -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 6 | ForEach-Object { "'$_.FullName + '"'|' + "'$_.LastWriteTime.ToString('"'o') + '|' + "'$_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1069ms:
+C:\Users\mtmoi\.codex\generated_images\019dce75-785c-7c72-80ab-b07cf54259fd\ig_096c747aac3204190169ef3944a51881918495ee52f0f9b054.png|2026-04-27T19:25:23.8998477+09:00|1379296
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef393b8598819185a3daf8381eaae0.png|2026-04-27T19:25:14.8950044+09:00|1928473
+C:\Users\mtmoi\.codex\generated_images\019dce75-1fb3-7ae2-b20f-5082c1633d13\ig_07a9daef49a65a930169ef39361e748191bca95556773e2f7e.png|2026-04-27T19:25:14.0546911+09:00|1276715
+C:\Users\mtmoi\.codex\generated_images\019dce72-48f6-73a3-a9db-3212bdeefc06\ig_00d15212309d75820169ef39246af88191accfa8c895cd7300.png|2026-04-27T19:25:12.4966296+09:00|1536194
+C:\Users\mtmoi\.codex\generated_images\019dce73-93e9-78c1-af4b-adc60706d30c\ig_0e7f04620bf4429b0169ef3935868c81918691cdce904624a9.png|2026-04-27T19:25:11.1954193+09:00|1587234
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3930be748191ad8f28e350595781.png|2026-04-27T19:25:07.9902119+09:00|1874814
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$HOME'"\\.codex\\generated_images\" -Recurse -File -Filter *.png -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 15 | ForEach-Object { "'$_.FullName + '"'|' + "'$_.LastWriteTime.ToString('"'HH:mm:ss') + '|' + "'$_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 853ms:
+C:\Users\mtmoi\.codex\generated_images\019dce77-0eee-7b20-823f-105891d8bba1\ig_0a44a82ec0e68db90169ef396711d081918b5086795f95a6b1.png|19:25:48|1548635
+C:\Users\mtmoi\.codex\generated_images\019dce76-c93d-7d53-963a-d077e1c5be98\ig_01f43225f5b2e9440169ef395eada48191a5edd6c8d31fc58a.png|19:25:37|1385914
+C:\Users\mtmoi\.codex\generated_images\019dce75-785c-7c72-80ab-b07cf54259fd\ig_096c747aac3204190169ef3944a51881918495ee52f0f9b054.png|19:25:23|1379296
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef393b8598819185a3daf8381eaae0.png|19:25:14|1928473
+C:\Users\mtmoi\.codex\generated_images\019dce75-1fb3-7ae2-b20f-5082c1633d13\ig_07a9daef49a65a930169ef39361e748191bca95556773e2f7e.png|19:25:14|1276715
+C:\Users\mtmoi\.codex\generated_images\019dce72-48f6-73a3-a9db-3212bdeefc06\ig_00d15212309d75820169ef39246af88191accfa8c895cd7300.png|19:25:12|1536194
+C:\Users\mtmoi\.codex\generated_images\019dce73-93e9-78c1-af4b-adc60706d30c\ig_0e7f04620bf4429b0169ef3935868c81918691cdce904624a9.png|19:25:11|1587234
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3930be748191ad8f28e350595781.png|19:25:07|1874814
+C:\Users\mtmoi\.codex\generated_images\019dce71-7e54-7a10-a19a-6f9228c4e7e0\ig_01909940631501ee0169ef392537688191bf21cfefd8aa9cff.png|19:25:01|1781491
+C:\Users\mtmoi\.codex\generated_images\019dce71-f429-7a60-8fa2-5c7a58c32883\ig_0422cf81b5cae68d0169ef3937f7f08191b4b0b916ad9efa53.png|19:24:58|1688253
+C:\Users\mtmoi\.codex\generated_images\019dce72-e687-7180-9208-0f5842345cd3\ig_070fcd8d1c0086710169ef392bb16c8191ae846177f75ad3f5.png|19:24:44|1679377
+C:\Users\mtmoi\.codex\generated_images\019dce76-2ef9-78e3-b361-1b4982f08efa\ig_0fdb6d2f729fef900169ef39257d1881918556f83ad2ad5eb2.png|19:24:33|1672976
+C:\Users\mtmoi\.codex\generated_images\019dce73-80f2-7613-894d-b6aa3332e27c\ig_0b7d9e38eb4802060169ef38a17f808191a640ea5e392de175.png|19:24:18|1569151
+C:\Users\mtmoi\.codex\generated_images\019dce75-785c-7c72-80ab-b07cf54259fd\ig_096c747aac3204190169ef38f32d348191bb8a973ea229f6d8.png|19:24:03|1327613
+C:\Users\mtmoi\.codex\generated_images\019dce72-cfb6-7431-9140-32fb3ca30732\ig_0f52bc1c9a57386b0169ef389345208191a9e0ede198751bdd.png|19:23:56|1608122
+
+codex
+生成候補のうち2枚は別テーマが混じっていたため採用しません。指定テーマに合うものだけ残し、COPD急性増悪に絞った図解を追加生成します。
+web search: 
+web search: GOLD 2026 Report COPD exacerbation oxygen saturation NIV antibiotics systemic corticosteroids
+web search: 
+web search: GOLD COPD 2026 report PDF exacerbations management oxygen saturation 88 92
+web search: 
+web search: site:thorax.bmj.com BTS guideline oxygen use adults target saturation COPD 88 92 Thorax 2017
+web search: 
+web search: ERS ATS guideline COPD exacerbations systemic corticosteroids antibiotics NIV 2017 PubMed DOI
+web search: 
+web search: REDUCE trial prednisone 5 days COPD exacerbation JAMA 2013 DOI Leuppi
+web search: 
+web search: Leuppi Short-term vs conventional glucocorticoid therapy COPD JAMA 2013 309 2223 DOI
+web search: 
+web search: PMDA ベネトリン吸入液 0.5 添付文書 サルブタモール
+web search: 
+web search: 厚生労働省 e-ヘルスネット COPD 慢性閉塞性肺疾患
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content\\assets\\diagrams\\COPD急性増悪で救急外来では何をするか'
+New-Item -ItemType Directory -Force -Path "'$dest | Out-Null
+Copy-Item -LiteralPath '"'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce78-20f4-7603-b993-0d2f45fb447f\\ig_020b105f9c9ab4f20169ef3975adc881919e9818d4a066dfb.png' -Destination (Join-Path "'$dest '"'COPD急性増悪で救急外来では何をするか_01.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce78-9f41-7d42-8e16-b8983b4ec8fa\\ig_03837031d8d636aa0169ef397d3dd881918a9a4f960de5006.png' -Destination (Join-Path "'$dest '"'COPD急性増悪で救急外来では何をするか_02.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce72-4381-75e0-8b63-67b355058aea\\ig_0ce70c65bc9d352d0169ef3930be748191ad8f28e350595781.png' -Destination (Join-Path "'$dest '"'COPD急性増悪で救急外来では何をするか_03.png') -Force
+Get-ChildItem -Path "'$dest -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 808ms:
+
+Name                         Length
+----                         ------
+COPD急性増悪で救急外来では何をするか_03.png 1874814
+
+
+Copy-Item : パス 'C:\Users\mtmoi\.codex\generated_images\019dce78-20f4-7603-b993-0d2f45fb447f\ig_020b105f9c9ab4f20169ef39
+75adc881919e9818d4a066dfb.png' が存在しないため検出できません。
+発生場所 行:4 文字:1
++ Copy-Item -LiteralPath 'C:\Users\mtmoi\.codex\generated_images\019dce ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\mtmoi\...18d4a066dfb.png:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : パス 'C:\Users\mtmoi\.codex\generated_images\019dce78-9f41-7d42-8e16-b8983b4ec8fa\ig_03837031d8d636aa0169ef39
+7d3dd881918a9a4f960de5006.png' が存在しないため検出できません。
+発生場所 行:5 文字:1
++ Copy-Item -LiteralPath 'C:\Users\mtmoi\.codex\generated_images\019dce ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\mtmoi\...4f960de5006.png:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$HOME'"\\.codex\\generated_images\" -Recurse -File -Filter *.png -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 8 | ForEach-Object { "'$_.FullName + '"'|' + "'$_.LastWriteTime.ToString('"'HH:mm:ss') + '|' + "'$_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1337ms:
+C:\Users\mtmoi\.codex\generated_images\019dce7e-3c3d-74b1-a376-9790f6de38ed\ig_0686e8769a5185870169ef3b6f4bb4819186622367c32fcadd.png|19:34:40|1630892
+C:\Users\mtmoi\.codex\generated_images\019dce7e-2e23-7e43-a4ad-032ed0665793\ig_03d31ee469c07e690169ef3b6e8d0c8191b913d331be081947.png|19:34:35|1996606
+C:\Users\mtmoi\.codex\generated_images\019dce77-0eee-7b20-823f-105891d8bba1\ig_0a44a82ec0e68db90169ef3b6b68e48191bc144a946992c05b.png|19:34:35|1525988
+C:\Users\mtmoi\.codex\generated_images\019dce7b-440b-7021-bd8e-cfebb7d2d207\ig_00b7bca858ec8a0a0169ef3b77f888819188e6500753914a1a.png|19:34:31|1466936
+C:\Users\mtmoi\.codex\generated_images\019dce7f-72bd-7693-b0ed-f3b73dac46bb\ig_07a96ae82bf3b7ce0169ef3b765ac0819192c61ea1186c3346.png|19:34:29|1505337
+C:\Users\mtmoi\.codex\generated_images\019dce7c-8bf2-77d1-a666-bcae2a3ac190\ig_0abcc944abeab1f30169ef3b12e2d88191802e553643c20662.png|19:33:56|1186774
+C:\Users\mtmoi\.codex\generated_images\019dce73-80f2-7613-894d-b6aa3332e27c\ig_0b7d9e38eb4802060169ef3b353f8c8191b95eadf456447f6d.png|19:33:54|1731628
+C:\Users\mtmoi\.codex\generated_images\019dce7b-440b-7021-bd8e-cfebb7d2d207\ig_00b7bca858ec8a0a0169ef3acf275c81918d34dffa80e53c52.png|19:33:27|1764412
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$HOME'"\\.codex\\generated_images\" -Recurse -File -Filter *.png -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 5 | ForEach-Object { "'$_.FullName + '"'|' + "'$_.LastWriteTime.ToString('"'HH:mm:ss') + '|' + "'$_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1093ms:
+C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef3c68ad8c81919d92b9fe31edfd96.png|19:40:10|1483880
+C:\Users\mtmoi\.codex\generated_images\019dce82-6dda-7ae1-8586-a42a4400650e\ig_0c947ea2e94171360169ef3c31bf8881918103f3ac367511be.png|19:39:59|1250693
+C:\Users\mtmoi\.codex\generated_images\019dce81-0ea9-7273-b745-2cd14472b425\ig_0a6316a09fa324520169ef3cba58708191ac825739c719c3f9.png|19:39:56|1589467
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3c042f4c8191a1ab2072088ef4b3.png|19:39:38|1493653
+C:\Users\mtmoi\.codex\generated_images\019dce7c-4d52-74f0-8a05-ebec9e71fd62\ig_04eb2e6234f300380169ef3c90193c81918579729a15fc682b.png|19:39:33|1210010
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content\\assets\\diagrams\\COPD急性増悪で救急外来では何をするか'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce72-4381-75e0-8b63-67b355058aea\\ig_0ce70c65bc9d352d0169ef3c68ad8c81919d92b9fe31edfd96.png' -Destination (Join-Path "'$dest '"'COPD急性増悪で救急外来では何をするか_02.png') -Force
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce72-4381-75e0-8b63-67b355058aea\\ig_0ce70c65bc9d352d0169ef39257d1881918556f83ad2ad5eb2.png' -Destination (Join-Path "'$dest '"'COPD急性増悪で救急外来では何をするか_01.png') -Force
+Get-ChildItem -Path "'$dest -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 880ms:
+
+Name                         Length
+----                         ------
+COPD急性増悪で救急外来では何をするか_02.png 1483880
+COPD急性増悪で救急外来では何をするか_03.png 1874814
+
+
+Copy-Item : パス 'C:\Users\mtmoi\.codex\generated_images\019dce72-4381-75e0-8b63-67b355058aea\ig_0ce70c65bc9d352d0169ef39
+257d1881918556f83ad2ad5eb2.png' が存在しないため検出できません。
+発生場所 行:4 文字:1
++ Copy-Item -LiteralPath 'C:\Users\mtmoi\.codex\generated_images\019dce ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\mtmoi\...83ad2ad5eb2.png:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = '"'content\\assets\\diagrams\\COPD急性増悪で救急外来では何をするか'
+Copy-Item -LiteralPath 'C:\\Users\\mtmoi\\.codex\\generated_images\\019dce76-2ef9-78e3-b361-1b4982f08efa\\ig_0fdb6d2f729fef900169ef39257d1881918556f83ad2ad5eb2.png' -Destination (Join-Path "'$dest '"'COPD急性増悪で救急外来では何をするか_01.png') -Force
+Get-ChildItem -Path "'$dest -File | Sort-Object Name | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 766ms:
+
+Name                         Length
+----                         ------
+COPD急性増悪で救急外来では何をするか_01.png 1672976
+COPD急性増悪で救急外来では何をするか_02.png 1483880
+COPD急性増悪で救急外来では何をするか_03.png 1874814
+
+
+
+web search: 
+web search: GOLD 2026 Report Global Initiative for Chronic Obstructive Lung Disease official PDF
+web search: 
+web search: GOLD 2026 Report PDF download COPD official goldcopd.org 2026
+web search: 
+web search: ERS ATS Management of COPD exacerbations guideline 2017 corticosteroids antibiotics DOI
+web search: 
+web search: PMDA ベネトリン吸入液 添付文書 サルブタモール PDF
+web search: 
+web search: 日本呼吸器学会 NPPV ガイドライン 改訂第2版 COPD 急性増悪
+codex
+本文はテンプレートのfrontmatterと標準見出しに合わせて作成します。薬剤量は研修医がそのまま処方指示にしないよう、国際標準の目安と日本の添付文書・施設手順確認を分けて書きます。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ff18651bfcd9affdf1b011dc9ed420dc501933cd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ff18651bfcd9affdf1b011dc9ed420dc501933cd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+記事本文を保存しました。これから画像リンクの実在、テンプレート見出し、引用番号と参考文献の対応、文字化けらしき文字列の有無を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\胸痛・呼吸困難\\COPD急性増悪で救急外来では何をするか.md'; Get-Content -Path "'$note -Encoding UTF8 | Select-String -Pattern '"'"'^## '"' | ForEach-Object { "'$_.Line }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Path 'content\\assets\\diagrams\\COPD急性増悪で救急外来では何をするか' -File | Sort-Object Name | ForEach-Object { "'$_.FullName + '"'|' + "'$_.Length }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\胸痛・呼吸困難\\COPD急性増悪で救急外来では何をするか.md'; Select-String -Path "'$note -Encoding UTF8 -Pattern '"'mojibake|�|ã|Ã|譁|縺|螟|繧|荳|蜷|髫|\\?\\?\\?'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\胸痛・呼吸困難\\COPD急性増悪で救急外来では何をするか.md'; "'$dir=Split-Path $note; $lines=Select-String -Path $note -Encoding UTF8 -Pattern '"'"'!'"\\[["'^'"\\]]*\\]\\((["'^'"\\)]+)\\)'; foreach("'$m in $lines){ $rel=$m.Matches[0].Groups[1].Value; $full=[IO.Path]::GetFullPath((Join-Path $dir $rel)); "$rel|" + (Test-Path -LiteralPath $full) + "|$full" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1976ms:
+ succeeded in 2116ms:
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+
+ succeeded in 2089ms:
+../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png|True|C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_01.png
+../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png|True|C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_02.png
+../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png|True|C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_01.png
+../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png|True|C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_02.png
+../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png|True|C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_03.png
+
+ succeeded in 2165ms:
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_01.png|1672976
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_02.png|1483880
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\assets\diagrams\COPD急性増悪で救急外来では何をするか\COPD急性増悪で救急外来では何をするか_03.png|1874814
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ff18651bfcd9affdf1b011dc9ed420dc501933cd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+web search: 
+web search: https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html
+web search: 
+web search: https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\胸痛・呼吸困難\\COPD急性増悪で救急外来では何をするか.md';
+"'$text=Get-Content -Raw -Path $note -Encoding UTF8
+$bodyRefs=[regex]::Matches($text,'"'\\[(\\d+)(?:-(\\d+))?\\]') | ForEach-Object { if("'$_.Groups[2].Success){ [int]$_.Groups[1].Value..[int]$_.Groups[2].Value } else { [int]$_.Groups[1].Value } } | Sort-Object -Unique
+$refRefs=[regex]::Matches($text,'"'(?m)"'^'"\\[(\\d+)\\]') | ForEach-Object { [int]"'$_.Groups[1].Value } | Sort-Object -Unique
+'"'本文引用: ' + ("'$bodyRefs -join '"', ')
+'参考文献: ' + ("'$refRefs -join '"', ')
+'未定義: ' + (("'$bodyRefs | Where-Object { $_ -notin $refRefs }) -join '"', ')
+'未引用文献: ' + (("'$refRefs | Where-Object { $_ -notin $bodyRefs }) -join '"', ')" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 835ms:
+本文引用: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+参考文献: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+未定義: 
+未引用文献: 
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ff18651bfcd9affdf1b011dc9ed420dc501933cd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:\\Users\\mtmoi\\Desktop\\evidence-note-generater-skill-codex-native\\resident-question-knowledge-base\\.agents\\skills\\Quartz公開前チェック\\SKILL.md' -Encoding UTF8" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 715ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 目的
+
+研修医向けクリニカルクエスチョンノートを、Obsidian / Quartz で公開できる状態か確認する。
+
+## チェック項目
+
+- frontmatter が標準形式か。
+- 必須見出しが揃っているか。
+- 医療安全の免責・相談表現があるか。
+- 「まず結論」があるか。
+- 「鑑別・見逃し」「指導医に確認するポイント」「ピットフォール」が空でないか。
+- 本文中引用と参考文献番号が対応しているか。
+- 参考文献にURLまたはDOIがあるか。
+- 未作成ノートへの wikilink がないか。
+- Obsidian/Quartzで扱いにくいパスや添付参照がないか。
+- 文字化け、mojibake、読めない日本語が混入していないか。
+- `$imagegen` で生成した関連図解が2-3個あり、`content/assets/diagrams/` 配下の実在ファイルを参照しているか。
+- 図解が必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像になっているか。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、その他コードネイティブ/ベクター図解が混入していないか。
+- 日本のガイドライン・基準・公的資料と、英語圏または国際資料の両方を確認しているか。
+
+## 出力形式
+
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ff18651bfcd9affdf1b011dc9ed420dc501933cd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+公開前チェックの観点も確認します。未作成ノートは候補として通常テキストに留め、`[[...]]` は使っていません。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$imgs=Get-ChildItem -Path '"'content\\assets\\diagrams\\COPD急性増悪で救急外来では何をするか' -File -Filter *.png | Sort-Object Name; foreach("'$img in $imgs){ $fs=[IO.File]::OpenRead($img.FullName); $bytes=New-Object byte[] 8; $null=$fs.Read($bytes,0,8); $fs.Close(); $magic=($bytes | ForEach-Object { $_.ToString('"'X2') }) -join ' '; \""'$($img.Name)|$magic" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\胸痛・呼吸困難\\COPD急性増悪で救急外来では何をするか.md'; Select-String -Path "'$note -Encoding UTF8 -Pattern '"'\\[\\[|"'```mermaid|<svg|canvas|graphviz|plantuml|'"\\.svg|ASCII'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\胸痛・呼吸困難\\COPD急性増悪で救急外来では何をするか.md'; Select-String -Path "'$note -Encoding UTF8 -Pattern '"'"'^---$|''^title:|''^description:|''^aliases:|''^tags:|''^question:|''^clinical_area:|''^audience:|''^evidence_level:|''^created:|''^updated:|''^enableToc:'"'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "git status --short -- 'content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md' 'content/assets/diagrams/COPD急性増悪で救急外来では何をするか'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:53:29.557473Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.1 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1056ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 1188ms:
+ succeeded in 1268ms:
+COPD急性増悪で救急外来では何をするか_01.png|89 50 4E 47 0D 0A 1A 0A
+COPD急性増悪で救急外来では何をするか_02.png|89 50 4E 47 0D 0A 1A 0A
+COPD急性増悪で救急外来では何をするか_03.png|89 50 4E 47 0D 0A 1A 0A
+
+ succeeded in 1356ms:
+
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:1:---
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:2:title: "COPD急性増悪で救急外来では何をするか"
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:3:description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理
+する。"
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:4:aliases:
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:6:tags:
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:11:question: "COPD急性増悪で救急外来では何をするか"
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:12:clinical_area: "救急・初期対応"
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:13:audience: "研修医"
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:14:evidence_level: "guideline"
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:15:created: "2026-04-27"
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:16:updated: "2026-04-27"
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:17:enableToc: true
+content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md:18:---
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..ff18651bfcd9affdf1b011dc9ed420dc501933cd
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+web search: 
+web search: PMDA ベネトリン吸入液0.5% 2254700G2034
+web search: 
+web search: 日本呼吸器学会 COPD 診断と治療のためのガイドライン2022 第6版
+web search: 
+web search: GOLD 2026 Report and Pocket Guide COPD official
+web search: 
+web search: Wedzicha Miravitlles Hurst Management of COPD exacerbations ERS ATS guideline DOI 2017
+web search: 
+web search: 厚生労働省 e-ヘルスネット COPD 慢性閉塞性肺疾患
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\胸痛・呼吸困難\COPD急性増悪で救急外来では何をするか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a6a664bd761c489e1ca71153c2a85768434d3e85
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html ; 厚生労働省 e-ヘルスネット. 慢性閉塞性肺疾患 / COPD. https://kennet.mhlw.go.jp/information/information/dictionary/tobacco/yt-046.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a6a664bd761c489e1ca71153c2a85768434d3e85
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html ; 厚生労働省 e-ヘルスネット. 慢性閉塞性肺疾患 / COPD. https://kennet.mhlw.go.jp/information/information/dictionary/tobacco/yt-046.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\胸痛・呼吸困難\\COPD急性増悪で救急外来では何をするか.md'; Select-String -Path "'$note -Encoding UTF8 -Pattern '"'mojibake|�|ã|Ã|譁|縺|螟|繧|荳|蜷|髫|\\?\\?\\?'" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$note='"'content\\01_救急・初期対応\\胸痛・呼吸困難\\COPD急性増悪で救急外来では何をするか.md'; "'$text=Get-Content -Raw -Path $note -Encoding UTF8; $bodyRefs=[regex]::Matches($text,'"'\\[(\\d+)(?:-(\\d+))?\\]') | ForEach-Object { if("'$_.Groups[2].Success){ [int]$_.Groups[1].Value..[int]$_.Groups[2].Value } else { [int]$_.Groups[1].Value } } | Sort-Object -Unique; $refRefs=[regex]::Matches($text,'"'(?m)"'^'"\\[(\\d+)\\]') | ForEach-Object { [int]"'$_.Groups[1].Value } | Sort-Object -Unique; '"'本文引用: '+("'$bodyRefs -join '"', '); '参考文献: '+("'$refRefs -join '"', '); '未定義: '+(("'$bodyRefs|?{$_ -notin $refRefs}) -join '"', '); '未引用文献: '+(("'$refRefs|?{$_ -notin $bodyRefs}) -join '"', ')" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 731ms:
+ succeeded in 892ms:
+本文引用: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+参考文献: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+未定義: 
+未引用文献: 
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a6a664bd761c489e1ca71153c2a85768434d3e85
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html ; 厚生労働省 e-ヘルスネット. 慢性閉塞性肺疾患 / COPD. https://kennet.mhlw.go.jp/information/information/dictionary/tobacco/yt-046.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成完了しました。公開前チェックでは、必須見出し、frontmatter、引用番号対応、画像リンク実在、PNG形式、文字化け検出、未作成ノートの `[[...]]` 化なしを確認し、blocking issue はありません。
+
+**作成・更新した記事**
+- [COPD急性増悪で救急外来では何をするか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md)
+
+**作成した図解ファイル**
+- [COPD急性増悪で救急外来では何をするか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
+- [COPD急性増悪で救急外来では何をするか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
+- [COPD急性増悪で救急外来では何をするか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
+
+**確認した日本の主要ソース**
+- 日本呼吸器学会 COPDガイドライン2022 第6版: https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html
+- 日本呼吸器学会 NPPVガイドライン: https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html
+- 厚生労働省 e-ヘルスネット COPD: https://kennet.mhlw.go.jp/information/information/dictionary/tobacco/yt-046.html
+- PMDA 医療用医薬品情報: ベネトリン、プレドニン、ソル・メドロール
+
+**確認した海外・国際主要ソース**
+- GOLD 2026 Report: https://goldcopd.org/2026-gold-report-and-pocket-guide/
+- BTS oxygen guideline: https://doi.org/10.1136/thoraxjnl-2016-209729
+- BTS/ICS acute hypercapnic respiratory failure guideline: https://doi.org/10.1136/thoraxjnl-2015-208209
+- ERS/ATS COPD exacerbation guideline: https://doi.org/10.1183/13993003.00791-2016
+- REDUCE trial: https://doi.org/10.1001/jama.2013.5023
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a6a664bd761c489e1ca71153c2a85768434d3e85
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/胸痛・呼吸困難/COPD急性増悪で救急外来では何をするか.md
+@@ -0,0 +1,179 @@
++---
++title: "COPD急性増悪で救急外来では何をするか"
++description: "COPD急性増悪の救急外来初期対応として、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応を整理する。"
++aliases:
++  - "COPD急性増悪"
++tags:
++  - 領域/救急・初期対応
++  - 領域/呼吸器
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "COPD急性増悪で救急外来では何をするか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# COPD急性増悪で救急外来では何をするか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++COPD急性増悪で救急外来では何をするか。特に、酸素目標、気管支拡張薬、ステロイド、抗菌薬、NPPV適応をどう整理するか。
++
++## まず結論
++
++- COPD急性増悪は「息切れ・咳・喀痰が急に悪化し、追加治療が必要になった状態」と捉え、同時に肺炎、心不全、ACS、肺塞栓、気胸を除外する[1,3]。
++- 酸素は必要だが、CO2貯留リスクがあるため、原則としてSpO2 88-92%を目標に調整し、血ガスでpHとPaCO2を確認する[3-5]。
++- 初期気管支拡張薬は短時間作用性β2刺激薬（SABA）を中心に、必要に応じて短時間作用性抗コリン薬（SAMA）を併用する[3,6]。
++- 全身ステロイドは回復を早め、治療失敗や入院期間を減らすため、禁忌・感染評価を確認しつつ短期投与を検討する[3,6,8]。
++- 抗菌薬は全例ではなく、膿性痰を含む症状増悪、肺炎疑い、または侵襲的/非侵襲的人工呼吸を要する場合に検討する[3,6]。
++- pH<7.35かつPaCO2上昇が、初期治療後も持続・出現する急性高CO2性呼吸不全ではNPPVを早期に検討し、意識障害、嘔吐リスク、循環不安定、気道防御困難ではICU/挿管方針を上級医と確認する[2,5,7]。
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++## 判断の型
++
++1. **本当にCOPD増悪だけかを疑う**: 発熱・胸痛・浮腫・片側呼吸音低下・突然発症・血圧低下があれば、肺炎、ACS/心不全、肺塞栓、気胸を同時に評価する[1,3]。
++2. **酸素と換気を分けて評価する**: SpO2だけで安心せず、血ガスでpH、PaCO2、HCO3-を確認する。高CO2血症の既往、傾眠、頭痛、羽ばたき振戦があれば特に急ぐ[4,5]。
++3. **薬物療法を並行して入れる**: 酸素を調整しながらSABA±SAMA、全身ステロイド、抗菌薬適応を同時に判断する[3,6]。
++4. **NPPVを遅らせない**: 初期治療後もpH<7.35かつPaCO2上昇が残る場合、NPPV適応と禁忌、実施場所、挿管へのエスカレーションを確認する[2,5,7]。
++
++## 初期対応
++
++- ABCDEで、気道開通、呼吸数、努力呼吸、会話困難、意識、チアノーゼ、血圧、発汗、末梢冷感を確認する。
++- 酸素投与前から重症低酸素なら酸素をためらわない。ただしCOPD既知またはCO2貯留リスクがある場合は、SpO2 88-92%を目標にベンチュリーマスク、鼻カニューレ、リザーバーマスクを調整する[3-5]。
++- 採血、血液ガス、胸部X線、心電図を早めに行い、発熱・膿性痰・低血圧・胸痛・片側所見があれば追加検査を広げる。
++- 呼吸疲弊、傾眠、pH低下、循環不安定、NPPV禁忌があれば、救急科・呼吸器内科・ICUへ早期相談する[2,5]。
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | 肺炎 | COPD増悪の誘因にも鑑別にもなる | 発熱、膿性痰、CRP/WBC上昇、浸潤影 |
++| 高 | 心不全/ACS | 喘鳴や呼吸困難でCOPD増悪に見える | 胸痛、浮腫、起座呼吸、BNP高値、心電図変化 |
++| 高 | 肺塞栓 | 突然の呼吸困難・低酸素の原因 | 突然発症、胸痛、DVT所見、Dダイマー/造影CT |
++| 高 | 気胸 | COPDでは続発性気胸が重症化しやすい | 片側呼吸音低下、胸痛、皮下気腫、X線/エコー |
++| 中 | 喘息・ACO | 治療反応や長期管理が変わる | 可逆性、アレルギー歴、好酸球、既往 |
++| 中 | 薬剤・鎮静・誤嚥 | 換気低下や肺炎の原因になる | ベンゾジアゼピン、オピオイド、嚥下障害、食後発症 |
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| 動脈/静脈血ガス | pH、PaCO2、HCO3-、乳酸を見て換気不全と代償を評価 | NPPV判断ではpHとPaCO2の推移が重要[5] |
++| 胸部X線 | 肺炎、気胸、心不全、無気肺を確認 | 重症例ではX線を待ってNPPVや挿管判断を遅らせない[5] |
++| 心電図、トロポニン | ACS、不整脈、右心負荷を評価 | COPD増悪と心疾患は併存しやすい[1,3] |
++| BNP/NT-proBNP、心エコー | 心不全らしさを評価 | 腎機能、年齢、慢性肺高血圧で解釈が揺れる |
++| CBC、CRP、腎機能、電解質、血糖 | 感染、脱水、薬剤選択、安全性を評価 | ステロイドで血糖上昇、β刺激薬で低Kに注意 |
++| 喀痰グラム染色/培養 | 重症、反復増悪、緑膿菌リスク、人工呼吸時の抗菌薬調整 | 抗菌薬開始を不必要に遅らせない |
++| Dダイマー/造影CT | 肺塞栓を疑う時 | 腎機能、造影剤アレルギー、前確率を確認 |
++
++## 治療・マネジメント
++
++### 酸素
++
++- 低酸素があれば酸素を投与する。ただしCOPD増悪ではCO2貯留を悪化させることがあり、SpO2 88-92%を目標に調整する[3-5]。
++- SpO2が目標に入っても、傾眠、呼吸数増加、努力呼吸、pH低下、PaCO2上昇があれば換気補助を検討する[5]。
++- 日本での注意: 酸素デバイス、ベンチュリーマスク、HFNC/NPPVの導入基準は施設差がある。救急外来のプロトコルと酸素火気厳禁の説明を確認する。
++
++### 気管支拡張薬
++
++- SABAを初期治療の中心にし、症状が強い場合や反応不十分な場合はSAMA併用を検討する[3,6]。
++- ネブライザーかMDI+スペーサーかは、患者の吸気能力、感染対策、施設運用で選ぶ。
++- 日本での注意: サルブタモール吸入液はPMDA添付文書で肺気腫、急・慢性気管支炎などの気道閉塞性障害にもとづく症状緩解に用いられる薬剤だが、投与量・希釈・反復間隔は添付文書と施設手順を確認する[9]。頻脈、振戦、低K、乳酸上昇に注意する。
++
++### ステロイド
++
++- 全身ステロイドはCOPD増悪の回復を早め、治療失敗を減らす。GOLDではプレドニゾロン相当40mg/日を5日間の短期投与として扱う[3,8]。
++- 内服可能なら経口、内服困難・嘔吐・重症例では静注を検討するが、経口と静注の優劣よりも早期開始と副作用監視が重要である[6]。
++- 日本での注意: プレドニゾロンやメチルプレドニゾロン製剤は添付文書上の効能・禁忌・重大な副作用を確認し、COPD急性増悪での具体的用量は国内ガイドライン、施設手順、上級医判断に合わせる[10]。糖尿病、活動性感染、消化管出血リスク、せん妄、骨粗鬆症に注意する。
++
++### 抗菌薬
++
++- 抗菌薬は「息切れ増悪、喀痰量増加、膿性痰」の3徴、または膿性痰を含む2徴、肺炎疑い、NPPV/挿管を要する重症例で検討する[3,6]。
++- 薬剤は地域の耐性、最近の抗菌薬使用、緑膿菌リスク、腎機能、QT延長、アレルギーで選ぶ。
++- 日本での注意: 国内では採用薬、保険適用、院内アンチバイオグラム、肺炎診療との兼ね合いが実務上重要である。市中肺炎や誤嚥性肺炎を疑う場合は、COPD増悪単独として狭く見すぎない。
++
++### NPPV、HFNC、挿管相談
++
++- 初期治療後もpH<7.35かつPaCO2上昇が持続・出現するAECOPDでは、NPPVを検討する[2,5,7]。
++- NPPV中はSpO2 88-92%を目標にし、pH/PaCO2を再評価する。悪化時の挿管方針を開始前に共有する[5]。
++- NPPVを避ける、またはICU/挿管を急ぐ状況は、気道防御不能、嘔吐・誤嚥リスク、顔面外傷、重度の意識障害、循環不安定、分泌物処理困難、NPPV不耐、呼吸停止切迫である[2,5,7]。
++- 日本での注意: NPPVは機器、マスク、スタッフ熟練度、病床、DNI方針で安全性が変わる。単独判断で粘らず、救急科・呼吸器内科・ICUと早めに方針を合わせる。
++
++## 図解
++
++![酸素療法とNPPVにつなげる判断](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_01.png)
++
++![COPD急性増悪の鑑別と検査](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_02.png)
++
++![患者説明と日本での注意](../../assets/diagrams/COPD急性増悪で救急外来では何をするか/COPD急性増悪で救急外来では何をするか_03.png)
++
++## 指導医に確認するポイント
++
++- この呼吸困難はCOPD増悪単独として扱ってよいか、肺炎・心不全・ACS・肺塞栓・気胸の追加評価が必要か。
++- 酸素目標はSpO2 88-92%でよいか、既知の在宅酸素、慢性CO2貯留、肺高血圧、心疾患をどう反映するか。
++- ステロイドの薬剤、投与経路、期間を施設手順に合わせてどうするか。
++- 抗菌薬を開始する根拠があるか、肺炎として扱うべきか、緑膿菌リスクや最近の培養結果があるか。
++- NPPVの適応、禁忌、実施場所、再評価時刻、失敗時の挿管/DNI方針。
++
++## 患者説明
++
++- 「COPDの増悪では、気道が狭くなり、痰や炎症で息がしにくくなります。酸素、吸入薬、炎症を抑える薬を使いながら、肺炎や心臓の病気など別の原因が隠れていないかも調べます。」
++- 「酸素は多ければ多いほどよいわけではなく、COPDでは酸素を高くしすぎると二酸化炭素がたまり、眠気や意識低下につながることがあります。そのため目標を決めて調整します。」
++- 「血液ガスで換気が悪い場合は、マスクで呼吸を助けるNPPVを使うことがあります。状態が悪化する場合は、集中治療や人工呼吸器を含めて相談します。」
++
++## ピットフォール
++
++- SpO2だけを見て高濃度酸素を続け、CO2ナルコーシスを見逃す。
++- COPD既往があるだけで肺炎、心不全、ACS、肺塞栓、気胸の評価を省く。
++- 膿性痰がない軽症増悪にも抗菌薬を漫然と出す。
++- NPPV適応なのに血ガス再検を遅らせる、または禁忌があるのにNPPVで粘る。
++- ステロイド短期投与のつもりが、退院後に中止・期間・血糖管理の確認が抜ける。
++- 日本の添付文書、院内採用薬、保険・施設運用を確認せず、海外資料の薬剤名・用量をそのまま使う。
++
++## 関連ノート
++
++- 関連ノート候補: `呼吸困難の初期対応.md`
++- 関連ノート候補: `低酸素血症で救急外来では何をするか.md`
++- 関連ノート候補: `NPPVの適応と禁忌をどう判断するか.md`
++- 関連ノート候補: `市中肺炎で救急外来では何をするか.md`
++- 関連ノート候補: `心不全急性増悪で救急外来では何をするか.md`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜呼吸器.md`
++
++## 参考文献
++
++[1] 日本呼吸器学会. COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕. https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html ; 厚生労働省 e-ヘルスネット. 慢性閉塞性肺疾患 / COPD. https://kennet.mhlw.go.jp/information/information/dictionary/tobacco/yt-046.html
++
++[2] 日本呼吸器学会NPPVガイドライン作成委員会. NPPV（非侵襲的陽圧換気療法）ガイドライン（改訂第2版）. https://www.jrs.or.jp/publication/jrs_guidelines/20150210132448.html ; DOI: https://doi.org/10.11389/jjrs.04030262
++
++[3] Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 Report. https://goldcopd.org/2026-gold-report-and-pocket-guide/
++
++[4] O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax. 2017;72(Suppl 1):ii1-ii90. DOI: https://doi.org/10.1136/thoraxjnl-2016-209729
++
++[5] Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax. 2016;71(Suppl 2):ii1-ii35. DOI: https://doi.org/10.1136/thoraxjnl-2015-208209
++
++[6] Wedzicha JA, Miravitlles M, Hurst JR, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J. 2017;49:1600791. DOI: https://doi.org/10.1183/13993003.00791-2016
++
++[7] Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. DOI: https://doi.org/10.1183/13993003.02426-2016
++
++[8] Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA. 2013;309(21):2223-2231. DOI: https://doi.org/10.1001/jama.2013.5023
++
++[9] PMDA. ベネトリン吸入液0.5%（サルブタモール硫酸塩）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2254700G2034?user=1
++
++[10] PMDA. プレドニン錠5mg（プレドニゾロン）およびソル・メドロール静注用（メチルプレドニゾロンコハク酸エステルナトリウム）医療用医薬品情報. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456001F1310?user=1 ; https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2456400D1067?user=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:59:08.818497Z ERROR codex_core::session: failed to record rollout items: thread 019dce72-4381-75e0-8b63-67b355058aea not found
+tokens used
+428,744
+

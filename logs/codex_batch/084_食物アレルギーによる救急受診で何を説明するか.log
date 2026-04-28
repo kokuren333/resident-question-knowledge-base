@@ -1,0 +1,2124 @@
+[START] 2026-04-27 19:44:14
+[CWD] C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+[COMMAND] C:\Users\mtmoi\AppData\Roaming\npm\codex.cmd exec --skip-git-repo-check --full-auto - <STDIN_PROMPT>
+================================================================================
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 食物アレルギーによる救急受診で何を説明するか
+- 実タイトル: 食物アレルギーによる救急受診で何を説明するか
+- 説明: 原因回避、エピペン、再発時対応、専門外来紹介を含めた退院指導を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/アナフィラキシー
+- 記事ファイル: content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+- 図解保存先: content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか
+- 図解ファイル接頭辞: 食物アレルギーによる救急受診で何を説明するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `食物アレルギーによる救急受診で何を説明するか_01.png`, `食物アレルギーによる救急受診で何を説明するか_02.png`, `食物アレルギーによる救急受診で何を説明するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+================================================================================
+
+[STDOUT]
+作成しました。テンプレート準拠、引用番号対応、画像リンク実在、文字化け検索を確認済みです。
+
+**作成ファイル**
+- [食物アレルギーによる救急受診で何を説明するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md)
+
+**作成した図解**
+- [食物アレルギーによる救急受診で何を説明するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
+- [食物アレルギーによる救急受診で何を説明するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
+- [食物アレルギーによる救急受診で何を説明するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
+
+**確認した日本の主要ソース**
+- 日本アレルギー学会「アナフィラキシーガイドライン2022」
+- 日本小児アレルギー学会「食物アレルギー診療ガイドライン2021」
+- PMDA「エピペン注射液0.15mg／0.3mg」添付文書・患者向医薬品ガイド
+- 文部科学省「アレルギー疾患対応」
+- 厚生労働省「アレルギー疾患対策の推進に関する基本的な指針」
+
+**確認した海外・国際主要ソース**
+- WAO Anaphylaxis Guidance 2020
+- AAAAI/ACAAI Anaphylaxis 2023 Practice Parameter Update
+- NICE CG134
+- EAACI Anaphylaxis 2021 Update
+
+MOCは条件どおり大規模更新せず、本文末尾の「MOC更新候補」に留めています。
+
+
+[STDERR]
+OpenAI Codex v0.125.0 (research preview)
+--------
+workdir: C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, \\?\C:\Users\mtmoi\.codex\memories]
+reasoning effort: medium
+reasoning summaries: none
+session id: 019dce8a-2e15-7d31-b4dd-eaf245235204
+--------
+user
+このプロジェクトの Skills を使って、研修医向けクリニカルクエスチョン記事を1本作成してください。
+
+# 対象
+- クリニカルクエスチョン: 食物アレルギーによる救急受診で何を説明するか
+- 実タイトル: 食物アレルギーによる救急受診で何を説明するか
+- 説明: 原因回避、エピペン、再発時対応、専門外来紹介を含めた退院指導を学ぶ。
+
+# 保存先
+- 保存先ディレクトリ: content/01_救急・初期対応/アナフィラキシー
+- 記事ファイル: content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+- 図解保存先: content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか
+- Markdown画像リンク用ディレクトリ: ../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか
+- 図解ファイル接頭辞: 食物アレルギーによる救急受診で何を説明するか
+
+# 絶対条件
+1. 文字化けを残さない。Markdown、引用、図解内テキスト、ログに mojibake や読めない文字列が混入した場合は修正する。
+2. `content/80_テンプレート/Template｜クリニカルクエスチョン.md` と同じfrontmatter・見出し構成で書く。
+3. 英語圏・国際資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、医薬品添付文書も同時に調べる。
+4. 日本と海外で推奨、薬剤、用量、制度、保険適用、運用が違う場合は「日本での注意」として明示する。
+5. 参考文献は最大 10 件を目安に、本文中引用 [1], [2] と対応させ、URLまたはDOIを必ず含める。
+6. 医療内容は教育目的の一般的整理として書き、個別患者への診断・治療指示として断定しない。
+7. 記事完成後に必ず `$imagegen` を使い、関連図解を 2-3 個生成する。
+8. SVG、Mermaid、HTML/CSS、Canvas、ASCIIアート、PowerPoint、手書き風のコード生成図、その他のベクター/コードネイティブ図解で代替することを完全に禁止する。
+9. 図解は `$imagegen` で生成したラスター画像だけを使う。保存形式は原則 `.png` とし、必要な場合のみ `.webp` または `.jpg` を使う。
+10. 図解は `図解保存先` に保存し、本文の「図解」セクションおよび理解に自然な位置へ添付する。
+11. 図解ファイル名は `食物アレルギーによる救急受診で何を説明するか_01.png`, `食物アレルギーによる救急受診で何を説明するか_02.png`, `食物アレルギーによる救急受診で何を説明するか_03.png` のようにする。
+12. `$imagegen` の生成物をプロジェクト内へ移動・保存してからMarkdownリンクを張る。`$CODEX_HOME` など外部既定保存先だけを参照してはならない。
+13. Markdownリンクは `![日本語alt](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)` の形式にする。
+14. 画像リンクを挿入する前に、画像ファイルが実在することを確認する。
+15. 画像生成に失敗した場合は、存在しない画像リンクを挿入せず、「$imagegenで生成する図解案」としてプロンプトを残す。SVGやMermaidで穴埋めしてはならない。
+16. このジョブは並列実行される可能性があります。MOCの大規模更新は避け、本文末尾のMOC更新候補に留めてください。
+
+# $imagegen図解方針
+- 1枚目: CQ全体の判断フローまたは概念地図
+- 2枚目: 見逃し・鑑別・検査・治療のアルゴリズム
+- 3枚目: 必要に応じて患者説明、薬剤注意、重症度分類、比較表
+- 図解は必ず `$imagegen` で生成する。SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表の画像代替は禁止。
+- 図解は研修医が一目で使える日本語ラスターインフォグラフィックにする。
+- 図解内テキストも文字化けがないか確認する。
+
+# 最終報告
+- 作成・更新した記事ファイル
+- 作成した図解ファイル
+- 確認した日本の主要ソース
+- 確認した海外・国際主要ソース
+2026-04-27T10:44:15.678197Z ERROR rmcp::transport::async_rw: Error reading from stream: serde error expected value at line 1 column 2
+codex
+`resident-clinical-question-writer`、`clinical-evidence-curator`、`imagegen`を使います。まずテンプレートと既存ノートの形式を確認し、並行して国内外の根拠資料を確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg --files content | rg "アナフィラキシー|食物アレルギー|Template"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/.agents/skills/臨床エビデンス評価/SKILL.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/.agents/skills/研修医クリニカルクエスチョン作成/SKILL.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "content/80_テンプレート/Template｜クリニカルクエスチョン.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 907ms:
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+
+{{clinical_question}}
+
+## まず結論
+
+- 
+
+## 判断の型
+
+1. 
+2. 
+3. 
+
+## 初期対応
+
+- 
+
+## 鑑別・見逃し
+
+| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
+|---|---|---|---|
+| 高 |  |  |  |
+
+## 検査
+
+| 検査 | 目的 | 注意点 |
+|---|---|---|
+|  |  |  |
+
+## 治療・マネジメント
+
+- 
+
+## 図解
+
+記事完成後に必ず `$imagegen` で2-3個の図解を生成し、`content/assets/diagrams/{{note_slug}}/` に保存して、本文の理解に自然な位置へ添付する。
+
+SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアートなどで図解を代替することは禁止。図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。
+
+## 指導医に確認するポイント
+
+- 
+
+## 患者説明
+
+- 
+
+## ピットフォール
+
+- 
+
+## 関連ノート
+
+- 
+
+## MOC更新候補
+
+- `content/00_MOC/MOC｜{{clinical_area}}.md`
+
+## 参考文献
+
+[1] 
+
+## 更新ログ
+
+- {{YYYY-MM-DD}}: 初版作成。
+
+
+ succeeded in 932ms:
+---
+name: resident-clinical-question-writer
+description: Write one Japanese Obsidian/Quartz-ready clinical question note for medical residents. Use when the user asks to create, revise, standardize, or expand a resident-facing clinical question article under content/, with unified frontmatter, standardized Markdown headings, clinical safety framing, evidence-based references, related-note candidates, and MOC update candidates. Do not provide individualized diagnosis or treatment orders.
+---
+
+# resident-clinical-question-writer
+
+## 目的
+
+研修医が当直・病棟・外来で参照できる、1問1記事のクリニカルクエスチョンノートを作る。
+
+## 基本方針
+
+- 日本語で書く。
+- 文字化けを避ける。Markdown、CSV、ログ、Python出力は UTF-8 / UTF-8-SIG を前提にし、読めない文字列や mojibake が混入した場合はそのまま保存せず修正する。
+- `content/` を vault root として扱う。
+- 新規記事は `{クリニカルクエスチョン}.md` の形式で保存する。
+- 研修医向けに、結論、判断の型、見逃し、検査、治療、指導医確認、患者説明まで含める。
+- 個別症例への診断・治療指示として読める断定を避ける。
+- 緊急疾患、禁忌、レッドフラッグ、相談基準を明確にする。
+- 重要な臨床主張には `[1]` 形式の番号付き引用を付ける。
+- 英語圏のガイドライン・レビュー・公的資料だけでなく、日本の診療ガイドライン、厚生労働省、PMDA、国内学会、日本語標準資料も同時に調べる。
+- 日本と海外で推奨、薬剤名、用量、制度、保険適用、運用が異なる場合は、日本の研修医が使うときの注意として明示する。
+- 参考文献には DOI URL または公式URLを含める。
+- 記事完成後に必ず `$imagegen` で2-3個の関連図解を生成する。
+- 図解は `content/assets/diagrams/{{note_slug}}/` に保存し、本文の適切な位置へMarkdown画像リンクで添付する。
+- 図解は概念地図、初期対応フロー、鑑別表、検査・治療の判断アルゴリズムなど、研修医の臨床判断を助けるものにする。
+- 図解生成にSVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、ASCIIアート、その他コードネイティブ/ベクター形式を使うことを完全に禁止する。
+- 図解は必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像にする。失敗時もSVGやMermaidで代替してはならない。
+
+## 高速ワークフロー
+
+1. 問いを1つの臨床判断に絞る。
+2. 既存ノートを確認し、保存先カテゴリを選ぶ。
+3. 主要ソースを3-8件選ぶ。診療ガイドライン、公的資料、レビューを優先する。
+4. 研修医が最初に使う結論と安全確認を先に組み立てる。
+5. 標準テンプレートに沿って本文を書く。
+6. 関連ノート候補、MOC更新候補、未解決問題を残す。
+
+## 保存先カテゴリ
+
+```text
+content/
+├── 01_救急・初期対応/
+├── 02_輸液・電解質・酸塩基/
+├── 03_感染症・抗菌薬/
+├── 04_心電図・循環器/
+├── 05_呼吸器/
+├── 06_消化器/
+├── 07_腎臓・泌尿器/
+├── 08_内分泌・代謝/
+├── 09_神経/
+├── 10_精神・せん妄・睡眠/
+├── 11_血液・腫瘍・輸血/
+├── 12_膠原病・免疫・アレルギー/
+├── 13_小児・産婦人科/
+├── 14_外科・整形・皮膚/
+├── 15_検査・画像・手技/
+├── 16_薬剤・処方・副作用/
+├── 17_病棟管理・退院支援/
+├── 18_医療安全・法律・倫理/
+├── 19_研修医の働き方・学習法/
+├── 80_テンプレート/
+└── 90_未分類・インボックス/
+```
+
+## 標準frontmatter
+
+```yaml
+---
+title: "{{clinical_question}}"
+description: "{{one_sentence_summary}}"
+aliases:
+  - "{{short_alias}}"
+tags:
+  - 領域/{{clinical_area}}
+  - 種類/クリニカルクエスチョン
+  - 対象/研修医
+question: "{{clinical_question}}"
+clinical_area: "{{clinical_area}}"
+audience: "研修医"
+evidence_level: "{{guideline/review/mixed/limited}}"
+created: "{{YYYY-MM-DD}}"
+updated: "{{YYYY-MM-DD}}"
+enableToc: true
+---
+```
+
+## 標準見出し
+
+```markdown
+# {{clinical_question}}
+
+> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
+
+## クリニカルクエスチョン
+## まず結論
+## 判断の型
+## 初期対応
+## 鑑別・見逃し
+## 検査
+## 治療・マネジメント
+## 図解
+## 指導医に確認するポイント
+## 患者説明
+## ピットフォール
+## 関連ノート
+## MOC更新候補
+## 参考文献
+## 更新ログ
+```
+
+## 書き方
+
+- 「まず結論」は5-8行程度で、最初に読む価値を作る。
+- 「判断の型」は、研修医がベッドサイドで使える順序にする。
+- 「初期対応」は ABCDE、バイタル、重症度、隔離、安全確保などを必要に応じて含める。
+- 「鑑別・見逃し」は重症疾患を先に置く。
+- 「検査」は目的別に書き、ルーチン検査の羅列にしない。
+- 「治療・マネジメント」は一般原則、禁忌、相談基準を中心にする。
+- 「図解」には `$imagegen` で生成した2-3個のラスター画像を添付する。画像ファイルは `content/assets/diagrams/{{note_slug}}/` に置き、存在確認後にリンクする。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUMLなどで図解を作らない。
+- 「患者説明」は短い日本語で、過度な安心や断定を避ける。
+- 「ピットフォール」は研修医が実際に間違えやすい点に絞る。
+
+
+ succeeded in 1028ms:
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template??????.md
+content\80_??????\Template?????.md
+content\80_??????\Template????????????.md
+content\80_??????\Template?MOC.md
+
+ succeeded in 1027ms:
+---
+name: clinical-evidence-curator
+description: Evaluate and summarize clinical evidence for one resident-facing clinical question. Use when the user asks for guidelines, source selection, citation planning, evidence grading, clinical claims, references with URLs/DOIs, or an evidence brief before writing an Obsidian/Quartz note.
+---
+
+# clinical-evidence-curator
+
+## 目的
+
+研修医向けクリニカルクエスチョンの前工程として、使うべき根拠を選び、本文に入れる主張と引用番号を整理する。
+
+文字化けを避ける。検索語、引用、文献名、ログ、Markdownには UTF-8 で読める日本語・英語だけを残し、mojibake が見えた場合は一次情報に戻って修正する。
+
+## ソース優先順位
+
+1. 日本の診療ガイドライン、国内学会声明、厚生労働省、PMDA、医薬品添付文書
+2. 英語圏・国際ガイドライン、WHO、CDC、NICE、IDSA、AHA/ACC、ESCなどの公的資料
+3. システマティックレビュー、メタ解析
+4. 大規模RCT、重要な観察研究
+5. 主要レビュー、教科書的総説
+6. FDA/EMAなどの海外規制当局情報
+7. 主要原著論文
+
+## 評価軸
+
+- その根拠が何の臨床判断を支えるか。
+- 対象患者が研修医の現場と近いか。
+- 効果だけでなく害、禁忌、限界が分かるか。
+- 推奨の強さとエビデンスの質が明示されているか。
+- DOI URL または公式URLを確認できるか。
+- 日本の研修医が使う際に、国内適応、用量、製剤、制度、保険、施設運用の差が問題にならないか。
+
+## 出力形式
+
+```markdown
+## Evidence brief
+
+- 中心CQ:
+- 対象読者:
+- 重要な安全論点:
+- 確立している点:
+- 議論中の点:
+- 避けるべき断定:
+- 日本の資料:
+- 海外の資料:
+- 日本と海外の違い:
+
+## Claim-evidence table
+
+| citation_no | section | 主張 | 根拠 | ソース種別 | 確信度 | 注意点 |
+|---|---|---|---|---|---|---|
+| [1] | まず結論 |  |  | guideline/review/original | 高/中/低 |  |
+
+## 参考文献
+
+[1] 著者または組織. (年). タイトル. URL
+```
+
+## 医療安全
+
+根拠が不十分な介入、施設差の大きい運用、専門科判断が必要な内容は、本文では「上級医・専門科に相談」と明示する。
+
+
+web search: 
+web search: 日本小児アレルギー学会 食物アレルギー診療ガイドライン 2021 PDF アナフィラキシー エピペン
+web search: 
+web search: World Allergy Organization anaphylaxis guidance 2020 epinephrine discharge action plan allergist referral
+web search: 
+web search: アナフィラキシーガイドライン 2022 日本アレルギー学会 PDF
+codex
+テンプレートは標準frontmatterと見出しに加えて「MOC更新候補」を含む形でした。国内は日本アレルギー学会・食物アレルギー研究会・PMDA/添付文書、海外はWAOとAAAAI/ACAAI系を軸にします。
+web search: 
+web search: https://www.jsaweb.jp/modules/news_topics/index.php?content_id=688
+web search: 
+web search: 2023 anaphylaxis practice parameter update PubMed DOI Lieberman Wang Shaker
+web search: 
+web search: ASCIA anaphylaxis e-training discharge checklist action plan adrenaline injector referral allergist
+web search: 
+web search: https://www.jsaweb.jp/modules/journal/index.php?content_id=4
+web search: 
+web search: https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+web search: 
+web search: 'アドレナリン' in https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+codex
+記事本文の骨子は作れます。先に3枚のラスター図解を生成し、生成後にプロジェクト内へコピーして実在確認してからMarkdownへリンクします。
+codex
+3枚とも生成でき、表示上は日本語テキストの大きな文字化けは見当たりません。次に生成ファイルを探して、指定ディレクトリへPNGとして保存します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\" -Recurse -File -Include *.png,*.webp,*.jpg | Sort-Object LastWriteTime -Descending | Select-Object -First 12 FullName,LastWriteTime,Length" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:48:42.545203Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 3.5 seconds
+Output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3ec100a48191995...
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3e84a0e88191b52...
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3e90f7b08191b80...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3eb0ac9c8191aa1...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eb44a4c8191ad1...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef3e9fec108191848...
+C:\Users\mtmoi\.codex\generated_images\019dce89-415a-74c3-81e6-68d8840c4f57\ig_0298d5df389822170169ef3e5064cc8191814...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3e48f0a481918fd...
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3e73eb7c81919f2...
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e7b308c8191844...
+C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128\ig_05b47f29e900233b0169ef3e2f5e948191b4b...
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e58dc9c81918da...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+ exited 1 in 3466ms:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3ec100a48191995...
+C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3e84a0e88191b52...
+C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3e90f7b08191b80...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3eb0ac9c8191aa1...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3eb44a4c8191ad1...
+C:\Users\mtmoi\.codex\generated_images\019dce8b-3a5b-7001-9a2b-4a28611a9918\ig_00fadcd2126aee550169ef3e9fec108191848...
+C:\Users\mtmoi\.codex\generated_images\019dce89-415a-74c3-81e6-68d8840c4f57\ig_0298d5df389822170169ef3e5064cc8191814...
+C:\Users\mtmoi\.codex\generated_images\019dce86-db4e-7961-a128-2d2b4c1c15ba\ig_017e6cd3d9be35ff0169ef3e48f0a481918fd...
+C:\Users\mtmoi\.codex\generated_images\019dce86-3702-76b0-aa33-b3d67c697dc2\ig_05b946c1d7c33d3d0169ef3e73eb7c81919f2...
+C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e7b308c8191844...
+C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128\ig_05b47f29e900233b0169ef3e2f5e948191b4b...
+C:\Users\mtmoi\.codex\generated_images\019dce87-d409-75e3-aea8-62301166cf51\ig_0dd99c299326308a0169ef3e58dc9c81918da...
+
+
+Get-ChildItem : パス 'C:\Users\mtmoi\.codex\.sandbox-secrets' へのアクセスが拒否されました。
+発生場所 行:2 文字:1
++ Get-ChildItem -Path "$env:USERPROFILE\.codex" -Recurse -File -Include ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\mtmoi\.codex\.sandbox-secrets:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\" -Recurse -File -Include *.png | Sort-Object LastWriteTime -Descending | Select-Object -First 6 @{Name='FullName';Expression={"'$_.FullName}},@{Name='"'LastWriteTime';Expression={"'$_.LastWriteTime.ToString('"'s')}},Length | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1057ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce88-9c85-7e21-915c-a5fa389eb128\ig_05b47f29e900233b0169ef3e
+                bbaae08191a21e8d6328def408.png
+LastWriteTime : 2026-04-27T19:48:45
+Length        : 1461223
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e
+                c100a48191995b74f5edf922d0.png
+LastWriteTime : 2026-04-27T19:48:34
+Length        : 1532883
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce89-0bee-7df0-9937-fb6c807bc1e9\ig_045bc8db94ee8ee50169ef3e
+                84a0e88191b52be0c7e9587d9e.png
+LastWriteTime : 2026-04-27T19:48:32
+Length        : 1441053
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce81-2cec-7e53-a67a-f6d5ed2a6ab1\ig_07fcd5dcd06dbd660169ef3e
+                90f7b08191b80e31c04778e4fd.png
+LastWriteTime : 2026-04-27T19:48:32
+Length        : 1873755
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce8b-8d21-7263-b06d-ecdbae940c27\ig_00ea64aa1b4198ae0169ef3e
+                b0ac9c8191aa14d618e6291fca.png
+LastWriteTime : 2026-04-27T19:48:20
+Length        : 1595126
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce8b-4d72-7960-897b-eab79378de51\ig_086401af29e741000169ef3e
+                b44a4c8191ad12e246d42d4062.png
+LastWriteTime : 2026-04-27T19:48:13
+Length        : 1308777
+
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -Path "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8a-2e15-7d31-b4dd-eaf245235204\" -File -Filter *.png | Select-Object FullName,Length,@{Name='LastWriteTime';Expression={"'$_.LastWriteTime.ToString('"'s')}} | Format-List" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 1371ms:
+
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e
+                394f408191b436987b938b097e.png
+Length        : 1629073
+LastWriteTime : 2026-04-27T19:46:18
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e
+                7b308c81918446be3dd5d5955c.png
+Length        : 1311784
+LastWriteTime : 2026-04-27T19:47:28
+
+FullName      : C:\Users\mtmoi\.codex\generated_images\019dce8a-2e15-7d31-b4dd-eaf245235204\ig_039782de1811213b0169ef3e
+                c100a48191995b74f5edf922d0.png
+Length        : 1532883
+LastWriteTime : 2026-04-27T19:48:34
+
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$dest = "content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか"; New-Item -ItemType Directory -Force -Path $dest | Out-Null; Copy-Item -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8a-2e15-7d31-b4dd-eaf245235204\\ig_039782de1811213b0169ef3e394f408191b436987b938b097e.png\" -Destination \""'$dest/食物アレルギーによる救急受診で何を説明するか_01.png"; Copy-Item -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8a-2e15-7d31-b4dd-eaf245235204\\ig_039782de1811213b0169ef3e7b308c81918446be3dd5d5955c.png\" -Destination \""'$dest/食物アレルギーによる救急受診で何を説明するか_02.png"; Copy-Item -LiteralPath "$env:USERPROFILE'"\\.codex\\generated_images\\019dce8a-2e15-7d31-b4dd-eaf245235204\\ig_039782de1811213b0169ef3ec100a48191995b74f5edf922d0.png\" -Destination \""'$dest/食物アレルギーによる救急受診で何を説明するか_03.png"; Get-ChildItem -LiteralPath $dest -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+ succeeded in 772ms:
+
+Name                           Length
+----                           ------
+食物アレルギーによる救急受診で何を説明するか_01.png 1629073
+食物アレルギーによる救急受診で何を説明するか_02.png 1311784
+食物アレルギーによる救急受診で何を説明するか_03.png 1532883
+
+
+
+web search: 
+web search: site:jspaci.jp 食物アレルギー診療ガイドライン2021 PDF
+web search: 
+web search: PMDA エピペン 注射液 0.15mg 0.3mg 添付文書 PDF
+web search: 
+web search: World Allergy Organization Anaphylaxis Guidance 2020 PMC epinephrine discharge referral
+web search: 
+web search: 2023 practice parameter update anaphylaxis epinephrine autoinjector discharge allergist referral DOI
+web search: 
+web search: 日本アレルギー学会 アナフィラキシーガイドライン 2022 PDF アドレナリン 0.01 mg/kg
+web search: 
+web search: 厚生労働省 アレルギー疾患対策基本法 食物アレルギー エピペン 学校 ガイドライン
+web search: 
+web search: EAACI guidelines Anaphylaxis 2021 update DOI Allergy 2022 77 357 377
+codex
+図解3枚を `content/assets/diagrams/...` にコピー済みです。これからテンプレート準拠のMarkdown本文を作成し、国内外の根拠と日本での運用差を本文に織り込みます。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\アナフィラキシー\食物アレルギーによる救急受診で何を説明するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a2a001d41a352ea4213fafecc566df3dbf778a4f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+@@ -0,0 +1,149 @@
++---
++title: "食物アレルギーによる救急受診で何を説明するか"
++description: "原因回避、エピペン、再発時対応、専門外来紹介を含めた食物アレルギー・アナフィラキシー後の退院指導を整理する。"
++aliases:
++  - "食物アレルギー退院指導"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "食物アレルギーによる救急受診で何を説明するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 食物アレルギーによる救急受診で何を説明するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++食物アレルギーまたは食物誘発アナフィラキシーで救急受診した患者に、退院前に何を説明し、どのように専門外来へつなぐか。
++
++## まず結論
++
++- 退院説明は「原因候補の整理」「再発時の行動」「アドレナリン自己注射薬の扱い」「専門外来紹介」の4点に絞って、患者・家族に復唱してもらう。[1][5][7]
++- アナフィラキシーを疑う症状、特に気道・呼吸・循環症状、ぐったり、反復嘔吐などを説明し、再発時はためらわず救急要請につなげる。[1][5]
++- エピペンはアナフィラキシーの補助治療薬であり、使用後も医療機関受診が必要である。日本では0.15 mgと0.3 mg製剤があり、処方・指導には国内添付文書と施設運用を確認する。[3]
++- 原因食物は「疑わしいものを記録し、専門評価まで自己判断で再摂取しない」と説明する一方、不要な広範囲除去は栄養・生活面の不利益があるため、除去範囲は専門外来で再評価する。[2]
++- 小児では学校・園、成人では職場・外食・運動・飲酒・NSAIDsなどの共因子を含めた生活場面の再発予防を確認する。[2][4][5]
++
++## 判断の型
++
++1. **これはアナフィラキシーだったかを言語化する。** 皮膚症状だけでなく、呼吸、循環、消化器、意識変容を確認し、皮膚症状が目立たない重症例もあると説明する。[1][5]
++2. **退院してよい状態かを確認する。** 症状の再燃、アドレナリン反復投与、喘息合併、遠方居住、介助者不在、小児などは観察・入院・上級医相談の閾値を下げる。[1][7]
++3. **原因を「確定」ではなく「候補」として渡す。** 食べた物、摂取時刻、運動、入浴、飲酒、NSAIDs、感染、月経、同時摂取物を記録してもらう。[2][5]
++4. **再発時の行動を短く決める。** 「横になる、エピペンを使う、119番、使用済みエピペンを持参」を患者説明に入れる。[3][5][7]
++5. **専門外来で完結させる項目を明確にする。** 原因検査、経口負荷試験の適応、除去範囲、栄養指導、エピペン更新、学校・職場対応はアレルギー専門外来で再評価する。[2][4][7]
++
++![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
++
++## 初期対応
++
++- 退院指導の前に、急性期対応が完了していることを確認する。アナフィラキシーを診断または強く疑う場合、第一選択は大腿前外側へのアドレナリン筋注であり、抗ヒスタミン薬やステロイドは代替にならない。[1][5][8]
++- 気道狭窄、喘鳴、SpO2低下、低血圧、意識障害、反復嘔吐、急速な進行があれば、退院説明よりも再評価・再治療・上級医相談を優先する。[1][5]
++- 観察時間は一律ではない。NICEは成人・16歳以上で6-12時間観察を原則とし、反応が速やかに制御され適切な退院後ケアが整う場合に短縮を考慮するとしている。日本でも施設方針、重症度、再燃リスクで判断する。[7]
++- トリプターゼは全例必須ではないが、診断が不確実、重症、反復、特発性、肥満細胞疾患を疑う場合は、急性期採血とベースライン比較の要否を上級医・専門科と相談する。[6][8]
++- 退院時は、診療録と紹介状に「摂取物、時刻、症状の時間経過、治療反応、アドレナリン使用の有無、再燃の有無」を残す。[2][7]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー再燃・二相性反応 | 一度改善しても数時間後に再燃しうる | 呼吸器症状、低血圧、反復嘔吐、アドレナリン複数回使用 |
++| 高 | 喘息発作 | 食物アレルギーと併存すると重症化しやすい | 喘鳴、呼気延長、既往、吸入薬使用歴 |
++| 高 | 気道浮腫・喉頭浮腫 | 窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、舌・口唇腫脹 |
++| 中 | 食中毒・感染性胃腸炎 | 嘔吐・腹痛のみでは鑑別が必要 | 同席者発症、発熱、下痢、潜伏時間 |
++| 中 | 迷走神経反射 | 低血圧・失神をアナフィラキシーと誤認しうる | 徐脈、冷汗、臥位で速やかに改善、皮膚膨疹なし |
++| 中 | 遺伝性血管性浮腫 | アドレナリンや抗ヒスタミン薬の反応が乏しいことがある | 蕁麻疹なし、腹痛発作、家族歴、反復する浮腫 |
++| 中 | 食物依存性運動誘発アナフィラキシー | 食物単独では再現しないことがある | 小麦・甲殻類など、食後運動、飲酒、NSAIDs併用 |
++
++![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・意識評価 | 重症度と退院可否の判断 | 正常化しても再燃リスク説明は必要 |
++| 血清トリプターゼ | アナフィラキシー診断補助、肥満細胞疾患評価 | 食物アナフィラキシーでは上昇しないこともある。ベースライン比較が重要。[6][8] |
++| 血液検査・血糖・乳酸など | ショック、鑑別、合併症評価 | 安定化前に検査を優先しない |
++| 特異的IgE・皮膚プリックテスト | 原因候補の評価 | 救急外来で確定診断を急がない。検査陽性だけで除去を広げない。[2] |
++| 食物経口負荷試験 | 安全な摂取可否、除去解除の判断 | 専門施設で適応とリスクを判断する。[2] |
++
++## 治療・マネジメント
++
++- **原因回避:** 退院時点では「疑わしい食品・同時条件を避ける」と伝える。確定前に自己判断で再挑戦しないが、検査なしに関連食品を広く禁止しすぎない。[2]
++- **再発時対応:** 呼吸苦、嗄声、喘鳴、ぐったり、失神、強い腹痛・反復嘔吐、急速に広がる蕁麻疹などがあれば、エピペンの適応を含めて救急要請するよう説明する。[1][3][5]
++- **エピペン:** 日本の添付文書では、蜂毒、食物、薬物などに起因するアナフィラキシー反応に対する補助治療として用いられる。0.15 mgは体重15 kg以上30 kg未満、0.3 mgは30 kg以上が基本で、使用後は直ちに医師の診療を受ける必要がある。[3]
++- **指導方法:** 口頭説明だけでなく、トレーナーや実物見本で「安全キャップ、太もも前外側、衣服の上から可、使用後の受診」を確認する。患者・家族に言い返してもらう teach-back が有用である。[5][7]
++- **処方数:** NICEは退院前に2本のアドレナリン注射器処方と常時携帯を推奨しているが、日本ではエピペンの処方資格、院内採用、保険・自己負担、在庫、更新期限の運用が施設で異なる。救急外来単独で完結できない場合は、当日処方可否と専門外来予約を上級医に確認する。[3][7]
++- **専門外来紹介:** 原因食物の確定、食事指導、栄養評価、経口負荷試験、エピペン継続、学校・職場対応、アクションプラン作成を目的に紹介する。[2][4][7]
++- **日本での注意:** 海外資料では「退院時にアドレナリン自己注射薬を2本処方」が明確に推奨されることが多い。一方、日本ではエピペン処方には製剤・体重区分・処方医講習・同意書など国内運用が関わるため、救急医は処方可能性だけでなく、専門外来へ確実につなぐ導線を整える。[3][7]
++
++## 図解
++
++![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
++
++## 指導医に確認するポイント
++
++- この症例はアナフィラキシーとして扱うべきか、単純な急性蕁麻疹としてよいか。
++- 観察継続、入院、小児科・アレルギー科・救急科への相談が必要か。
++- エピペンを救急外来で処方できる施設運用か。処方できない場合、いつ・どこで処方評価するか。
++- 紹介状に原因候補、時間経過、治療内容、再燃リスク、患者説明内容が入っているか。
++- 学校、園、職場、介護施設、遠方居住、独居など、退院後に再発対応が遅れる条件がないか。
++
++## 患者説明
++
++- 「今日の症状は、食べ物がきっかけの強いアレルギー反応だった可能性があります。原因は今日だけでは確定できないため、食べた物、時間、運動、薬、体調をメモして専門外来で確認しましょう。」
++- 「息苦しさ、声のかすれ、ぐったり、失神、強い腹痛や繰り返す嘔吐が出たら、軽い発疹だけと考えず、横になって助けを呼び、エピペンを持っている場合は説明された通りに使って119番してください。」
++- 「エピペンは使ったら終わりではなく、救急受診までの補助です。使った後は症状がよくなっても医療機関で確認が必要です。」[3]
++- 「原因が分かるまでは疑わしい食べ物を自己判断で試さないでください。ただし、必要以上の除去は栄養や生活に影響するため、どこまで避けるかは専門外来で相談しましょう。」[2]
++- 「学校・園・職場には、主治医の指示書や対応方法を共有する必要があります。次の外来で、食事、薬、エピペン、緊急連絡先を確認しましょう。」[4]
++
++## ピットフォール
++
++- 発疹が消えたことだけで退院可と判断する。気道・呼吸・循環・消化器症状と再燃リスクを確認する。
++- 抗ヒスタミン薬やステロイドを使ったため、アドレナリンが不要だったと説明してしまう。アナフィラキシーの第一選択はアドレナリン筋注である。[1][5][8]
++- 「原因はこの食品」と断定して、専門評価なしに広範囲除去を指示する。
++- エピペンの処方だけで安心し、使う症状、使う場所、使用後受診、期限、保管、携帯方法を確認しない。
++- 海外ガイドラインの2本処方やEMS運用を、日本の処方資格・薬剤規格・救急体制の差を説明せずそのまま当てはめる。
++- 小児で学校・園への共有を忘れる。成人でも職場、外食、運動、飲酒、NSAIDsなどの共因子確認を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーでアドレナリンをいつ使うか`
++- 関連ノート候補: `エピペン処方後の患者説明をどう行うか`
++- 関連ノート候補: `食物依存性運動誘発アナフィラキシーをどう疑うか`
++- 関連ノート候補: `急性蕁麻疹とアナフィラキシーをどう見分けるか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜アレルギー・膠原病.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++
++## 参考文献
++
++[1] 一般社団法人日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022/2023修正版. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00691/
++
++[3] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 添付文書・患者向医薬品ガイド. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[4] 文部科学省. アレルギー疾患対応／学校のアレルギー疾患に対する取り組みガイドライン・学校給食における食物アレルギー対応指針. https://www.mext.go.jp/a_menu/kenko/hoken/1353630.htm
++
++[5] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[6] Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol. 2024;132(2):124-176. https://doi.org/10.1016/j.anai.2023.09.015
++
++[7] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Last updated 2020. https://www.nice.org.uk/guidance/cg134
++
++[8] Muraro A, Worm M, Alviani C, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a2a001d41a352ea4213fafecc566df3dbf778a4f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+@@ -0,0 +1,149 @@
++---
++title: "食物アレルギーによる救急受診で何を説明するか"
++description: "原因回避、エピペン、再発時対応、専門外来紹介を含めた食物アレルギー・アナフィラキシー後の退院指導を整理する。"
++aliases:
++  - "食物アレルギー退院指導"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "食物アレルギーによる救急受診で何を説明するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 食物アレルギーによる救急受診で何を説明するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++食物アレルギーまたは食物誘発アナフィラキシーで救急受診した患者に、退院前に何を説明し、どのように専門外来へつなぐか。
++
++## まず結論
++
++- 退院説明は「原因候補の整理」「再発時の行動」「アドレナリン自己注射薬の扱い」「専門外来紹介」の4点に絞って、患者・家族に復唱してもらう。[1][5][7]
++- アナフィラキシーを疑う症状、特に気道・呼吸・循環症状、ぐったり、反復嘔吐などを説明し、再発時はためらわず救急要請につなげる。[1][5]
++- エピペンはアナフィラキシーの補助治療薬であり、使用後も医療機関受診が必要である。日本では0.15 mgと0.3 mg製剤があり、処方・指導には国内添付文書と施設運用を確認する。[3]
++- 原因食物は「疑わしいものを記録し、専門評価まで自己判断で再摂取しない」と説明する一方、不要な広範囲除去は栄養・生活面の不利益があるため、除去範囲は専門外来で再評価する。[2]
++- 小児では学校・園、成人では職場・外食・運動・飲酒・NSAIDsなどの共因子を含めた生活場面の再発予防を確認する。[2][4][5]
++
++## 判断の型
++
++1. **これはアナフィラキシーだったかを言語化する。** 皮膚症状だけでなく、呼吸、循環、消化器、意識変容を確認し、皮膚症状が目立たない重症例もあると説明する。[1][5]
++2. **退院してよい状態かを確認する。** 症状の再燃、アドレナリン反復投与、喘息合併、遠方居住、介助者不在、小児などは観察・入院・上級医相談の閾値を下げる。[1][7]
++3. **原因を「確定」ではなく「候補」として渡す。** 食べた物、摂取時刻、運動、入浴、飲酒、NSAIDs、感染、月経、同時摂取物を記録してもらう。[2][5]
++4. **再発時の行動を短く決める。** 「横になる、エピペンを使う、119番、使用済みエピペンを持参」を患者説明に入れる。[3][5][7]
++5. **専門外来で完結させる項目を明確にする。** 原因検査、経口負荷試験の適応、除去範囲、栄養指導、エピペン更新、学校・職場対応はアレルギー専門外来で再評価する。[2][4][7]
++
++![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
++
++## 初期対応
++
++- 退院指導の前に、急性期対応が完了していることを確認する。アナフィラキシーを診断または強く疑う場合、第一選択は大腿前外側へのアドレナリン筋注であり、抗ヒスタミン薬やステロイドは代替にならない。[1][5][8]
++- 気道狭窄、喘鳴、SpO2低下、低血圧、意識障害、反復嘔吐、急速な進行があれば、退院説明よりも再評価・再治療・上級医相談を優先する。[1][5]
++- 観察時間は一律ではない。NICEは成人・16歳以上で6-12時間観察を原則とし、反応が速やかに制御され適切な退院後ケアが整う場合に短縮を考慮するとしている。日本でも施設方針、重症度、再燃リスクで判断する。[7]
++- トリプターゼは全例必須ではないが、診断が不確実、重症、反復、特発性、肥満細胞疾患を疑う場合は、急性期採血とベースライン比較の要否を上級医・専門科と相談する。[6][8]
++- 退院時は、診療録と紹介状に「摂取物、時刻、症状の時間経過、治療反応、アドレナリン使用の有無、再燃の有無」を残す。[2][7]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー再燃・二相性反応 | 一度改善しても数時間後に再燃しうる | 呼吸器症状、低血圧、反復嘔吐、アドレナリン複数回使用 |
++| 高 | 喘息発作 | 食物アレルギーと併存すると重症化しやすい | 喘鳴、呼気延長、既往、吸入薬使用歴 |
++| 高 | 気道浮腫・喉頭浮腫 | 窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、舌・口唇腫脹 |
++| 中 | 食中毒・感染性胃腸炎 | 嘔吐・腹痛のみでは鑑別が必要 | 同席者発症、発熱、下痢、潜伏時間 |
++| 中 | 迷走神経反射 | 低血圧・失神をアナフィラキシーと誤認しうる | 徐脈、冷汗、臥位で速やかに改善、皮膚膨疹なし |
++| 中 | 遺伝性血管性浮腫 | アドレナリンや抗ヒスタミン薬の反応が乏しいことがある | 蕁麻疹なし、腹痛発作、家族歴、反復する浮腫 |
++| 中 | 食物依存性運動誘発アナフィラキシー | 食物単独では再現しないことがある | 小麦・甲殻類など、食後運動、飲酒、NSAIDs併用 |
++
++![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・意識評価 | 重症度と退院可否の判断 | 正常化しても再燃リスク説明は必要 |
++| 血清トリプターゼ | アナフィラキシー診断補助、肥満細胞疾患評価 | 食物アナフィラキシーでは上昇しないこともある。ベースライン比較が重要。[6][8] |
++| 血液検査・血糖・乳酸など | ショック、鑑別、合併症評価 | 安定化前に検査を優先しない |
++| 特異的IgE・皮膚プリックテスト | 原因候補の評価 | 救急外来で確定診断を急がない。検査陽性だけで除去を広げない。[2] |
++| 食物経口負荷試験 | 安全な摂取可否、除去解除の判断 | 専門施設で適応とリスクを判断する。[2] |
++
++## 治療・マネジメント
++
++- **原因回避:** 退院時点では「疑わしい食品・同時条件を避ける」と伝える。確定前に自己判断で再挑戦しないが、検査なしに関連食品を広く禁止しすぎない。[2]
++- **再発時対応:** 呼吸苦、嗄声、喘鳴、ぐったり、失神、強い腹痛・反復嘔吐、急速に広がる蕁麻疹などがあれば、エピペンの適応を含めて救急要請するよう説明する。[1][3][5]
++- **エピペン:** 日本の添付文書では、蜂毒、食物、薬物などに起因するアナフィラキシー反応に対する補助治療として用いられる。0.15 mgは体重15 kg以上30 kg未満、0.3 mgは30 kg以上が基本で、使用後は直ちに医師の診療を受ける必要がある。[3]
++- **指導方法:** 口頭説明だけでなく、トレーナーや実物見本で「安全キャップ、太もも前外側、衣服の上から可、使用後の受診」を確認する。患者・家族に言い返してもらう teach-back が有用である。[5][7]
++- **処方数:** NICEは退院前に2本のアドレナリン注射器処方と常時携帯を推奨しているが、日本ではエピペンの処方資格、院内採用、保険・自己負担、在庫、更新期限の運用が施設で異なる。救急外来単独で完結できない場合は、当日処方可否と専門外来予約を上級医に確認する。[3][7]
++- **専門外来紹介:** 原因食物の確定、食事指導、栄養評価、経口負荷試験、エピペン継続、学校・職場対応、アクションプラン作成を目的に紹介する。[2][4][7]
++- **日本での注意:** 海外資料では「退院時にアドレナリン自己注射薬を2本処方」が明確に推奨されることが多い。一方、日本ではエピペン処方には製剤・体重区分・処方医講習・同意書など国内運用が関わるため、救急医は処方可能性だけでなく、専門外来へ確実につなぐ導線を整える。[3][7]
++
++## 図解
++
++![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
++
++## 指導医に確認するポイント
++
++- この症例はアナフィラキシーとして扱うべきか、単純な急性蕁麻疹としてよいか。
++- 観察継続、入院、小児科・アレルギー科・救急科への相談が必要か。
++- エピペンを救急外来で処方できる施設運用か。処方できない場合、いつ・どこで処方評価するか。
++- 紹介状に原因候補、時間経過、治療内容、再燃リスク、患者説明内容が入っているか。
++- 学校、園、職場、介護施設、遠方居住、独居など、退院後に再発対応が遅れる条件がないか。
++
++## 患者説明
++
++- 「今日の症状は、食べ物がきっかけの強いアレルギー反応だった可能性があります。原因は今日だけでは確定できないため、食べた物、時間、運動、薬、体調をメモして専門外来で確認しましょう。」
++- 「息苦しさ、声のかすれ、ぐったり、失神、強い腹痛や繰り返す嘔吐が出たら、軽い発疹だけと考えず、横になって助けを呼び、エピペンを持っている場合は説明された通りに使って119番してください。」
++- 「エピペンは使ったら終わりではなく、救急受診までの補助です。使った後は症状がよくなっても医療機関で確認が必要です。」[3]
++- 「原因が分かるまでは疑わしい食べ物を自己判断で試さないでください。ただし、必要以上の除去は栄養や生活に影響するため、どこまで避けるかは専門外来で相談しましょう。」[2]
++- 「学校・園・職場には、主治医の指示書や対応方法を共有する必要があります。次の外来で、食事、薬、エピペン、緊急連絡先を確認しましょう。」[4]
++
++## ピットフォール
++
++- 発疹が消えたことだけで退院可と判断する。気道・呼吸・循環・消化器症状と再燃リスクを確認する。
++- 抗ヒスタミン薬やステロイドを使ったため、アドレナリンが不要だったと説明してしまう。アナフィラキシーの第一選択はアドレナリン筋注である。[1][5][8]
++- 「原因はこの食品」と断定して、専門評価なしに広範囲除去を指示する。
++- エピペンの処方だけで安心し、使う症状、使う場所、使用後受診、期限、保管、携帯方法を確認しない。
++- 海外ガイドラインの2本処方やEMS運用を、日本の処方資格・薬剤規格・救急体制の差を説明せずそのまま当てはめる。
++- 小児で学校・園への共有を忘れる。成人でも職場、外食、運動、飲酒、NSAIDsなどの共因子確認を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーでアドレナリンをいつ使うか`
++- 関連ノート候補: `エピペン処方後の患者説明をどう行うか`
++- 関連ノート候補: `食物依存性運動誘発アナフィラキシーをどう疑うか`
++- 関連ノート候補: `急性蕁麻疹とアナフィラキシーをどう見分けるか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜アレルギー・膠原病.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++
++## 参考文献
++
++[1] 一般社団法人日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022/2023修正版. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00691/
++
++[3] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 添付文書・患者向医薬品ガイド. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[4] 文部科学省. アレルギー疾患対応／学校のアレルギー疾患に対する取り組みガイドライン・学校給食における食物アレルギー対応指針. https://www.mext.go.jp/a_menu/kenko/hoken/1353630.htm
++
++[5] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[6] Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol. 2024;132(2):124-176. https://doi.org/10.1016/j.anai.2023.09.015
++
++[7] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Last updated 2020. https://www.nice.org.uk/guidance/cg134
++
++[8] Muraro A, Worm M, Alviani C, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+本文を作成しました。次に画像リンク、frontmatter・見出し、文字化けの有無、禁止図解形式の混入を機械的に確認します。
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Test-Path -LiteralPath "content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md"; Get-ChildItem -LiteralPath "content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか" -File | Select-Object Name,Length' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n \"�|Ã|ã\\u008|â|譁|縺|繧|莨|Mermaid|mermaid|SVG|<svg|graphviz|plantuml|canvas|"'```mermaid" "content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding UTF8 "C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/.agents/skills/Quartz公開前チェック/SKILL.md"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^## |''^---|''^title:|''^tags:|''^'"\\[|"'!'"\\[\" \"content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md\"" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:54:13.313186Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1 seconds
+Output:
+rg: regex parse error:
+    (?:�|Ã|ã\u008|â|譁|縺|繧|莨|Mermaid|mermaid|SVG|<svg|graphviz|plantuml|canvas|`mermaid)
+                 ^
+error: invalid hexadecimal digit
+
+ exited 1 in 1042ms:
+rg: regex parse error:
+    (?:�|Ã|ã\u008|â|譁|縺|繧|莨|Mermaid|mermaid|SVG|<svg|graphviz|plantuml|canvas|`mermaid)
+                 ^
+error: invalid hexadecimal digit
+
+ succeeded in 1073ms:
+1:---
+2:title: "食物アレルギーによる救急受診で何を説明するか"
+6:tags:
+17:---
+23:## クリニカルクエスチョン
+27:## まず結論
+35:## 判断の型
+43:![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
+45:## 初期対応
+53:## 鑑別・見逃し
+65:![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
+67:## 検査
+77:## 治療・マネジメント
+87:## 図解
+89:![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
+91:## 指導医に確認するポイント
+99:## 患者説明
+107:## ピットフォール
+116:## 関連ノート
+123:## MOC更新候補
+129:## 参考文献
+131:[1] 一般社団法人日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022/2023修正版. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
+133:[2] 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00691/
+135:[3] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 添付文書・患者向医薬品ガイド. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
+137:[4] 文部科学省. アレルギー疾患対応／学校のアレルギー疾患に対する取り組みガイドライン・学校給食における食物アレルギー対応指針. https://www.mext.go.jp/a_menu/kenko/hoken/1353630.htm
+139:[5] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
+141:[6] Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol. 2024;132(2):124-176. https://doi.org/10.1016/j.anai.2023.09.015
+143:[7] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Last updated 2020. https://www.nice.org.uk/guidance/cg134
+145:[8] Muraro A, Worm M, Alviani C, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
+147:## 更新ログ
+
+ succeeded in 1167ms:
+True
+
+Name                           Length
+----                           ------
+食物アレルギーによる救急受診で何を説明するか_01.png 1629073
+食物アレルギーによる救急受診で何を説明するか_02.png 1311784
+食物アレルギーによる救急受診で何を説明するか_03.png 1532883
+
+
+
+ succeeded in 1156ms:
+---
+name: resident-quartz-publish-preflight
+description: Check resident clinical question notes under content/ for Obsidian/Quartz publication readiness, including unified frontmatter, standardized headings, references, citation matching, clinical safety language, wikilinks, paths, and custom CSS compatibility.
+---
+
+# resident-quartz-publish-preflight
+
+## 目的
+
+研修医向けクリニカルクエスチョンノートを、Obsidian / Quartz で公開できる状態か確認する。
+
+## チェック項目
+
+- frontmatter が標準形式か。
+- 必須見出しが揃っているか。
+- 医療安全の免責・相談表現があるか。
+- 「まず結論」があるか。
+- 「鑑別・見逃し」「指導医に確認するポイント」「ピットフォール」が空でないか。
+- 本文中引用と参考文献番号が対応しているか。
+- 参考文献にURLまたはDOIがあるか。
+- 未作成ノートへの wikilink がないか。
+- Obsidian/Quartzで扱いにくいパスや添付参照がないか。
+- 文字化け、mojibake、読めない日本語が混入していないか。
+- `$imagegen` で生成した関連図解が2-3個あり、`content/assets/diagrams/` 配下の実在ファイルを参照しているか。
+- 図解が必ず `$imagegen` 由来のPNG/WebP/JPEGラスター画像になっているか。
+- SVG、Mermaid、HTML/CSS、Canvas、Graphviz、PlantUML、Markdown表、その他コードネイティブ/ベクター図解が混入していないか。
+- 日本のガイドライン・基準・公的資料と、英語圏または国際資料の両方を確認しているか。
+
+## 出力形式
+
+```markdown
+## Preflight report
+
+### Blocking issues
+
+- 
+
+### Warnings
+
+- 
+
+### Suggested fixes
+
+- 
+
+### Publish readiness
+
+- verdict: ready / needs-fixes / do-not-publish
+- reason:
+```
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a2a001d41a352ea4213fafecc566df3dbf778a4f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+@@ -0,0 +1,149 @@
++---
++title: "食物アレルギーによる救急受診で何を説明するか"
++description: "原因回避、エピペン、再発時対応、専門外来紹介を含めた食物アレルギー・アナフィラキシー後の退院指導を整理する。"
++aliases:
++  - "食物アレルギー退院指導"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "食物アレルギーによる救急受診で何を説明するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 食物アレルギーによる救急受診で何を説明するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++食物アレルギーまたは食物誘発アナフィラキシーで救急受診した患者に、退院前に何を説明し、どのように専門外来へつなぐか。
++
++## まず結論
++
++- 退院説明は「原因候補の整理」「再発時の行動」「アドレナリン自己注射薬の扱い」「専門外来紹介」の4点に絞って、患者・家族に復唱してもらう。[1][5][7]
++- アナフィラキシーを疑う症状、特に気道・呼吸・循環症状、ぐったり、反復嘔吐などを説明し、再発時はためらわず救急要請につなげる。[1][5]
++- エピペンはアナフィラキシーの補助治療薬であり、使用後も医療機関受診が必要である。日本では0.15 mgと0.3 mg製剤があり、処方・指導には国内添付文書と施設運用を確認する。[3]
++- 原因食物は「疑わしいものを記録し、専門評価まで自己判断で再摂取しない」と説明する一方、不要な広範囲除去は栄養・生活面の不利益があるため、除去範囲は専門外来で再評価する。[2]
++- 小児では学校・園、成人では職場・外食・運動・飲酒・NSAIDsなどの共因子を含めた生活場面の再発予防を確認する。[2][4][5]
++
++## 判断の型
++
++1. **これはアナフィラキシーだったかを言語化する。** 皮膚症状だけでなく、呼吸、循環、消化器、意識変容を確認し、皮膚症状が目立たない重症例もあると説明する。[1][5]
++2. **退院してよい状態かを確認する。** 症状の再燃、アドレナリン反復投与、喘息合併、遠方居住、介助者不在、小児などは観察・入院・上級医相談の閾値を下げる。[1][7]
++3. **原因を「確定」ではなく「候補」として渡す。** 食べた物、摂取時刻、運動、入浴、飲酒、NSAIDs、感染、月経、同時摂取物を記録してもらう。[2][5]
++4. **再発時の行動を短く決める。** 「横になる、エピペンを使う、119番、使用済みエピペンを持参」を患者説明に入れる。[3][5][7]
++5. **専門外来で完結させる項目を明確にする。** 原因検査、経口負荷試験の適応、除去範囲、栄養指導、エピペン更新、学校・職場対応はアレルギー専門外来で再評価する。[2][4][7]
++
++![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
++
++## 初期対応
++
++- 退院指導の前に、急性期対応が完了していることを確認する。アナフィラキシーを診断または強く疑う場合、第一選択は大腿前外側へのアドレナリン筋注であり、抗ヒスタミン薬やステロイドは代替にならない。[1][5][8]
++- 気道狭窄、喘鳴、SpO2低下、低血圧、意識障害、反復嘔吐、急速な進行があれば、退院説明よりも再評価・再治療・上級医相談を優先する。[1][5]
++- 観察時間は一律ではない。NICEは成人・16歳以上で6-12時間観察を原則とし、反応が速やかに制御され適切な退院後ケアが整う場合に短縮を考慮するとしている。日本でも施設方針、重症度、再燃リスクで判断する。[7]
++- トリプターゼは全例必須ではないが、診断が不確実、重症、反復、特発性、肥満細胞疾患を疑う場合は、急性期採血とベースライン比較の要否を上級医・専門科と相談する。[6][8]
++- 退院時は、診療録と紹介状に「摂取物、時刻、症状の時間経過、治療反応、アドレナリン使用の有無、再燃の有無」を残す。[2][7]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー再燃・二相性反応 | 一度改善しても数時間後に再燃しうる | 呼吸器症状、低血圧、反復嘔吐、アドレナリン複数回使用 |
++| 高 | 喘息発作 | 食物アレルギーと併存すると重症化しやすい | 喘鳴、呼気延長、既往、吸入薬使用歴 |
++| 高 | 気道浮腫・喉頭浮腫 | 窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、舌・口唇腫脹 |
++| 中 | 食中毒・感染性胃腸炎 | 嘔吐・腹痛のみでは鑑別が必要 | 同席者発症、発熱、下痢、潜伏時間 |
++| 中 | 迷走神経反射 | 低血圧・失神をアナフィラキシーと誤認しうる | 徐脈、冷汗、臥位で速やかに改善、皮膚膨疹なし |
++| 中 | 遺伝性血管性浮腫 | アドレナリンや抗ヒスタミン薬の反応が乏しいことがある | 蕁麻疹なし、腹痛発作、家族歴、反復する浮腫 |
++| 中 | 食物依存性運動誘発アナフィラキシー | 食物単独では再現しないことがある | 小麦・甲殻類など、食後運動、飲酒、NSAIDs併用 |
++
++![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・意識評価 | 重症度と退院可否の判断 | 正常化しても再燃リスク説明は必要 |
++| 血清トリプターゼ | アナフィラキシー診断補助、肥満細胞疾患評価 | 食物アナフィラキシーでは上昇しないこともある。ベースライン比較が重要。[6][8] |
++| 血液検査・血糖・乳酸など | ショック、鑑別、合併症評価 | 安定化前に検査を優先しない |
++| 特異的IgE・皮膚プリックテスト | 原因候補の評価 | 救急外来で確定診断を急がない。検査陽性だけで除去を広げない。[2] |
++| 食物経口負荷試験 | 安全な摂取可否、除去解除の判断 | 専門施設で適応とリスクを判断する。[2] |
++
++## 治療・マネジメント
++
++- **原因回避:** 退院時点では「疑わしい食品・同時条件を避ける」と伝える。確定前に自己判断で再挑戦しないが、検査なしに関連食品を広く禁止しすぎない。[2]
++- **再発時対応:** 呼吸苦、嗄声、喘鳴、ぐったり、失神、強い腹痛・反復嘔吐、急速に広がる蕁麻疹などがあれば、エピペンの適応を含めて救急要請するよう説明する。[1][3][5]
++- **エピペン:** 日本の添付文書では、蜂毒、食物、薬物などに起因するアナフィラキシー反応に対する補助治療として用いられる。0.15 mgは体重15 kg以上30 kg未満、0.3 mgは30 kg以上が基本で、使用後は直ちに医師の診療を受ける必要がある。[3]
++- **指導方法:** 口頭説明だけでなく、トレーナーや実物見本で「安全キャップ、太もも前外側、衣服の上から可、使用後の受診」を確認する。患者・家族に言い返してもらう teach-back が有用である。[5][7]
++- **処方数:** NICEは退院前に2本のアドレナリン注射器処方と常時携帯を推奨しているが、日本ではエピペンの処方資格、院内採用、保険・自己負担、在庫、更新期限の運用が施設で異なる。救急外来単独で完結できない場合は、当日処方可否と専門外来予約を上級医に確認する。[3][7]
++- **専門外来紹介:** 原因食物の確定、食事指導、栄養評価、経口負荷試験、エピペン継続、学校・職場対応、アクションプラン作成を目的に紹介する。[2][4][7]
++- **日本での注意:** 海外資料では「退院時にアドレナリン自己注射薬を2本処方」が明確に推奨されることが多い。一方、日本ではエピペン処方には製剤・体重区分・処方医講習・同意書など国内運用が関わるため、救急医は処方可能性だけでなく、専門外来へ確実につなぐ導線を整える。[3][7]
++
++## 図解
++
++![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
++
++## 指導医に確認するポイント
++
++- この症例はアナフィラキシーとして扱うべきか、単純な急性蕁麻疹としてよいか。
++- 観察継続、入院、小児科・アレルギー科・救急科への相談が必要か。
++- エピペンを救急外来で処方できる施設運用か。処方できない場合、いつ・どこで処方評価するか。
++- 紹介状に原因候補、時間経過、治療内容、再燃リスク、患者説明内容が入っているか。
++- 学校、園、職場、介護施設、遠方居住、独居など、退院後に再発対応が遅れる条件がないか。
++
++## 患者説明
++
++- 「今日の症状は、食べ物がきっかけの強いアレルギー反応だった可能性があります。原因は今日だけでは確定できないため、食べた物、時間、運動、薬、体調をメモして専門外来で確認しましょう。」
++- 「息苦しさ、声のかすれ、ぐったり、失神、強い腹痛や繰り返す嘔吐が出たら、軽い発疹だけと考えず、横になって助けを呼び、エピペンを持っている場合は説明された通りに使って119番してください。」
++- 「エピペンは使ったら終わりではなく、救急受診までの補助です。使った後は症状がよくなっても医療機関で確認が必要です。」[3]
++- 「原因が分かるまでは疑わしい食べ物を自己判断で試さないでください。ただし、必要以上の除去は栄養や生活に影響するため、どこまで避けるかは専門外来で相談しましょう。」[2]
++- 「学校・園・職場には、主治医の指示書や対応方法を共有する必要があります。次の外来で、食事、薬、エピペン、緊急連絡先を確認しましょう。」[4]
++
++## ピットフォール
++
++- 発疹が消えたことだけで退院可と判断する。気道・呼吸・循環・消化器症状と再燃リスクを確認する。
++- 抗ヒスタミン薬やステロイドを使ったため、アドレナリンが不要だったと説明してしまう。アナフィラキシーの第一選択はアドレナリン筋注である。[1][5][8]
++- 「原因はこの食品」と断定して、専門評価なしに広範囲除去を指示する。
++- エピペンの処方だけで安心し、使う症状、使う場所、使用後受診、期限、保管、携帯方法を確認しない。
++- 海外ガイドラインの2本処方やEMS運用を、日本の処方資格・薬剤規格・救急体制の差を説明せずそのまま当てはめる。
++- 小児で学校・園への共有を忘れる。成人でも職場、外食、運動、飲酒、NSAIDsなどの共因子確認を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーでアドレナリンをいつ使うか`
++- 関連ノート候補: `エピペン処方後の患者説明をどう行うか`
++- 関連ノート候補: `食物依存性運動誘発アナフィラキシーをどう疑うか`
++- 関連ノート候補: `急性蕁麻疹とアナフィラキシーをどう見分けるか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜アレルギー・膠原病.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++
++## 参考文献
++
++[1] 一般社団法人日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022/2023修正版. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00691/
++
++[3] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 添付文書・患者向医薬品ガイド. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[4] 文部科学省. アレルギー疾患対応／学校のアレルギー疾患に対する取り組みガイドライン・学校給食における食物アレルギー対応指針. https://www.mext.go.jp/a_menu/kenko/hoken/1353630.htm
++
++[5] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[6] Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol. 2024;132(2):124-176. https://doi.org/10.1016/j.anai.2023.09.015
++
++[7] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Last updated 2020. https://www.nice.org.uk/guidance/cg134
++
++[8] Muraro A, Worm M, Alviani C, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n '�|Ã|â|譁|縺|繧|莨|<svg|graphviz|plantuml|"'```mermaid'"' \"content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md\"" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p="content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md"; $text=Get-Content -Raw -Encoding UTF8 $p; [regex]::Matches($text,'"'"'!'"\\[["'^'"\\]]+\\]\\((["'^'"\\)]+)\\)') | ForEach-Object { "'$rel=$_.Groups[1].Value; $base=Split-Path -Parent $p; $full=[System.IO.Path]::GetFullPath((Join-Path $base $rel)); [pscustomobject]@{Link=$rel; Exists=(Test-Path -LiteralPath $full); FullPath=$full} } | Format-List' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p="content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md"; $text=Get-Content -Raw -Encoding UTF8 $p; $body=($text -split '"'## 参考文献')[0]; "'$refs=($text -split '"'## 参考文献')[1]; 1..8 | ForEach-Object { [pscustomobject]@{No="'$_; Body=([regex]::Matches($body,"'"\\["'$_'"\\]\").Count); Ref=([regex]::Matches("'$refs,"(?m)''^'"\\["'$_'"\\]\").Count)} } | Format-Table -AutoSize" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'git status --short -- "content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md" "content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか"' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:54:39.395723Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1.5 seconds
+Output:
+
+ exited 1 in 1507ms:
+2026-04-27T10:54:39.909424Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 2 seconds
+Output:
+fatal: not a git repository (or any of the parent directories): .git
+
+ exited 1 in 1989ms:
+fatal: not a git repository (or any of the parent directories): .git
+
+ succeeded in 2074ms:
+
+
+Link     : ../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png
+Exists   : True
+FullPath : C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\a
+           ssets\diagrams\食物アレルギーによる救急受診で何を説明するか\食物アレルギーによる救急受診で何を説明するか_01.png
+
+Link     : ../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png
+Exists   : True
+FullPath : C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\a
+           ssets\diagrams\食物アレルギーによる救急受診で何を説明するか\食物アレルギーによる救急受診で何を説明するか_02.png
+
+Link     : ../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png
+Exists   : True
+FullPath : C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\a
+           ssets\diagrams\食物アレルギーによる救急受診で何を説明するか\食物アレルギーによる救急受診で何を説明するか_03.png
+
+
+
+
+ succeeded in 2100ms:
+
+No Body Ref
+-- ---- ---
+ 1    8   1
+ 2   10   1
+ 3    7   1
+ 4    4   1
+ 5   11   1
+ 6    2   1
+ 7   10   1
+ 8    4   1
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a2a001d41a352ea4213fafecc566df3dbf778a4f
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+@@ -0,0 +1,149 @@
++---
++title: "食物アレルギーによる救急受診で何を説明するか"
++description: "原因回避、エピペン、再発時対応、専門外来紹介を含めた食物アレルギー・アナフィラキシー後の退院指導を整理する。"
++aliases:
++  - "食物アレルギー退院指導"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "食物アレルギーによる救急受診で何を説明するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 食物アレルギーによる救急受診で何を説明するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++食物アレルギーまたは食物誘発アナフィラキシーで救急受診した患者に、退院前に何を説明し、どのように専門外来へつなぐか。
++
++## まず結論
++
++- 退院説明は「原因候補の整理」「再発時の行動」「アドレナリン自己注射薬の扱い」「専門外来紹介」の4点に絞って、患者・家族に復唱してもらう。[1][5][7]
++- アナフィラキシーを疑う症状、特に気道・呼吸・循環症状、ぐったり、反復嘔吐などを説明し、再発時はためらわず救急要請につなげる。[1][5]
++- エピペンはアナフィラキシーの補助治療薬であり、使用後も医療機関受診が必要である。日本では0.15 mgと0.3 mg製剤があり、処方・指導には国内添付文書と施設運用を確認する。[3]
++- 原因食物は「疑わしいものを記録し、専門評価まで自己判断で再摂取しない」と説明する一方、不要な広範囲除去は栄養・生活面の不利益があるため、除去範囲は専門外来で再評価する。[2]
++- 小児では学校・園、成人では職場・外食・運動・飲酒・NSAIDsなどの共因子を含めた生活場面の再発予防を確認する。[2][4][5]
++
++## 判断の型
++
++1. **これはアナフィラキシーだったかを言語化する。** 皮膚症状だけでなく、呼吸、循環、消化器、意識変容を確認し、皮膚症状が目立たない重症例もあると説明する。[1][5]
++2. **退院してよい状態かを確認する。** 症状の再燃、アドレナリン反復投与、喘息合併、遠方居住、介助者不在、小児などは観察・入院・上級医相談の閾値を下げる。[1][7]
++3. **原因を「確定」ではなく「候補」として渡す。** 食べた物、摂取時刻、運動、入浴、飲酒、NSAIDs、感染、月経、同時摂取物を記録してもらう。[2][5]
++4. **再発時の行動を短く決める。** 「横になる、エピペンを使う、119番、使用済みエピペンを持参」を患者説明に入れる。[3][5][7]
++5. **専門外来で完結させる項目を明確にする。** 原因検査、経口負荷試験の適応、除去範囲、栄養指導、エピペン更新、学校・職場対応はアレルギー専門外来で再評価する。[2][4][7]
++
++![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
++
++## 初期対応
++
++- 退院指導の前に、急性期対応が完了していることを確認する。アナフィラキシーを診断または強く疑う場合、第一選択は大腿前外側へのアドレナリン筋注であり、抗ヒスタミン薬やステロイドは代替にならない。[1][5][8]
++- 気道狭窄、喘鳴、SpO2低下、低血圧、意識障害、反復嘔吐、急速な進行があれば、退院説明よりも再評価・再治療・上級医相談を優先する。[1][5]
++- 観察時間は一律ではない。NICEは成人・16歳以上で6-12時間観察を原則とし、反応が速やかに制御され適切な退院後ケアが整う場合に短縮を考慮するとしている。日本でも施設方針、重症度、再燃リスクで判断する。[7]
++- トリプターゼは全例必須ではないが、診断が不確実、重症、反復、特発性、肥満細胞疾患を疑う場合は、急性期採血とベースライン比較の要否を上級医・専門科と相談する。[6][8]
++- 退院時は、診療録と紹介状に「摂取物、時刻、症状の時間経過、治療反応、アドレナリン使用の有無、再燃の有無」を残す。[2][7]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー再燃・二相性反応 | 一度改善しても数時間後に再燃しうる | 呼吸器症状、低血圧、反復嘔吐、アドレナリン複数回使用 |
++| 高 | 喘息発作 | 食物アレルギーと併存すると重症化しやすい | 喘鳴、呼気延長、既往、吸入薬使用歴 |
++| 高 | 気道浮腫・喉頭浮腫 | 窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、舌・口唇腫脹 |
++| 中 | 食中毒・感染性胃腸炎 | 嘔吐・腹痛のみでは鑑別が必要 | 同席者発症、発熱、下痢、潜伏時間 |
++| 中 | 迷走神経反射 | 低血圧・失神をアナフィラキシーと誤認しうる | 徐脈、冷汗、臥位で速やかに改善、皮膚膨疹なし |
++| 中 | 遺伝性血管性浮腫 | アドレナリンや抗ヒスタミン薬の反応が乏しいことがある | 蕁麻疹なし、腹痛発作、家族歴、反復する浮腫 |
++| 中 | 食物依存性運動誘発アナフィラキシー | 食物単独では再現しないことがある | 小麦・甲殻類など、食後運動、飲酒、NSAIDs併用 |
++
++![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・意識評価 | 重症度と退院可否の判断 | 正常化しても再燃リスク説明は必要 |
++| 血清トリプターゼ | アナフィラキシー診断補助、肥満細胞疾患評価 | 食物アナフィラキシーでは上昇しないこともある。ベースライン比較が重要。[6][8] |
++| 血液検査・血糖・乳酸など | ショック、鑑別、合併症評価 | 安定化前に検査を優先しない |
++| 特異的IgE・皮膚プリックテスト | 原因候補の評価 | 救急外来で確定診断を急がない。検査陽性だけで除去を広げない。[2] |
++| 食物経口負荷試験 | 安全な摂取可否、除去解除の判断 | 専門施設で適応とリスクを判断する。[2] |
++
++## 治療・マネジメント
++
++- **原因回避:** 退院時点では「疑わしい食品・同時条件を避ける」と伝える。確定前に自己判断で再挑戦しないが、検査なしに関連食品を広く禁止しすぎない。[2]
++- **再発時対応:** 呼吸苦、嗄声、喘鳴、ぐったり、失神、強い腹痛・反復嘔吐、急速に広がる蕁麻疹などがあれば、エピペンの適応を含めて救急要請するよう説明する。[1][3][5]
++- **エピペン:** 日本の添付文書では、蜂毒、食物、薬物などに起因するアナフィラキシー反応に対する補助治療として用いられる。0.15 mgは体重15 kg以上30 kg未満、0.3 mgは30 kg以上が基本で、使用後は直ちに医師の診療を受ける必要がある。[3]
++- **指導方法:** 口頭説明だけでなく、トレーナーや実物見本で「安全キャップ、太もも前外側、衣服の上から可、使用後の受診」を確認する。患者・家族に言い返してもらう teach-back が有用である。[5][7]
++- **処方数:** NICEは退院前に2本のアドレナリン注射器処方と常時携帯を推奨しているが、日本ではエピペンの処方資格、院内採用、保険・自己負担、在庫、更新期限の運用が施設で異なる。救急外来単独で完結できない場合は、当日処方可否と専門外来予約を上級医に確認する。[3][7]
++- **専門外来紹介:** 原因食物の確定、食事指導、栄養評価、経口負荷試験、エピペン継続、学校・職場対応、アクションプラン作成を目的に紹介する。[2][4][7]
++- **日本での注意:** 海外資料では「退院時にアドレナリン自己注射薬を2本処方」が明確に推奨されることが多い。一方、日本ではエピペン処方には製剤・体重区分・処方医講習・同意書など国内運用が関わるため、救急医は処方可能性だけでなく、専門外来へ確実につなぐ導線を整える。[3][7]
++
++## 図解
++
++![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
++
++## 指導医に確認するポイント
++
++- この症例はアナフィラキシーとして扱うべきか、単純な急性蕁麻疹としてよいか。
++- 観察継続、入院、小児科・アレルギー科・救急科への相談が必要か。
++- エピペンを救急外来で処方できる施設運用か。処方できない場合、いつ・どこで処方評価するか。
++- 紹介状に原因候補、時間経過、治療内容、再燃リスク、患者説明内容が入っているか。
++- 学校、園、職場、介護施設、遠方居住、独居など、退院後に再発対応が遅れる条件がないか。
++
++## 患者説明
++
++- 「今日の症状は、食べ物がきっかけの強いアレルギー反応だった可能性があります。原因は今日だけでは確定できないため、食べた物、時間、運動、薬、体調をメモして専門外来で確認しましょう。」
++- 「息苦しさ、声のかすれ、ぐったり、失神、強い腹痛や繰り返す嘔吐が出たら、軽い発疹だけと考えず、横になって助けを呼び、エピペンを持っている場合は説明された通りに使って119番してください。」
++- 「エピペンは使ったら終わりではなく、救急受診までの補助です。使った後は症状がよくなっても医療機関で確認が必要です。」[3]
++- 「原因が分かるまでは疑わしい食べ物を自己判断で試さないでください。ただし、必要以上の除去は栄養や生活に影響するため、どこまで避けるかは専門外来で相談しましょう。」[2]
++- 「学校・園・職場には、主治医の指示書や対応方法を共有する必要があります。次の外来で、食事、薬、エピペン、緊急連絡先を確認しましょう。」[4]
++
++## ピットフォール
++
++- 発疹が消えたことだけで退院可と判断する。気道・呼吸・循環・消化器症状と再燃リスクを確認する。
++- 抗ヒスタミン薬やステロイドを使ったため、アドレナリンが不要だったと説明してしまう。アナフィラキシーの第一選択はアドレナリン筋注である。[1][5][8]
++- 「原因はこの食品」と断定して、専門評価なしに広範囲除去を指示する。
++- エピペンの処方だけで安心し、使う症状、使う場所、使用後受診、期限、保管、携帯方法を確認しない。
++- 海外ガイドラインの2本処方やEMS運用を、日本の処方資格・薬剤規格・救急体制の差を説明せずそのまま当てはめる。
++- 小児で学校・園への共有を忘れる。成人でも職場、外食、運動、飲酒、NSAIDsなどの共因子確認を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーでアドレナリンをいつ使うか`
++- 関連ノート候補: `エピペン処方後の患者説明をどう行うか`
++- 関連ノート候補: `食物依存性運動誘発アナフィラキシーをどう疑うか`
++- 関連ノート候補: `急性蕁麻疹とアナフィラキシーをどう見分けるか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜アレルギー・膠原病.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++
++## 参考文献
++
++[1] 一般社団法人日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022/2023修正版. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00691/
++
++[3] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 添付文書・患者向医薬品ガイド. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[4] 文部科学省. アレルギー疾患対応／学校のアレルギー疾患に対する取り組みガイドライン・学校給食における食物アレルギー対応指針. https://www.mext.go.jp/a_menu/kenko/hoken/1353630.htm
++
++[5] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[6] Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol. 2024;132(2):124-176. https://doi.org/10.1016/j.anai.2023.09.015
++
++[7] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Last updated 2020. https://www.nice.org.uk/guidance/cg134
++
++[8] Muraro A, Worm M, Alviani C, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+公開前チェックでは、画像リンクの実在と引用番号対応は問題ありませんでした。厚労省資料も本文引用に残すため、国内公的資料の参考文献を1件追加します。
+apply patch
+patch: completed
+C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base\content\01_救急・初期対応\アナフィラキシー\食物アレルギーによる救急受診で何を説明するか.md
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b661b4eba5b020cf84abb43c3483351412be92c7
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+@@ -0,0 +1,151 @@
++---
++title: "食物アレルギーによる救急受診で何を説明するか"
++description: "原因回避、エピペン、再発時対応、専門外来紹介を含めた食物アレルギー・アナフィラキシー後の退院指導を整理する。"
++aliases:
++  - "食物アレルギー退院指導"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "食物アレルギーによる救急受診で何を説明するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 食物アレルギーによる救急受診で何を説明するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++食物アレルギーまたは食物誘発アナフィラキシーで救急受診した患者に、退院前に何を説明し、どのように専門外来へつなぐか。
++
++## まず結論
++
++- 退院説明は「原因候補の整理」「再発時の行動」「アドレナリン自己注射薬の扱い」「専門外来紹介」の4点に絞って、患者・家族に復唱してもらう。[1][5][7]
++- アナフィラキシーを疑う症状、特に気道・呼吸・循環症状、ぐったり、反復嘔吐などを説明し、再発時はためらわず救急要請につなげる。[1][5]
++- エピペンはアナフィラキシーの補助治療薬であり、使用後も医療機関受診が必要である。日本では0.15 mgと0.3 mg製剤があり、処方・指導には国内添付文書と施設運用を確認する。[3]
++- 原因食物は「疑わしいものを記録し、専門評価まで自己判断で再摂取しない」と説明する一方、不要な広範囲除去は栄養・生活面の不利益があるため、除去範囲は専門外来で再評価する。[2]
++- 小児では学校・園、成人では職場・外食・運動・飲酒・NSAIDsなどの共因子を含めた生活場面の再発予防を確認する。国内ではアレルギー疾患対策基本指針に沿った地域・学校等との連携も意識する。[2][4][5][9]
++
++## 判断の型
++
++1. **これはアナフィラキシーだったかを言語化する。** 皮膚症状だけでなく、呼吸、循環、消化器、意識変容を確認し、皮膚症状が目立たない重症例もあると説明する。[1][5]
++2. **退院してよい状態かを確認する。** 症状の再燃、アドレナリン反復投与、喘息合併、遠方居住、介助者不在、小児などは観察・入院・上級医相談の閾値を下げる。[1][7]
++3. **原因を「確定」ではなく「候補」として渡す。** 食べた物、摂取時刻、運動、入浴、飲酒、NSAIDs、感染、月経、同時摂取物を記録してもらう。[2][5]
++4. **再発時の行動を短く決める。** 「横になる、エピペンを使う、119番、使用済みエピペンを持参」を患者説明に入れる。[3][5][7]
++5. **専門外来で完結させる項目を明確にする。** 原因検査、経口負荷試験の適応、除去範囲、栄養指導、エピペン更新、学校・職場対応はアレルギー専門外来で再評価する。[2][4][7]
++
++![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
++
++## 初期対応
++
++- 退院指導の前に、急性期対応が完了していることを確認する。アナフィラキシーを診断または強く疑う場合、第一選択は大腿前外側へのアドレナリン筋注であり、抗ヒスタミン薬やステロイドは代替にならない。[1][5][8]
++- 気道狭窄、喘鳴、SpO2低下、低血圧、意識障害、反復嘔吐、急速な進行があれば、退院説明よりも再評価・再治療・上級医相談を優先する。[1][5]
++- 観察時間は一律ではない。NICEは成人・16歳以上で6-12時間観察を原則とし、反応が速やかに制御され適切な退院後ケアが整う場合に短縮を考慮するとしている。日本でも施設方針、重症度、再燃リスクで判断する。[7]
++- トリプターゼは全例必須ではないが、診断が不確実、重症、反復、特発性、肥満細胞疾患を疑う場合は、急性期採血とベースライン比較の要否を上級医・専門科と相談する。[6][8]
++- 退院時は、診療録と紹介状に「摂取物、時刻、症状の時間経過、治療反応、アドレナリン使用の有無、再燃の有無」を残す。[2][7]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー再燃・二相性反応 | 一度改善しても数時間後に再燃しうる | 呼吸器症状、低血圧、反復嘔吐、アドレナリン複数回使用 |
++| 高 | 喘息発作 | 食物アレルギーと併存すると重症化しやすい | 喘鳴、呼気延長、既往、吸入薬使用歴 |
++| 高 | 気道浮腫・喉頭浮腫 | 窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、舌・口唇腫脹 |
++| 中 | 食中毒・感染性胃腸炎 | 嘔吐・腹痛のみでは鑑別が必要 | 同席者発症、発熱、下痢、潜伏時間 |
++| 中 | 迷走神経反射 | 低血圧・失神をアナフィラキシーと誤認しうる | 徐脈、冷汗、臥位で速やかに改善、皮膚膨疹なし |
++| 中 | 遺伝性血管性浮腫 | アドレナリンや抗ヒスタミン薬の反応が乏しいことがある | 蕁麻疹なし、腹痛発作、家族歴、反復する浮腫 |
++| 中 | 食物依存性運動誘発アナフィラキシー | 食物単独では再現しないことがある | 小麦・甲殻類など、食後運動、飲酒、NSAIDs併用 |
++
++![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・意識評価 | 重症度と退院可否の判断 | 正常化しても再燃リスク説明は必要 |
++| 血清トリプターゼ | アナフィラキシー診断補助、肥満細胞疾患評価 | 食物アナフィラキシーでは上昇しないこともある。ベースライン比較が重要。[6][8] |
++| 血液検査・血糖・乳酸など | ショック、鑑別、合併症評価 | 安定化前に検査を優先しない |
++| 特異的IgE・皮膚プリックテスト | 原因候補の評価 | 救急外来で確定診断を急がない。検査陽性だけで除去を広げない。[2] |
++| 食物経口負荷試験 | 安全な摂取可否、除去解除の判断 | 専門施設で適応とリスクを判断する。[2] |
++
++## 治療・マネジメント
++
++- **原因回避:** 退院時点では「疑わしい食品・同時条件を避ける」と伝える。確定前に自己判断で再挑戦しないが、検査なしに関連食品を広く禁止しすぎない。[2]
++- **再発時対応:** 呼吸苦、嗄声、喘鳴、ぐったり、失神、強い腹痛・反復嘔吐、急速に広がる蕁麻疹などがあれば、エピペンの適応を含めて救急要請するよう説明する。[1][3][5]
++- **エピペン:** 日本の添付文書では、蜂毒、食物、薬物などに起因するアナフィラキシー反応に対する補助治療として用いられる。0.15 mgは体重15 kg以上30 kg未満、0.3 mgは30 kg以上が基本で、使用後は直ちに医師の診療を受ける必要がある。[3]
++- **指導方法:** 口頭説明だけでなく、トレーナーや実物見本で「安全キャップ、太もも前外側、衣服の上から可、使用後の受診」を確認する。患者・家族に言い返してもらう teach-back が有用である。[5][7]
++- **処方数:** NICEは退院前に2本のアドレナリン注射器処方と常時携帯を推奨しているが、日本ではエピペンの処方資格、院内採用、保険・自己負担、在庫、更新期限の運用が施設で異なる。救急外来単独で完結できない場合は、当日処方可否と専門外来予約を上級医に確認する。[3][7]
++- **専門外来紹介:** 原因食物の確定、食事指導、栄養評価、経口負荷試験、エピペン継続、学校・職場対応、アクションプラン作成を目的に紹介する。[2][4][7]
++- **日本での注意:** 海外資料では「退院時にアドレナリン自己注射薬を2本処方」が明確に推奨されることが多い。一方、日本ではエピペン処方には製剤・体重区分・処方医講習・同意書など国内運用が関わるため、救急医は処方可能性だけでなく、専門外来へ確実につなぐ導線を整える。[3][7][9]
++
++## 図解
++
++![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
++
++## 指導医に確認するポイント
++
++- この症例はアナフィラキシーとして扱うべきか、単純な急性蕁麻疹としてよいか。
++- 観察継続、入院、小児科・アレルギー科・救急科への相談が必要か。
++- エピペンを救急外来で処方できる施設運用か。処方できない場合、いつ・どこで処方評価するか。
++- 紹介状に原因候補、時間経過、治療内容、再燃リスク、患者説明内容が入っているか。
++- 学校、園、職場、介護施設、遠方居住、独居など、退院後に再発対応が遅れる条件がないか。
++
++## 患者説明
++
++- 「今日の症状は、食べ物がきっかけの強いアレルギー反応だった可能性があります。原因は今日だけでは確定できないため、食べた物、時間、運動、薬、体調をメモして専門外来で確認しましょう。」
++- 「息苦しさ、声のかすれ、ぐったり、失神、強い腹痛や繰り返す嘔吐が出たら、軽い発疹だけと考えず、横になって助けを呼び、エピペンを持っている場合は説明された通りに使って119番してください。」
++- 「エピペンは使ったら終わりではなく、救急受診までの補助です。使った後は症状がよくなっても医療機関で確認が必要です。」[3]
++- 「原因が分かるまでは疑わしい食べ物を自己判断で試さないでください。ただし、必要以上の除去は栄養や生活に影響するため、どこまで避けるかは専門外来で相談しましょう。」[2]
++- 「学校・園・職場には、主治医の指示書や対応方法を共有する必要があります。次の外来で、食事、薬、エピペン、緊急連絡先を確認しましょう。」[4]
++
++## ピットフォール
++
++- 発疹が消えたことだけで退院可と判断する。気道・呼吸・循環・消化器症状と再燃リスクを確認する。
++- 抗ヒスタミン薬やステロイドを使ったため、アドレナリンが不要だったと説明してしまう。アナフィラキシーの第一選択はアドレナリン筋注である。[1][5][8]
++- 「原因はこの食品」と断定して、専門評価なしに広範囲除去を指示する。
++- エピペンの処方だけで安心し、使う症状、使う場所、使用後受診、期限、保管、携帯方法を確認しない。
++- 海外ガイドラインの2本処方やEMS運用を、日本の処方資格・薬剤規格・救急体制の差を説明せずそのまま当てはめる。
++- 小児で学校・園への共有を忘れる。成人でも職場、外食、運動、飲酒、NSAIDsなどの共因子確認を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーでアドレナリンをいつ使うか`
++- 関連ノート候補: `エピペン処方後の患者説明をどう行うか`
++- 関連ノート候補: `食物依存性運動誘発アナフィラキシーをどう疑うか`
++- 関連ノート候補: `急性蕁麻疹とアナフィラキシーをどう見分けるか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜アレルギー・膠原病.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++
++## 参考文献
++
++[1] 一般社団法人日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022/2023修正版. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00691/
++
++[3] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 添付文書・患者向医薬品ガイド. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[4] 文部科学省. アレルギー疾患対応／学校のアレルギー疾患に対する取り組みガイドライン・学校給食における食物アレルギー対応指針. https://www.mext.go.jp/a_menu/kenko/hoken/1353630.htm
++
++[5] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[6] Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol. 2024;132(2):124-176. https://doi.org/10.1016/j.anai.2023.09.015
++
++[7] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Last updated 2020. https://www.nice.org.uk/guidance/cg134
++
++[8] Muraro A, Worm M, Alviani C, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[9] 厚生労働省. アレルギー疾患対策の推進に関する基本的な指針. https://www.mhlw.go.jp/web/t_doc?dataId=00010380&dataType=0&pageNo=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b661b4eba5b020cf84abb43c3483351412be92c7
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+@@ -0,0 +1,151 @@
++---
++title: "食物アレルギーによる救急受診で何を説明するか"
++description: "原因回避、エピペン、再発時対応、専門外来紹介を含めた食物アレルギー・アナフィラキシー後の退院指導を整理する。"
++aliases:
++  - "食物アレルギー退院指導"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "食物アレルギーによる救急受診で何を説明するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 食物アレルギーによる救急受診で何を説明するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++食物アレルギーまたは食物誘発アナフィラキシーで救急受診した患者に、退院前に何を説明し、どのように専門外来へつなぐか。
++
++## まず結論
++
++- 退院説明は「原因候補の整理」「再発時の行動」「アドレナリン自己注射薬の扱い」「専門外来紹介」の4点に絞って、患者・家族に復唱してもらう。[1][5][7]
++- アナフィラキシーを疑う症状、特に気道・呼吸・循環症状、ぐったり、反復嘔吐などを説明し、再発時はためらわず救急要請につなげる。[1][5]
++- エピペンはアナフィラキシーの補助治療薬であり、使用後も医療機関受診が必要である。日本では0.15 mgと0.3 mg製剤があり、処方・指導には国内添付文書と施設運用を確認する。[3]
++- 原因食物は「疑わしいものを記録し、専門評価まで自己判断で再摂取しない」と説明する一方、不要な広範囲除去は栄養・生活面の不利益があるため、除去範囲は専門外来で再評価する。[2]
++- 小児では学校・園、成人では職場・外食・運動・飲酒・NSAIDsなどの共因子を含めた生活場面の再発予防を確認する。国内ではアレルギー疾患対策基本指針に沿った地域・学校等との連携も意識する。[2][4][5][9]
++
++## 判断の型
++
++1. **これはアナフィラキシーだったかを言語化する。** 皮膚症状だけでなく、呼吸、循環、消化器、意識変容を確認し、皮膚症状が目立たない重症例もあると説明する。[1][5]
++2. **退院してよい状態かを確認する。** 症状の再燃、アドレナリン反復投与、喘息合併、遠方居住、介助者不在、小児などは観察・入院・上級医相談の閾値を下げる。[1][7]
++3. **原因を「確定」ではなく「候補」として渡す。** 食べた物、摂取時刻、運動、入浴、飲酒、NSAIDs、感染、月経、同時摂取物を記録してもらう。[2][5]
++4. **再発時の行動を短く決める。** 「横になる、エピペンを使う、119番、使用済みエピペンを持参」を患者説明に入れる。[3][5][7]
++5. **専門外来で完結させる項目を明確にする。** 原因検査、経口負荷試験の適応、除去範囲、栄養指導、エピペン更新、学校・職場対応はアレルギー専門外来で再評価する。[2][4][7]
++
++![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
++
++## 初期対応
++
++- 退院指導の前に、急性期対応が完了していることを確認する。アナフィラキシーを診断または強く疑う場合、第一選択は大腿前外側へのアドレナリン筋注であり、抗ヒスタミン薬やステロイドは代替にならない。[1][5][8]
++- 気道狭窄、喘鳴、SpO2低下、低血圧、意識障害、反復嘔吐、急速な進行があれば、退院説明よりも再評価・再治療・上級医相談を優先する。[1][5]
++- 観察時間は一律ではない。NICEは成人・16歳以上で6-12時間観察を原則とし、反応が速やかに制御され適切な退院後ケアが整う場合に短縮を考慮するとしている。日本でも施設方針、重症度、再燃リスクで判断する。[7]
++- トリプターゼは全例必須ではないが、診断が不確実、重症、反復、特発性、肥満細胞疾患を疑う場合は、急性期採血とベースライン比較の要否を上級医・専門科と相談する。[6][8]
++- 退院時は、診療録と紹介状に「摂取物、時刻、症状の時間経過、治療反応、アドレナリン使用の有無、再燃の有無」を残す。[2][7]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー再燃・二相性反応 | 一度改善しても数時間後に再燃しうる | 呼吸器症状、低血圧、反復嘔吐、アドレナリン複数回使用 |
++| 高 | 喘息発作 | 食物アレルギーと併存すると重症化しやすい | 喘鳴、呼気延長、既往、吸入薬使用歴 |
++| 高 | 気道浮腫・喉頭浮腫 | 窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、舌・口唇腫脹 |
++| 中 | 食中毒・感染性胃腸炎 | 嘔吐・腹痛のみでは鑑別が必要 | 同席者発症、発熱、下痢、潜伏時間 |
++| 中 | 迷走神経反射 | 低血圧・失神をアナフィラキシーと誤認しうる | 徐脈、冷汗、臥位で速やかに改善、皮膚膨疹なし |
++| 中 | 遺伝性血管性浮腫 | アドレナリンや抗ヒスタミン薬の反応が乏しいことがある | 蕁麻疹なし、腹痛発作、家族歴、反復する浮腫 |
++| 中 | 食物依存性運動誘発アナフィラキシー | 食物単独では再現しないことがある | 小麦・甲殻類など、食後運動、飲酒、NSAIDs併用 |
++
++![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・意識評価 | 重症度と退院可否の判断 | 正常化しても再燃リスク説明は必要 |
++| 血清トリプターゼ | アナフィラキシー診断補助、肥満細胞疾患評価 | 食物アナフィラキシーでは上昇しないこともある。ベースライン比較が重要。[6][8] |
++| 血液検査・血糖・乳酸など | ショック、鑑別、合併症評価 | 安定化前に検査を優先しない |
++| 特異的IgE・皮膚プリックテスト | 原因候補の評価 | 救急外来で確定診断を急がない。検査陽性だけで除去を広げない。[2] |
++| 食物経口負荷試験 | 安全な摂取可否、除去解除の判断 | 専門施設で適応とリスクを判断する。[2] |
++
++## 治療・マネジメント
++
++- **原因回避:** 退院時点では「疑わしい食品・同時条件を避ける」と伝える。確定前に自己判断で再挑戦しないが、検査なしに関連食品を広く禁止しすぎない。[2]
++- **再発時対応:** 呼吸苦、嗄声、喘鳴、ぐったり、失神、強い腹痛・反復嘔吐、急速に広がる蕁麻疹などがあれば、エピペンの適応を含めて救急要請するよう説明する。[1][3][5]
++- **エピペン:** 日本の添付文書では、蜂毒、食物、薬物などに起因するアナフィラキシー反応に対する補助治療として用いられる。0.15 mgは体重15 kg以上30 kg未満、0.3 mgは30 kg以上が基本で、使用後は直ちに医師の診療を受ける必要がある。[3]
++- **指導方法:** 口頭説明だけでなく、トレーナーや実物見本で「安全キャップ、太もも前外側、衣服の上から可、使用後の受診」を確認する。患者・家族に言い返してもらう teach-back が有用である。[5][7]
++- **処方数:** NICEは退院前に2本のアドレナリン注射器処方と常時携帯を推奨しているが、日本ではエピペンの処方資格、院内採用、保険・自己負担、在庫、更新期限の運用が施設で異なる。救急外来単独で完結できない場合は、当日処方可否と専門外来予約を上級医に確認する。[3][7]
++- **専門外来紹介:** 原因食物の確定、食事指導、栄養評価、経口負荷試験、エピペン継続、学校・職場対応、アクションプラン作成を目的に紹介する。[2][4][7]
++- **日本での注意:** 海外資料では「退院時にアドレナリン自己注射薬を2本処方」が明確に推奨されることが多い。一方、日本ではエピペン処方には製剤・体重区分・処方医講習・同意書など国内運用が関わるため、救急医は処方可能性だけでなく、専門外来へ確実につなぐ導線を整える。[3][7][9]
++
++## 図解
++
++![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
++
++## 指導医に確認するポイント
++
++- この症例はアナフィラキシーとして扱うべきか、単純な急性蕁麻疹としてよいか。
++- 観察継続、入院、小児科・アレルギー科・救急科への相談が必要か。
++- エピペンを救急外来で処方できる施設運用か。処方できない場合、いつ・どこで処方評価するか。
++- 紹介状に原因候補、時間経過、治療内容、再燃リスク、患者説明内容が入っているか。
++- 学校、園、職場、介護施設、遠方居住、独居など、退院後に再発対応が遅れる条件がないか。
++
++## 患者説明
++
++- 「今日の症状は、食べ物がきっかけの強いアレルギー反応だった可能性があります。原因は今日だけでは確定できないため、食べた物、時間、運動、薬、体調をメモして専門外来で確認しましょう。」
++- 「息苦しさ、声のかすれ、ぐったり、失神、強い腹痛や繰り返す嘔吐が出たら、軽い発疹だけと考えず、横になって助けを呼び、エピペンを持っている場合は説明された通りに使って119番してください。」
++- 「エピペンは使ったら終わりではなく、救急受診までの補助です。使った後は症状がよくなっても医療機関で確認が必要です。」[3]
++- 「原因が分かるまでは疑わしい食べ物を自己判断で試さないでください。ただし、必要以上の除去は栄養や生活に影響するため、どこまで避けるかは専門外来で相談しましょう。」[2]
++- 「学校・園・職場には、主治医の指示書や対応方法を共有する必要があります。次の外来で、食事、薬、エピペン、緊急連絡先を確認しましょう。」[4]
++
++## ピットフォール
++
++- 発疹が消えたことだけで退院可と判断する。気道・呼吸・循環・消化器症状と再燃リスクを確認する。
++- 抗ヒスタミン薬やステロイドを使ったため、アドレナリンが不要だったと説明してしまう。アナフィラキシーの第一選択はアドレナリン筋注である。[1][5][8]
++- 「原因はこの食品」と断定して、専門評価なしに広範囲除去を指示する。
++- エピペンの処方だけで安心し、使う症状、使う場所、使用後受診、期限、保管、携帯方法を確認しない。
++- 海外ガイドラインの2本処方やEMS運用を、日本の処方資格・薬剤規格・救急体制の差を説明せずそのまま当てはめる。
++- 小児で学校・園への共有を忘れる。成人でも職場、外食、運動、飲酒、NSAIDsなどの共因子確認を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーでアドレナリンをいつ使うか`
++- 関連ノート候補: `エピペン処方後の患者説明をどう行うか`
++- 関連ノート候補: `食物依存性運動誘発アナフィラキシーをどう疑うか`
++- 関連ノート候補: `急性蕁麻疹とアナフィラキシーをどう見分けるか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜アレルギー・膠原病.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++
++## 参考文献
++
++[1] 一般社団法人日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022/2023修正版. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00691/
++
++[3] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 添付文書・患者向医薬品ガイド. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[4] 文部科学省. アレルギー疾患対応／学校のアレルギー疾患に対する取り組みガイドライン・学校給食における食物アレルギー対応指針. https://www.mext.go.jp/a_menu/kenko/hoken/1353630.htm
++
++[5] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[6] Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol. 2024;132(2):124-176. https://doi.org/10.1016/j.anai.2023.09.015
++
++[7] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Last updated 2020. https://www.nice.org.uk/guidance/cg134
++
++[8] Muraro A, Worm M, Alviani C, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[9] 厚生労働省. アレルギー疾患対策の推進に関する基本的な指針. https://www.mhlw.go.jp/web/t_doc?dataId=00010380&dataType=0&pageNo=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n '�|Ã|â|譁|縺|繧|莨|<svg|graphviz|plantuml|"'```mermaid'"' \"content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md\"" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p="content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md"; $text=Get-Content -Raw -Encoding UTF8 $p; $body=($text -split '"'## 参考文献')[0]; "'$refs=($text -split '"'## 参考文献')[1]; 1..9 | ForEach-Object { [pscustomobject]@{No="'$_; Body=([regex]::Matches($body,"'"\\["'$_'"\\]\").Count); Ref=([regex]::Matches("'$refs,"(?m)''^'"\\["'$_'"\\]\").Count)} } | Format-Table -AutoSize" in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$p="content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md"; $text=Get-Content -Raw -Encoding UTF8 $p; [regex]::Matches($text,'"'"'!'"\\[["'^'"\\]]+\\]\\((["'^'"\\)]+)\\)') | ForEach-Object { "'$rel=$_.Groups[1].Value; $full=[System.IO.Path]::GetFullPath((Join-Path (Split-Path -Parent $p) $rel)); "$((Test-Path -LiteralPath $full)) $rel" }' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath "content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか" -File | Select-Object Name,Length | Format-Table -AutoSize' in C:\Users\mtmoi\Desktop\evidence-note-generater-skill-codex-native\resident-question-knowledge-base
+2026-04-27T10:55:31.756191Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 1 seconds
+Output:
+
+ exited 1 in 994ms:
+ succeeded in 1201ms:
+
+Name                           Length
+----                           ------
+食物アレルギーによる救急受診で何を説明するか_01.png 1629073
+食物アレルギーによる救急受診で何を説明するか_02.png 1311784
+食物アレルギーによる救急受診で何を説明するか_03.png 1532883
+
+
+
+ succeeded in 1234ms:
+True ../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png
+True ../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png
+True ../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png
+
+ succeeded in 1240ms:
+
+No Body Ref
+-- ---- ---
+ 1    8   1
+ 2   10   1
+ 3    7   1
+ 4    4   1
+ 5   11   1
+ 6    2   1
+ 7   10   1
+ 8    4   1
+ 9    2   1
+
+
+
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b661b4eba5b020cf84abb43c3483351412be92c7
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+@@ -0,0 +1,151 @@
++---
++title: "食物アレルギーによる救急受診で何を説明するか"
++description: "原因回避、エピペン、再発時対応、専門外来紹介を含めた食物アレルギー・アナフィラキシー後の退院指導を整理する。"
++aliases:
++  - "食物アレルギー退院指導"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "食物アレルギーによる救急受診で何を説明するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 食物アレルギーによる救急受診で何を説明するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++食物アレルギーまたは食物誘発アナフィラキシーで救急受診した患者に、退院前に何を説明し、どのように専門外来へつなぐか。
++
++## まず結論
++
++- 退院説明は「原因候補の整理」「再発時の行動」「アドレナリン自己注射薬の扱い」「専門外来紹介」の4点に絞って、患者・家族に復唱してもらう。[1][5][7]
++- アナフィラキシーを疑う症状、特に気道・呼吸・循環症状、ぐったり、反復嘔吐などを説明し、再発時はためらわず救急要請につなげる。[1][5]
++- エピペンはアナフィラキシーの補助治療薬であり、使用後も医療機関受診が必要である。日本では0.15 mgと0.3 mg製剤があり、処方・指導には国内添付文書と施設運用を確認する。[3]
++- 原因食物は「疑わしいものを記録し、専門評価まで自己判断で再摂取しない」と説明する一方、不要な広範囲除去は栄養・生活面の不利益があるため、除去範囲は専門外来で再評価する。[2]
++- 小児では学校・園、成人では職場・外食・運動・飲酒・NSAIDsなどの共因子を含めた生活場面の再発予防を確認する。国内ではアレルギー疾患対策基本指針に沿った地域・学校等との連携も意識する。[2][4][5][9]
++
++## 判断の型
++
++1. **これはアナフィラキシーだったかを言語化する。** 皮膚症状だけでなく、呼吸、循環、消化器、意識変容を確認し、皮膚症状が目立たない重症例もあると説明する。[1][5]
++2. **退院してよい状態かを確認する。** 症状の再燃、アドレナリン反復投与、喘息合併、遠方居住、介助者不在、小児などは観察・入院・上級医相談の閾値を下げる。[1][7]
++3. **原因を「確定」ではなく「候補」として渡す。** 食べた物、摂取時刻、運動、入浴、飲酒、NSAIDs、感染、月経、同時摂取物を記録してもらう。[2][5]
++4. **再発時の行動を短く決める。** 「横になる、エピペンを使う、119番、使用済みエピペンを持参」を患者説明に入れる。[3][5][7]
++5. **専門外来で完結させる項目を明確にする。** 原因検査、経口負荷試験の適応、除去範囲、栄養指導、エピペン更新、学校・職場対応はアレルギー専門外来で再評価する。[2][4][7]
++
++![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
++
++## 初期対応
++
++- 退院指導の前に、急性期対応が完了していることを確認する。アナフィラキシーを診断または強く疑う場合、第一選択は大腿前外側へのアドレナリン筋注であり、抗ヒスタミン薬やステロイドは代替にならない。[1][5][8]
++- 気道狭窄、喘鳴、SpO2低下、低血圧、意識障害、反復嘔吐、急速な進行があれば、退院説明よりも再評価・再治療・上級医相談を優先する。[1][5]
++- 観察時間は一律ではない。NICEは成人・16歳以上で6-12時間観察を原則とし、反応が速やかに制御され適切な退院後ケアが整う場合に短縮を考慮するとしている。日本でも施設方針、重症度、再燃リスクで判断する。[7]
++- トリプターゼは全例必須ではないが、診断が不確実、重症、反復、特発性、肥満細胞疾患を疑う場合は、急性期採血とベースライン比較の要否を上級医・専門科と相談する。[6][8]
++- 退院時は、診療録と紹介状に「摂取物、時刻、症状の時間経過、治療反応、アドレナリン使用の有無、再燃の有無」を残す。[2][7]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー再燃・二相性反応 | 一度改善しても数時間後に再燃しうる | 呼吸器症状、低血圧、反復嘔吐、アドレナリン複数回使用 |
++| 高 | 喘息発作 | 食物アレルギーと併存すると重症化しやすい | 喘鳴、呼気延長、既往、吸入薬使用歴 |
++| 高 | 気道浮腫・喉頭浮腫 | 窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、舌・口唇腫脹 |
++| 中 | 食中毒・感染性胃腸炎 | 嘔吐・腹痛のみでは鑑別が必要 | 同席者発症、発熱、下痢、潜伏時間 |
++| 中 | 迷走神経反射 | 低血圧・失神をアナフィラキシーと誤認しうる | 徐脈、冷汗、臥位で速やかに改善、皮膚膨疹なし |
++| 中 | 遺伝性血管性浮腫 | アドレナリンや抗ヒスタミン薬の反応が乏しいことがある | 蕁麻疹なし、腹痛発作、家族歴、反復する浮腫 |
++| 中 | 食物依存性運動誘発アナフィラキシー | 食物単独では再現しないことがある | 小麦・甲殻類など、食後運動、飲酒、NSAIDs併用 |
++
++![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・意識評価 | 重症度と退院可否の判断 | 正常化しても再燃リスク説明は必要 |
++| 血清トリプターゼ | アナフィラキシー診断補助、肥満細胞疾患評価 | 食物アナフィラキシーでは上昇しないこともある。ベースライン比較が重要。[6][8] |
++| 血液検査・血糖・乳酸など | ショック、鑑別、合併症評価 | 安定化前に検査を優先しない |
++| 特異的IgE・皮膚プリックテスト | 原因候補の評価 | 救急外来で確定診断を急がない。検査陽性だけで除去を広げない。[2] |
++| 食物経口負荷試験 | 安全な摂取可否、除去解除の判断 | 専門施設で適応とリスクを判断する。[2] |
++
++## 治療・マネジメント
++
++- **原因回避:** 退院時点では「疑わしい食品・同時条件を避ける」と伝える。確定前に自己判断で再挑戦しないが、検査なしに関連食品を広く禁止しすぎない。[2]
++- **再発時対応:** 呼吸苦、嗄声、喘鳴、ぐったり、失神、強い腹痛・反復嘔吐、急速に広がる蕁麻疹などがあれば、エピペンの適応を含めて救急要請するよう説明する。[1][3][5]
++- **エピペン:** 日本の添付文書では、蜂毒、食物、薬物などに起因するアナフィラキシー反応に対する補助治療として用いられる。0.15 mgは体重15 kg以上30 kg未満、0.3 mgは30 kg以上が基本で、使用後は直ちに医師の診療を受ける必要がある。[3]
++- **指導方法:** 口頭説明だけでなく、トレーナーや実物見本で「安全キャップ、太もも前外側、衣服の上から可、使用後の受診」を確認する。患者・家族に言い返してもらう teach-back が有用である。[5][7]
++- **処方数:** NICEは退院前に2本のアドレナリン注射器処方と常時携帯を推奨しているが、日本ではエピペンの処方資格、院内採用、保険・自己負担、在庫、更新期限の運用が施設で異なる。救急外来単独で完結できない場合は、当日処方可否と専門外来予約を上級医に確認する。[3][7]
++- **専門外来紹介:** 原因食物の確定、食事指導、栄養評価、経口負荷試験、エピペン継続、学校・職場対応、アクションプラン作成を目的に紹介する。[2][4][7]
++- **日本での注意:** 海外資料では「退院時にアドレナリン自己注射薬を2本処方」が明確に推奨されることが多い。一方、日本ではエピペン処方には製剤・体重区分・処方医講習・同意書など国内運用が関わるため、救急医は処方可能性だけでなく、専門外来へ確実につなぐ導線を整える。[3][7][9]
++
++## 図解
++
++![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
++
++## 指導医に確認するポイント
++
++- この症例はアナフィラキシーとして扱うべきか、単純な急性蕁麻疹としてよいか。
++- 観察継続、入院、小児科・アレルギー科・救急科への相談が必要か。
++- エピペンを救急外来で処方できる施設運用か。処方できない場合、いつ・どこで処方評価するか。
++- 紹介状に原因候補、時間経過、治療内容、再燃リスク、患者説明内容が入っているか。
++- 学校、園、職場、介護施設、遠方居住、独居など、退院後に再発対応が遅れる条件がないか。
++
++## 患者説明
++
++- 「今日の症状は、食べ物がきっかけの強いアレルギー反応だった可能性があります。原因は今日だけでは確定できないため、食べた物、時間、運動、薬、体調をメモして専門外来で確認しましょう。」
++- 「息苦しさ、声のかすれ、ぐったり、失神、強い腹痛や繰り返す嘔吐が出たら、軽い発疹だけと考えず、横になって助けを呼び、エピペンを持っている場合は説明された通りに使って119番してください。」
++- 「エピペンは使ったら終わりではなく、救急受診までの補助です。使った後は症状がよくなっても医療機関で確認が必要です。」[3]
++- 「原因が分かるまでは疑わしい食べ物を自己判断で試さないでください。ただし、必要以上の除去は栄養や生活に影響するため、どこまで避けるかは専門外来で相談しましょう。」[2]
++- 「学校・園・職場には、主治医の指示書や対応方法を共有する必要があります。次の外来で、食事、薬、エピペン、緊急連絡先を確認しましょう。」[4]
++
++## ピットフォール
++
++- 発疹が消えたことだけで退院可と判断する。気道・呼吸・循環・消化器症状と再燃リスクを確認する。
++- 抗ヒスタミン薬やステロイドを使ったため、アドレナリンが不要だったと説明してしまう。アナフィラキシーの第一選択はアドレナリン筋注である。[1][5][8]
++- 「原因はこの食品」と断定して、専門評価なしに広範囲除去を指示する。
++- エピペンの処方だけで安心し、使う症状、使う場所、使用後受診、期限、保管、携帯方法を確認しない。
++- 海外ガイドラインの2本処方やEMS運用を、日本の処方資格・薬剤規格・救急体制の差を説明せずそのまま当てはめる。
++- 小児で学校・園への共有を忘れる。成人でも職場、外食、運動、飲酒、NSAIDsなどの共因子確認を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーでアドレナリンをいつ使うか`
++- 関連ノート候補: `エピペン処方後の患者説明をどう行うか`
++- 関連ノート候補: `食物依存性運動誘発アナフィラキシーをどう疑うか`
++- 関連ノート候補: `急性蕁麻疹とアナフィラキシーをどう見分けるか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜アレルギー・膠原病.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++
++## 参考文献
++
++[1] 一般社団法人日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022/2023修正版. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00691/
++
++[3] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 添付文書・患者向医薬品ガイド. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[4] 文部科学省. アレルギー疾患対応／学校のアレルギー疾患に対する取り組みガイドライン・学校給食における食物アレルギー対応指針. https://www.mext.go.jp/a_menu/kenko/hoken/1353630.htm
++
++[5] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[6] Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol. 2024;132(2):124-176. https://doi.org/10.1016/j.anai.2023.09.015
++
++[7] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Last updated 2020. https://www.nice.org.uk/guidance/cg134
++
++[8] Muraro A, Worm M, Alviani C, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[9] 厚生労働省. アレルギー疾患対策の推進に関する基本的な指針. https://www.mhlw.go.jp/web/t_doc?dataId=00010380&dataType=0&pageNo=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+codex
+作成しました。テンプレート準拠、引用番号対応、画像リンク実在、文字化け検索を確認済みです。
+
+**作成ファイル**
+- [食物アレルギーによる救急受診で何を説明するか.md](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md)
+
+**作成した図解**
+- [食物アレルギーによる救急受診で何を説明するか_01.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
+- [食物アレルギーによる救急受診で何を説明するか_02.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
+- [食物アレルギーによる救急受診で何を説明するか_03.png](C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
+
+**確認した日本の主要ソース**
+- 日本アレルギー学会「アナフィラキシーガイドライン2022」
+- 日本小児アレルギー学会「食物アレルギー診療ガイドライン2021」
+- PMDA「エピペン注射液0.15mg／0.3mg」添付文書・患者向医薬品ガイド
+- 文部科学省「アレルギー疾患対応」
+- 厚生労働省「アレルギー疾患対策の推進に関する基本的な指針」
+
+**確認した海外・国際主要ソース**
+- WAO Anaphylaxis Guidance 2020
+- AAAAI/ACAAI Anaphylaxis 2023 Practice Parameter Update
+- NICE CG134
+- EAACI Anaphylaxis 2021 Update
+
+MOCは条件どおり大規模更新せず、本文末尾の「MOC更新候補」に留めています。
+diff --git a/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b661b4eba5b020cf84abb43c3483351412be92c7
+--- /dev/null
++++ b/C:/Users/mtmoi/Desktop/evidence-note-generater-skill-codex-native/resident-question-knowledge-base/content/01_救急・初期対応/アナフィラキシー/食物アレルギーによる救急受診で何を説明するか.md
+@@ -0,0 +1,151 @@
++---
++title: "食物アレルギーによる救急受診で何を説明するか"
++description: "原因回避、エピペン、再発時対応、専門外来紹介を含めた食物アレルギー・アナフィラキシー後の退院指導を整理する。"
++aliases:
++  - "食物アレルギー退院指導"
++tags:
++  - 領域/救急・初期対応
++  - 種類/クリニカルクエスチョン
++  - 対象/研修医
++question: "食物アレルギーによる救急受診で何を説明するか"
++clinical_area: "救急・初期対応"
++audience: "研修医"
++evidence_level: "guideline/review"
++created: "2026-04-27"
++updated: "2026-04-27"
++enableToc: true
++---
++
++# 食物アレルギーによる救急受診で何を説明するか
++
++> このノートは研修医教育のための一般的整理であり、個別患者の診断・治療指示ではありません。緊急性が高い、判断に迷う、施設方針が関わる場合は上級医・専門科に相談してください。
++
++## クリニカルクエスチョン
++
++食物アレルギーまたは食物誘発アナフィラキシーで救急受診した患者に、退院前に何を説明し、どのように専門外来へつなぐか。
++
++## まず結論
++
++- 退院説明は「原因候補の整理」「再発時の行動」「アドレナリン自己注射薬の扱い」「専門外来紹介」の4点に絞って、患者・家族に復唱してもらう。[1][5][7]
++- アナフィラキシーを疑う症状、特に気道・呼吸・循環症状、ぐったり、反復嘔吐などを説明し、再発時はためらわず救急要請につなげる。[1][5]
++- エピペンはアナフィラキシーの補助治療薬であり、使用後も医療機関受診が必要である。日本では0.15 mgと0.3 mg製剤があり、処方・指導には国内添付文書と施設運用を確認する。[3]
++- 原因食物は「疑わしいものを記録し、専門評価まで自己判断で再摂取しない」と説明する一方、不要な広範囲除去は栄養・生活面の不利益があるため、除去範囲は専門外来で再評価する。[2]
++- 小児では学校・園、成人では職場・外食・運動・飲酒・NSAIDsなどの共因子を含めた生活場面の再発予防を確認する。国内ではアレルギー疾患対策基本指針に沿った地域・学校等との連携も意識する。[2][4][5][9]
++
++## 判断の型
++
++1. **これはアナフィラキシーだったかを言語化する。** 皮膚症状だけでなく、呼吸、循環、消化器、意識変容を確認し、皮膚症状が目立たない重症例もあると説明する。[1][5]
++2. **退院してよい状態かを確認する。** 症状の再燃、アドレナリン反復投与、喘息合併、遠方居住、介助者不在、小児などは観察・入院・上級医相談の閾値を下げる。[1][7]
++3. **原因を「確定」ではなく「候補」として渡す。** 食べた物、摂取時刻、運動、入浴、飲酒、NSAIDs、感染、月経、同時摂取物を記録してもらう。[2][5]
++4. **再発時の行動を短く決める。** 「横になる、エピペンを使う、119番、使用済みエピペンを持参」を患者説明に入れる。[3][5][7]
++5. **専門外来で完結させる項目を明確にする。** 原因検査、経口負荷試験の適応、除去範囲、栄養指導、エピペン更新、学校・職場対応はアレルギー専門外来で再評価する。[2][4][7]
++
++![食物アレルギー救急受診後の退院説明](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_01.png)
++
++## 初期対応
++
++- 退院指導の前に、急性期対応が完了していることを確認する。アナフィラキシーを診断または強く疑う場合、第一選択は大腿前外側へのアドレナリン筋注であり、抗ヒスタミン薬やステロイドは代替にならない。[1][5][8]
++- 気道狭窄、喘鳴、SpO2低下、低血圧、意識障害、反復嘔吐、急速な進行があれば、退院説明よりも再評価・再治療・上級医相談を優先する。[1][5]
++- 観察時間は一律ではない。NICEは成人・16歳以上で6-12時間観察を原則とし、反応が速やかに制御され適切な退院後ケアが整う場合に短縮を考慮するとしている。日本でも施設方針、重症度、再燃リスクで判断する。[7]
++- トリプターゼは全例必須ではないが、診断が不確実、重症、反復、特発性、肥満細胞疾患を疑う場合は、急性期採血とベースライン比較の要否を上級医・専門科と相談する。[6][8]
++- 退院時は、診療録と紹介状に「摂取物、時刻、症状の時間経過、治療反応、アドレナリン使用の有無、再燃の有無」を残す。[2][7]
++
++## 鑑別・見逃し
++
++| 優先度 | 疾患・状態 | 見逃さない理由 | 手がかり |
++|---|---|---|---|
++| 高 | アナフィラキシー再燃・二相性反応 | 一度改善しても数時間後に再燃しうる | 呼吸器症状、低血圧、反復嘔吐、アドレナリン複数回使用 |
++| 高 | 喘息発作 | 食物アレルギーと併存すると重症化しやすい | 喘鳴、呼気延長、既往、吸入薬使用歴 |
++| 高 | 気道浮腫・喉頭浮腫 | 窒息リスクがある | 嗄声、咽頭違和感、吸気性喘鳴、舌・口唇腫脹 |
++| 中 | 食中毒・感染性胃腸炎 | 嘔吐・腹痛のみでは鑑別が必要 | 同席者発症、発熱、下痢、潜伏時間 |
++| 中 | 迷走神経反射 | 低血圧・失神をアナフィラキシーと誤認しうる | 徐脈、冷汗、臥位で速やかに改善、皮膚膨疹なし |
++| 中 | 遺伝性血管性浮腫 | アドレナリンや抗ヒスタミン薬の反応が乏しいことがある | 蕁麻疹なし、腹痛発作、家族歴、反復する浮腫 |
++| 中 | 食物依存性運動誘発アナフィラキシー | 食物単独では再現しないことがある | 小麦・甲殻類など、食後運動、飲酒、NSAIDs併用 |
++
++![救急での確認アルゴリズム](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_02.png)
++
++## 検査
++
++| 検査 | 目的 | 注意点 |
++|---|---|---|
++| バイタル・SpO2・意識評価 | 重症度と退院可否の判断 | 正常化しても再燃リスク説明は必要 |
++| 血清トリプターゼ | アナフィラキシー診断補助、肥満細胞疾患評価 | 食物アナフィラキシーでは上昇しないこともある。ベースライン比較が重要。[6][8] |
++| 血液検査・血糖・乳酸など | ショック、鑑別、合併症評価 | 安定化前に検査を優先しない |
++| 特異的IgE・皮膚プリックテスト | 原因候補の評価 | 救急外来で確定診断を急がない。検査陽性だけで除去を広げない。[2] |
++| 食物経口負荷試験 | 安全な摂取可否、除去解除の判断 | 専門施設で適応とリスクを判断する。[2] |
++
++## 治療・マネジメント
++
++- **原因回避:** 退院時点では「疑わしい食品・同時条件を避ける」と伝える。確定前に自己判断で再挑戦しないが、検査なしに関連食品を広く禁止しすぎない。[2]
++- **再発時対応:** 呼吸苦、嗄声、喘鳴、ぐったり、失神、強い腹痛・反復嘔吐、急速に広がる蕁麻疹などがあれば、エピペンの適応を含めて救急要請するよう説明する。[1][3][5]
++- **エピペン:** 日本の添付文書では、蜂毒、食物、薬物などに起因するアナフィラキシー反応に対する補助治療として用いられる。0.15 mgは体重15 kg以上30 kg未満、0.3 mgは30 kg以上が基本で、使用後は直ちに医師の診療を受ける必要がある。[3]
++- **指導方法:** 口頭説明だけでなく、トレーナーや実物見本で「安全キャップ、太もも前外側、衣服の上から可、使用後の受診」を確認する。患者・家族に言い返してもらう teach-back が有用である。[5][7]
++- **処方数:** NICEは退院前に2本のアドレナリン注射器処方と常時携帯を推奨しているが、日本ではエピペンの処方資格、院内採用、保険・自己負担、在庫、更新期限の運用が施設で異なる。救急外来単独で完結できない場合は、当日処方可否と専門外来予約を上級医に確認する。[3][7]
++- **専門外来紹介:** 原因食物の確定、食事指導、栄養評価、経口負荷試験、エピペン継続、学校・職場対応、アクションプラン作成を目的に紹介する。[2][4][7]
++- **日本での注意:** 海外資料では「退院時にアドレナリン自己注射薬を2本処方」が明確に推奨されることが多い。一方、日本ではエピペン処方には製剤・体重区分・処方医講習・同意書など国内運用が関わるため、救急医は処方可能性だけでなく、専門外来へ確実につなぐ導線を整える。[3][7][9]
++
++## 図解
++
++![患者さんへ伝える4点](../../assets/diagrams/食物アレルギーによる救急受診で何を説明するか/食物アレルギーによる救急受診で何を説明するか_03.png)
++
++## 指導医に確認するポイント
++
++- この症例はアナフィラキシーとして扱うべきか、単純な急性蕁麻疹としてよいか。
++- 観察継続、入院、小児科・アレルギー科・救急科への相談が必要か。
++- エピペンを救急外来で処方できる施設運用か。処方できない場合、いつ・どこで処方評価するか。
++- 紹介状に原因候補、時間経過、治療内容、再燃リスク、患者説明内容が入っているか。
++- 学校、園、職場、介護施設、遠方居住、独居など、退院後に再発対応が遅れる条件がないか。
++
++## 患者説明
++
++- 「今日の症状は、食べ物がきっかけの強いアレルギー反応だった可能性があります。原因は今日だけでは確定できないため、食べた物、時間、運動、薬、体調をメモして専門外来で確認しましょう。」
++- 「息苦しさ、声のかすれ、ぐったり、失神、強い腹痛や繰り返す嘔吐が出たら、軽い発疹だけと考えず、横になって助けを呼び、エピペンを持っている場合は説明された通りに使って119番してください。」
++- 「エピペンは使ったら終わりではなく、救急受診までの補助です。使った後は症状がよくなっても医療機関で確認が必要です。」[3]
++- 「原因が分かるまでは疑わしい食べ物を自己判断で試さないでください。ただし、必要以上の除去は栄養や生活に影響するため、どこまで避けるかは専門外来で相談しましょう。」[2]
++- 「学校・園・職場には、主治医の指示書や対応方法を共有する必要があります。次の外来で、食事、薬、エピペン、緊急連絡先を確認しましょう。」[4]
++
++## ピットフォール
++
++- 発疹が消えたことだけで退院可と判断する。気道・呼吸・循環・消化器症状と再燃リスクを確認する。
++- 抗ヒスタミン薬やステロイドを使ったため、アドレナリンが不要だったと説明してしまう。アナフィラキシーの第一選択はアドレナリン筋注である。[1][5][8]
++- 「原因はこの食品」と断定して、専門評価なしに広範囲除去を指示する。
++- エピペンの処方だけで安心し、使う症状、使う場所、使用後受診、期限、保管、携帯方法を確認しない。
++- 海外ガイドラインの2本処方やEMS運用を、日本の処方資格・薬剤規格・救急体制の差を説明せずそのまま当てはめる。
++- 小児で学校・園への共有を忘れる。成人でも職場、外食、運動、飲酒、NSAIDsなどの共因子確認を忘れる。
++
++## 関連ノート
++
++- 関連ノート候補: `アナフィラキシーでアドレナリンをいつ使うか`
++- 関連ノート候補: `エピペン処方後の患者説明をどう行うか`
++- 関連ノート候補: `食物依存性運動誘発アナフィラキシーをどう疑うか`
++- 関連ノート候補: `急性蕁麻疹とアナフィラキシーをどう見分けるか`
++
++## MOC更新候補
++
++- `content/00_MOC/MOC｜救急・初期対応.md`
++- `content/00_MOC/MOC｜アレルギー・膠原病.md`
++- `content/00_MOC/MOC｜小児・産婦人科.md`
++
++## 参考文献
++
++[1] 一般社団法人日本アレルギー学会 Anaphylaxis対策委員会. アナフィラキシーガイドライン2022. 2022/2023修正版. https://www.jsaweb.jp/uploads/files/Web_AnaGL_2023_0301.pdf
++
++[2] 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. Mindsガイドラインライブラリ. https://minds.jcqhc.or.jp/summary/c00691/
++
++[3] PMDA. エピペン注射液0.15mg／エピペン注射液0.3mg 添付文書・患者向医薬品ガイド. https://www.pmda.go.jp/PmdaSearch/rdSearch/02/2451402G3026?user=1
++
++[4] 文部科学省. アレルギー疾患対応／学校のアレルギー疾患に対する取り組みガイドライン・学校給食における食物アレルギー対応指針. https://www.mext.go.jp/a_menu/kenko/hoken/1353630.htm
++
++[5] Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J. 2020;13(10):100472. https://doi.org/10.1016/j.waojou.2020.100472
++
++[6] Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol. 2024;132(2):124-176. https://doi.org/10.1016/j.anai.2023.09.015
++
++[7] National Institute for Health and Care Excellence. Anaphylaxis: assessment and referral after emergency treatment. NICE guideline CG134. Last updated 2020. https://www.nice.org.uk/guidance/cg134
++
++[8] Muraro A, Worm M, Alviani C, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy. 2022;77(2):357-377. https://doi.org/10.1111/all.15032
++
++[9] 厚生労働省. アレルギー疾患対策の推進に関する基本的な指針. https://www.mhlw.go.jp/web/t_doc?dataId=00010380&dataType=0&pageNo=1
++
++## 更新ログ
++
++- 2026-04-27: 初版作成。
+
+2026-04-27T10:55:56.194179Z ERROR codex_core::session: failed to record rollout items: thread 019dce8a-2e15-7d31-b4dd-eaf245235204 not found
+tokens used
+209,769
+
